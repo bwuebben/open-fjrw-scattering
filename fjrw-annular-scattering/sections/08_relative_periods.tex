@@ -1,0 +1,188 @@
+\subsection{The relative differential selected by the open invariants}
+\label{subsec:fiber-period}
+
+We now start with the open invariants, without a pole condition.
+The relevant differential is determined up to an exact differential
+on a marked affine curve. A pole bound for a representative and
+regularity of its class are different assertions.
+
+Keep the two first-descendent twists. Let $V$ be a rational graded
+balanced potential as in Theorem~\ref{thm:orbit}, and $\phi$ any
+trivialization. For $z\in\CC^*$ let $F_z$ be the affine curve
+$W_0=X^4+Y^4=z$, $C_z$ its smooth plane completion and $A_z$ its
+eight points on the coordinate axes. Put
+\[
+ \omega_z=\frac{dX}{4Y^3}=-\frac{dY}{4X^3},\qquad
+ \mathcal H_z=\frac{\Omega^1(F_z)}
+ {d\{P\in\Ocal(F_z):P|_{A_z}=0\}} .
+\]
+Here the forms and functions are regular on the affine curve.
+This is the relative de Rham group of $(F_z,A_z)$ in the model
+using primitives zero at the markings. Indeed regular functions
+surject onto functions on the finite set $A_z$. This relative
+group is on the fiber, distinct from the twisted complex of
+Proposition~\ref{prop:relative-exact}.
+With $D=\det d\phi$, the pullback of the Gelfand--Leray differential
+for $V$ and $dx\wedge dy$ is $D\omega_z$ on the fiber, using the
+convention $\omega_z\wedge dW_0=dX\wedge dY$. Write
+\[
+                \eta_z(V)=[D\omega_z]\in\mathcal H_z
+\]
+coefficientwise. We say that the class \emph{extends} if after
+$z=w^4$, $(X,Y)=(w\xi,w\upsilon)$, it is the image of a holomorphic
+relative one-form on the constant family
+$C_1\times(\PP^1_w\setminus\{0\})$, including $w=\infty$.
+The comparison on each nonzero finite fiber is in $\mathcal H_1$.
+
+\begin{theorem}[Relative periods and the pole bound]\label{thm:relative-normal}
+The class $\eta_z(V)$ is independent of the trivialization.
+Suppose the singleton density is $1+T_1X+T_2Y$ to first order,
+with the labelled convention of Theorem~\ref{thm:density}.
+The following are equivalent.
+\begin{enumerate}
+\item $V$ is the restriction of a potential of a canonical family
+of open FJRW multisections.
+\item The class $\eta_z(V)$ extends.
+\item For every $z\ne0$ the class has the following representative holomorphic on $C_z$
+\[
+                       (1+T_1X+T_2Y)\omega_z .
+\]
+\end{enumerate}
+Under these equivalent conditions the holomorphic representative
+is unique. Exactly one graded axis-preserving
+trivialization of $V$ with identity reduction realizes it as a
+differential on all the fibers. Integrating its density twice with
+zero values on the axes gives the generating function of
+Theorem~\ref{thm:density}, hence the strict radial pole bound.
+\end{theorem}
+
+\begin{proof}
+We first compute the kernel of a relative period. A coefficient of
+$D$ of parameter degree $j=p+q$ belongs to the space of homogeneous
+polynomials of degree $j$ with residues $p,q$ modulo four. Denote
+their least residues by $\rho,\sigma$ and put
+$l=(j-\rho-\sigma)/4$. The space has basis
+\[
+             X^{\rho+4i}Y^{\sigma+4(l-i)},\qquad 0\le i\le l.
+\]
+On $F_1$ integrate from $(0,1)$ to $(1,0)$ along the positive real
+arc $\Gamma$. Substitution of $X^4$ gives
+\begin{equation}\label{eq:fiber-arc}
+ \int_\Gamma X^aY^b\omega_1
+   =\frac{\Gamma((a+1)/4)\Gamma((b+1)/4)}
+             {16\,\Gamma((j+2)/4)},\qquad a+b=j .
+\end{equation}
+This is the positive quadrant moment divided by a fixed nonzero
+factor. The arc detects the full quotient on this space, including
+when either residue is three. In fact put
+$L=4Y^3\partial_X-4X^3\partial_Y$. For $u,v\ge0$,
+\[
+ L(X^{u+1}Y^{v+1})=
+ 4(u+1)X^uY^{v+4}-4(v+1)X^{u+4}Y^v .
+\]
+On every fiber $L(P)\omega_z=dP$. The $l$ adjacent differences
+in the displayed basis are thus relatively exact and independent.
+By \eqref{eq:fiber-arc} they span the kernel. In particular a
+vanishing period gives a polynomial identity $D_{p,q}=L(P_{p,q})$
+with $XY\mid P_{p,q}$ valid on the whole plane.
+The same calculation applies to differences of densities.
+
+The quadrant integral of $e^{-W_0}D$ equals that of $e^{-V}$ by
+the formal change of variables used in \eqref{eq:integral}. Hence
+the period of each coefficient is independent of $\phi$, and the
+kernel computation proves independence of the class. For a canonical
+family the open topological recursion relations of Gross, Kelly
+and Tessler give singleton chamber value $-1$ and zero on all
+larger supports in this sector \cite[Thm.~5.10, Cor.~5.11(1),(3)]{grossetal2022open}.
+Indeed the integer of \cite[Def.~4.8]{grossetal2022open} is
+$-2-\lfloor p/4\rfloor-\lfloor q/4\rfloor$ here.
+The expansion after \eqref{eq:integral} then gives exactly the
+moments of $D_*=1+T_1X+T_2Y$. This proves (1) implies (3).
+Conversely (3) gives the same moments by integrating on $\Gamma$.
+They are the chamber equations. Extend the sector as in
+Theorem~\ref{thm:orbit} and apply
+\cite[Cor.~5.14]{grossetal2022open} to get (1).
+
+At infinity on $C_1$ take $\xi=1/t$, $\upsilon=\lambda/t$,
+where $1+\lambda^4=t^4$. Thus $\omega_1=-t\,dt/(4\lambda^3)$
+has a simple zero at each of the four points there. The three
+forms $\omega_1,\xi\omega_1,\upsilon\omega_1$ are holomorphic.
+Under the indicated base change a degree-$j$ coefficient of
+$D\omega_z$ becomes $w^{j-2}D_{p,q}(\xi,\upsilon)\omega_1$.
+This proves (3) implies (2). If (2) holds, integrating the extending
+form on the fixed arc gives a regular function at $w=\infty$.
+For $j>2$ the arc period must vanish, hence so does the class.
+For $j=2$ a nonzero homogeneous quadratic times $\omega_1$ would
+have nonzero residue at some point at infinity, since a quadratic
+in $\lambda$ cannot vanish at all four roots of $1+\lambda^4$.
+Exact differentials have zero residues. This rules out $j=2$ and
+proves (3). Two holomorphic representatives differing by $dP$ must
+agree, since a pole of $P$ on the compact curve would give a pole
+of $dP$.
+
+It remains to lift the representative to coordinates. The kernel
+calculation gives $D-D_*=L(P)$ with $XY\mid P$ and $P$ zero at
+zero parameters. Set $D_\tau=D_*+\tau(D-D_*)$ and use the
+time-dependent field
+\[
+                         Z_\tau=-\frac{P}{D_\tau}L .
+\]
+It is tangent to the fibers and vanishes on both axes. Its
+coordinate ratios have the required degrees and residues, since
+a primitive above has degree $j-2$ and $L$ raises degree by two.
+Its flow $\psi_\tau$ from the identity is defined by polynomial
+integration at each deformation order. As $L$ has zero divergence,
+\[
+ \partial_\tau D_\tau+\operatorname{div}(D_\tau Z_\tau)=0.
+\]
+Thus $\phi\circ\psi_1$ trivializes $V$ with determinant $D_*$.
+All coefficients are rational if the original trivialization is
+rational. The construction is compatible with truncation.
+
+Two such trivializations differ on the source by an automorphism
+preserving $W_0$ and $D_*\,dX\wedge dY$. Its first nonzero
+coefficient is a field annihilating $W_0$, hence $QL$ by coprimality
+of $X^3,Y^3$. Tangency to the axes gives $XY\mid Q$. Preservation
+of the density to that order gives $L(Q)=0$. Thus $Q$ is constant
+on every smooth connected fiber and zero at its axis points.
+These fibers are dense in the plane, a contradiction. Finally
+$D_*$ integrates to $XY+(T_1X^2Y+T_2XY^2)/2$, of pole at most
+three at $v_B$.
+\end{proof}
+
+\begin{example}[Why a choice of representative matters]\label{ex:pole-gauge}
+Let $\phi$ be the normalized trivialization. The map
+$\phi\circ\exp(T_1^4XYL/4)$, with the exponential interpreted as
+a flow on points, still trivializes the same potential and has
+the same first jet. Its determinant acquires the coefficient
+$Y^4-X^4$ at $T_1^4$, since this is the divergence of $XYL/4$.
+The differential changes in this degree by $d(XY/4)$ on the fiber.
+The twice integrated density acquires $(XY^5-X^5Y)/5$ of pole
+six. This example also works after polarization on four labels.
+Thus canonical open invariants do not force the strict bound for
+every trivialization.
+\end{example}
+
+There is a local description of the coordinates used in this
+normalization. Take the derivatives of the two incoming logarithms
+in their respective parameters. With the positive crossing convention
+they are
+\[
+ A=-\tfrac12 X^2\partial_X+XY\partial_Y,\qquad
+ B=-XY\partial_X+\tfrac12Y^2\partial_Y.
+\]
+Their wedge $E=A\wedge B$ is generically nonzero. Direct computation
+gives
+\[
+ [A,B]=YA+XB,\qquad
+             D_*=1+\frac{\mathcal L_{T_1 A-T_2 B} E}{E}.
+\]
+Indeed $\mathcal L_AE=XE$ and $\mathcal L_BE=-YE$. The two
+coefficients of the bracket recover the coordinates in the
+function field. They transform by the same function map under
+simultaneous conjugation of the fields. The signed exchange
+$(A,B,T_1,T_2)\mapsto(-B,-A,T_2,T_1)$ interchanges the recovered
+coordinates and preserves $D_*$, as well as $W_0$. This is an
+identification at a joint. The core has no finite nonzero exponent
+orbit by Theorem~\ref{thm:theta-local-system}, so even the support
+of $W_0$ cannot be that of an invariant Laurent polynomial.

@@ -92,21 +92,16 @@ Thus the GKT transition and the path-ordered product of $\mathfrak D$ differ by 
 \end{proposition}
 
 \begin{proof}
-On $s_2=\varepsilon/10$ the three supports are met at
-$s_1=-2\varepsilon/15$, $-\varepsilon/10$ and $-\varepsilon/15$, in the order
-$\Sigma_1$-chord, diagonal wall, $\Sigma_2$-chord.  The direction of travel $(1,0)$ has
-positive pairing with $(3,4)$, $(1,1)$ and $(3,2)$, so
-$\Theta_{\gamma_+}=\Sigma_2Z_{-3/4}\Sigma_1$.  On
-$s_2=-\varepsilon/10$ the chords are met at $s_1=\varepsilon/15$ and
-$2\varepsilon/15$, both positively, and the diagonal wall is not met.  The
-vertical segments lie on $s_1=\pm\varepsilon$ with $|s_2|\leq\varepsilon/10$,
-where no support passes: the chords meet these lines at $|s_2|\geq
-3\varepsilon/4$ and the diagonal wall at $s_2=\varepsilon$.  Hence
-$\Theta_{\gamma_-}=\Sigma_1\Sigma_2$.
-
-Since $Z_{-3/4}$ is central, \eqref{eq:two-label-flows} gives
-$\Theta_{\gamma_+}=Z_{-3/4}\Sigma_2\Sigma_1=\Sigma_1\Sigma_2=\Theta_{\gamma_-}$,
-which proves~(1).
+At $s_2=\varepsilon/10$ the crossings occur at
+$s_1/\varepsilon=-2/15,-1/10,-1/15$, in the order
+$\Sigma_1$, diagonal, $\Sigma_2$. At $s_2=-\varepsilon/10$ they
+occur at $1/15,2/15$ in the reverse chord order. All crossings
+are positive and the vertical segments meet no supports. Thus
+centrality of $Z_{-3/4}$ and \eqref{eq:two-label-flows} give
+\[
+ \Theta_{\gamma_+}=\Sigma_2Z_{-3/4}\Sigma_1
+ =\Sigma_1\Sigma_2=\Theta_{\gamma_-}.
+\]
 
 For (2), use \eqref{eq:two-label-derivatives} and $t_1^2=t_2^2=0$.  First,
 \[
@@ -536,15 +531,8 @@ character lattice is fixed by a positive power of the core, by
 from $1$ to $9$ under the core pullback.  Thus this particular
 valuation cannot be used unchanged in every lift.
 
-\begin{problem}[Boundary comparison]\label{prob:endpoint}
-Extend the marked-facet comparison to paths crossing other cuts and
-walls, with explicit transition laws between end charts.  Determine
-whether the annular geometry can itself select the incoming coefficients,
-including $m=12$ and $n=20$, without the GKT chamber equations.
-\end{problem}
-
-The marked-facet construction uses the ordered axes and volume form.
-It supplies a comparison with given input.  An intrinsic enumerative
-construction remains open, as do broken lines on the annulus and a
-logarithmic compactification of the finite levels of
-Section~\ref{sec:compactification}.
+We next determine the orbit by an additional pole condition at
+the root and extend the terminal comparison across all cuts and
+walls. For the latter extension we compare the orders of terms
+in the same string. The absolute bound in \eqref{eq:facet-pole}
+is specific to the marked chart used here.

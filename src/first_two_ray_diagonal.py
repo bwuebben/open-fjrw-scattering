@@ -59,7 +59,7 @@ def diagonal_structure(J, r, s):
 def check_lower_orders():
     """Re-derive the |J| = 2, 3, 4 values with the same A-routine and the same gauge.
 
-    These are the values -2/5, 1/5 and -12/25 of Paper 2 (Example 5.1, eq. (3),
+    These are the values -2/5, 1/5 and -12/25 of Paper 2 (Example 5.1, eq. (5),
     Remark 4.2), obtained here from the chamber-index conditions alone, so the
     order-5 value computed below does not depend on transcribed inputs.
     """
@@ -93,7 +93,7 @@ def check_lower_orders():
     known[((T,) * 3, bnd3[0][0], bnd3[0][1])] = c
     e3 = sp.expand(A_invariant(J3, R, S, nu_from_dict(known)))
     v3 = sp.nsimplify(sp.solve(e3, c)[0])
-    print(f"  |J|=3  profile  {bnd3}:  nu = {v3}   [Paper 2, eq. (3)]  OK")
+    print(f"  |J|=3  profile  {bnd3}:  nu = {v3}   [Paper 2, eq. (5)]  OK")
     assert v3 == sp.Rational(1, 5), v3
     known[((T,) * 3, bnd3[0][0], bnd3[0][1])] = v3
 

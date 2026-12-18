@@ -1,0 +1,506 @@
+\section{A pole condition for the first-descendent potentials}\label{sec:pole-selection}
+
+The preceding section starts with a potential and selects a
+representative of its orbit. We now select the orbit itself
+by a second pole condition in the root chart. We first construct
+the two potentials and their transition, and then identify them
+by the chamber equations. We compare the two extremal representatives along arbitrary
+rooted paths, then derive the pole condition for a normalized
+representative from the relative periods of the open potentials.
+
+\subsection{A toric choice of generating function}
+Use the ordered axes of the root chart, $W_0=X^4+Y^4$
+and volume $dX\wedge dY$. All formal operations can be taken modulo
+$(T_1,T_2)^{d+1}$ for arbitrary $d$. Here $T_1$ and $T_2$ mark the twists
+$(1,0),(0,1)$ of descendent degree one. For labelled statements replace
+each parameter by the sum of the square-zero variables of its type.
+We construct the potentials and changes of coordinates over $\QQ$,
+with base change for the Kummer charts. By \eqref{eq:incoming-singletons}
+the two incoming logarithms, in the convention
+$X_H=H_Y\partial_X-H_X\partial_Y$, have Hamiltonians
+\[
+ H_1=-T_1X^2Y/2,\qquad H_2=-T_2XY^2/2.
+\]
+The common zero of the axes fixes the additive constants.
+
+There are two different valuations in the argument. The first is
+radial. In $\widetilde M^\vee$ (Appendix~\ref{app:calculations}) the direction of the
+distinguished vertex $p_B=(-1,1)$ has primitive vector $4p_B$.
+With $F=\frac14\left(\begin{smallmatrix}1&-1\\0&-2\end{smallmatrix}\right)$,
+$F^t(4p_B)=(-1,-1)$. Thus
+$v_B(X^aY^b)=-a-b$. This is the primitive conormal $N_{B_0}$ in the
+coordinates of \eqref{eq:root-data}, with sign chosen so that the Fermat monomials have poles.
+It is fixed by the $B_0$ shear. The slab variable $(X/Y)^2$ is a
+nonconstant residue there, so its slab polynomial and all its roots
+are units at the generic point. The second valuation, used for the
+endpoints, distinguishes the axes.
+
+Consider a mixed generating function $\mathcal K$ divisible by $XY$ with
+constant parameter term $XY$. On a parameter monomial $T_1^pT_2^q$ require
+$\mathcal K/(XY)$ to be homogeneous of degree $p+q$ in $X,Y$ and of exponent
+residues $(p,q)$ modulo four. Set
+\[
+ \phi_-(X,Y)=(X,\mathcal K_X),\qquad \phi_+(X,Y)=(\mathcal K_Y,Y).
+\]
+They are invertible over the parameter completion. Their Jacobians
+both equal $\mathcal K_{XY}$, so the map on functions
+$f\mapsto f\circ\phi_-\circ\phi_+^{-1}$ preserves volume. Its linear
+term is the Hamiltonian field of the negative of the linear
+perturbation of $\mathcal K$. Prescribing the two incoming logarithms to
+first order therefore fixes $\mathcal K=XY-H_1-H_2\bmod (T_1,T_2)^2$.
+
+\begin{theorem}[Radial pole condition]\label{thm:density}
+Exactly one such generating function has strictly smaller pole
+at $v_B$ than $W_0$ coefficientwise. Its pole order three is
+minimal and it is given by
+\[
+ \mathcal K=XY+\tfrac12 T_1X^2Y+\tfrac12 T_2XY^2,\qquad
+ \mathcal K_{XY}=1+T_1X+T_2Y.
+\]
+Form $V_\pm=W_0\circ\phi_\pm^{-1}$. Reduce $V_-$ towards the least
+$x$-exponent on each balanced string and $V_+$ towards the greatest.
+The results are the two extremal potentials for these two first-descendent twists, to all orders. Either initial potential
+gives both answers if reduced in the two directions.
+\end{theorem}
+
+\begin{proof}
+Since the residue of $X/Y$ is transcendental, $W_0$ has pole
+order four and every nonzero term of parameter degree $j$ in $\mathcal K$
+has pole order $j+2$. Equivalently, requiring $\mathcal K/W_0$ to vanish
+at the generic point of the divisor removes exactly the terms
+of parameter degree at least two. The singleton terms force
+order three. Minimizing the pole of the mixed derivative
+instead gives the equivalent bound one, as the derivative is
+injective on the ideal $XY\,\QQ[X,Y]$. In particular this prescription
+uses only the incoming Hamiltonians and the marked toric data.
+
+Write $x,y$ for the output of either $\phi$. For the minus sign one
+inverts
+\[
+ x=X,\qquad y=Y(1+T_1X+T_2Y/2).
+\]
+Thus $V_-=x^4+Y^4$. Lagrange inversion gives
+\begin{equation}\label{eq:tri}
+ [T_1^pT_2^q]Y^4
+ =\frac{4(-1)^{p+q}}{(4+q)2^q}
+ \binom{3+2q}{q}\binom{3+2q+p}{p}\,x^py^{4+q}.
+\end{equation}
+Indeed, extract the coefficient of $z^q$ in
+$(1+T_1x+T_2z/2)^{-4-q}$, multiply by $4y^{4+q}/(4+q)$ and expand in $T_1$.
+The plus sign exchanges the axes and the parameters.
+
+For clarity, the reduction uses no enumerative coefficients. On
+$t_J$, a product of $p$ distinct labels of the first type and $q$
+of the second, the allowed profiles $(a,b)$ have $a+b=p+q+4$,
+$(a,b)\equiv(p,q)\bmod 4$ and $a,b\ge0$. The field
+\[
+ X_{u,v}=x^uy^v\big((v+1)x\partial_x-(u+1)y\partial_y\big)
+\]
+takes $W_0$ to
+$4(v+1)x^{u+4}y^v-4(u+1)x^uy^{v+4}$.
+Use $\exp(c\,t_J X_{u,v})$ to remove the unwanted endpoint,
+then proceed along the string. The other effects involve larger
+supports. Both entries of every adjacent vector are nonzero,
+so this triangular elimination is unique in either direction.
+It preserves the grading, the axes and volume. This gives both
+polynomials before making any comparison to GKT.
+
+For that comparison, take coefficientwise integrals over the positive
+quadrant. A change of variables by either triangular map gives
+\begin{equation}\label{eq:integral}
+ \int e^{-V_\pm(x,y)}\,dx\,dy
+ =\int e^{-X^4-Y^4}(1+T_1X+T_2Y)\,dX\,dY .
+\end{equation}
+One formal justification is to interpolate from the identity by
+scaling the parameters. The derivative of the pullback of the top
+form is an exact differential. Its primitive restricts to zero on
+both axes because the velocity is tangent to them. All terms at
+infinity vanish coefficientwise by exponential decay. This also
+proves invariance under every eliminating flow.
+
+Let $\rho,\sigma$ denote the least residues of $p,q$. Divide the
+coefficient of $t_J$ by
+$\Gamma((\rho+1)/4)\Gamma((\sigma+1)/4)/16$. If a nonempty
+coefficient of the potential is written $(-1)^{|J|-1}\nu_J$ at
+its profile, expansion of the left side gives
+$(-1)^{|J|} A(J,\mathbf 1,\nu)$ in the notation of
+\cite[Notation 3.42]{grossetal2022open}. Indeed each unordered partition $\pi$ of $J$
+occurs once, since its orderings cancel the exponential factorial.
+Choosing a profile $(a_B,b_B)$ for each block $B$ gives the summand
+\[
+ (-1)^{|J|}\frac{\Gamma((1+\sum_B a_B)/4)\,
+                        \Gamma((1+\sum_B b_B)/4)}
+                       {\Gamma((1+\rho)/4)\Gamma((1+\sigma)/4)}
+ \prod_{B\in\pi}\nu_{B,(a_B,b_B)} .
+\]
+The two gamma factors come from the separate monomial integrals,
+including when either residue is three. On the right one gets one for singletons and zero
+otherwise. These are exactly the required equations
+\cite[Def.~3.47]{grossetal2022open}. With one surviving profile per support,
+its weight is nonzero and induction on support size gives the
+unique extremal solution. This identifies the two reductions.
+\end{proof}
+
+For $p<4$ the minus expression already has the required profile,
+as do all its divisors. Thus \eqref{eq:tri} times $p!q!$ gives the
+labelled minimal coefficient for every $q$ in this strip. In
+particular the mixed term is $12xy^5$ and the repeated first
+twist gives $20x^2y^4$. The maximal terms are $12x^5y$ and
+$7x^6$. At $(p,q)=(4,0)$ the raw labelled term $840x^4y^4$
+reduces towards the minimum to $168y^8$, while the maximum is
+$\frac{495}{2}x^8$. Thus using the raw expression as the minimal
+potential at every order would fail.
+
+\begin{remark}[What selects the numbers]\label{rem:freedom}
+This uses the strict pole comparison of Theorem~\ref{thm:facet-evaluation} on
+a different object at a different divisor. Here it bounds $\mathcal K$ at
+the radial divisor before transport. There it bounds the deformation
+of the potential at the terminal divisor. Flatness of the wall diagram
+alone imposes no such condition. Adding $cT_1T_2X^2Y^2$ to $\mathcal K$
+preserves the singleton data and changes the mixed minimal
+coefficient to $12-8c$. Adding $bT_1^2X^3Y$ changes the repeated
+label coefficient to $20-24b$. Neither change modifies any
+of the prescribed wall automorphisms. These two perturbations have
+pole order four. Thus even allowing one further pole order destroys
+the two-label uniqueness. The mixed generating map is an auxiliary
+change between triangular presentations. Identifying it with transport
+around the joint would contradict Theorem~\ref{thm:intro-comparison}.
+\end{remark}
+
+\subsection{The transition itself}
+Let $R_-$ and $R_+$ be the products of eliminating flows taking
+$V_-$ to the minimum and $V_+$ to the maximum, respectively.
+They act on functions, with the rightmost operator acting first.
+
+\begin{proposition}[The mixed substitution]\label{prop:map}
+The GKT transition from the minimum to the maximum is
+$R_+ M R_-^{-1}$, where $M$ is the substitution
+\[
+ Mx=X=\frac{2x}{1+T_2y+\sqrt{(1+T_2y)^2+2T_1x}},\qquad
+ My=y(1+T_1X+T_2y/2)
+\]
+with the square root of constant term one. On every truncation
+with at most three labels of each twist, $M$ alone is the transition.
+\end{proposition}
+\begin{proof}
+Solving $x=X(1+T_1X/2+T_2y)$ gives the stated root. Thus $M$ is
+pullback by $\phi_-\circ\phi_+^{-1}$, so $MV_-=V_+$.
+It preserves the axes, the grading and volume. The logarithm of
+any such substitution with identity constant term is a sum of
+the allowed fields. Indeed the logarithm is a derivation preserving
+volume by differentiating formal powers at zero (on each truncation
+the identities hold polynomially since they hold at the nonnegative
+integers). At a logarithmic monomial $x^uy^v$ the two coefficients
+$a,b$ satisfy $(u+1)a+(v+1)b=0$. Thus this group acts freely on
+the potentials in question, since on a first nonzero support
+the adjacent vectors are linearly independent. This proves the
+identity by uniqueness. For $p,q<4$ both triangular expressions
+are already extremal on every divisor, so both reductions are trivial.
+\end{proof}
+
+For example, the coefficients of $T_1T_2$ and $T_1^2$ in $Mx$ are
+$3x^2y/2$ and $x^3/2$. In the product of the two chord flows
+$\exp(-T_1X_{1,0}/2)\exp(-T_2X_{0,1}/2)$ applied to $x$ they are
+$-x^2y/2$ and $x^3/4$. The difference operators in these degrees
+are therefore $X_{1,1}$ and $X_{2,0}/4$, respectively, since
+the first jets agree and the quotient preserves volume.
+Polarizing $T_1^2$ gives the coefficient $1/2$ for two distinct
+labels of the first twist. This recovers both discrepancies of
+Propositions~\ref{prop:two-label-transport} and~\ref{prop:same-twist} directly from one substitution.
+
+\subsection{An orbit criterion independent of triangular coordinates}
+
+The pole prescription has a formulation that does not assume a
+generating function. Call a polynomial map $\phi$ on the formal
+deformation of the quadrant a trivialization of $V$ if it has
+identity reduction, preserves the axes, respects the grading and
+$V\circ\phi=W_0$. Here the coefficients of the two coordinate
+ratios $\phi_1/X,\phi_2/Y$ have the degrees and residues imposed
+above on $\mathcal K/(XY)$. Use the same conventions over the labelled ring.
+The first jet of the \emph{density} in the mixed generating
+function convention is
+\[
+ 1-\partial_X\partial_Y(H_1+H_2)=1+T_1X+T_2Y.
+\]
+This is the common Jacobian of the two triangular maps to first
+order. The chord flows themselves have determinant one.
+For a fixed potential the singleton determinant is independent of the trivialization.
+In fact in either singleton degree the two logarithmic coefficients
+are scalar multiples of the same degree-one monomial, and their
+action on $W_0$ produces two distinct monomials. Thus the linear
+equation for these two scalars is injective.
+
+A chamber index on a sector means the restriction of a full
+chamber index to its retained monomials.
+
+\begin{theorem}[Jacobian criterion]\label{thm:orbit}
+Every rational graded balanced potential in this sector admits a trivialization.
+Among those with the prescribed singleton density, the following are equivalent.
+\begin{enumerate}
+\item its coefficients give a GKT chamber index on the sector,
+\item some trivialization has Jacobian determinant of pole order
+at most one at $v_B$ in every coefficient,
+\item it belongs to the graded axis- and volume-preserving orbit
+of $V_-$.
+\end{enumerate}
+Equivalently the minimum possible uniform pole bound on the
+determinant, over all potentials and trivializations with this first
+jet, selects exactly one orbit.
+\end{theorem}
+
+\begin{proof}
+Every profile in a nonempty degree has one exponent at least four.
+Indeed the sum of its two least residues is at most $p+q$,
+whereas the profile has degree $p+q+4$. To cancel a discrepancy
+$cx^uy^v$ on the first unmatched support in $V\circ\phi-W_0$,
+add $-cX^{u-3}Y^v/4$ on that support to the first coordinate
+when $u\ge4$, or use the analogous second coordinate when
+$v\ge4$. These corrections preserve the axes and give existence
+by induction.
+
+For a determinant of pole order at most one, each term of
+parameter degree $j\ge2$ must vanish by homogeneity of degree $j$.
+Hence the determinant is exactly the displayed first jet.
+Equation~\eqref{eq:integral} applies to any such trivialization
+and proves the chamber equations. Conversely a chamber potential
+reduces by Hamiltonian elimination to the same minimal representative
+as $V_-$ by uniqueness in the moment recursion. This proves orbit
+membership. Composing $\phi_-$ with the corresponding volume-preserving
+change gives the required determinant. The singleton term rules
+out pole order zero whenever a label is present. Indeed any solution
+on a divisor-closed set extends by induction on the number of labels.
+Keep the prescribed primary singletons and empty coefficients.
+For each missing equation with a nonempty balanced string,
+all proper divisors are known and one can solve for any one
+profile because its one-block weight is nonzero. This gives a
+full rational index by \cite[Def.~3.47]{grossetal2022open}.
+\end{proof}
+
+\subsection{Positive descendents for general exponents}
+A related formula holds without an annular base. Let
+$W_0=X^r+Y^s$, $r,s\ge2$, and use labels with internal
+twists $0\le a_i\le r-2$, $0\le b_i\le s-2$ and descendent degrees
+$d_i\ge1$. Here we take rational coefficients and the enlarged
+action including $X_{0,0}$ \cite[Lem.~2.5]{wuebben2026boundary}.
+In particular the twist $(0,0)$ at degree one is allowed. Write $t_i$ for the
+variable of a label with its degree fixed and set
+\[
+ A_i=a_i+r(d_i-1),\qquad
+ \lambda_i=\prod_{j=0}^{d_i-2}\left(\frac{a_i+1}{r}+j\right),
+ \qquad
+ D=1+\sum_i\frac{(-1)^{d_i+1}}{\lambda_i}\,t_i X^{A_i}Y^{b_i}.
+\]
+An empty product equals one. Define
+\[
+ \phi(X,Y)=\left(X,\int_0^Y D(X,z)\,dz\right).
+\]
+\begin{corollary}\label{cor:positive}
+On the positive-descendent sector the chamber potentials are
+exactly the balanced potentials admitting a graded axis-preserving
+trivialization with determinant $D$. In particular both extremal
+potentials are obtained from $W_0\circ\phi^{-1}$ by the two
+triangular eliminations. For first descendents the input coefficient
+of each density monomial is one for all exponent pairs.
+\end{corollary}
+\begin{proof}
+Use weights $1/r,1/s$ on the coordinates. A logarithmic
+coefficient on a support $J$ has weight
+$\sum_{i\in J}(a_i/r+b_i/s+d_i-1)$ and residues of the two twist
+sums. The inverse of $\phi$ respects this grading. By \cite[Not.~2.40]{grossetal2022open}, on nonempty $J$ the profiles
+are $(\rho+rp,\sigma+s(N-p))$, $0\le p\le N$, where
+$\rho,\sigma$ are the least residues of the two twist sums and
+\[
+ N=1+\left\lfloor\frac{\sum_{i\in J}a_i}{r}\right\rfloor
+     +\left\lfloor\frac{\sum_{i\in J}b_i}{s}\right\rfloor
+     +\sum_{i\in J}(d_i-1)\ge1.
+\]
+Thus for each profile either $u\ge r$ or $v\ge s$, and the
+same trivialization induction applies with derivatives
+$rX^{r-1},sY^{s-1}$. The moment of $X^{A_i}Y^{b_i}$ relative to
+its least residues is $\lambda_i$ by the gamma recurrence. The
+change of variables gives the singleton chamber value $(-1)^{d_i}$
+and zero on larger supports. The adjacent vectors
+\[
+ X_{u,v}W_0=r(v+1)x^{u+r}y^v-s(u+1)x^uy^{v+s}
+\]
+are independent and span the kernel of the one-block moment:
+consecutive moment weights have ratio $s(u+1)/(r(v+1))$.
+Thus a chamber potential and the constructed one can be matched
+on each support after matching on its proper subsets. Indeed
+the higher partition terms then agree, so their remaining
+difference has zero one-block moment. An eliminating flow with
+that support corrects it without affecting smaller supports.
+This gives a volume-preserving change between the two potentials.
+Composing the triangular map with this change gives the required
+trivialization with determinant $D$. In the other direction the
+same integral identity applies to any trivialization with that
+determinant.
+The quadrant moments used here remain nonzero when the sums
+have residue $r-1$ or $s-1$.
+The choice of the first axis for the extra powers of degree
+$d_i-1$ can be reversed with the corresponding change of moment.
+This formula uses the general singleton normalization, with no
+assertion that the quartic annulus supplies other descendent data.
+Primary insertions would allow $N=0$, where the trivialization
+argument can fail.
+\end{proof}
+
+
+\begin{corollary}[A closed expression before reduction]\label{cor:raw}
+Let $n=|J|>0$, $A=\sum_{i\in J}A_i$ and $B=\sum_{i\in J}b_i$.
+In the potential of Corollary~\ref{cor:positive} before elimination,
+the coefficient of $\prod_{i\in J}t_i$ is
+\[
+ (-1)^{\sum_{i\in J}d_i}\,
+ \frac{s\,\prod_{j=1}^{n-1}(s+B+j)}
+ {\prod_{i\in J}\big((b_i+1)\lambda_i\big)}\,x^A y^{s+B}.
+\]
+It is already the minimal coefficient whenever $A<r$. In
+particular this holds if all $d_i=1$ and $\sum a_i<r$,
+without a bound on the number of insertions.
+\end{corollary}
+\begin{proof}
+Write $h_i=(-1)^{d_i+1}/((b_i+1)\lambda_i)$.
+Since $y=Y(1+\sum h_it_ix^{A_i}Y^{b_i})$, Lagrange inversion
+for $Y^s$ calls for the coefficient of $z^B\prod t_i$ in
+\[
+ \frac{s}{s+B}
+ \left(1+\sum h_it_ix^{A_i}z^{b_i}\right)^{-s-B}.
+\]
+Only the term of order $n$ contributes and the $n!$ orderings
+cancel its factorial denominator. This gives the formula.
+If $A<r$ then every subcollection has first exponent less than
+$r$, so reduction on proper subsets never changes the coefficient.
+\end{proof}
+
+
+\subsection{Crossing arbitrary cuts and walls}
+Fix the terminal divisor $D$ of Theorem~\ref{thm:facet-evaluation}
+in the $S_0$ sheet
+chart, with character orders $(0,-1)$. Write $C_\gamma$ for the
+forward map along a path from the root, omitting all walls. Keep
+the same edge roots on reversal and pass to common finite refinements
+as in Section~\ref{sec:affine-kummer}. Thus $C_\gamma$
+is the inverse of the pullback along the cuts. Use
+$U=C_\gamma(x)$ and $V=C_\gamma(y)$ as ordered variables of the
+image of the root polynomial algebra over the deformation ring.
+All changes below act on this image, with volume $dU\wedge dV$.
+We do not adjoin the Kummer functions to its ring of scalars.
+On each field component, normalize extensions of the valuation
+by the ramification index. Use the underlying actions on functions
+of the Jacobi walls, omitting the line multipliers.
+
+\begin{theorem}[Boundary evaluation along rooted paths]\label{thm:path}
+In the labelled truncations of Proposition~\ref{rem:normal-form-general},
+consider a transverse path as in Definition~\ref{def:Jacobi-wall}
+from $o_-$ in the root lift to the marked collar in $S_0$. Set
+$(a,b)=(\operatorname{ord}_D U,\operatorname{ord}_D V)$. Then $a+b$ is odd. In the graded
+axis- and volume-preserving orbit of the transported potential there
+is a unique representative which, on each nonempty support, has
+only terms of greatest possible divisorial order among the allowed
+profiles. In the coordinates $U,V$ it is the maximum for $a>b$
+and the minimum for $a<b$. In particular, starting with either
+potential of Theorem~\ref{thm:density} or one of its reductions
+recovers an extremal GKT potential after every such path.
+
+The transition law on changing the path from $\gamma$ to $\delta$
+between these charts is $C_\delta C_\gamma^{-1}$ on their image
+algebras, followed, if the sign changes, by reduction to the opposite
+extremum. It composes on the selected representatives.
+\end{theorem}
+
+\begin{proof}
+Read the cut word backwards, starting with $v=(0,-1)^t$ at the end.
+A monomial map $z^m\mapsto z^{Mm}$ sends $v$ to $M^tv$.
+For the inverse of the edge pullback $P_V$ in Section~\ref{sec:affine-kummer}
+the rule is
+\begin{equation}\label{eq:val}
+ v\longmapsto v+\max(0,\langle v,w\rangle)N .
+\end{equation}
+For the opposite crossing subtract the same multiple. Here are the
+vectors in the two character coordinates, with $w=\epsilon_V u_V$:
+\[
+\begin{array}{c|rrrr}
+ &\widetilde A&B_0&B_1&\widetilde C\\\hline
+ w&(3,1)&(1,-1)&(-5,-3)&(-1,-3)\\
+ N&(1,-3)&(-1,-1)&(-3,5)&(-3,1).
+\end{array}
+\]
+Indeed $g^d=f(z^{2w})$, with $f$ monic of degree $d/2$
+and constant term one. The forward image of $z^m$ is
+$z^m(z^w/g)^{\langle N,m\rangle}$.
+We prove the valuation rule and parity together, starting with
+the terminal toric valuation. If the coordinate sum of $v$ is
+odd, $\langle v,w\rangle$ is odd for each of the four columns.
+Thus the two extreme terms of the slab polynomial have unequal
+orders. The order of $g$ is $\min(0,\langle v,w\rangle)$ and its
+leading term is a scalar times $1$ or $z^w$, respectively for
+positive or negative pairing. This holds on every branch, including
+at $a_\rho=\pm2$. It gives \eqref{eq:val} and the opposite rule
+since $\langle N,w\rangle=0$. The leading monomial map is
+unimodular for the same reason. Hence it identifies the two
+rank-one kernels of the order maps on the character lattices.
+A primitive generator on one side goes to a generator on the other
+up to sign. Its residue is therefore a nonzero scalar times the
+previous transcendental residue or its inverse. After division
+by any leading monomial, the terms of least order in a Laurent
+polynomial give a nonzero Laurent polynomial in this residue.
+This excludes cancellation at every step.
+
+Both entries of each $N$ are odd. Hence both signs preserve the
+parity of the sum. The core matrix $K$ of \eqref{eq:intro-K} and
+its inverse are the identity modulo two. This proves the induction,
+including the last compound edge with pullback
+$P_K^{-1}P_{\widetilde C}$. For instance, on the loop
+$\gamma_C^2$ the two pullbacks compose to
+$P_K(P_K^{-1}P_{\widetilde C})=P_{\widetilde C}$. Following
+this loop by the final approach of $\lambda_0$ gives $(-9,2)$
+by \eqref{eq:val}, hence the minimum. The direct approach gives
+$(0,-1)$ and the maximum. The loop can be based at $o_-$ using
+a connecting path in $S_0$, since wall crossings do not enter
+the cut word.
+
+At a lifted wall the action in the current chart is the conjugate of
+the root factor by the cut transport to that lift, by the definition
+preceding Theorem~\ref{thm:annular-consistency}. It follows by induction over crossings
+that the entire forward map on the root polynomial algebra is
+$C_\gamma G_\gamma$, where $G_\gamma$ is a product of the signed
+root factors. Each of these belongs to the graded volume-preserving
+group of the elimination above. Thus in the cut coordinates the
+orbit is unchanged by the intervening wall factors. Indeed the logarithm on $t_J$
+is a multiple of $X_{p_J,q_J}$ by
+Proposition~\ref{thm:all-order-decoration}, with either crossing
+sign. This argument uses the rooted action throughout.
+
+On a fixed string the order changes by $4(a-b)$ at each step
+$(4,-4)$. There are no ties. The reduction in the indicated direction
+gives exactly the asserted representative. For $(0,-1)$ the
+condition is the pole cutoff of Theorem~\ref{thm:facet-evaluation}. For general
+orders it compares profiles within a string. The original absolute
+cutoff need not survive. Finally, in root coordinates both reductions
+are constant on an orbit, so
+$\mathcal N^\epsilon\mathcal N^\eta=\mathcal N^\epsilon$ for either pair of signs.
+This proves the transition law and its composition.
+\end{proof}
+
+The order comparison is a rule on a transported polynomial algebra
+with its ordered coordinates. It does not place a fixed valuation or
+a fixed Jacobi bracket on the unrooted annulus. In particular, in the
+separate construction on functions using the same sheet factors
+on every visit, the conjugation step of the proof is unavailable.
+
+\input{sections/08_relative_periods}
+
+\begin{problem}\label{prob:endpoint}
+Can one construct the relative class of
+Theorem~\ref{thm:relative-normal} from the annular geometry
+without starting with the open potentials or specifying a lift,
+and compare it directly with the moduli of open spin disks?
+\end{problem}
+
+Theorem~\ref{thm:relative-normal} uses the open recursion relations
+in a Fermat chart. Remark~\ref{rem:freedom} shows what is left
+undetermined by wall consistency alone. Other questions include
+the construction of broken lines through the slab cuts and a
+logarithmic compactification with the original transitions
+of Section~\ref{sec:compactification}.

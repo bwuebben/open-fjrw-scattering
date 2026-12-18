@@ -19,7 +19,7 @@ Checked here:
      produced by the SECOND-ORDER term of the order-2 wall plus its action on the
      order-2 coefficients.  In particular the canonical factorization has NO X_22-wall
      at t33^4 (the vanishing coefficient of t_{3,3}^4 on the (1,1) ray, Paper 2,
-     Section 7), and the transport independently reproduces nu_(2,7)^min = -12/25
+     Section 9), and the transport independently reproduces nu_(2,7)^min = -12/25
      obtained from the A-conditions (a nonlinear cross-check).
  [2] the seed-transport identity holds in this sector through t^4:
      with seeds {x^5 (home: bottom), y^5 (home: top), t x^3y^3 and (1/30)t^3 x^4y^4

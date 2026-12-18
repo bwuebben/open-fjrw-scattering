@@ -30,12 +30,12 @@ Results checked here:
       labeled count (Paper 2, Remark 4.3).
   (2) r=s=5, t_{2,3}t_{3,2} (distinct twists):  nu_{(5,0)} + nu_{(0,5)} = -1/5.
       Same for the second seed pair t_{2,2}t_{3,3}.
-  (3) The general l=2 seed relation for x^r + y^s (Paper 2, eq. (4)), seed
+  (3) The general l=2 seed relation for x^r + y^s (Paper 2, eq. (6)), seed
       {(a1,b1),(a2,b2)} with a1+a2=r, b1+b2=s, d=0:
         nu_{(r,0)}/r + nu_{(0,s)}/s = -1/(rs),
       i.e. for r=s:  <sigma_1^r> + <sigma_2^r> = -1/r.
   (4) r=s=5, t_{3,3}^2 (the diagonal of the first symmetric positive-weight primary
-      wall, J={(3,3),(3,3)}, wall X_{1,1}; Paper 2, eq. (2)):
+      wall, J={(3,3),(3,3)}, wall X_{1,1}; Paper 2, eq. (4)):
         nu_{(1,6)} + nu_{(6,1)} = -2/5.
       Only the sum is wall-invariant; the difference jumps across t_{3,3}^2 X_{1,1}.
 

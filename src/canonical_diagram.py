@@ -37,7 +37,7 @@ This script verifies, for r=s=5 at t-order 2 (the three positive-weight first wa
        t_{3,3}^3 (wall-free, gauge-independent):  nu_{(4,4)} = 1/5  (from a_invariants.py);
        t_{3,3}^4 (wall X_{2,2}): A({(3,3)^4},0)=0 gives the weighted relation and the
        min-gauge value nu^min_{(2,7)} (Paper 2, Remark 4.2);
- [5] another absolute (wall-free) invariant (Paper 2, eq. (3)):
+ [5] another absolute (wall-free) invariant (Paper 2, eq. (5)):
        <tau_0^{(1,2)} tau_0^{(2,1)} tau_0^{(2,2)} sigma_12> = -1/25   (pure-tau disk),
        and two convention-independent checks of the A-routine against closed values
        ([GKT] Cor. 5.11(3)): A({(2,1),(1,2)},0) = 1 = <tau0^{(0,0)} pairing>,

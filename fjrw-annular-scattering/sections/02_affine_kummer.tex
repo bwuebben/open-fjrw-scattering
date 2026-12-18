@@ -161,23 +161,15 @@ character lattice $M^\vee$.  The character
 of $x^ay^b$ lies in $M$ exactly when $b$ is even and $a\equiv b\pmod4$.  In
 particular $4\widetilde M=\iota(\ZZ^2_{x,y})$ has index two in $M$.
 
-\emph{The dictionary.}  The Landau--Ginzburg variables $x,y$ are the Cox
-coordinates $X,Y$ of $\PP(1,1,2)$, of weight one, and the Cox coordinate $Z$,
-of weight two, is the suspension variable: $W(X,Y)+Z^2$ is the quartic
-\eqref{eq:quartic-pencil} at $s=0$, and the marginal monomial $x^2y^2$ is the
-deformation direction $X^2Y^2$ of the pencil.  The dictionary therefore
-matches the pure powers $x^4$ and $y^4$ of the two Landau--Ginzburg variables
-with the rays $v_X$ and $v_Y$ of the divisors $\{X=0\}$ and $\{Y=0\}$ of the
-corresponding Cox coordinates.  The third ray $v_Z$, that of the divisor
-$\{Z=0\}$ of the suspension variable, corresponds to no monomial of $W$.  The
-extension from $x^4,y^4$ to all monomials is linear because the dictionary
-is to be multiplicative: it must send products of monomials to products of
-characters, so that it extends to a homomorphism from Laurent polynomials in
-$x,y$ to $\Bbbk[\widetilde M]$ and carries derivations to derivations
-(Proposition~\ref{prop:integral-cofactor}).  A multiplicative assignment of
-characters to monomials is a homomorphism of exponent lattices, and it is
-determined by its values on $(4,0)$ and $(0,4)$, which span
-$\ZZ^2_{x,y}\otimes\QQ$.  On the side of the CPS complex, the characters of
+\emph{The dictionary.}  The assignment of exponents is motivated by
+substituting the weight-one Cox coordinates $X,Y$ for $x,y$ in
+the Fermat polynomial. Adding $Z^2$ then gives the pencil
+\eqref{eq:quartic-pencil} at $s=0$, and $x^2y^2$ gives its
+deformation direction $X^2Y^2$. In the character ring $x,y$
+denote $z^{F(1,0)},z^{F(0,1)}$, respectively. The third ray $v_Z$ corresponds to the
+suspension variable. Multiplicativity forces the extension from
+$x^4,y^4$ to all Laurent monomials since their two exponents span
+$\ZZ^2_{x,y}\otimes\QQ$. On the side of the CPS complex, the characters of
 $M$ are the exponents of the slab functions and of the Laurent polynomial
 $U+V+a_\rho V^{-1}+U^{-1}V^{-2}$ above.  In the coordinates $U=z^{v_X}$ and
 $V=z^{v_Z}$ of the torus $\Spec\Bbbk[M]$, its monomials $U$,
@@ -829,7 +821,7 @@ $\widetilde A$ and $B_0$ charts.  Write
  x_B=x_{B_0}=z^{2u_{B_0}},\qquad f_A=1+x_A,\qquad
  f_B(x)=1+a_\rho x+x^2,
 \]
-and let $\mathcal K=\Bbbk(x_A,x_B)$.  The lifted slab map
+and let $\mathbb F=\Bbbk(x_A,x_B)$.  The lifted slab map
 $\widetilde\theta_{\widetilde A}$ of \eqref{eq:local-root-ring} multiplies
 each character by a power of the root $g_{\widetilde A}$ and does not change
 its exponent.  Since
@@ -846,7 +838,7 @@ and $\lambda^2\neq1$.
 
 \begin{theorem}[Infinite Kummer orbit]\label{thm:infinite-root-orbit}
 Let $h\in\Bbbk(x_A)$ be nonconstant, and let $\omega_h$ be the automorphism
-of $\mathcal K$ fixing $x_A$ with $\omega_h(x_B)=hx_B$.  The lifted slab
+of $\mathbb F$ fixing $x_A$ with $\omega_h(x_B)=hx_B$.  The lifted slab
 map $\widetilde\theta_{\widetilde A}$, with $h=f_A^4$ by \eqref{eq:shear},
 and the transport about $\widetilde A$,
 with $h=(1+x_A^{-1})^4$, are of this form.
@@ -859,11 +851,11 @@ powers of $\omega_h$ requires the fourth roots $g_n$ of
  \qquad n\in\ZZ,
 \end{equation}
 and the classes of these radicands are linearly independent over $\ZZ/4$ in
-$\mathcal K^\times/\mathcal K^{\times4}$.
+$\mathbb F^\times/\mathbb F^{\times4}$.
 \item If $a_\rho=\pm2$, then $f_B(h^nx_B)=(1\pm h^nx_B)^2$, and the classes of
 $1\pm h^nx_B$, $n\in\ZZ$, are linearly independent over $\ZZ/2$ in
-$\mathcal K^\times/\mathcal K^{\times2}$.
-\item In either case no finite extension of $\mathcal K$ containing a fourth root
+$\mathbb F^\times/\mathbb F^{\times2}$.
+\item In either case no finite extension of $\mathbb F$ containing a fourth root
 of $f_B(x_B)$ admits an automorphism extending $\omega_h$.  In particular no
 finite algebraic Kummer extension containing the initial $\widetilde A$- and
 $B_0$-roots is stable under the lifted slab map
@@ -883,19 +875,19 @@ makes $h^{m-n}$ constant, hence $m=n$ because $h$ is nonconstant, and then
 $\lambda^{\epsilon}=\lambda^{\epsilon'}$ forces $\epsilon=\epsilon'$ because
 $\lambda^2\neq1$.  Thus $\pi_n=x_B+\lambda^{-1}h^{-n}$ is a prime dividing the
 $n$th radicand exactly once and no other radicand.  If a finite product
-$\prod_nf_B(h^nx_B)^{k_n}$ is a fourth power in $\mathcal K$, its $\pi_n$-adic
+$\prod_nf_B(h^nx_B)^{k_n}$ is a fourth power in $\mathbb F$, its $\pi_n$-adic
 valuation $k_n$ is divisible by four.  This proves (1).  For (2), the same
 argument applies to the primes $x_B\pm h^{-n}$ of $1\pm h^nx_B$.
 
-For (3), let $\mathcal K'\supset\mathcal K$ be finite, let $\widetilde\omega$ be an
-automorphism of $\mathcal K'$ extending $\omega_h$, and let $g_0\in\mathcal K'$ satisfy
+For (3), let $\mathbb F'\supset\mathbb F$ be finite, let $\widetilde\omega$ be an
+automorphism of $\mathbb F'$ extending $\omega_h$, and let $g_0\in\mathbb F'$ satisfy
 $g_0^4=f_B(x_B)$.  Then $\widetilde\omega^n(g_0)^4=f_B(h^nx_B)$ for every
 $n\in\ZZ$.  If $a_\rho\neq\pm2$, the field $\Bbbk$ contains the fourth roots of
 unity, so by Kummer theory and (1) the subfield generated by the
-$\widetilde\omega^n(g_0)$ with $|n|\leq r$ has degree $4^{2r+1}$ over $\mathcal K$
+$\widetilde\omega^n(g_0)$ with $|n|\leq r$ has degree $4^{2r+1}$ over $\mathbb F$
 for every $r$, which is impossible.  If $a_\rho=\pm2$, then
 $\widetilde\omega^n(g_0)^2=\pm(1\pm h^nx_B)$, and since $-1$ is a square in
-$\Bbbk$, $\mathcal K'$ contains square roots of all $1\pm h^nx_B$; by (2) the same
+$\Bbbk$, $\mathbb F'$ contains square roots of all $1\pm h^nx_B$; by (2) the same
 degree argument applies with $2^{2r+1}$.
 \end{proof}
 

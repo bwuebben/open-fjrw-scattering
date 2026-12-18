@@ -18,6 +18,11 @@ import the shared module `src/a_invariants.py`.
 python3 fjrw-annular-scattering/src/check_rooted_transport.py
 python3 fjrw-annular-scattering/src/check_support_rule.py
 python3 fjrw-annular-scattering/src/check_two_label_endpoint.py
+python3 fjrw-annular-scattering/src/check_pole_selection.py
+python3 fjrw-annular-scattering/src/check_positive_descendents.py
+python3 fjrw-annular-scattering/src/check_relative_periods.py
+python3 fjrw-annular-scattering/src/check_reduced_coefficients.py
+python3 fjrw-annular-scattering/src/reduced.py 4 4 1,0,1,4 0,1,1
 python3 fjrw-annular-scattering/src/check_marginal_saito_series.py
 python3 fjrw-annular-scattering/src/check_mixed_primary_saito_slice.py
 for f in fjrw-annular-scattering/src/*.sage; do sage "$f"; done
@@ -44,6 +49,11 @@ for f in fjrw-annular-scattering/src/*.sage; do sage "$f"; done
 | `check_marginal_saito_series.py` | App. E | the primary marginal Saito series |
 | `check_mixed_primary_saito_slice.py` | App. E | the first mixed primary slice |
 | `check_two_label_endpoint.py` | 7 | the two-label truncations, the maximal normal form and the period classes |
+| `check_pole_selection.py` | 8 | both quartic reductions through degree 12, the change of variables, the chamber equations and 65,395 distinct valuation vectors |
+| `check_positive_descendents.py` | 8 | 147 positive-descendent systems, comparing inversion, both reductions and the chamber equations on 9,261 supports |
+| `check_relative_periods.py` | 8 | homogeneous period kernels, residues and the coordinate change in Example 8.9 |
+| `check_reduced_coefficients.py` | 9 | partition minors, chamber equations, the first carry and comparison with Hamiltonian reduction |
+| `reduced.py` | 9 | exact coefficients at both endpoints, with arguments r, s, then twist pairs and descendent degree with optional multiplicity |
 
 The programs verify finite algebraic identities. The geometric statements of
 the paper are proved in the manuscript.

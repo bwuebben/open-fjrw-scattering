@@ -8,6 +8,11 @@
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
 | [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 
+The archive links identify the preprint series. The versions of Papers 2 and
+3 here include Section 8 on compatible homotopies and Sections 8–9 on
+relative periods and reduced coefficients, respectively. Those sections
+postdate the second editions.
+
 Gross, Kelly and Tessler constructed genus-zero open FJRW invariants for the
 Landau--Ginzburg model
 
@@ -47,14 +52,17 @@ a closed formula for type A and the primary potentials for D₄, E₆ and E₈.
 proves that the wall term of each critical graph lies on the ray spanned by its
 numbers of boundary marked points, and that the transformation between the
 two extremal systems of invariants factors uniquely into automorphisms
-supported on these rays, ordered by slope. Concatenated homotopies realize
-the factors on any finite divisor-closed set of deformation monomials.
+supported on these rays, ordered by slope. Theorem 8.1 realizes the factors on disjoint
+intervals of one homotopy, smooth on each graph with fixed descendents.
+The construction permits arbitrary compatible symmetric endpoints and any
+fixed order on the rays.
 
 Above central charge one, the first primary degree admitting two critical
 graphs is exactly where a single normal-form homotopy ceases to suffice in
 slope order. With arbitrary subset times, a choice of twists at that degree
-forces a two-ray jump except for (3,7) and (4,5), up to exchange. For the
-quintic, the labelled invariant 1/5 gives the symmetric initial coefficient
+forces a two-ray jump except for (3,7) and (4,5), up to exchange. On sufficiently many labels of
+maximal twist, every ordering forces a two-ray jump on some subset of that
+degree (Theorem 7.1). For the quintic, the labelled invariant 1/5 gives the symmetric initial coefficient
 1/30 after division by 3!. The closed correlators are checked against the
 open topological recursion with Sage and admcycles.
 
@@ -72,8 +80,14 @@ to a finite cover. In increasing slope order, joint consistency gives
 −3/4 on the first mixed ray, while the GKT transition gives 1/4.
 The two choices have the same relative periods. A pole condition at a
 marked facet selects the maximal normal form along the paths of Theorem 7.7.
-The incoming coefficients are still required. The compatible homotopy
-in Theorem 5.7 realizes the GKT factors as labels are added.
+For the first-descendent twists (1,0) and (0,1), the open recursion
+determines a relative class on the marked Fermat fibers. Its unique
+holomorphic representative gives the cubic generating function of
+Theorem C. The pole bound can fail in other coordinates. Section 9
+computes the reduced coefficients for general Fermat pairs by a
+determinant on partitions. The orders of the transported coordinates
+at the marked facet select one extremum along each rooted path.
+Theorem 5.7 specializes Paper 2's homotopy to the quartic.
 
 ## Repository layout
 
@@ -100,6 +114,14 @@ python3 -m venv .venv
 for f in src/*.py; do .venv/bin/python "$f"; done
 ```
 
+For the calculation in Paper 2, Lemma 7.4, the following command also
+derives the input coefficients and repeats the computation over the
+rationals, comparing the integrals with integer shuffle counts.
+
+```sh
+.venv/bin/python src/check_homogeneous_orders.py --derive --exact
+```
+
 Paper 2's full Neveu--Schwarz and Ramond recursion check additionally requires
 SageMath and [admcycles](https://pypi.org/project/admcycles/):
 
@@ -119,16 +141,17 @@ Statement numbers refer to the PDFs in this repository.
 |---|---|
 | `check_simple_primary.py` | Paper 1, Propositions 8.1 and 8.2, including all 49 nonlinear terms for E₈ |
 | `check_first_ordered_obstruction.py`, `check_unordered_obstruction.py` | Paper 2, Theorems 6.23 and 6.25, including the two cancellations and the mixed twists for (3,10) |
+| `check_homogeneous_orders.py`, `check_simultaneous_orders.py` | Paper 2, Theorem 7.1, Proposition 7.2 and Lemma 7.4, including orders on 11, 23 and 11 labels |
 | `census.py` | Paper 1: the ADE list, Theorem 1.2, Table 1, Propositions 1.3, 6.2 and 7.1, Lemma 6.1 |
 | `gkt_algebra.py` | the GKT wall algebra: the count `N(J,d)`, bracket closure and the (1,1) exponent shift |
 | `scattering.py` | the Hamiltonian bracket and leading-order scattering of two walls |
 | `diagonal_wall_count.py` | Paper 2, Proposition 6.17 and Remark 6.22: `N_max(r,s;n)` and `N_2(r,s)` |
 | `first_two_ray_diagonal.py`, `two_ray_forced.py` | Paper 2, Example 6.20 and Corollary 6.21: the two-ray string of `J = {(3,3)^5}` |
 | `ray_accumulation.py`, `ray_density_exact.py` | Paper 2, Proposition 6.14: the ray set `R(a,b)` |
-| `mirror_periods.py`, `oscillatory_check.py`, `a_invariants.py` | Paper 2: the periods and Gamma functional of Lemma 4.1, and the two-insertion relation (4) |
-| `rspin.py`, `closed_fjrw.py`, `taut_m0n.py` | Paper 2, Section 7: the closed `x^5+y^5` correlators |
-| `verify_thm05.py`, `verify_thm05_full.sage` | Paper 2, Section 7: the open topological recursion (narrow sectors; all 72 and 105 instances) |
-| `canonical_diagram.py`, `mixed_sector.py`, `transport_engine.py` | Paper 2: the ray factors of Theorem 1.1 through deformation degree four (Example 5.1, Remark 4.2, eq. (3)) and Theorem 1.3 in these sectors |
+| `mirror_periods.py`, `oscillatory_check.py`, `a_invariants.py` | Paper 2: the periods and Gamma functional of Lemma 4.1, and the two-insertion relation (6) |
+| `rspin.py`, `closed_fjrw.py`, `taut_m0n.py` | Paper 2, Section 9: the closed `x^5+y^5` correlators |
+| `verify_thm05.py`, `verify_thm05_full.sage` | Paper 2, Section 9: the open topological recursion (narrow sectors; all 72 and 105 instances) |
+| `canonical_diagram.py`, `mixed_sector.py`, `transport_engine.py` | Paper 2: the ray factors of Theorem 1.1 through deformation degree four (Example 5.1, Remark 4.2, eq. (5)) and Theorem 1.3 in these sectors |
 | `anchor_induction.py`, `backscatter.py`, `canonical_seeds.py`, `farside_test.py`, `seed_chain_formula.py` | Paper 2, Section 6: Proposition 6.5, Theorem 6.7, Lemma 6.9, Proposition 6.10, Examples 6.12 and 6.13 |
 
 ## References

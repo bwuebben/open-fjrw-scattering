@@ -1,0 +1,173 @@
+\section{Coefficients of the reduced potentials}\label{sec:coefficients}
+
+The formula of Corollary~\ref{cor:raw} precedes the Hamiltonian
+eliminations. We give a formula for the final coefficients that
+bypasses these eliminations. The chamber equations are triangular
+in the set of labels. Multiplying them over the blocks of a set
+partition makes the equations linear in products of coefficients.
+This works even when primary insertions leave some subsets
+without a balanced profile.
+
+Work first with distinct labels and $t_i^2=0$. Label $i$ has twists
+$0\le a_i\le r-2$, $0\le b_i\le s-2$ and degree $d_i\ge0$, with $r,s\ge2$.
+For a nonempty set $B$ write $a_B,b_B$ for twist sums, $\rho_B,\sigma_B$
+for their least residues modulo $r,s$, and
+\[
+ N_B=1+\lfloor a_B/r\rfloor+\lfloor b_B/s\rfloor+\sum_{i\in B}(d_i-1).
+\]
+In this section call $B$ admissible if $N_B\ge0$. The balanced profiles of \cite[Notation
+2.40]{grossetal2022open} are
+$(\rho_B+rj,\sigma_B+s(N_B-j))$ for $0\le j\le N_B$.
+Choose one profile $\beta_B$ for each admissible $B$, consistently
+on restrictions to subsets. The two extremal choices are $j=0,N_B$.
+Use the signs of the potential in \cite[Def.~4.6]{grossetal2022open}, so
+\[
+ W=x^r+y^s+\sum_{B\ {\rm admissible}} C_B t_B z^{\beta_B},
+ \qquad t_B=\prod_{i\in B}t_i,\qquad z^{(u,v)}=x^uy^v.
+\]
+A coefficient $C_B$ is $(-1)^{|B|-1}$ times the labelled chamber index.
+Put $(a)_k=a(a+1)\cdots(a+k-1)$, with $(a)_0=1$, and
+\[
+ M_r(u)=\big((1+(u\bmod r))/r\big)_{\lfloor u/r\rfloor},
+ \qquad M(u,v)=M_r(u)M_s(v).
+\]
+
+\begin{theorem}\label{thm:partition}
+Let $J$ be admissible. Take all set partitions of $J$ into admissible
+blocks. Order them from fine to coarse in any linear extension, with
+first and last elements $0,1$ and total size $l$. Thus $0$ is the discrete partition and $1$ has one block.
+Write $\lambda\le\pi$ for refinement. Define the matrix
+\[
+ P_{\pi\lambda}=
+ \prod_{B\in\pi}
+ \frac{M\big(\sum_{D\in\lambda,\ D\subseteq B}\beta_D\big)}
+      {M(\beta_B)}
+ \quad(\lambda\le\pi),\qquad
+ P_{\pi\lambda}=0\quad(\lambda\not\le\pi).
+\]
+The unique chamber potential on the chosen profiles has coefficient
+\begin{equation}\label{eq:partition-minor}
+ C_J=(-1)^l\,\det P_{\widehat{0},\widehat{1}}
+        \prod_{i\in J}\frac{(-1)^{d_i+1}}{M(\beta_{\{i\}})} .
+\end{equation}
+The minor deletes the first row and last column. Its empty determinant
+is one. Inadmissible supports have zero coefficient.
+\end{theorem}
+
+\begin{proof}
+Set $A_B=-C_B$. For each admissible $B$, the coefficient of $t_B$
+in $\exp(-(W-x^r-y^s))$ is a sum over partitions $\lambda$ of $B$,
+with terms $\prod_{D\in\lambda} A_D$ times the monomial of summed
+profile. The denominator from the exponential cancels the block
+orderings. Apply the linear functional sending each monomial to $M$
+of its exponent. The residues of the summed profile are those of $B$,
+so the gamma recurrence gives exactly the weight in \cite[Notation
+3.42]{grossetal2022open}. The signs multiply to $(-1)^{|B|}$ times the product of
+chamber indices. Thus the required value is $(-1)^{d_i+1}$ on
+$B=\{i\}$ and zero for $|B|>1$ by \cite[Definition 3.47]{grossetal2022open}.
+There is no equation on an inadmissible support. In particular one
+must not set its exponential moment to zero.
+
+Divide by $M(\beta_B)$ and multiply the equations on all blocks of
+$\pi$. With $f_\lambda=\prod_{D\in\lambda} A_D$ this gives
+\[
+ Pf=e_0\prod_{i\in J}\frac{(-1)^{d_i+1}}{M(\beta_{\{i\}})}.
+\]
+Here $e_0$ is the unit vector of the discrete partition. The original one-block equations are solvable successively since
+$M(\beta_B)>0$. Their solution therefore supplies this product vector.
+The matrix is lower unitriangular. Taking the last entry of its inverse
+times the right hand side gives \eqref{eq:partition-minor}. In particular
+the primary singleton has $C_i=1$. For missing supports or degrees choose any one
+balanced profile whenever one exists and use the same triangular
+equations. With the prescribed empty coefficients this gives a
+full chamber index. On a finite label set it is realized by a
+canonical family by \cite[Thm.~5.13]{grossetal2022open}.
+\end{proof}
+
+\begin{corollary}\label{cor:tree}
+For the minimum, put $\alpha_B=(1+\rho_B)/r$ and
+$\delta_B=(1+\sigma_B)/s$. In a rooted tree with distinct leaves $J$,
+unordered children, no unary vertices and admissible descendant sets,
+give each leaf $i$ weight $(-1)^{d_i+1}/(\delta_i)_{d_i}$.
+At an internal vertex with descendant set $B$ and child sets
+$D_1,\ldots,D_h$, put
+\[
+ k=\left\lfloor\frac{\sum_j\rho_{D_j}}r\right\rfloor,\qquad
+ w_B=-(\alpha_B)_k(\delta_B+N_B)_{h-1-k}.
+\]
+Then $C_J$ is minus the sum of the products of all vertex weights.
+Exchange $(a,r)$ and $(b,s)$ for the maximum.
+\end{corollary}
+\begin{proof}
+At the vertex, the first coordinates sum to $\rho_B+rk$.
+The second coordinates sum to $\sigma_B+s(N_B+h-1-k)$ by the
+definition of $N_B$. In particular $0\le k\le h-1$. The ratio of
+moments in the theorem is $-w_B$. Solving the one-block equation
+by separating its top partition gives one factor $w_B$ for each
+branching. Repeating to the leaves enumerates these trees once each.
+\end{proof}
+
+If the chosen profile depends only on the multiset of triples
+$(a_i,b_i,d_i)$, the symmetric potential divides the labelled
+answer by the product of the multiplicity factorials
+\cite[Defs.~4.11--4.12]{grossetal2022open}. For example, two
+primary labels of twist $(0,0)$ form an inadmissible block.
+The product of their singleton terms still occurs in the
+exponential. Dropping such products in intermediate computations
+would change the equations on larger admissible sets.
+
+\subsection{A shorter formula through the first carry}
+
+Suppose $d_i\ge1$. Move the extra degree into the second variable
+before reducing toward the first endpoint. Put
+\[
+ B_i=b_i+s(d_i-1),\quad B_S=\sum_{i\in S} B_i,\qquad h_i=\frac{(-1)^{d_i+1}}{(B_i+1)M_s(B_i)},
+\]
+\[
+ R_S=s(s+B_S+1)_{|S|-1}\prod_{i\in S}(-h_i)
+\]
+for $S\ne\varnothing$, and set $R_\varnothing=1$, $a_\varnothing=B_\varnothing=0$.
+A carry occurs when
+the sum of first twists passes a multiple of $r$.
+
+\begin{proposition}\label{prop:carry}
+For $a_J<r$ the minimal coefficient is $R_J$. For $r\le a_J<2r$
+it is
+\begin{equation}\label{eq:strip}
+ C_J=\frac1r\sum_{\substack{S\subseteq J\\a_S\ge r}}
+ R_S R_{J\setminus S}
+ \left(\frac{(a_S-r+1)(s+B_{J\setminus S})}{s+B_S+1}
+              -a_{J\setminus S}\right).
+\end{equation}
+The respective monomials are $x^{a_J}y^{s+B_J}$ and
+$x^{a_J-r}y^{2s+B_J}$. There is no restriction on the second twists
+or on the positive descendent degrees.
+\end{proposition}
+\begin{proof}
+Invert $y=Y(1+\sum h_i t_i x^{a_i}Y^{B_i})$ with $x=X$.
+The Jacobian of the forward map has normalized singleton moment
+$(-1)^{d_i+1}$ and no higher terms. Changing variables in the
+quadrant integral as in \eqref{eq:integral} gives the chamber equations.
+Equivalently one may use formal integration by parts on monomials.
+Lagrange inversion gives
+$[t_S]Y^s=R_S x^{a_S}y^{s+B_S}$.
+In $x^r+Y^s$, eliminate every term with $a_S\ge r$ by the
+Hamiltonian
+\[
+ H_S=-\frac{R_S}{r(s+B_S+1)}\, t_S x^{a_S-r+1}y^{s+B_S+1}.
+\]
+Indeed $(H_S)_y\partial_x-(H_S)_x\partial_y$ applied to $x^r$
+cancels that term. Two such fields acting successively require
+disjoint sets of total first twist at least $2r$. The action on
+the raw term indexed by $J\setminus S$, including $y^s$ for the
+empty set, gives exactly its summand in \eqref{eq:strip}. The result
+has first exponent less than $r$, so no further elimination occurs.
+These flows preserve volume and the axes, hence preserve the equations.
+\end{proof}
+
+For instance with $r=s=4$ and four first descendents of twist $(1,0)$
+one gets $R_J=840$ and $C_J=168$. The ordinary coefficient of
+$T_1^4y^8$ is $7$. Adding one label of twist $(0,1)$ and degree one
+gives $-119/2$ at $T_1^4T_2y^9$ after division by $4!$.
+The maximal ordinary coefficient at $T_1^4T_2x^8y$ is $-495/4$
+by exchange of the two axes and the formula without a carry.

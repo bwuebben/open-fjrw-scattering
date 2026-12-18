@@ -11,7 +11,7 @@ vanishings (closed values vanish by fractional degree or by the string equation)
            b^2 (N=1, wall X_{1,1} ray (1,1)): nu16+nu61 = -2/5              [Paper 2, Ex. 5.1]
            a^2 (marginal, N=0, invariant): nu41 = -2/5  [new absolute invariant
                <tau0^{(2,3)}tau0^{(2,3)} sigma_1^4 sigma_2 sigma_12> = -2/5]
-  order 3: b^3 (N=0, no wall): nu44 = 1/5 [Paper 2, eq. (3)]; a b^2 (N=0, (3,4)-slot, JUMPS);
+  order 3: b^3 (N=0, no wall): nu44 = 1/5 [Paper 2, eq. (5)]; a b^2 (N=0, (3,4)-slot, JUMPS);
            a^2 b (N=0, (2,4)-slot); a^3 (marginal, (1,4)-slot)
   order 4: a b^3 (N=1: (1,7),(6,2); wall X_{1,2} ray (2,3));
            a^2 b^2 (N=1: (0,7),(5,2); wall X_{0,2} ray (1,3));
@@ -25,7 +25,7 @@ Checked here:
      g^{min->max} = theta_(1,3) o theta_(1,2) o theta_(2,3) o theta_(1,1)
      (slope-ordered, bottom-up: rays (1,1) < (2,3) < (1,2) < (1,3)),
      with the two order-4 wall coefficients (c12 on ray (2,3), c02 on ray (1,3);
-     Paper 2, Section 7: -1/750 and -1/1250) solved from g(W^min) = W^max -- an
+     Paper 2, Section 9: -1/750 and -1/1250) solved from g(W^min) = W^max -- an
      overdetermined nonlinear system whose consistency includes the commutator
      [theta_(1,2), theta_(1,1)] contribution;
  [3] the transport representation (Paper 2, Theorem 1.3) on this sector: seeding each
