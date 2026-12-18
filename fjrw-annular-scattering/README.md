@@ -1,6 +1,6 @@
 # Annular scattering in quartic open FJRW theory
 
-Source, PDF and exact computations for Paper 3.
+Preprint revised 18 December 2026 · [Abstract and citation](https://bwuebben.github.io/papers/fjrw-annular-scattering/) · [Zenodo archive](https://doi.org/10.5281/zenodo.23643218)
 
 - [`fjrw-annular-scattering.pdf`](fjrw-annular-scattering.pdf) is the compiled
   manuscript.
@@ -15,6 +15,7 @@ Run from the repository root. The Python programs need SymPy; two of them
 import the shared module `src/a_invariants.py`.
 
 ```sh
+python3 fjrw-annular-scattering/src/check_rooted_transport.py
 python3 fjrw-annular-scattering/src/check_support_rule.py
 python3 fjrw-annular-scattering/src/check_two_label_endpoint.py
 python3 fjrw-annular-scattering/src/check_marginal_saito_series.py
@@ -24,6 +25,7 @@ for f in fjrw-annular-scattering/src/*.sage; do sage "$f"; done
 
 | Program | Section | What it checks |
 |---|---|---|
+| `check_rooted_transport.py` | 3, 5, 7 | the obstruction to descent, cut multipliers, singleton tower, orientation signs and pole orders at the marked facet |
 | `check_p112_degeneration.sage` | 2, 3, App. A | the degeneration of the quartic pencil, the cofactor lattice, the parity cover, the monodromies and the core holonomy |
 | `check_support_rule.py` | 2 | the cofactor as the Legendre transform of a quadratic function, its equivariance under exchanging $x$ and $y$, and the annihilator rule |
 | `check_stopped_pro_log_charts.sage` | 2 to 4 | root degrees and local root data at the singular points |

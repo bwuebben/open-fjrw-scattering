@@ -1,8 +1,12 @@
 # Open FJRW wall crossing and annular scattering
 
-**Bernd Johannes Wuebben**: three manuscripts and their exact verification code.
+**Bernd Johannes Wuebben** · Preprints revised 18 December 2026
 
-[Abstracts and citations](https://bwuebben.github.io/papers/#open-fjrw) · Zenodo: [Paper 1](https://zenodo.org/records/23643211), [Paper 2](https://zenodo.org/records/23643215), [Paper 3](https://zenodo.org/records/23643219)
+| Manuscript | Original date | All versions on Zenodo |
+| --- | --- | --- |
+| [The central-charge threshold for wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
+| [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
+| [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 
 Gross, Kelly and Tessler constructed genus-zero open FJRW invariants for the
 Landau--Ginzburg model
@@ -33,9 +37,9 @@ determines the least number of interior insertions at which dependence
 appears, shows that a single descendent insertion produces dependence in
 every case, and writes each wall generator as the Hamiltonian vector field
 of a monomial for `dx∧dy`. It also shows that the wall-crossing group acts
-simply transitively on systems of invariants once the torus vector field
-`x∂x−y∂y` is adjoined to its Lie algebra; without it, transitivity fails
-whenever a critical graph of weight zero occurs.
+simply transitively on realizable symmetric systems once all admissible
+multiples of the anti-diagonal torus field are included. Section 8 gives
+a closed formula for type A and the primary potentials for D₄, E₆ and E₈.
 
 ### Paper 2: Slope-ordered factorization of wall-crossing
 
@@ -43,44 +47,33 @@ whenever a critical graph of weight zero occurs.
 proves that the wall term of each critical graph lies on the ray spanned by its
 numbers of boundary marked points, and that the transformation between the
 two extremal systems of invariants factors uniquely into automorphisms
-supported on these rays, ordered by slope. With descendents the
-factorization holds in every finite truncation, where it is realized by a
-homotopy of boundary conditions whose jumps occur ray by ray; in general a
-single homotopy in the normal form of the GKT extension lemma does not
-achieve this. In each finite truncation the potential between consecutive
-rays is obtained by transport across the rays from initial constants, and
-for `x^5+y^5` nonzero constants occur beyond `x^r`, `y^s` and the terms with
-one internal marking. Exact `x^5+y^5` calculations give the
-first ray factors, and the closed correlators are checked against the open
-topological recursion with Sage and admcycles.
+supported on these rays, ordered by slope. Concatenated homotopies realize
+the factors on any finite divisor-closed set of deformation monomials.
 
-Paper 2 does not prove that the finite realizing homotopies can be chosen
-compatibly as the truncation grows. For `x^4+y^4`, Paper 3 proves this for
-finite systems closed under the boundary and component dependencies of the
-GKT construction (its Appendix B).
+Above central charge one, the first primary degree admitting two critical
+graphs is exactly where a single normal-form homotopy ceases to suffice in
+slope order. With arbitrary subset times, a choice of twists at that degree
+forces a two-ray jump except for (3,7) and (4,5), up to exchange. For the
+quintic, the labelled invariant 1/5 gives the symmetric initial coefficient
+1/30 after division by 3!. The closed correlators are checked against the
+open topological recursion with Sage and admcycles.
 
 ### Paper 3: Annular scattering in quartic open FJRW theory
 
-[`fjrw-annular-scattering/fjrw-annular-scattering.pdf`](fjrw-annular-scattering/fjrw-annular-scattering.pdf)
-treats `x^4+y^4`. With `x^4` and `y^4` matched to the coordinate divisors of
-weight one of `P(1,1,2)`, the two first-descendent generators of a single
-marking of twist (1,0) or (0,1) have fractional exponents, and the smallest cover of the
-Carl--Pumperla--Siebert disk on which monodromy preserves the lattice they
-span with the integral exponents is an integral-affine annulus with four
-singular points and hyperbolic holonomy along its core loop. On the annulus
-the slab functions need roots generating an infinite Kummer extension, the
-volume form glues only in a line bundle carrying a Jacobi bracket, and there
-is a wall structure consistent at its two joints at every finite order, in a
-sense weaker than that of Gross and Siebert.
+[The quartic manuscript](fjrw-annular-scattering/fjrw-annular-scattering.pdf)
+constructs the smallest cover of the Carl–Pumperla–Siebert disk preserving
+the enlarged exponent lattice. It is an integral-affine annulus. A finite
+family of paths needs only finitely many slab roots. The full set of
+paths generates an infinite Kummer extension.
 
-The paper then compares this wall structure with GKT wall-crossing. On the
-two generators they agree; on the first wall carrying one marking of each,
-the coefficient is -3/4 against GKT's 1/4, a difference that leaves periods
-unchanged and is removed by a normal form whose geometric origin is left
-open. The paper also shows that the GKT homotopies realizing the transition
-between the extremal boundary conditions can be chosen compatibly as labels
-are added, and transports the primary Frobenius structure, including Saito's
-primitive form, through the annular charts.
+Wall transport on functions is consistent at both joints. The Jacobi
+bracket transported from a fixed root fails to descend even after passage
+to a finite cover. In increasing slope order, joint consistency gives
+−3/4 on the first mixed ray, while the GKT transition gives 1/4.
+The two choices have the same relative periods. A pole condition at a
+marked facet selects the maximal normal form along the paths of Theorem 7.7.
+The incoming coefficients are still required. The compatible homotopy
+in Theorem 5.7 realizes the GKT factors as labels are added.
 
 ## Repository layout
 
@@ -124,6 +117,8 @@ Statement numbers refer to the PDFs in this repository.
 
 | Programs | Statements checked |
 |---|---|
+| `check_simple_primary.py` | Paper 1, Propositions 8.1 and 8.2, including all 49 nonlinear terms for E₈ |
+| `check_first_ordered_obstruction.py`, `check_unordered_obstruction.py` | Paper 2, Theorems 6.23 and 6.25, including the two cancellations and the mixed twists for (3,10) |
 | `census.py` | Paper 1: the ADE list, Theorem 1.2, Table 1, Propositions 1.3, 6.2 and 7.1, Lemma 6.1 |
 | `gkt_algebra.py` | the GKT wall algebra: the count `N(J,d)`, bracket closure and the (1,1) exponent shift |
 | `scattering.py` | the Hamiltonian bracket and leading-order scattering of two walls |

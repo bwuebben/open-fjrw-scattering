@@ -144,7 +144,7 @@ The Landau--Ginzburg variables enter through the linear map
 \end{equation}
 and the dictionary $x^ay^b\mapsto z^{F(a,b)}$.  The map $F$ is the unique
 linear map sending the exponents $(4,0)$ and $(0,4)$ of the two monomials of
-$W$ to the rays $v_X$ and $v_Y$ of the coordinate divisors $\{X=0\}$ and
+$W$ to the primitive ray generators $v_X$ and $v_Y$ of the coordinate divisors $\{X=0\}$ and
 $\{Y=0\}$; the factor $\frac14$ is the reciprocal of the degree of $W$, that
 is, the common weight of $x$ and $y$.  The dictionary sends
 $x^4$, $y^4$, $x^2y^2$ and $xy$ to $z^{v_X}$, $z^{v_Y}$, $z^{m_*}$ and
@@ -900,8 +900,8 @@ degree argument applies with $2^{2r+1}$.
 \end{proof}
 
 \emph{The path tree.}  Let $\mathfrak C$ be the graph whose vertices are the
-two sheets $S_0,S_1$ and whose edges are the six cuts, each joining the
-sheets on its two sides.  The sheets are simply connected and the cuts are
+two sheets $S_0,S_1$ and whose edges are the six cuts, each incident to the
+sheets on its two sides (the two $B$-edges are loops).  The sheets are simply connected and the cuts are
 contractible, so the fundamental group of $\mathfrak C$ based at $S_0$ is
 $\Pi=\pi_1(\Acal^\circ)$, a free group of rank five.  The \emph{path tree}
 $\Tcal$ is the universal covering tree of the graph $\mathfrak C$.  Its
@@ -917,7 +917,18 @@ lifted slab map; edges crossing the other two arcs adjoin no root.
 Number the Kummer edges $e=1,\dots,\ell$, the edge $e$ crossing the arc of the
 singular point $V_e$.  It has the root degree $d_e=d_{V_e}$ and the
 \emph{transported radicand} $\varrho_e$, the transport of $f_{V_e}$ to $S_0$
-along the path of $T$ preceding $e$.  The vectors $u_V$ lie in the
+along the path of $T$ preceding $e$, expressed on the incident
+side of the cut.  More explicitly, write $P_V$ for the prescribed pullback
+around $V$, and $P_K(z^m)=z^{Km}$.  In the orientations of the five
+Schreier generators the nonidentity edge maps are
+\[
+ P_{B_0},\quad P_K,\quad P_{\widetilde A},\quad P_{B_1},\quad
+ P_K^{-1}P_{\widetilde C}.
+\]
+In particular the last edge uses $P_K^{-1}f_{\widetilde C}$ on its
+$S_1$ side and $f_{\widetilde C}$ on its $S_0$ side.  Reverse traversal
+uses the inverse map with the \emph{same} root, since $P_V$ fixes $x_V$.
+Thus an unoriented edge carries one root.  The vectors $u_V$ lie in the
 sublattice of $\widetilde M$ of elements whose $F$-coordinates $(m_1,m_2)$
 satisfy $m_1\equiv m_2\pmod2$, which the matrices
 \eqref{eq:parity-matrices} preserve and on which every $N_V$ is even.  A
@@ -935,8 +946,8 @@ $G_T=\prod_e\mu_{d_e}$.  The \emph{Kummer ring} of $T$ is
 on which $\zeta\in G_T$ acts by $r_e\mapsto\zeta_er_e$.  It is finite étale
 over $\mathcal O(U_T)$, and $\Spec R_T^{\mathrm{root}}$ is a $G_T$-torsor
 over $U_T$.  The lifted slab map at the Kummer edge $e$ uses the root $r_e$,
-the transport of $g_{V_e}$, so transport along the paths of $T$ is defined
-on $R_T^{\mathrm{root}}$.  Let $D_e$ be the divisor of zeros of
+the transport of $g_{V_e}$.  Thus pullbacks of local characters along
+paths in $T$ take values in $R_T^{\mathrm{root}}$.  Let $D_e$ be the divisor of zeros of
 $\varrho_e$ on $\mathbb T$.  The \emph{finite root stack} of $T$ is
 \[
  \Xfrak_T=\sqrt[d_1]{(\mathbb T,D_1)}\times_{\mathbb T}\cdots\times_{\mathbb T}\sqrt[d_\ell]{(\mathbb T,D_\ell)},
@@ -946,8 +957,9 @@ itself, the quotient of $\Spec R_T^{\mathrm{root}}$ by $G_T$.
 Section~\ref{sec:compactification} extends $\Spec R_T^{\mathrm{root}}$ to a
 Kummer cover $P_T$ of $\mathbb T$ with $\Xfrak_T=[P_T/G_T]$; we call $\Xfrak_T$ with
 its atlas $P_T$ the \emph{finite root-stack presentation} of $T$.
-Transport acts on $R_T^{\mathrm{root}}$, that is, on $P_T$ over $U_T$, and
-not on $\Xfrak_T$, because the lifted slab maps do not commute with $G_T$.
+Transport between Kummer covers may require a common finite refinement.
+It need not act by endomorphisms of a fixed finite ring.  A lifted slab
+map depends on the chosen root and does not descend to $\Xfrak_T$ over $U_T$.
 By Appendix~\ref{app:calculations}, the stabilizer of $\Xfrak_T$ at a
 geometric point over $z\in\mathbb T$ is the product of the factors
 $\mu_{d_e}$ with $z\in D_e$.  If $T\subset T'$, localization
@@ -958,8 +970,8 @@ crossing of the $B_0$-arc give the radicands $f_B(h^nx_B)$,
 $h=(1+x_A^{-1})^4$, of Theorem~\ref{thm:infinite-root-orbit}.
 
 \begin{definition}\label{def:pathwise-root-object}
-Let $R=\Bbbk[t_1,t_2]$ be the deformation coefficient algebra, where
-$t_1,t_2$ are the singleton parameters, and let $\mathfrak m=(t_1,t_2)$ be the
+Let $R=\Bbbk[T_1,T_2]$ be the deformation coefficient algebra, where
+$T_1,T_2$ are the singleton parameters, and let $\mathfrak m=(T_1,T_2)$ be the
 singleton ideal.  The \emph{pathwise Kummer ring} is
 $R_{\mathrm{path}}^{\mathrm{root}}=\varinjlim_{T\subset\Tcal}R_T^{\mathrm{root}}$,
 the colimit over the finite rooted subtrees $T\subset\Tcal$.
@@ -975,9 +987,9 @@ The group $\Pi$ acts on $\Tcal$ by deck transformations, a loop acting by
 concatenation, and through transport on $R_{\mathrm{path}}^{\mathrm{root}}$,
 the Kummer root of an edge going to the Kummer root of its translate.  The
 \emph{annular coefficient system} is $\widehat\Xfrak_{\mathrm{path}}$
-together with this action of $\Pi$.  A structure over it, such as a module,
-an algebra, a bracket or a wall structure, is a $\Pi$-equivariant compatible
-system of such structures over the rings
+together with this action of $\Pi$.  A structure over it is a $\Pi$-equivariant compatible
+system over the following rings.  A \emph{rooted} structure requires only
+compatibility under refinement, with a specified initial lift.
 \begin{equation}\label{eq:annular-root-object}
  R_T^{\mathrm{root}}\otimes_\Bbbk R/\mathfrak m^N,
  \qquad T\subset\Tcal\ \text{a finite rooted subtree},\quad N\geq1.
@@ -1003,7 +1015,20 @@ preserving the root degrees, but not on the root stacks $\Xfrak_T$, whose
 root groups $G_T$ do not commute with the lifted slab maps.  For this reason
 no quotient by $\Pi$ is formed: structures over the annular coefficient
 system are defined through the Kummer rings \eqref{eq:annular-root-object}
-and the action of $\Pi$ on them.  This inverse system is of the same
+and the action of $\Pi$ on them.  To see the action explicitly, write
+$i_v$ for pullback from the sheet at $v$ to the root along its reduced
+path.  A loop $\gamma$ acts by $\Psi_\gamma$ on the root characters
+(path pullback) and by $r_e\mapsto r_{\gamma e}$.  Indeed
+$\Psi_\gamma i_v(f)=i_{\gamma v}(f)$ for each local character $f$,
+by concatenation and cancellation of opposite crossings.  Applying this
+identity to the local radicand gives
+$\Psi_\gamma(\varrho_e)=\varrho_{\gamma e}$ even when cancellation
+reverses the incident side.  All needed inverses are available after
+adjoining the path to $\gamma$ and the translated subtree, since each
+successive chart change is invertible off its slab divisor.  This defines
+maps to finite refinements.  On the colimit they satisfy
+$\Psi_{\gamma\delta}=\Psi_\gamma\Psi_\delta$ on characters and roots,
+with inverse $\Psi_{\gamma^{-1}}$.  This inverse system is of the same
 formal kind as the infinite root stacks of
 \cite[Def.~3.3 and Prop.~3.5]{talpovistoli2018}; the
 additional feature here is that the roots are indexed by reduced transport

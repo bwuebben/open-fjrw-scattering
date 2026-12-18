@@ -43,7 +43,7 @@ descendent vector $\mathbf d$, write
 \end{equation}
 We call $\delta$ a \emph{graph datum}.  A family of canonical
 multisections satisfies the assembling relation \eqref{eq:GKT-assembling} on
-every zero or exchange boundary stratum $\Lambda$ of $\Gamma$.  The
+every assembling stratum $\Lambda$ of $\Gamma$ with only open vertices.  The
 \emph{assembling constituents} of $\delta$ are the connected component data
 of $B\Gamma$ and of all $B\Lambda$ occurring there, with restricted
 descendent vectors; by \eqref{eq:GKT-assembling}, their multisections
@@ -293,7 +293,7 @@ time as $\mathfrak t$.
 
 \begin{importedthm}[{\cite[Lem.~5.17]{grossetal2022open}}]
 Let $E\to Y$ be an oriented orbifold bundle over an oriented orbifold $Y$
-with corners, such that the generic isotropy of $E\to Y$ is trivial and
+with corners and positive dimension, such that the generic isotropy of $E\to Y$ is trivial and
 $\operatorname{rank}_\RR E=\dim_\RR Y+1$.  Let $s$ be a nowhere vanishing
 multisection of $E$, and let $c\in\QQ$.  Then there are a multisection $s'$
 of $E$ that agrees with $s$ outside a compact subset of the interior of $Y$,
@@ -303,53 +303,105 @@ $y\in Y$ outside that compact subset, such that the rational signed count of zer
 $H$ is $c$.
 \end{importedthm}
 
-\begin{lemma}[Equivariant relative multisection extension]
+\begin{lemma}[Relative transversality]
 \label{lem:relative-multisection}
-Let $\delta=(\Gamma,\mathbf d)$ be a graph datum with $\Gamma$ smooth and
-connected, and let $Y$ be either
-$\mathcal{PM}_\Gamma$ or $[0,1]\times\mathcal{PM}_\Gamma$.  Suppose
-compatible invariant data are prescribed on a neighborhood of a collared
-invariant closed set $K_0\subset Y$, where $K_0$ contains every collar on
-which data are prescribed: the time collars, the collars along the graph
-boundary strata and along the positive boundary, and those around the data
-already constructed on a smaller system and around the slices at the
-assigned times.  If the prescribed data are strongly positive and already
-satisfy the required transversality or nonvanishing conditions on $K_0$,
-they extend to an invariant global multisection that coincides with them
-near $K_0$ and satisfies the same open conditions.  A nowhere-vanishing critical section may additionally be
-modified in the smooth interior through a transverse homotopy with
-prescribed rational signed zero count.
+On $Y=\mathcal{PM}_\Gamma$ or $[0,1]\times\mathcal{PM}_\Gamma$ let
+a multisection of $E_\Gamma(\mathbf d)$ or its pullback be given,
+invariant under the specified finite group.  Fix an invariant germ
+containing the ends where positivity is imposed and leaving a relatively
+compact region for perturbation.  Suppose transversality holds near
+the fixed set on each member of a finite collection of smooth strata
+and time slices on which it is required.  There is a relative
+perturbation transverse on all these members.  On a member of dimension
+strictly less than the rank, the resulting section has no zeros.
 \end{lemma}
 
 \begin{proof}
-The argument of \cite[Lem.~6.5]{buryaketal2024}, in the $W$-spin form
-\cite[Lem.~5.15]{grossetal2022open}, extends assembling data prescribed on
-the boundary strata $\Lambda\in\partial\Gamma\setminus\partial^+\Gamma$
-to a strongly positive multisection near these strata and near the positive
-boundary $\partial^+\Gamma$; we include the time collars and the collars
-around the slices at the assigned times in the prescribed data.  On the
-compact complement choose finitely many compactly supported local
-multisections whose branches span every fiber.  Relative parametric
-transversality, applied to the finitely many graph strata and slices, gives
-a generic linear combination with the required properties.  The
-perturbation vanishes near $K_0$, hence leaves the data on all prescribed
-collars unchanged and preserves strong positivity.
-
-Perform the construction on the \emph{injectively labelled cover} of $Y$,
-the corresponding space of disks whose $k$ boundary markings are numbered
-bijectively by $\{1,\dots,k\}$, as in the labelled moduli spaces of
-\cite[Def.~2.2]{grossetal2022open}, multiplied by $[0,1]$ if
-$Y=[0,1]\times\mathcal{PM}_\Gamma$; it maps onto $Y$ with finite fibers by
-forgetting this numbering.  Then take the normalized union of all finite
-automorphism translates.  On $K_0$ every
-translate is the same invariant prescribed multisection, so the result
-coincides with it there.  The generic smooth interior of the injectively
-labelled cover has trivial isotropy.  On this locus,
-\cite[Lem.~5.17]{grossetal2022open} supplies a compactly supported critical
-modification whose transverse homotopy has any prescribed rational signed
-zero count.  Relative transversality preserves that count and leaves the
-prescribed collars unchanged.
+Use nested neighborhoods of the fixed set, with closure of the smaller
+in the larger.  On the compact part outside the larger choose finitely
+many local bundle frames and cutoff functions supported off the smaller
+neighborhood.  Use the local multisections obtained by taking all
+chart translates of the cut-off frame vectors, as in
+\cite[Prop.~6.2(3)]{buryaketal2024} and
+\cite[Lem.~3.38]{grossetal2022open}.  Give the frame vectors independent
+parameters, translating each frame as a whole.  In each branch chart
+the evaluation map is submersive in the parameters where one cutoff is
+positive.  Parametric transversality on the strata and slices therefore
+gives the assertion simultaneously, using a countable chart cover.
+Where all cutoffs vanish the required transversality already holds.
+Take the normalized union of the finite group translates, including
+the permutations of the numbering of boundary tails on the injectively
+labelled cover of \cite[Def.~2.2]{grossetal2022open}.  This preserves
+branchwise transversality and the invariant germ, with repetitions
+interpreted as refinement of the weights.
 \end{proof}
+
+\emph{Construction of the germ.}
+The lemma concerns perturbation only.  On each new smooth connected
+datum use \cite[Lem.~5.15]{grossetal2022open} for the assembled endpoint
+values.  On a cylinder use the extension near (3.15) in the proof of
+\cite[Lem.~3.40]{grossetal2022open}.  In both cases the input at the
+faces is given by the already constructed components, with the
+contracted faces treated below.  At a corner the iterated external
+sums have the same product of branch indices after refinement, by
+associativity.  Use these branches on corner charts, extending face
+values in collar coordinates, beginning at deepest corners.  Locally,
+compatible smooth restrictions to coordinate faces extend by the
+alternating sum of pullbacks from their nonempty intersections.
+The time collars carry the actual endpoint sections.
+
+For the removed strata we use precisely Steps~1--3 of
+\cite[Lem.~6.5]{buryaketal2024} as applied in (3.15).  One shrinks
+the boundary intervals of evaluation on overlaps, extends positive
+values locally and patches where all branches are positive on the
+required intervals.  The inequalities there are linear and strict.
+The same local choices work in a time neighborhood, with patches
+relative to the endpoints.  Patching on the free region uses the
+product of local branch sets.  Along a prescribed face use the common
+branch indexing of its germ, so that different branches of prescribed
+data are never averaged.  A cutoff equal to one on a smaller
+neighborhood then extends the resulting germ into the free interior.
+For an irrelevant connected datum use instead Case~1 of the proof
+of the same GKT lemma, (3.16).  The auxiliary section $s_+$ evaluates
+positively everywhere along the relevant boundary circle.  It thus
+preserves a positive evaluation of each old branch separately in the
+transition region.  This gives nonvanishing even when the point of
+positive evaluation varies with the branch.
+
+No zero-free extension theorem for arbitrary fixed collars is used.
+For example the primary singleton of twist $(1,1)$ with boundary
+counts $(1,1,1)$ has rank and dimension two.  Its canonical count is
+one by \cite[Def.~3.47 and Cor.~5.14]{grossetal2022open}.  Fixing the
+boundary germs fixes that relative Euler number, which precludes
+a zero-free extension.
+
+\emph{Interior modification.}
+For a critical datum with internal set $J$ the dimension is
+$k_1+k_2+2|J|-3\ge1$, since both tail counts are positive and
+$J\ne\varnothing$ by \cite[Lem.~3.39]{grossetal2022open}.
+Number the boundary tails.  A smooth labelled disk has no automorphism
+fixing its markings, and each graded spin lift has trivial automorphisms
+in the absence of internal nodes by \cite[Prop.~1.26]{grossetal2022open}.
+There is a ball disjoint from its distinct relabellings.  Indeed, with
+one interior point fixed, a disk symmetry is a rotation, which generic
+boundary positions exclude.  With several interior points one can
+likewise choose a generic configuration with no symmetry, using also
+the two distinct boundary types.  Permutations of unused labels act
+trivially and can be discarded.
+
+Let $D$ be the degree of the numbering cover over this free locus.
+For count $c$ downstairs make a modification of count $Dc$ in a single
+ball upstairs, by \cite[Lem.~5.17]{grossetal2022open}.  In a trivialization
+one splits a branch to weight $1/b$, clearing denominators so that
+$bDc$ is integral, and changes its normalized value by a map of degree
+$bDc$ from the ball modulo its boundary to the sphere of dimension
+$\dim Y$.  The sign uses time first.  The normalized orbit union of
+these homotopies still counts $Dc$ upstairs, since all translates
+preserve the relative orientation (the boundary numbering forgets to
+the same oriented count, and the cotangent summands are complex).
+Dividing by $D$ gives $c$.  The endpoints are nonzero and the old
+boundary germs are untouched.  These modifications are made on
+connected data before forming any external sum.
 
 \emph{Completion to all graph data.}  Every $\mathfrak s\in\mathcal
 C(\mathbb D)$ extends, without change on $\mathcal E$, to transverse,
@@ -357,7 +409,7 @@ strongly positive, invariant canonical multisections on all graph data with
 labels in $I$.  Indeed, process the missing data with smooth connected graphs
 in the order of Lemma~\ref{lem:finite-GKT-closure}.  Assembling from data already
 constructed prescribes boundary values, which
-Lemma~\ref{lem:relative-multisection} extends; the other data are the forced
+the preceding germ construction and Lemma~\ref{lem:relative-multisection} extend; the other data are the forced
 pullbacks and external sums.  No invariant at a balanced graph datum is
 prescribed in this step.
 
@@ -371,16 +423,17 @@ $\nu^{\mathfrak s}$ of open invariants of some canonical family $\mathfrak s$
 of multisections bounded by $I$.
 \end{importedthm}
 
-The proof is an induction on the number of internal labels.  For a set $J$
-of labels and a descendent vector $\mathbf d$ on $J$, let
+The proof is an induction on the number of internal labels.  For a
+nonempty set $J$ and a descendent vector $\mathbf d$ admitting balanced
+graphs, let
 $\Gamma_{J,0},\dots,\Gamma_{J,N}$ be the balanced graphs of $(J,\mathbf d)$,
 with $k_1(\Gamma_{J,p})=r_J+4p$, and let $\Lambda_{J,1},\dots,\Lambda_{J,N}$
 be its critical graphs, with $k_1(\Lambda_{J,p})=r_J+4(p-1)+1$
 \cite[Notation~2.40]{grossetal2022open}.  The inductive step rests on the
 following two assertions, stated here for $r=s=4$.
 
-\begin{importedthm}[{\cite[proof of Thm.~5.13, (5.50) and
-(5.52)--(5.54)]{grossetal2022open}}]
+\begin{importedthm}[Adjacent changes, with forward counts as in
+{\cite[(5.24)--(5.25)]{grossetal2022open}}]
 Let $\nu$ be a chamber index bounded by $I$, let $J\subseteq I$ and
 $\mathbf d\in\ZZ^J_{\geq0}$, and let $\mathfrak s$ be a transverse
 canonical family bounded by $J$ such that $\nu^{\mathfrak s}_{\Gamma,\mathbf
@@ -394,6 +447,7 @@ $u_{J,\mathbf d}$.  Then, with the weight
  \bigl(\nu^{\mathfrak s}_{\Gamma,\mathbf d}-\nu_{\Gamma,\mathbf d}\bigr)
  =0.
 \]
+If $N=0$ this determines the sole coordinate.  Assume $N\geq1$.
 For $1\leq p\leq N$, replace the multisection of $\Lambda_{J,p}$ by one that
 agrees with it near the boundary of $\overline{\mathcal
 M}{}^W_{\Lambda_{J,p}}$ and is joined to it by a transverse homotopy,
@@ -406,15 +460,15 @@ the invariant $o'_{J,p,\mathbf d}$ of $\Gamma_{J,p}$ becomes
 \begin{align*}
  o'_{J,0,\mathbf d}
  &=\nu^{\mathfrak s}_{\Gamma_{J,0},\mathbf d}
-  +(-1)^{k_2(\Lambda_{J,1})}\,4k_1(\Lambda_{J,1})\,h_{1,\mathbf d},\\
+  +(-1)^{k_2(\Lambda_{J,1})-1}\,4k_1(\Lambda_{J,1})\,h_{1,\mathbf d},\\
  o'_{J,p,\mathbf d}
  &=\nu^{\mathfrak s}_{\Gamma_{J,p},\mathbf d}
-  +(-1)^{k_2(\Lambda_{J,p})+1}\,4k_2(\Lambda_{J,p})\,h_{p,\mathbf d}\\
- &\qquad+(-1)^{k_2(\Lambda_{J,p+1})}\,4k_1(\Lambda_{J,p+1})\,h_{p+1,\mathbf d}
+  +(-1)^{k_2(\Lambda_{J,p})}\,4k_2(\Lambda_{J,p})\,h_{p,\mathbf d}\\
+ &\qquad+(-1)^{k_2(\Lambda_{J,p+1})-1}\,4k_1(\Lambda_{J,p+1})\,h_{p+1,\mathbf d}
   \qquad(0<p<N),\\
  o'_{J,N,\mathbf d}
  &=\nu^{\mathfrak s}_{\Gamma_{J,N},\mathbf d}
-  +(-1)^{k_2(\Lambda_{J,N})+1}\,4k_2(\Lambda_{J,N})\,h_{N,\mathbf d}.
+  +(-1)^{k_2(\Lambda_{J,N})}\,4k_2(\Lambda_{J,N})\,h_{N,\mathbf d}.
 \end{align*}
 \end{importedthm}
 
@@ -425,8 +479,11 @@ the balanced graphs of $(J,\mathbf d)$ these are the only coordinates on
 which $A(J,\mathbf d,\cdot)$ depends.  The first term of each formula is
 written there as the sum of $\nu_{\Gamma_{J,p},\mathbf d}$ and the difference
 $\nu^{\mathfrak s}_{\Gamma_{J,p},\mathbf d}-\nu_{\Gamma_{J,p},\mathbf d}$.
-The zero counts $h_{p,\mathbf d}$ can be
-prescribed by \cite[Lem.~5.17]{grossetal2022open}.
+Here $h_{p,\mathbf d}=\Delta_p$ counts forward zeros.  The two
+terms contributed by each $\Lambda_{J,p}$ follow from the gluing
+calculation in Subsection~\ref{subsec:gkt-recollections}, with
+$k_2(\Lambda_{J,p})-1$ the shifted index.  The preceding interior
+construction permits arbitrary rational values.
 
 \begin{theorem}[Relative lifting of canonical families]
 \label{thm:relative-endpoint-lifting}
@@ -445,21 +502,21 @@ symmetric, the extension may be chosen symmetric.
 Construct the new data with smooth connected graphs in the order of
 Lemma~\ref{lem:finite-GKT-closure}.  Since $\mathcal E'$ is
 assembling-closed, the associativity of assembling prescribes compatible
-boundary values, which Lemma~\ref{lem:relative-multisection} extends.  Define the
+boundary values.  Use the germ construction and
+Lemma~\ref{lem:relative-multisection} on the free interior.  Define the
 other new data by their prescribed pullbacks and assemblies.
 
-Process the supports of the new balanced graph data by increasing number of
-labels, following the proof of \cite[Thm.~5.13]{grossetal2022open}.  For one
+The two unmarked invariants are fixed at $-1$ by
+\cite[Thm.~5.1]{grossetal2022open}.  Process the new nonempty balanced
+supports by increasing size as in \cite[Thm.~5.13]{grossetal2022open}.  For one
 support $u=u_{J,\mathbf d}$, temporarily extend the partial family by the
 completion to all graph data above.  Proper-divisor coordinates have already been fixed, so the
 chamber equations reduce to the one weighted linear relation displayed above
 among the coordinates at the balanced graph data of the present support.  The
 critical sections have rank one greater than the dimension and are nowhere
-zero.  On the injectively labelled smooth-interior cover,
-\cite[Lem.~5.17]{grossetal2022open} supplies compactly supported
-modifications with prescribed rational signed zero counts.  The formulas
-\cite[(5.52)--(5.54)]{grossetal2022open} recalled above are triangular in
-these counts: the coefficient $4k_1(\Lambda_{J,p+1})$ of $h_{p+1,\mathbf d}$
+zero.  Use the interior modifications above.  For $N=0$ there
+is nothing to adjust.  Otherwise the displayed changes are triangular,
+since the absolute value of the coefficient $4k_1(\Lambda_{J,p+1})$ of $h_{p+1,\mathbf d}$
 in $o'_{J,p,\mathbf d}$ is nonzero, because $k_1(\Lambda_{J,p+1})=r_J+4p+1$.
 Choose $h_{1,\mathbf d},\dots,h_{N,\mathbf d}$ successively so that the
 invariants of $\Gamma_{J,0},\dots,\Gamma_{J,N-1}$ take their prescribed
@@ -473,8 +530,21 @@ monomial set by condition~(3) of Definition~\ref{def:finite-partial-system},
 so $u$ lies there by divisor closure, and condition~(4) places all balanced
 and critical graph data of support $u$ in the old system.  Then $u$ is not the
 support of a new balanced graph datum, a contradiction.  Hence the original
-family is unchanged.  For symmetry, make choices orbitwise and take normalized
-finite orbit-unions; on old orbits these equal the old invariant section.
+family is unchanged.
+
+For symmetry first transport old data to their entire orbits in the
+larger system.  Two old representatives in one orbit are related by
+a bijection on the used labels which extends, twist by twist, to a
+permutation of $I$.  This also handles stabilizers, so the prescription
+is unambiguous.  These frozen orbits are assembling-closed.  A divisor
+of their support pulls back to an old divisor, hence all its balanced
+and critical data are frozen and have the required values by symmetry.
+On the remaining orbits choose connected data at one representative,
+take the normalized union under its stabilizer as above, and transport.
+For a disconnected datum form the external sum of the invariant
+connected choices, with independent branch indices on the components.
+A common random permutation of an already assembled sum could correlate
+these indices.
 \end{proof}
 
 \begin{theorem}[Relative simple-homotopy lifting]
@@ -500,7 +570,9 @@ For an old component whose rank equals the dimension and with
 $k_{12}(\Gamma)\leq1$, the times at which a slice
 $\{\mathfrak t\}\times(\mathcal{PM}_\Gamma\setminus\partial\mathcal{PM}_\Gamma)$
 is not transverse form a measure-zero set
-by Sard's theorem on the finitely many zero-set strata.  Case~(c) in the
+by Sard's theorem applied to the time projection on each transverse
+branch zero set, using countably many local branch charts.  No
+finiteness assertion about critical values is needed.  Case~(c) in the
 proof of \cite[Lem.~3.40]{grossetal2022open} examines the relevant boundary
 strata of such a component and shows that on each of them the assembled data
 either vanish nowhere or vanish only at the time $\mathfrak t(A)$ of a base
@@ -532,51 +604,89 @@ $(1-c(\mathfrak t))s^0_{\Lambda,\mathbf d}+c(\mathfrak t)s^1_{\Lambda,\mathbf d}
 it is positive because this positivity is preserved by convex
 combinations.
 
-Apply Lemma~\ref{lem:relative-multisection} with all old data and boundary
-data prescribed.  For a component $\Gamma$ whose rank exceeds the dimension
-by one and with $k_{12}(\Gamma)\leq2$, the prescribed data are nowhere zero
-on $[0,1]\times\partial\mathcal{PM}_\Gamma$: on irrelevant strata by the
-condition on irrelevant components and positivity, and on relevant strata by
-the argument of case~(b) in the proof of \cite[Lem.~3.40]{grossetal2022open},
-a dimension count showing that the base of every relevant boundary stratum
-has a component whose rank exceeds its dimension by at least two, or two
-components whose ranks exceed their dimensions by one and whose label sets
-are distinct.
-That argument uses only the conditions above for the base components, all of
-smaller dimension, together with \cite[Lem.~3.39]{grossetal2022open} and the
-injectivity of $J\mapsto\mathfrak t(J)$, and old base components satisfy these
-conditions for their old times, which are retained.  We then make the
-homotopy transverse.  It has finitely many zeros, and after a small
-perturbation no two of them have the same image under the projection to
-$\mathcal{PM}_\Gamma$.  A diffeomorphism of $[0,1]\times\mathcal{PM}_\Gamma$
-that commutes with this projection and is the identity near the boundary of
-$[0,1]\times\mathcal{PM}_\Gamma$ and near the positive boundary then moves
-all zeros to the assigned time $\mathfrak t(I(\Gamma))$, as in the proof of
-\cite[Lem.~3.40]{grossetal2022open}.  For a component whose rank equals the dimension and with
-$k_{12}(\Gamma)\leq1$, the prescribed data are transverse on the boundary
-strata, by the argument of case~(c) there, which derives transversality on
-each relevant boundary stratum from the conditions above on the components
-of its base.  For base components $\Xi_1$ of
-this kind and $\Xi_2$ of the preceding kind with $A=I(\Xi_2)$, that argument
-uses the transversality of the interior slice of $H^{\Xi_1}$ at
-$\mathfrak t(A)$, which holds for old $\Xi_1$ by the choice of the new times, and
-the absence of boundary zeros of $H^{\Xi_1}$ at $\mathfrak t(A)$, which holds
-because these zeros lie at times $\mathfrak t(A')$ with
-$A'\subseteq I(\Xi_1)$, hence $A'\neq A$.  The prescribed data vanish only at
-isolated points of codimension-one strata, at times $\mathfrak t(A)$ with
-$\varnothing\neq A\subseteq I(\Gamma)$; near each of them extend the data into
-the interior so that the restriction to the interior slice is transverse, as
-in the proof of \cite[Lem.~3.40(3)(b)]{grossetal2022open}.  Then make the
-slices at the assigned times transverse, prescribe the data on collars around
-them, and perturb on the complement.  Irrelevant
-components and components whose rank exceeds the dimension by at least two
-are made nowhere zero relative to the prescribed data, by positivity and by
-transversality respectively.  On the other relevant components the homotopy
-is extended arbitrarily relative to the prescribed data, as at the end of the
-proof of \cite[Lem.~3.40]{grossetal2022open}.  Automorphism orbit-unions preserve the
-assigned time because it depends only on the invariant label set.  The
-homotopies on the remaining data are then the forced pullbacks and
-assemblies.
+Use the germ construction above.  No old connected datum is being
+perturbed on a subdomain of a new one.  The old homotopies enter
+only through the faces.  To verify the relative hypotheses, put
+$n=\dim\mathcal{PM}_\Gamma$ and $e=\operatorname{rk}\Gamma-n$.
+On a stratum of codimension $c$ in the base the expected dimensions
+of the zero sets on the cylinder and a slice are $1-c-e$ and $-c-e$.
+For a relevant boundary face without a contraction write $\ell$ for
+the number of stable components of its base and $\beta$ for the
+number of forgotten tails of vanishing twist and alternation.  Then
+\[
+ \sum_{j=1}^{\ell} e_j=e+\beta+\ell-1,\qquad
+ e_j=\operatorname{rk}\Xi_j-\dim\Xi_j,
+\]
+by \cite[Obs.~3.12, (3.3)]{grossetal2022open}.  Partially stable
+components have rank and actual dimension zero.  The following are
+Cases~(a)--(c) of the proof of the cited Lemma~3.40 with the old
+components kept fixed.
+
+\emph{Strict excess.}  For $e\ge2$ some $e_j\ge2$, so no face zero
+occurs.  The endpoints are transverse and zero-free.  Transversality
+on the free cylinder by Lemma~\ref{lem:relative-multisection} implies
+nonvanishing.  Irrelevant components are treated by positivity as above.
+
+\emph{Excess one and $k_{12}\le2$.}
+If all $e_j\le1$, then $\beta=0$ and every $e_j=1$.
+There are at least two components.  By (3.17) of GKT each has
+$k_{12}$ even and at most two.  Their internal sets are nonempty by
+Lemma~3.39 there and disjoint, so the assigned times exclude
+simultaneous zeros.  Thus the entire boundary is zero-free.
+The cylinder now has rank equal to dimension.  Perturb transversely
+on the compact free part, also on lower dimensional interior strata
+(including internal nodes and exceptional isotropy loci), to obtain
+finitely many isolated interior zeros.  The relevant base has $n\ge1$:
+there is an internal marking and either two fully twisted tails or,
+when $k_{12}=0$, at least one tail of each type.  In branch charts
+on the numbered cover separate distinct projected zeros by small
+local displacements, splitting repeated branches if necessary.
+Indeed each zero is simple, so its position is freely variable, and
+coincidence in the base imposes $n$ conditions.  Choose positions
+distinct also modulo the finite relabellings, apart from their forced
+translates.
+
+Shrink the face neighborhoods so that their projections avoid the
+resulting finite set, keeping the end collars fixed.  Over disjoint
+base balls about these projections choose increasing time
+diffeomorphisms supported in $(\varepsilon,1-\varepsilon)$ carrying
+the respective zero times to $\mathfrak t(I(\Gamma))$.  Interpolating
+with the identity by a base cutoff preserves the positive time
+derivative.  Precompose with the inverse vertical diffeomorphism,
+using the pullback bundle along each fiber.  This preserves signs,
+the endpoint sections and the face germs.  Take the normalized
+orbit union now, before extending any graph which uses this component.
+Relabelling boundary markings leaves the assigned time fixed.
+
+\emph{Equal rank and $k_{12}\le1$.}
+Parity forces $k_{12}=1$.  Suppose again $e_j\le1$ for all $j$.
+Then $\beta\le1$.  For $\beta=0$ there is one component of excess
+zero with the fully twisted tail and the others have excess one.
+Two of the latter exclude zeros.  For $\beta=1$ every $e_j=1$ and
+there are two fully twisted tails in total on the stable components,
+by the tail count in Case~(c)(ii).  Again two stable components
+exclude zeros.  The sole remaining possibilities are a pair of
+excesses $0,1$, or a single stable component of excess one and a
+partially stable exchange component.  They are codimension-one
+faces with isolated zeros at $\mathfrak t(A)$ for the nonempty
+label set $A$ of the excess-one component.  In the first case the
+other component is transverse on that interior slice by induction
+or by the Sard choice above.  Its boundary cannot vanish then,
+since any such zero has time indexed by a nonempty subset of its
+own disjoint label set.  Together with cylinder transversality on
+the excess-one component this gives an isomorphism of the face
+derivative at each zero.  In the exchange case it is just the
+excess-one derivative.
+
+At such a zero use an inward collar derivative equal to the time
+derivative modulo the image of the tangential spatial derivatives.
+The derivative on the fixed-time slice is then invertible too.
+This first jet can be prescribed locally by a term linear in the
+inward coordinate, cut off near the zero.  Protect these germs,
+then apply Lemma~\ref{lem:relative-multisection} simultaneously to
+the cylinder interior and the finitely many assigned interior
+slices.  In the remaining relevant cases only the positive extension
+is required.  Form the other data by pullback and external sum.
 \end{proof}
 
 The inductive step of this proof, applied to the missing data with smooth
@@ -642,12 +752,21 @@ $\mathbb D_n=(I_n,\mathscr P_n,\mathcal E_n)$.
 The union over all $n$ of the finite sets of nonzero ray factors on the
 systems $\mathbb D_n$ is countable.  Embed its slope order into the ordered set of complementary
 open intervals of a Cantor set in $[0,1]$; each ray factor thereby receives an
-open time interval.  Inductively apply
-Theorem~\ref{thm:relative-endpoint-lifting} to all intermediate canonical
-families and Theorem~\ref{thm:relative-homotopy-lifting} to the elementary
-homotopies, each of which realizes one ray factor on its interval, always
-relative to the previous system (for $n=1$ relative to the empty system, so
-that there are no old data).
+open time interval.  At a finite stage take the successive images
+of $\nu^{\min}$ by the ordered prefix products.  These indices are
+symmetric by uniqueness of factorization.  They are restrictions
+of chamber indices, since the finite factors are restrictions of the
+full factors and ordered prefixes are defined in each monomial
+quotient.  Restriction deletes the new factors and restricts all
+others by uniqueness.  Thus the two ends of a newly inserted
+interval have the same old index.  Give them the same old family
+and give the interval the constant old homotopy with distinct times.
+Lift each intermediate family once by
+Theorem~\ref{thm:relative-endpoint-lifting}, using the same lift on
+both sides of every intervening constant segment.  Now lift the legs
+between the chosen families by Theorem~\ref{thm:relative-homotopy-lifting},
+starting with the empty system.  This requires no symmetric choice
+of the homotopies.
 
 Fix $\delta\in\mathbb D_{n_0}$.  Only the finitely many ray factors on the
 system $\mathbb D_{n_0}$ can be nonconstant on it: a factor introduced on a
@@ -661,10 +780,17 @@ finitely many such intervals to the left.  Constant collars make these
 pieces join smoothly.  Every assembling identity involves finitely many
 graph data and hence holds on some system $\mathbb D_n$.
 
-The completion to all graph data permits application of the argument of
-\cite[Thm.~5.13]{grossetal2022open} on each system $\mathbb D_n$.  Uniqueness of the
-factorization, support by support, identifies the jump with the required ray
-factor in every finite quotient.  Since the transition maps are forgetful
+Complete each finite leg to apply the jump formula of
+\cite[Thm.~5.9]{grossetal2022open} with the sign of
+Subsection~\ref{subsec:gkt-recollections}.  Freeness of the enlarged
+action identifies its total jump in the quotient with the prescribed
+factor.  In fact every jump on that leg belongs to its ray group.
+In the logarithm of the chronological product at a given label set,
+the only term using that entire set is the corresponding jump
+logarithm.  All longer brackets use disjoint proper subsets.
+Inductively these lie on the prescribed ray and commute, so the
+full-set logarithm is exactly the corresponding term of the factor.
+Since the transition maps are forgetful
 maps, the compatible restrictions form an inverse limit in sets.
 \end{proof}
 

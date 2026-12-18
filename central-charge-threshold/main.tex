@@ -1,10 +1,11 @@
 \documentclass[11pt]{amsart}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{adjustbox}
 \usepackage[margin=1.2in]{geometry}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \usepackage{microtype}
-\emergencystretch=1.5em
+\emergencystretch=2em
 \raggedbottom
 
 \newtheorem{theorem}{Theorem}[section]
@@ -41,7 +42,7 @@ central-charge threshold for wall-crossing\\ in two-variable open FJRW theory}
 \subjclass[2020]{14N35 (primary); 14J33, 53D45, 14B05 (secondary)}
 \keywords{Open FJRW theory, Landau--Ginzburg models, wall-crossing,
 central charge, simple singularities, boundary conditions}
-\date{Initial version: August 24, 2026. This version: October 11, 2026}
+\date{August 24, 2026.\protect\\This version: December 18, 2026}
 \hypersetup{
   pdftitle={The central-charge threshold for wall-crossing in two-variable open FJRW theory},
   pdfauthor={Bernd Johannes Wuebben},
@@ -52,21 +53,25 @@ central charge, simple singularities, boundary conditions}
 \begin{document}
 
 \begin{abstract}
-For the genus-zero open FJRW theory of Gross, Kelly and Tessler attached to a
-two-variable Fermat polynomial, we prove, as they predicted, that the primary
-invariants do not depend on the choice of symmetric canonical boundary
-conditions exactly for the simple singularities, of types $A$, $D_4$, $E_6$
-and $E_8$, that is, if and only if the central charge is less than one.  The
-proof bounds the critical graphs, which carry the jumps, by the central charge
-and passes to the invariants through the wall-crossing group.  Whenever a critical
-graph has one boundary marking of each type, this group acts simply
-transitively only after the vector field of the anti-diagonal torus action is
-adjoined.  Beyond the simple range, dependence first
-appears with two interior insertions when both exponents are at least four
-and with three otherwise, while one insertion of descendent degree one
-produces wall-crossing for every pair.  At central charge one every primary
-wall generator is a multiple of the torus vector field.  A B-model analogue, for open
-Saito potentials, is due to Maher.
+For a two-variable Fermat polynomial with maximal diagonal symmetry
+group, the genus-zero primary open FJRW invariants of Gross, Kelly and
+Tessler are independent of symmetric canonical boundary conditions if
+and only if the central charge is less than one.  Maher established the
+analogous criterion for the primary wall-crossing group of open Saito
+potentials.  Our result proves the Gross--Kelly--Tessler
+prediction for the simple singularities of types $A$, $D_4$, $E_6$ and
+$E_8$ in this family.  We prove that the wall-crossing group acts simply
+transitively on the realizable symmetric systems, including descendents,
+for each finite label set once one adjoins
+the multiples of the anti-diagonal torus field indexed by critical graphs
+with one boundary marking of each type.  Moments on the positive quadrant
+prove preservation of the relations characterizing realizable systems
+for all residues of the twist sums, including those invisible to the
+usual periods.  At or above the threshold, dependence first occurs with two
+interior markings if both exponents are at least four and with three
+otherwise.  One marking of descendent degree one suffices for every pair
+of exponents.  Below the threshold we compute the primary potentials
+in all four Fermat families.
 \end{abstract}
 
 \maketitle
@@ -76,10 +81,10 @@ Saito potentials, is due to Maher.
 \label{sec:intro}
 
 \subsection*{Background}
-For a nondegenerate quasi-homogeneous polynomial $W$ and a group $G$ of diagonal
-symmetries, FJRW theory \cite{FJR13} assigns to the Landau--Ginzburg model
-$(W,G)$ a cohomological field theory: a genus-zero $A$-model built from moduli
-of $W$-spin curves and the Euler class of a Witten bundle. In their monograph
+FJRW theory \cite{FJR13} associates a cohomological field theory
+to a Landau--Ginzburg model $(W,G)$.  In the genus-zero narrow
+Fermat setting considered here the construction uses the Euler class
+of the Witten bundle on the moduli space of $W$-spin curves. In their monograph
 \cite{GKT} (whose numbering and page references we take from arXiv
 version~3), Gross, Kelly and Tessler construct the \emph{open} analogue for the
 two-variable Fermat model
@@ -103,11 +108,10 @@ makes the open invariants jump as the boundary data cross certain walls. Gross,
 Kelly and Tessler organize these jumps into a pro-nilpotent Landau--Ginzburg
 wall-crossing group $G^{r,s}$ acting on the set of possible systems of
 invariants, and state that this action is faithful and transitive
-\cite[Theorems~0.7 and~4.27]{GKT}, so that the systems of open invariants form
-a single torsor, while the period integrals, hence the closed theory, are
-constant along it.  As explained below, transitivity requires one further
-generator whenever a critical graph with one boundary marking of each type
-occurs.
+\cite[Theorems~0.7 and~4.27]{GKT}.  The period integrals, hence the
+closed theory, are constant on the orbits.  We prove freeness and show
+that transitivity requires additional torus terms whenever a critical
+graph with one boundary marking of each type occurs.
 
 The source of every wall is a \emph{critical graph}: a stable $W$-spin
 graph~$\Lambda$ whose Witten bundle has rank one above the dimension of its
@@ -165,7 +169,11 @@ $I$ for which the primary invariants depend on the boundary conditions.
 \end{theorem}
 
 The equivalence (i)$\Leftrightarrow$(ii)$\Leftrightarrow$(iii) is elementary and
-classical \cite{Arnold72,Saito74}; the content is (iv). The threshold
+classical \cite{Arnold72,Saito74}.  The passage to (iv) uses a
+second result, Proposition~\ref{prop:enlargedaction}.  The enlarged group
+acts simply transitively on systems of invariant values, or equivalently on
+their potentials.  Many families of multisections can represent one such
+system. The threshold
 $\chat_{W}=1$ is exactly the boundary between the simple singularities
 ($\chat_{W}<1$) and the parabolic (simple elliptic, $\chat_{W}=1$) and
 hyperbolic ($\chat_{W}>1$) regimes; here \emph{hyperbolic} refers to the
@@ -214,14 +222,17 @@ exhibit wall-crossing for every two-variable Fermat model, simple or not.
 \end{proposition}
 
 Thus the descendent-free theory is independent of the boundary conditions
-exactly on the ADE locus, while with a single descendent the invariants
+exactly in the simple Fermat cases, while with a single descendent the invariants
 depend on them in every case.
 
 \subsection*{The torus vector field}
 The generator attached to a critical graph with $k_1+1$, respectively $k_2+1$,
 boundary markings of the two types is a multiple of
-$x^{k_1}y^{k_2}\bigl((k_2+1)x\partial_x-(k_1+1)y\partial_y\bigr)$ with a
-coefficient in the deformation parameters; we call $(k_1,k_2)$ its
+$X_k=x^{k_1}y^{k_2}\bigl((k_2+1)x\partial_x-(k_1+1)y\partial_y\bigr)$.
+For internal labels $J$ with twists $(a_i,b_i)$ and descendent degrees
+$d_i$, its coefficient is proportional to the deformation monomial
+$u_{J,\mathbf d}=\prod_{i\in J}t_{a_i,b_i,d_i}$, with one variable
+for each insertion type.  We call $(k_1,k_2)$ its
 \emph{bidegree}.  GKT's Lie algebra $\gfrak^{r,s}$ contains the generators of
 nonzero bidegree but excludes the bidegree $(0,0)$ \cite[Def.~4.23]{GKT},
 whose generator is a multiple of the \emph{torus vector field}
@@ -242,7 +253,7 @@ definition.
 
 \begin{proposition}[Enlargement of the Gross--Kelly--Tessler action]
 \label{prop:enlargedaction}
-Let $\widetilde G^{r,s}$ be the group generated by the wall-crossing group of
+Let $\widetilde G^{r,s}$ be the closed group generated by the wall-crossing group of
 \cite{GKT} and the exponentials of the torus vector field multiplied by
 rational multiples of the deformation monomials $u_{J,\mathbf d}$ whose data
 $(J,\mathbf d)$ admit a weight-zero critical graph; equivalently
@@ -311,8 +322,11 @@ algebra, for $g=\exp v$.  Transitivity is proved by induction
 over divisibility: at each monomial the difference of two systems lies in the
 kernel of one nonzero linear functional on the coefficients of the balanced
 graphs, and the vectors by which the critical graphs move these coefficients
-span that kernel.  All numerical claims are proved in
-\S\S\ref{sec:proof}--\ref{sec:parabolic}; finite exact checks are described in
+span that kernel.  Below the threshold the same chamber equations
+determine every coefficient separately.  Section~\ref{sec:simple}
+solves them by series inversion for type $A$ and gives the complete
+primary potentials for $D_4,E_6,E_8$ in the normalization of GKT.
+Finite exact checks are described in
 \S\ref{sec:cert}.
 
 \subsection*{Relation to prior work}
@@ -322,9 +336,8 @@ that these are the potentials without wall-crossing. On the open side,
 Basalaev--Buryak constructed open Saito potentials for the $A$- and $D$-series
 by solving the open WDVV equations \cite{BB21}, and Maher computed open
 Saito potentials for the Fermat form $x^3+y^3$ of $D_4$ and for the
-chain-type $E_7$ \cite[Examples~4.2.3 and~4.2.4]{Maher}; the present criterion
-explains, uniformly, why the primary open FJRW theory is unambiguous on the
-whole ADE locus. The wall-crossing group of \cite{GKT} is drawn, ``in spirit,'' by analogy
+chain-type $E_7$ \cite[Examples~4.2.3 and~4.2.4]{Maher}; our criterion concerns the simple
+two-variable Fermat polynomials and does not cover the chain-type example. The wall-crossing group of \cite{GKT} is drawn, ``in spirit,'' by analogy
 with the tropical vertex group of Kontsevich--Soibelman \cite{KS06} and its role
 in Fano mirror symmetry \cite{GPS10,Gross10} (\cite[Remark~0.8]{GKT}); separately, a
 tropical version of open FJRW theory is raised as an open problem in
@@ -463,8 +476,7 @@ system of open invariants bounded by $I$ is a vector
 $\nu=(\nu_{\Gamma,\mathbf d})$ indexed by the balanced graphs $\Gamma$ with
 internal labels in $I$ and their descendent vectors $\mathbf d$
 \cite[(0.3)]{GKT}.  For $J\subseteq I$ and $\mathbf d$, the chamber-index
-polynomial of \cite[Notation~3.42]{GKT}, which we call the chamber-index
-polynomial, is
+polynomial of \cite[Notation~3.42]{GKT} is
 \begin{equation}
 \label{eq:Apoly}
 \mathcal A(J,\mathbf d,\nu)=\sum_{h=1}^{|J|}\frac1{h!}
@@ -559,10 +571,19 @@ in the proof of \cite[Thm.~4.27]{GKT} applies verbatim to the weight-zero
 generators and shows that $e^vW^\nu$ is again the potential of a symmetric
 system of balanced coefficients.
 
-\emph{Preservation.}  Take $\hbar<0$ and expand, coefficientwise, the
+\emph{Preservation.}  Write $W=x^r+y^s$ and $W^\nu=W+V$ for the
+labelled deformation.  Here we use a variable $u_{i,d}$ for each
+label and degree, with products on a repeated label zero.  In this
+calculation $u_{J,\mathbf d}=\prod_{i\in J}u_{i,d_i}$ has coefficient
+$(-1)^{|J|-1}\nu_{\Gamma,\mathbf d}$ at the boundary monomial of
+$\Gamma$.  The symmetric potential divides this by the order of the
+group permuting identical insertions.  Substituting the sum of all
+label variables of each type recovers the labelled coefficient.
+
+Take $\hbar<0$ and expand, coefficientwise, the
 positive-quadrant Laplace integral
 \[
- \mathcal L_\hbar(W)=\int_0^\infty\!\int_0^\infty e^{W/\hbar}\,dx\,dy.
+ \mathcal L_\hbar(W^\nu)=\int_0^\infty\!\int_0^\infty e^{W^\nu/\hbar}\,dx\,dy.
 \]
 Its monomial moments are
 \[
@@ -571,7 +592,7 @@ Its monomial moments are
  =\frac1{rs}(-\hbar)^{\frac{\alpha+1}r+\frac{\beta+1}s}
  \Gamma\Bigl(\frac{\alpha+1}r\Bigr)\Gamma\Bigl(\frac{\beta+1}s\Bigr).
 \]
-Write $W=x^r+y^s+V$ and expand $e^{V/\hbar}=\sum_h V^h/(h!\,\hbar^h)$.  The
+Expand $e^{V/\hbar}=\sum_h V^h/(h!\,\hbar^h)$.  The
 $u_{J,\mathbf d}$-coefficient of $V^h$ is a sum over ordered decompositions
 $J=J_1\sqcup\cdots\sqcup J_h$ of products of coefficients of $V$, each
 attached to a balanced graph with internal labels $J_i$.  Since
@@ -588,12 +609,12 @@ good-basis cycles, carried out over the labeled ring of
 \cite[Definition~4.6]{GKT}; the injective map $\psi_I$ of
 \cite[Lemma~4.14]{GKT} sends $W^{\nu,\mathrm{sym}}$ to $W^\nu$
 \cite[Corollary~4.15]{GKT} and is compatible with the action, so over
-$A_{I,\mathrm{sym}}$ the coefficient acquires the factor $1/|\Aut(A)|$ of
+$A_{I,\mathrm{sym}}$ the coefficient acquires the factor $1/|\Aut(J,\mathbf d)|$ of
 \cite[(4.11)]{GKT}.  Every enlarged generator
 is divergence-free (Lemma~\ref{lem:hamvf}) and tangent to both coordinate
 axes, since in \eqref{eq:Xab} the coefficient of $\partial_x$ vanishes on
 $x=0$ and that of $\partial_y$ on $y=0$.  Integration by parts therefore gives
-$\mathcal L_\hbar(e^vW)=\mathcal L_\hbar(W)$.  Thus all the
+$\mathcal L_\hbar(e^v W^\nu)=\mathcal L_\hbar(W^\nu)$.  Thus all the
 $\mathcal A$-conditions are preserved, including the residue classes $r-1$
 and $s-1$, which the good-basis periods of \cite[\S4.1]{GKT} do not detect.
 The normalizations of Definition~3.47 are also preserved: they prescribe the
@@ -639,7 +660,9 @@ of deformation monomials.
 \emph{Transitivity.}  Let $S$ be a finite set of deformation monomials that
 contains every divisor of each of its elements, and pass to the quotient that
 retains exactly the coefficients indexed by $S$.  Order $S$ by a linear
-extension of proper divisibility, and suppose two realizable systems agree on
+extension of proper divisibility.  Skip the unit, whose coefficients
+are fixed, and any monomial admitting no balanced graph.  At each
+remaining step suppose two realizable systems agree on
 every proper divisor of $u\in S$.  They satisfy the same prescribed value of
 $\mathcal A(J,\mathbf d,-)$: by Definition~3.47(2) of \cite{GKT} if $|J|=1$,
 and by its condition~(3) if $|J|\ge2$, which applies because the existence of
@@ -650,8 +673,8 @@ functional $L_u:V_u\to\QQ$ whose coefficients are the Gamma factors computed
 above; thus $\dim\ker L_u=N$.  The Laplace invariance gives $L_u(v_p)=0$, so
 the $v_p$ form a basis of $\ker L_u$, and a unique combination of the
 critical-graph generators with coefficient $u$ removes the difference in
-$V_u$.  Acting by that combination can alter only coefficients indexed by
-strict multiples of $u$, so it does not disturb earlier steps.  Induction
+$V_u$.  Besides the coefficient at $u$ itself this action can alter
+only coefficients at strict multiples of $u$, so it does not disturb earlier steps.  Induction
 proves transitivity in the quotient defined by $S$.  By freeness, the element
 so constructed is the unique one in the quotient group carrying the first
 system to the second, so the elements obtained for $S\subset S'$ are
@@ -692,11 +715,11 @@ invariant.
 
 \begin{proof}
 By \cite[Definition~4.23]{GKT}, the original wall-crossing Lie algebra
-$\gfrak^{r,s}_{A_{I,\mathrm{sym}}}$ is spanned by the summands
+$\gfrak^{r,s}_{A_{I,\mathrm{sym}}}$ is the closed span of the summands
 corresponding to critical graphs with $(k_{1},k_{2})\ne(0,0)$.
 Equation~\eqref{eq:enlargedgroup} adds the omitted $(0,0)$ summands. After passage
 to symmetric coefficients, critical graphs with the same twist--descendent
-multiset determine the same summand. For a critical graph with interior
+multiset and the same bidegree determine the same summand. For a critical graph with interior
 markings $J$, descendents $\mathbf d$, and bidegree
 $(k_{1},k_{2})$, its generator is
 \begin{equation}
@@ -944,11 +967,12 @@ equivalently $\{H_k,H_l\}=\bigl((k_2+1)(l_1+1)-(k_1+1)(l_2+1)\bigr)H_{k+l}$
 for the Poisson bracket $\{H,K\}:=X_H(K)$ of $\omega$.  Thus $H_k\mapsto X_k$
 is an isomorphism of graded Lie algebras from the Poisson algebra of $\omega$
 on the span of the monomials $x^py^q$, $p,q\ge1$, onto its image.  After
-extension of scalars to $A_{I,\mathrm{sym}}$ it maps the span of the products
+extension of scalars to $A_{I,\mathrm{sym}}$ and completion in
+bidegree $k_1+k_2$, it maps the closed rational span of the products
 $u_{J,\mathbf d}H_\Lambda$, over critical graphs $\Lambda$ of positive weight
 with data $(J,\mathbf d)$, onto $\gfrak^{r,s}_{A_{I,\mathrm{sym}}}$, and, with
 the products $u_{J,\mathbf d}\,xy$ of the weight-zero critical graphs
-adjoined, onto $\widetilde{\gfrak}^{\,r,s}_{A_{I,\mathrm{sym}}}$.  The
+adjoined and the span closed, onto $\widetilde{\gfrak}^{\,r,s}_{A_{I,\mathrm{sym}}}$.  The
 $(s,r)$-weighted degree of $H_\Lambda$ is $w(J,\mathbf d)+r+s$.
 \end{proposition}
 
@@ -964,7 +988,12 @@ $\partial_y$-coefficients match in the same way.  The Poisson form follows
 from Lemma~\ref{lem:hamvf}, since $X_{k}(H_l)$ is the stated multiple of
 $H_{k+l}$.  The generators of $\gfrak^{r,s}$ and of its enlargement are the
 products $u_{J,\mathbf d}X_{k}$ over the critical graphs of bidegree $k$
-\cite[Definition~4.23]{GKT}, \eqref{eq:enlargedgroup}.  For the grading, the
+\cite[Definition~4.23]{GKT}, \eqref{eq:enlargedgroup}.  The
+map is injective in each bidegree and the bracket adds bidegrees.
+For fixed $I$, a degree bound permits only finitely many monomials by
+\eqref{eq:criticalweight-intro}, and each monomial supports finitely many
+bidegrees.  The inverse limit is thus also the limit over finite
+divisor-closed sets of deformation monomials.  For the weight, the
 critical condition \eqref{eq:criticalweight-intro} gives
 $sk_1+rk_2=w(J,\mathbf d)$; add $r+s$.
 \end{proof}
@@ -1025,7 +1054,7 @@ so its bidegree is $(0,0)$, its weight is zero, and its generator is a multiple
 of the torus vector field $x\partial_{x}-y\partial_{y}$ of
 \eqref{eq:enlargedgroup}, with Hamiltonian $xy$.  More generally, for the
 parabolic pairs every primary critical graph has weight zero, so positive-weight
-walls occur exactly in the hyperbolic regime.
+primary walls occur exactly in the hyperbolic regime.
 \end{proposition}
 
 \begin{proof}
@@ -1077,7 +1106,7 @@ $(5,5)$ & $6/5$ & hyperbolic & $2$ & $5$ & $2$ & $xy^{2},\,x^{2}y,\,x^{2}y^{2}$\
 $n=n_{*}(r,s)$, how many have weight zero (bidegree $(0,0)$, the torus vector
 field with Hamiltonian $xy$), and the Hamiltonians $x^{k_{1}+1}y^{k_{2}+1}$ of
 the positive-weight wall generators. At the parabolic boundary the first wall
-has weight zero; positive-weight walls appear only in the hyperbolic regime.
+has weight zero; positive-weight primary walls appear only in the hyperbolic regime.
 Computed exactly; see \S\ref{sec:cert}.}
 \label{tab:census}
 \end{table}
@@ -1097,6 +1126,142 @@ monomials $xy^{2},x^{2}y,x^{2}y^{2}$ in Table~\ref{tab:census}; its wall
 functions and slope-ordered boundary-ray factorization are computed in
 \cite{companion}.
 
+\section{The primary potentials below the threshold}
+\label{sec:simple}
+
+We give the coefficients in the symmetric potential, so identical
+insertions carry factorial denominators.  Put $t_{ab}=t_{a,b,0}$,
+with the pair of indices separated by a comma when needed, and write
+\[
+ W^\nu=x^r+y^s+\sum_{a=0}^{r-2}\sum_{b=0}^{s-2}t_{ab}x^ay^b+P.
+\]
+Here $P$ starts in deformation degree two.  For a deformation
+monomial $T$ of degree $n$ write $A_T,B_T$ for its twist sums and
+$a_T,b_T$ for their least nonnegative residues.  By the threshold
+theorem and \eqref{eq:N} there is at most one balanced graph.  It
+exists precisely when
+\begin{equation}\label{eq:simple-admissible}
+ \lfloor A_T/r\rfloor+\lfloor B_T/s\rfloor=n-1,
+\end{equation}
+and its boundary monomial is $x^{a_T}y^{b_T}$.
+Write $p_T$ for the coefficient multiplying $Tx^{a_T}y^{b_T}$.
+Only monomials of weight at most $rs$, assigning weight $rs-sa-rb$
+to $t_{ab}$, can occur.  These weights are strictly positive.
+
+\begin{proposition}[Type $A_{s-1}$]\label{prop:type-A}
+For $r=2$ write $T=\prod_{m=2}^s t_{0,s-m}^{\,h_m}$,
+$n=\sum h_m>0$ and $M=\sum mh_m$.  Precisely the terms with $M\le s$
+occur, with boundary monomial $y^{s-M}$ and
+\[
+ p_T=\frac{\prod_{i=1}^{n-1}(s-M+i)}{s^{n-1}\prod_m h_m!}.
+\]
+\end{proposition}
+
+\begin{proof}
+The bound and boundary exponent follow from
+\eqref{eq:simple-admissible}.  At infinity set
+$Z(y)=(W^\nu-x^2)^{1/s}=y+O(y^{-1})$ and let $Y$ be its inverse
+under composition.  For $M\le s$ put $b=s-M$.  Formal change of
+residue and integration by parts give
+\[
+ [z^{1-M}]Y(z)=\frac{1}{1-M}[y^{-M}]
+       (Z(y)/y)^{M-1}.
+\]
+Indeed the left side is the coefficient of $y^{-1}$ in
+$y Z^{M-2}Z'$.  In the binomial expansion on the right the multiplier
+of an ordered product of $h$ deformation terms is
+\[
+ \frac1{1-M}\binom{(M-1)/s}{h}
+ =\frac{(-1)^h}{s\,h!}
+ \prod_{j=0}^{h-2}\left(\frac{b+1}{s}+j\right).
+\]
+The product is the Gamma ratio in \eqref{eq:Apoly}, since the
+boundary exponents in the product sum to $hs-M$.  The signs of
+the potential terms supply $(-1)^{n-h}$.  Thus the chamber relation
+makes the coefficient of $T$ zero for $n>1$ and $-1/s$ for $n=1$.
+Consequently
+\[
+ Y(z)=z\left(1-\frac1s\sum_{m=2}^s t_{0,s-m}z^{-m}\right)+O(z^{-s}).
+\]
+For $M<s$, substitution $y=Y(z)$ in the coefficient of $y^{s-M}$
+in $Z^s$ gives $\frac{s}{s-M}[z^{-M}](Y/z)^{M-s}$.
+For $M=s$ the constant coefficient is
+$-s[z^{-s}]\log(Y/z)$, by taking the residue of $z^sY'/Y$.
+The multinomial expansion gives the stated formula in both cases.
+\end{proof}
+
+\begin{proposition}[The three exceptional Fermat potentials]
+\label{prop:exceptional}
+For $r=3$ denote the variables $t_{ab}$ in lexicographic order,
+starting with $t_{00}$, by $A,B,C,\ldots$.
+For $D_4$ and $E_6$ the nonlinear parts are
+\[
+\begin{aligned}
+ P_{3,3}&=-D^3/54,\\
+ P_{3,4}&=(C+Fx)^2/8-(E^2F+EF^2y)/24
+                   +(2CF^3+F^4x)/288 .
+\end{aligned}
+\]
+For $E_8$ the nonzero nonlinear terms are given below, with each
+entry $p_T$ multiplying $Tx^{a_T}y^{b_T}$.  In particular the last
+nonzero deformation degrees for $D_4,E_6,E_8$ are $3,4,15$.
+\[
+\begin{array}{cr@{\qquad}cr@{\qquad}cr}
+\toprule
+T&p_T&T&p_T&T&p_T\\ \midrule
+% E8 entries begin
+H^2 & 1/5 & FH^3 & -1/225 & EH^5 & 1/22500\\
+GH & 1/5 & DH^3 & 1/150 & H^7 & 1/112500\\
+DH & 2/5 & DGH^2 & 1/75 & GH^6 & 7/1012500\\
+DG & 1/5 & DG^2H & 1/150 & DH^6 & 1/112500\\
+D^2 & 1/5 & DFH^2 & -1/150 & DGH^5 & 1/67500\\
+CH & 1/5 & CH^3 & 2/225 & CH^6 & 1/84375\\
+CD & 1/5 & CGH^2 & 1/75 & H^9 & 1/91125000\\
+H^3 & 1/90 & BH^3 & 1/450 & GH^8 & -1/3037500\\
+G^2H & -1/30 & H^5 & 1/22500 & G^2H^7 & -7/15187500\\
+G^3 & -1/45 & DH^4 & -1/2250 & FH^8 & -1/6075000\\
+FH^2 & -1/30 & D^2H^3 & -1/1125 & H^{10} & -7/4556250000\\
+FGH & -1/15 & H^6 & 7/202500 & DH^9 & -1/113906250\\
+FG^2 & -1/30 & GH^5 & -1/13500 & H^{12} & -11/205031250000\\
+F^2H & -1/30 & G^2H^4 & -1/3375 & GH^{11} & -1/6834375000\\
+H^4 & 1/150 & G^3H^3 & -2/10125 & H^{15} & -37/922640625000000\\
+GH^3 & 1/75 & FH^5 & -13/67500 &  & \\
+G^2H^2 & 1/150 & FGH^4 & -1/3375 &  & \\
+% E8 entries end
+\bottomrule
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+Here is a finite recurrence to verify the table.  Process the monomials
+of \eqref{eq:simple-admissible} by increasing degree, starting with
+$p_T=1$ in degree one.  For $n>1$ use
+\[
+ p_T=\sum_{\prod U^{h_U}=T}
+ (-1)^h
+ \prod_{j=0}^{\lfloor a/r\rfloor-1}\left(\frac{a_T+1}{r}+j\right)
+ \prod_{j=0}^{\lfloor b/s\rfloor-1}\left(\frac{b_T+1}{s}+j\right)
+ \prod_U\frac{p_U^{h_U}}{h_U!},
+\]
+where only nonconstant proper admissible divisors $U$ are used,
+$h=\sum h_U$, $a=\sum h_Ua_U$ and $b=\sum h_Ub_U$.
+Indeed the single-block weight is one.  Grouping the other partitions
+in \eqref{eq:Apoly} by their block types gives the two rising factorials
+and the displayed symmetry divisors.  Moving them to the other side
+and converting from invariants to coefficients gives $(-1)^h$.
+For example, at $H^3$ in type $E_8$ the two block types give
+$(1/3)(1/5)-(1/3)(1/6)=1/90$.
+
+For clarity, one enumerates the multiplicities in lexicographic order,
+each from zero to the remaining weight divided by the weight of its
+variable, rounded down.  Retaining \eqref{eq:simple-admissible} gives
+$5,16,60$ monomials including the linear terms.  Substitution in the
+recurrence gives no zero for $D_4$, precisely $F^3,DF^2,F^6$ for
+$E_6$, and precisely $GH^2,EH^2,EGH$ for $E_8$, with the remaining
+coefficients as displayed.
+\end{proof}
+
 \section{Finite exact checks}
 \label{sec:cert}
 
@@ -1111,25 +1276,23 @@ and the bidegrees of the single-descendent critical graphs of
 Proposition~\ref{prop:descendent}.
 Finally, direct polynomial differentiation verifies Lemma~\ref{lem:hamvf}
 for $0\le k_1,k_2\le4$ and identity~\eqref{eq:bracketid}, componentwise, for
-symbolic $k$ and $l$.\footnote{The exact-arithmetic files are
-\texttt{src/census.py} and \texttt{src/gkt\_algebra.py} in the repository cited
-in \cite{companion}.}
+symbolic $k$ and $l$.  For Section~\ref{sec:simple}, grouping labelled
+partitions by the block containing the first label reproduces all
+exceptional coefficients and the type $A$ formula for $2\le s\le18$.
+
 \section*{Concluding remarks and open directions}
 \addcontentsline{toc}{section}{Concluding remarks and open directions}
 
-The companion paper \cite{companion} continues the Hamiltonian identification
-by grouping the automorphisms on rays of boundary degree and factoring them in
-slope order.  Two further directions remain open for the threshold problem
-itself.
-
+The companion paper \cite{companion} factors the wall-crossing
+automorphisms in slope order.  Two questions remain.
 \begin{enumerate}
-\item \emph{Explicit ADE potentials.} On the wall-crossing-free locus the
-primary potential is unambiguous, and by \cite[Theorem~0.3]{GKT} it is the
-unfolding of $W$ in flat coordinates for the primitive form $dx\wedge dy$.
-The Fermat $D_4$ case is computed in \cite[Example~4.2.3]{Maher}; writing out
-the $E_6$ and $E_8$ cases from the classical flat coordinates
-\cite{Saito83,NoumiYamada98} and relating
-the open invariants to Coxeter and root-system data remain to be done.
+\item \emph{Coxeter data.}  The primary potentials in
+Section~\ref{sec:simple} are unfoldings in flat coordinates by
+\cite[Theorem~0.3]{GKT}.  The $D_4$ case is also computed in
+\cite[Example~4.2.3]{Maher}.  It would be interesting to interpret
+the vanishing coefficients for $E_6,E_8$ directly in terms of the
+root systems and the classical flat structures
+\cite{Saito83,NoumiYamada98}.
 \item \emph{The parabolic boundary.} Proposition~\ref{prop:parabolic} pins the
 first wall of the parabolic pairs to the torus vector field. What remains is
 the analytic side: these are the simple elliptic singularities
@@ -1147,27 +1310,27 @@ transcendental case of the theory.
 \bibitem[Arn72]{Arnold72} V.~I.~Arnold,
 \emph{Normal forms for functions near degenerate critical points, the Weyl
 groups of $A_k$, $D_k$, $E_k$ and Lagrangian singularities},
-Funct.\ Anal.\ Appl.\ 6 (1972), no.~4, 254--272.
+Funct.\ Anal.\ Appl.\ \textbf{6} (1972), no.~4, 254--272.
 
 \bibitem[BB21]{BB21} A.~Basalaev, A.~Buryak,
 \emph{Open Saito theory for $A$ and $D$ singularities},
-Int.\ Math.\ Res.\ Not.\ 2021, no.~7, 5460--5491. arXiv:1909.00598.
+Int.\ Math.\ Res.\ Not.\ \textbf{2021}, no.~7, 5460--5491. arXiv:1909.00598.
 
 \bibitem[BCT22]{BCT18} A.~Buryak, E.~Clader, R.~J.~Tessler,
 \emph{Open $r$-spin theory I: Foundations},
-Int.\ Math.\ Res.\ Not.\ 2022, no.~14, 10458--10532. arXiv:2003.01082.
+Int.\ Math.\ Res.\ Not.\ \textbf{2022}, no.~14, 10458--10532. arXiv:2003.01082.
 
 \bibitem[BCT24]{BCT21} A.~Buryak, E.~Clader, R.~J.~Tessler,
 \emph{Open $r$-spin theory II: The analogue of Witten's conjecture for $r$-spin
-disks}, J.\ Differential Geom.\ 128 (2024), no.~1, 1--75. arXiv:1809.02536.
+disks}, J.\ Differential Geom.\ \textbf{128} (2024), no.~1, 1--75. arXiv:1809.02536.
 
 \bibitem[FJR13]{FJR13} H.~Fan, T.~Jarvis, Y.~Ruan,
 \emph{The Witten equation, mirror symmetry, and quantum singularity theory},
-Ann.\ of Math.\ 178 (2013), no.~1, 1--106. arXiv:0712.4021.
+Ann.\ of Math.\ \textbf{178} (2013), no.~1, 1--106. arXiv:0712.4021.
 
 \bibitem[GKT22]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
 \emph{Open FJRW theory and mirror symmetry},
-Geom.~Topol.~30 (2026), no.~8, 2779--2960; doi:10.2140/gt.2026.30.2779;
+Geom.~Topol.~\textbf{30} (2026), no.~8, 2779--2960; doi:10.2140/gt.2026.30.2779;
 arXiv:2203.02435v3 (2022; revised 2026).
 
 \bibitem[GKT26]{GKTsurvey} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
@@ -1175,12 +1338,12 @@ arXiv:2203.02435v3 (2022; revised 2026).
 arXiv:2602.12707v1 (2026).
 
 \bibitem[GPS10]{GPS10} M.~Gross, R.~Pandharipande, B.~Siebert,
-\emph{The tropical vertex}, Duke Math.\ J.\ 153 (2010), no.~2, 297--362.
+\emph{The tropical vertex}, Duke Math.\ J.\ \textbf{153} (2010), no.~2, 297--362.
 arXiv:0902.0779.
 
 \bibitem[Gro10]{Gross10} M.~Gross,
 \emph{Mirror symmetry for $\mathbb{P}^{2}$ and tropical geometry},
-Adv.\ Math.\ 224 (2010), no.~1, 169--245. arXiv:0903.1378.
+Adv.\ Math.\ \textbf{224} (2010), no.~1, 169--245. arXiv:0903.1378.
 
 \bibitem[KS06]{KS06} M.~Kontsevich, Y.~Soibelman,
 \emph{Affine structures and non-Archimedean analytic spaces},
@@ -1199,17 +1362,16 @@ singularities}, in \emph{Integrable systems and algebraic geometry}, World Sci.\
 
 \bibitem[Sai74]{Saito74} K.~Saito,
 \emph{Einfach-elliptische Singularit\"aten},
-Invent.\ Math.\ 23 (1974), 289--325.
+Invent.\ Math.\ \textbf{23} (1974), 289--325.
 
 \bibitem[Sai83]{Saito83} K.~Saito,
 \emph{Period mapping associated to a primitive form},
-Publ.\ Res.\ Inst.\ Math.\ Sci.\ 19 (1983), no.~3, 1231--1264.
+Publ.\ Res.\ Inst.\ Math.\ Sci.\ \textbf{19} (1983), no.~3, 1231--1264.
 
 \bibitem[Wue26]{companion} B.~J.~Wuebben,
 \emph{Slope-ordered factorization of wall-crossing in two-variable open FJRW
 theory},
-paper and accompanying computations,
-\url{https://github.com/bwuebben/open-fjrw-scattering} (2026).
+preprint (2026), \href{https://doi.org/10.5281/zenodo.23643214}{doi:10.5281/zenodo.23643214}.
 
 \end{thebibliography}
 

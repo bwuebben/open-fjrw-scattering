@@ -28,7 +28,12 @@ the associator between parenthesizations.
 Fix a labelled truncation (Section~\ref{subsec:raywise-factorization}), a
 deformation order, and a region of $\mathfrak D$
 (Definition~\ref{def:Jacobi-wall}), the \emph{target region}, and work in the
-corresponding finite nilpotent quotient.  Let $\gamma$ be a path transverse
+corresponding monomial quotient.  Specify the lifts starting at the
+root, and identify terminal frames by parallel transport to the common
+ring.  All products and inverses below concern automorphisms there,
+with nilpotent deformation coefficients.  Equivalently, any finite
+calculation on specified inputs takes place after a common refinement.
+No inverse of a polynomial inclusion into a larger ring is used.  Let $\gamma$ be a path transverse
 to the walls that ends in the target region and realizes an admissible path
 $\mathfrak p$ (Definition~\ref{def:framed-path}).
 \begin{enumerate}
@@ -161,8 +166,10 @@ parenthesization.
 
 \begin{proposition}[Degree-weighted coherence]
 \label{thm:residual-coherence}
-For every product tree $\mathsf T$,
-$\mathsf P_{\mathsf T}=H_{\mathsf T}\prod_iP^{\GKT}_{\gamma_i}f_i$.
+For every product tree $\mathsf T$ the corrected product satisfies
+\[
+ \mathsf P_{\mathsf T}=H_{\mathsf T}\prod_iP^{\GKT}_{\gamma_i}f_i .
+\]
 For product trees $\mathsf T,\mathsf T',\mathsf T''$ on the same inputs, the
 \emph{tree transition}
 $\mathcal V_{\mathsf T\leftarrow\mathsf T'}=H_{\mathsf T}H_{\mathsf T'}^{-1}$

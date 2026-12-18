@@ -1,11 +1,12 @@
 \documentclass[11pt]{amsart}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{adjustbox}
 \usepackage{tikz}
-\usepackage[margin=1.15in]{geometry}
+\usepackage[margin=1.2in]{geometry}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \usepackage{microtype}
-\emergencystretch=1.5em
+\emergencystretch=2em
 \raggedbottom
 
 \newtheorem{theorem}{Theorem}[section]
@@ -46,7 +47,7 @@ factorization of wall-crossing\\ in two-variable open FJRW theory}
 \subjclass[2020]{14N35 (primary); 14J33, 14T90, 53D45 (secondary)}
 \keywords{Open FJRW theory, wall-crossing, tropical vertex,
 Landau--Ginzburg models, boundary conditions}
-\date{Initial version: August 24, 2026. This version: October 11, 2026}
+\date{August 24, 2026.\protect\\This version: December 18, 2026}
 \hypersetup{
   pdftitle={Slope-ordered factorization of wall-crossing in two-variable open FJRW theory},
   pdfauthor={Bernd Johannes Wuebben},
@@ -57,24 +58,22 @@ Landau--Ginzburg models, boundary conditions}
 \begin{document}
 
 \begin{abstract}
-For the genus-zero open FJRW invariants of Gross, Kelly and Tessler attached to
-a two-variable Fermat polynomial, we prove that the wall-crossing
-transformation between the two extremal systems of invariants factors
-uniquely, in every finite truncation, into automorphisms supported on rays in
-the quadrant of boundary-marking numbers, ordered by slope.  In these two
-systems, within each set of invariants mixed by wall-crossing, all vanish
-except the one with the fewest, respectively most, boundary markings of the
-first type.
-Each critical graph contributes a generator on the ray of its boundary-marking
-numbers, the only ray whose monomials that generator fixes.  The proof
-combines the Kontsevich--Soibelman ordered-product lemma, run with a
-filtration in place of a grading, with the simply transitive action of the
-wall-crossing group enlarged by a torus direction.  The factorization is realized ray by ray by
-concatenated homotopies of boundary conditions, though in general not by a
-single homotopy from the extension lemma of Gross, Kelly and Tessler.
-Finally, in each truncation the potentials between consecutive rays are
-transported from one set of initial coefficients, analogous to theta-function coefficients, which can
-be nonzero on terms with several internal markings.
+For a two-variable Fermat polynomial, we factor the transition between
+the two extremal systems of genus-zero open FJRW invariants of Gross,
+Kelly and Tessler uniquely in increasing order of the slope of the
+boundary-marking counts.  For fixed nonempty internal data the systems
+retain only the least or the greatest number of boundary markings of
+the first type.  On every finite divisor-closed set of deformation
+monomials we realize the factors by concatenating homotopies of
+canonical boundary conditions.  For central charge greater than one
+let $n$ be the least number of maximal-twist primary insertions admitting two
+critical graphs.  This is the first primary degree at which a single
+homotopy assigning one time to each label subset cannot have all jumps
+on single rays in increasing slope order.  Even in arbitrary order,
+some fixed assignment of twists to exactly $n$ labels forces a two-ray
+jump, except for $(3,7)$ and $(4,5)$ up to exchange.  We also reconstruct
+the intermediate potentials by transport and show that the quintic
+requires initial coefficients beyond the one-marking terms.
 \end{abstract}
 
 \maketitle
@@ -132,7 +131,15 @@ $\Gamma$, its numbers of boundary markings of types $\sigma_1$ and $\sigma_2$; t
 empty multiset contributes $x^r+y^s$, by the normalization $\nu=-1$ for
 balanced graphs without internal markings, and over the labeled ring of
 \cite[Def.~4.6]{GKT}
-the same formula holds without the symmetry factor.  Up to the sign and
+the same formula holds without the symmetry factor.  More precisely,
+$J$ here records insertion types with multiplicity.  In the labeled
+ring the index set is a subset $A$ of distinct labels, each carrying
+one twist, and $u_{A,\mathbf d}=\prod_{i\in A}u_{i,d_i}$.
+Products on a repeated label vanish.  Substitution of
+$\sum_{i:\operatorname{tw}(i)=(a,b)}u_{i,d}$ for $t_{a,b,d}$
+cancels the symmetry denominator by counting the assignments of
+identical insertions.  We also use $J$ for a subset when the labels
+are specified.  Up to the sign and
 symmetry factor, which are constant along each balanced string (see the notation in
 \S\ref{ssec:results}),
 the coefficient of $u_{J,\mathbf d}x^{\beta_1}y^{\beta_2}$ is thus the invariant
@@ -217,7 +224,7 @@ monomials of the potential that do not depend on the cut.  The quadrant organize
 wall-crossing from one of its edges to the other; it does not by itself carry
 the singular integral-affine structure of a Gross--Siebert base.  For
 $x^4+y^4$ the companion paper \cite{annular} constructs a singular
-integral-affine annulus with a wall structure, consistent at its two joints,
+integral-affine annulus with a rooted wall structure, consistent at every lift of its two joints,
 whose walls for a single first-descendent marking of twist $(1,0)$ or $(0,1)$
 are ray factors of $g^{\min\to\max}$ (Remark~\ref{rem:interpretation}).
 
@@ -237,24 +244,24 @@ single fully twisted boundary point $\sigma_{12}$, which balanced graphs carry
 and critical graphs do not.  Consequently the wall term of a critical graph lies
 on its boundary ray, and all results below are organized by these rays.
 
-In order of importance, the main new results are the following.
+The main results are as follows.
 \begin{enumerate}
-\item[(a)] The wall term of a critical graph fixes exactly the monomials whose
-exponents are proportional to its boundary degree, as a wall of a scattering
-diagram fixes the monomials along it; its boundary ray is therefore the unique
-ray whose monomials it fixes, and the walls are placed there.  Along these
-rays the transition element $g^{\min\to\max}$ between the two extremal systems
-factors without choices (Theorem~\ref{thm:canonical}).  By contrast, the jump
-formula of \cite[proof of Thm.~5.9]{GKT} orders the total jump of a
-normal-form homotopy by homotopy time, with one factor for each subset of
-internal markings and factors that mix boundary rays; the times and their
-order are auxiliary choices of the extension lemma
-(Remark~\ref{rem:timeorder}).
+\item[(a)] The transition $g^{\min\to\max}$ factors uniquely in
+increasing slope order (Theorem~\ref{thm:canonical}).  Its ray
+directions are intrinsic, since the wall term fixes precisely the
+monomials whose exponents are proportional to its boundary degree.
+The jump formula of \cite[proof of Thm.~5.9]{GKT} orders the total
+jump by time instead, with one factor for each subset of markings
+and times chosen in the extension lemma (Remark~\ref{rem:timeorder}).
 \item[(b)] In each finite coefficient quotient this factorization is realized
 by concatenated homotopies of boundary conditions, one ray at a time, whereas
 a single homotopy in the normal form of the GKT extension lemma makes all
-critical graphs with the same internal markings jump at once and so cannot in
-general separate their rays (Theorem~\ref{thm:georealization}).
+jumps with the same internal markings occur at once and so cannot in
+general separate their rays.  For central charge greater than one we
+obtain the sharp primary degree of this obstruction in slope order
+and classify the pairs for which one support forces the obstruction
+in every order (Theorems~\ref{thm:georealization},
+\ref{thm:sharp-order} and~\ref{thm:arbitrary-order}).
 \item[(c)] The invariants at every slope cut are transported through the ray
 factors from initial coefficients (Theorem~\ref{thm:transport}); nonzero
 initial coefficients can occur beyond those of $x^r$, $y^s$ and the monomials
@@ -292,7 +299,7 @@ Prop.~7.1]{note}.
 \subsection*{Notation}
 The statements below use the following notation; further conventions are in
 \S\ref{ssec:setting}.  The Landau--Ginzburg wall-crossing Lie algebra
-$\gfrak^{r,s}$ of \cite[Def.~4.23]{GKT} is spanned by the \emph{wall terms}
+$\gfrak^{r,s}$ of \cite[Def.~4.23]{GKT} is topologically spanned by the \emph{wall terms}
 $u_{J,\mathbf d}X_{k}$, $k=(k_1,k_2)\in\ZZ^2_{\ge0}\setminus\{(0,0)\}$, where
 $u_{J,\mathbf d}$ is the deformation monomial of \S\ref{ssec:theory} (we write
 $t_{a,b}=t_{a,b,0}$) and
@@ -336,7 +343,10 @@ with $\deg x=1/r$ and $\deg y=1/s$; thus a single parameter $t_{a,b}$ has
 $w>0$, $w=0$ or $w<0$ exactly when the deformation $x^ay^b$ is irrelevant,
 marginal or relevant.
 
-For fixed $(J,\mathbf d)$ let
+The empty multiset contributes the two fixed terms $x^r+y^s$.
+It has no stable critical graph and is excluded from the string counts
+and extremal support conditions below.
+For fixed $(J,\mathbf d)$ with $J\ne\varnothing$ let
 $N=N(J,\mathbf d)=\ell_1+\ell_2-|J|+1+\sum_{j}d_j$
 (Definition~\ref{def:diagonal}).  There are $N+1$ balanced graphs when
 $N\ge0$ and $N$ critical graphs when $N\ge1$ \cite[Not.~2.40]{GKT}.  The $N+1$
@@ -347,7 +357,7 @@ arithmetic progression with step $(r,-s)$.  The wall term of each of the $N$
 intervening critical graphs changes $x^r+y^s$ by a \emph{wall vector}
 supported on two adjacent coefficients of the string \eqref{eq:wallvector}
 (Figure~\ref{fig:string}).  The string and its monomial are
-\emph{wall-bearing} if $N\ge1$, and \emph{marginal} if $w(J,\mathbf d)=0$.
+\emph{wall-bearing} if $J\ne\varnothing$ and $N\ge1$, and \emph{marginal} if $w(J,\mathbf d)=0$.
 The \emph{enlarged algebra} $\widetilde\gfrak^{\,r,s}$ adjoins to
 $\gfrak^{r,s}$ the wall terms $u_{J,\mathbf d}(x\partial_x-y\partial_y)$ of
 bidegree $(0,0)$ of the critical graphs on marginal strings with
@@ -421,7 +431,7 @@ wall vectors of its $N$ critical graphs are supported on the $N$
 pairs of adjacent balanced coefficients, one pair each, with nonzero entries
 at both; consequently there exist unique realizable systems $\nu^{\min}$ and $\nu^{\max}$ in which,
 on every such string, only the coefficient of least, respectively greatest,
-$x$-degree survives.
+$x$-degree can be nonzero.
 \item[(ii)] In the primary algebra, modulo every power of the deformation
 ideal, the transition element $g^{\min\to\max}$ from $\nu^{\min}$ to
 $\nu^{\max}$ factors uniquely as a product, in increasing order of slope, of
@@ -549,8 +559,8 @@ diagram in the quadrant in the sense of \cite{GPS10}.  In
 Theorem~\ref{thm:georealization}(i) the labeled set $I$ carries enough labels
 that no monomial of $S$ lies in the ideal $\mathrm{Ideal}(I)$ of
 \cite[Def.~4.10]{GKT}, on whose quotient symmetrization is injective
-\cite[Lem.~4.14]{GKT}; part~(ii) concerns labeled systems and needs only
-labels of twist $(3,3)$.
+\cite[Lem.~4.14]{GKT}.  In (ii) one twist suffices.  The arbitrary-order
+obstruction in (iii) requires two twists for $(3,10)$ up to exchange.
 
 \begin{theorem}[Realization by homotopies in a finite coefficient quotient;
   \S\ref{ssec:realization}]
@@ -573,7 +583,19 @@ jump is supported on a single boundary ray, the rays carrying
 nonzero reduced jumps occur in increasing slope as the homotopy time
 increases, and the total reduced jump on $\rho_{i}$ is the ray factor
 $\theta_{\rho_{i}}$ of Theorem~\ref{thm:canonical}.
-\item[(ii)] A single normal-form homotopy does not suffice in general: for
+\item[(ii)] Suppose $rs>2r+2s$ and put
+\[
+ N_2=\min\{n\ge3:\lceil2n/r\rceil+\lceil2n/s\rceil\le n-1\}.
+\]
+Through primary degree $N_2-1$ one normal-form homotopy suffices in
+increasing slope order.  Through degree $N_2$ none suffices, already
+on $N_2$ labels of twist $(r-2,s-2)$.
+\item[(iii)] Under the hypothesis of (ii), there is a labeling of
+$N_2$ primary insertions for which every order forces a jump on two
+rays if and only if the unordered exponent pair differs from
+$\{3,7\}$ and $\{4,5\}$.  Use the maximal twist except for
+$(3,10)$ up to exchange, where eight labels of twist $(1,8)$
+and one of twist $(1,7)$ suffice.  In particular, for
 $x^{5}+y^{5}$ modulo $\mathfrak m^{6}$, with $I$ carrying at least five labels
 of twist $(3,3)$, no normal-form homotopy between families of canonical
 multisections realizing $\nu_I^{\min}$ and $\nu_I^{\max}$ has all of its
@@ -591,8 +613,10 @@ total jump of such a homotopy is a time-ordered product of factors, one for
 each subset of internal labels and each with exact label support on that
 subset, and freeness of the action forces this total to equal the labeled
 lift of $\theta_{\rho_i}$, its image under symmetrization in the labeled
-coefficient ring of \cite[Def.~4.6]{GKT}.  A factorization with exact label supports is
-unique, and this uniqueness, together with the abelianness of the subalgebra
+coefficient ring of \cite[Def.~4.6]{GKT}.  For a fixed order the factorization with exact label supports is
+unique.  At a given subset the logarithm of the product equals that
+subset's term plus Lie words on proper subsets, since overlapping
+supports multiply to zero.  This triangularity, together with the abelianness of the subalgebra
 of each ray, forces every internal jump of that homotopy onto the prescribed
 ray; the concatenation may reuse a marking subset in later homotopies.  A final
 normal-form homotopy joining the result to a realization of $\nu_I^{\max}$ is
@@ -604,7 +628,9 @@ Theorem~\ref{thm:canonical}: by Proposition~\ref{prop:ordered},
 $g^{\min\to\max}$ also factors uniquely in decreasing order of slopes, and the
 same construction realizes that factorization (Remark~\ref{rem:conjform}).
 
-Part~(ii) is Corollary~\ref{cor:nosimple}, an instance of a general
+Part~(ii) is Theorem~\ref{thm:sharp-order}.
+Part~(iii) is Theorem~\ref{thm:arbitrary-order}.  Its quintic case
+is Corollary~\ref{cor:nosimple}, an instance of a general
 obstruction: a concatenation is needed whenever a string carries two wall terms with
 nonzero reduced coefficients that receive no contribution from lower-order
 terms, as for
@@ -614,7 +640,10 @@ wall terms of a string jump at one time (Proposition~\ref{prop:obstruction}).
 The exact first order at which two primary wall terms share a string is
 computed for every hyperbolic pair, that is, every pair with $rs>2r+2s$
 (Proposition~\ref{prop:parabolicgeom},
-Remark~\ref{rem:thresholdgeom}).  Realizing each boundary-ray factor by its
+Remark~\ref{rem:thresholdgeom}).  This is precisely the first
+obstruction to a single \emph{slope-ordered} realization for every
+hyperbolic pair (Theorem~\ref{thm:sharp-order}).  With arbitrary subset
+times cancellations can occur, as we show for $(3,10)$.  Realizing each boundary-ray factor by its
 own normal-form homotopy avoids the obstruction.  On the punctured quadrant the
 product of ray factors along a path transverse to the walls depends only on
 the chambers of its angular endpoints
@@ -637,7 +666,9 @@ $q$ is $W(q)=\Psi(q)(W^{\nu^{\min}})$.  Here $m$ denotes a monomial
 $u_{J,\mathbf d}x^{\beta_1}y^{\beta_2}$ of the potential.
 The \emph{anchor cut} $q_m$ of $m$ is the slope cut through the direction of
 its exponent, on the side toward the $(1,1)$-direction
-(Definition~\ref{def:anchor}), and the coefficient of $m$ at $q_m$ is its
+(Definition~\ref{def:anchor}).  On the diagonal either side gives
+the same coefficient, and the zero exponent uses the $\sigma_1$-edge.
+The coefficient of $m$ at $q_m$ is its
 \emph{anchored value}.
 
 \begin{theorem}[The transport representation; \S\ref{sec:geometric}]
@@ -648,7 +679,7 @@ potential, such that every cut potential is their coefficientwise transport,
 W(q)=\sum_{m}\Psi(q)\,\Psi(q_{m})^{-1}(\mathrm{init}_{m}\,m),
 \]
 the sum over the monomials $m$ of the potential and $q_{m}$ the anchor cut
-of $m$.  On every monomial $u_{J,\mathbf d}$ the difference between the
+of $m$.  On every nonempty string with $J\ne\varnothing$ the difference between the
 coefficient vector of $W(q)$ and the transported contributions of the
 constants $\mathrm{init}_m$ of the proper divisor monomials is
 \emph{independent of the cut} $q$, and it equals the vector of the constants
@@ -669,9 +700,8 @@ the initial system is not in general generated by wall-crossing
 (Observation~\ref{obs:richer}): for $x^5+y^5$, transport through the ray
 factors from $x^r+y^s$ and the monomials with one internal marking does not
 produce the potential, because nonzero initial coefficients occur beyond these, for
-instance the invariant $\tfrac15$ of \eqref{eq:newinvariants}, with three
-internal markings, on a string without wall terms, which no ray action can
-produce.  In the smooth Fano case of \cite{Gross10,CPS}, by
+instance $\tfrac1{30}$ on $t_{3,3}^3x^4y^4$, corresponding to the
+three-marking invariant $\tfrac15$ of \eqref{eq:newinvariants}.  In the smooth Fano case of \cite{Gross10,CPS}, by
 contrast, the potential is generated by broken lines from its initial
 monomials.  A coefficient whose initial
 coefficient is zero is given at every cut by transport of lower initial
@@ -695,8 +725,7 @@ asymptotic end of a broken line with initial monomial $z^m$.  The
 initial coefficients do not depend on the side of the anchor cut, since the
 factor on the ray of $m$ fixes $m$ (Proposition~\ref{prop:placement}); the
 anchored values do, and the $(1,1)$-side is the one for which
-Proposition~\ref{thm:nobackscatter} controls the foreign bending at the anchor
-cut.  The triangular inversion of
+Proposition~\ref{thm:nobackscatter} controls contributions from other initial monomials at the anchor cut.  The triangular inversion of
 Proposition~\ref{thm:seedinversion} expresses each initial coefficient as an
 alternating sum of anchored values multiplied by sums of bend chains.
 
@@ -876,7 +905,7 @@ A wall term $u_{J,\mathbf d}X_{k}$ of $\gfrak^{r,s}$ is subject to the
 congruences $k_{1}\equiv r(J)\ (\mathrm{mod}\ r)$,
 $k_{2}\equiv s(J)\ (\mathrm{mod}\ s)$ and to \eqref{eq:dimconstraint}.  The
 integer $N(J,\mathbf d)=\ell_1+\ell_2-|J|+1+\sum_{j\in J}d_j$ of
-Definition~\ref{def:diagonal} counts the balanced and the critical graphs over
+Definition~\ref{def:diagonal} determines the counts for nonempty internal data
 $(J,\mathbf d)$; below the respective thresholds $N\ge0$ and $N\ge1$ those
 sets are empty.  The points of the $(J,\mathbf d)$-string are
 $(r(J)+pr,\ s(J)+(N-p)s)$, $0\le p\le N$.
@@ -885,12 +914,20 @@ Including the wall terms of bidegree $(0,0)$ that occur when $w=0$, the
 enlarged algebra is
 \[
 \widetilde\gfrak^{\,r,s}=\gfrak^{r,s}\oplus
-\bigoplus_{\substack{\varnothing\ne J,\;w(J,\mathbf d)=0,\;N(J,\mathbf d)\ge1\\
+\prod_{\substack{\varnothing\ne J,\;w(J,\mathbf d)=0,\;N(J,\mathbf d)\ge1\\
 r(J)=s(J)=0}}
 \QQ\,u_{J,\mathbf d}(x\partial_x-y\partial_y),
 \qquad
 \widetilde G^{r,s}=\exp(\widetilde\gfrak^{\,r,s}).
 \]
+Here identical symmetric monomials are counted once.  Both summands
+are inverse limits under reduction to finite divisor-closed sets.
+For fixed finite labels this agrees with exponent-degree completion:
+a bound on $k_1+k_2$ bounds the descendent degrees by
+\eqref{eq:dimconstraint}, and each deformation monomial has only finitely
+many bidegrees.  With unrestricted multiplicities the coefficientwise
+limit is essential, since arbitrarily high powers of a marginal primary
+parameter can have weight zero.
 Remark~\ref{rem:torus} proves that this is a Lie algebra; its marginal torus
 summands are omitted from \cite[Def.~4.23]{GKT}.  Lemma~\ref{lem:enlarged}
 proves the torsor property of \S\ref{ssec:results}.
@@ -917,7 +954,7 @@ and with $r(J)$, $s(J)$ as in \S\ref{ssec:setting} and $w(J,\mathbf d)$ as in
 
 \begin{definition}[{\cite[Not.~2.40]{GKT}}]
 \label{def:diagonal}
-Write $\sum_{j}a_{j}=r(J)+\ell_{1}r$, $\sum_{j}b_{j}=s(J)+\ell_{2}s$ and
+Let $J$ be nonempty.  Write $\sum_{j}a_{j}=r(J)+\ell_{1}r$, $\sum_{j}b_{j}=s(J)+\ell_{2}s$ and
 $N=N(J,\mathbf d)=\ell_{1}+\ell_{2}-|J|+1+\sum_{j}d_{j}$. The \emph{balanced}
 graphs over $(J,\mathbf d)$ are $\Gamma_{J,p}$, $0\le p\le N$, with boundary
 degrees $\beta=(r(J)+pr,\ s(J)+(N{-}p)s)$ and one $\sigma_{12}$-point; the
@@ -1009,7 +1046,7 @@ $n(1-\tfrac2r-\tfrac2s)\ge2$, while the weight is $n\,rs(\chat_{W}-1)>0$, so
 the resulting critical graphs carry wall terms; this is the maximal-twist
 construction of \cite{note}. At $\chat_{W}=1$, those analogous multisets for
 which $N\ge1$ are critical and marginal, realizing the torus wall-crossing; for
-$\chat_{W}<1$ and any primary $J$ with $|J|=n$,
+$\chat_{W}<1$ and any primary $J$ with $|J|=n>0$,
 $\ell_{1}+\ell_{2}\le n\chat_{W}<n$ forces $N\le0$: no primary critical graphs
 at all. The qualifier in the theorem is necessary: acting on a lower divisor
 coefficient multiplies deformation monomials, so nonlinear transport can
@@ -1035,13 +1072,30 @@ $(0,0)$ when $r(A)=s(A)=0$.  In the
 proof of \cite[Thm.~5.13]{GKT}, the
 realizability step modifies the
 multisection of a critical graph $\Lambda$ by a homotopy
-\cite[Lem.~5.17]{GKT}.  This moves the two adjacent balanced coefficients by
-$h_\Lambda\cdot((-1)^{\beta_{2}(\Lambda)}s\,\beta_{1}(\Lambda),
-(-1)^{\beta_{2}(\Lambda)+1}r\,\beta_{2}(\Lambda))$, where $\beta(\Lambda)$ is the
-boundary degree of $\Lambda$ and $h_\Lambda\in\QQ$ is the signed number of
-zeros of that homotopy, the number $h_{p,\mathbf d}$ of
-\cite[(5.52)--(5.54)]{GKT}.  On a marginal string this vector is exactly the
-antisymmetric torus motion.
+\cite[Lem.~5.17]{GKT}.  Write $\Delta$ for the signed count from the old
+section to the new one, with time first as in \cite[Lem.~2.22,
+Rem.~2.23 and (5.33)]{GKT}.  In increasing order of $x$-degree the two
+adjacent \emph{invariants} change by
+\[
+ \Delta\bigl((-1)^{\beta_2-1}s\beta_1,\;(-1)^{\beta_2}r\beta_2\bigr),
+ \qquad \beta=\beta(\Lambda).
+\]
+Indeed $K_2$ on the critical component is $\beta_2-1$
+\cite[Not.~2.57]{GKT}.  For the $r$-point and $s$-point on the rooted
+component the gluing signs in \cite[Thm.~2.58(2), (5.22)]{GKT} are
+$(-1)^{K_2}$ and $(-1)^{K_2+1}$.  The empty rooted component has count
+$-1$ by (5.23), and there are $r\beta_2$ and $s\beta_1$ choices,
+respectively.  This gives the second and first entries above, as in
+(5.24)--(5.25).  Multiplication by $(-1)^{|A|-1}$ gives precisely the
+two coefficients of $(-1)^{|A|+\beta_2-1}\Delta X_\Lambda(x^r+y^s)$
+in the labeled potential.  For the marginal quartic singleton the
+change in order $(y^4,x^4)$ is $(4\Delta,-4\Delta)$.
+
+In \cite[(5.52)--(5.54)]{GKT} the exponents of $-1$ use the actual
+count $k_2(\Lambda)=\beta_2$ in place of the shifted count in
+(5.24)--(5.25).  With the forward count defined on p.~113, we subtract
+one in those exponents.  Equivalently the printed vectors take
+$h=-\Delta$.  Either sign permits the prescribed rational changes.
 We therefore work with the enlarged algebra $\widetilde\gfrak^{\,r,s}$ of
 \S\ref{ssec:setting}, whose new summands commute with one another and preserve the bidegree of
 every wall term. This is a Lie algebra: with $X_{0,0}=x\partial_x-y\partial_y$,
@@ -1151,9 +1205,8 @@ of $u$ only through $W_0$.  Induction proves
 transitivity in every finite quotient.  By the freeness proved below, whose
 argument applies verbatim modulo the monomials outside a finite
 divisor-closed set, the element constructed in each quotient is unique, so
-the elements for nested quotients are compatible; since only finitely many
-deformation monomials occur below each bound on the degree of the wall terms,
-they define an element of the completed group.
+the elements for nested quotients are compatible; they therefore define an element of the
+coefficientwise completed group, also with unrestricted multiplicities.
 
 The equality $\Om(I)=\Upsilon_{r,s}(I)$ remains GKT's realization theorem
 \cite[Thm.~5.13 and Cor.~5.14]{GKT}.  Its inclusion
@@ -1505,8 +1558,9 @@ among the conditions.
 For $x^{5}+y^{5}$ the conditions produce, order by order over the
 $t_{3,3}$-monomials, the one-insertion normalization
 $\langle\tau_{0}^{(3,3)}\sigma_{1}^{3}\sigma_{2}^{3}\sigma_{12}\rangle=1$; the
-first-wall relation \eqref{eq:firstwallrel} at $t_{3,3}^{2}$; the absolute value
-$\tfrac15$ of \eqref{eq:newinvariants} at $t_{3,3}^{3}$ (a string with $N=0$,
+first-wall relation \eqref{eq:firstwallrel} at $t_{3,3}^{2}$; the invariant
+$\tfrac15$ of \eqref{eq:newinvariants}, giving coefficient $\tfrac1{30}$
+at $t_{3,3}^{3}x^4y^4$ (a string with $N=0$,
 hence no wall terms, and $r(J)=4=r{-}1$, hence broad and invisible to the good-basis
 periods, so the condition that determines it is not a period condition); and at $t_{3,3}^{4}$
 a relation quadratic in the first-wall invariants, giving
@@ -1733,13 +1787,13 @@ define a loop with holonomy $g^{\min\to\max}\ne\mathrm{id}$
 
 \begin{proposition}[Interlacing and extreme support]
 \label{prop:interlace}
-On every string the balanced monomials and the critical graphs interlace in
+On every wall-bearing string the balanced monomials and the critical graphs interlace in
 slope (writing $\mathrm{bal}_{p}$ for the balanced monomial of $\Gamma_{J,p}$),
 $\mathrm{bal}_{N}<\Lambda_{N}<\dots<\Lambda_{1}<\mathrm{bal}_{0}$, and the
 extremal systems of Theorem~\ref{thm:canonical} are the realizable systems at
 the two extreme chambers of every finite primary truncation, with the support
-of that theorem: near one edge only the monomial at the far end of each
-string survives.
+of that theorem: near each edge only the far end of each
+wall-bearing string can have a nonzero coefficient.
 \end{proposition}
 
 \begin{proof}
@@ -1875,7 +1929,7 @@ and~\ref{ex:farside}) show what the initial coefficients are.
 
 \begin{theorem}[Transport representation; $=$ Theorem~\ref{thm:transport}]
 \label{thm:transport7}
-With the anchor assignment of Definition~\ref{def:anchor}, the difference between
+With the choice of cuts in Definition~\ref{def:anchor}, the difference between
 the potential's coefficient vector on a monomial and the transported contributions
 of the initial coefficients of its proper divisors is independent of the cut.
 Defining the \emph{initial system} by these constants, every cut potential is
@@ -2077,10 +2131,9 @@ Example~\ref{ex:middleseeds}, which follows it.
 Bend chains generate exactly the part of the potential reachable by transport
 from the initial coefficients, and the initial system is input that the ray
 factors do not produce.  It need not be supported on $x^r$, $y^s$ and the
-monomials with one internal marking: for $x^5+y^5$ the invariant $\tfrac15$ of
-\eqref{eq:newinvariants}, on a string without wall terms, which no ray action
-can produce, is a nonzero initial coefficient of a monomial with three internal
-markings (Example~\ref{ex:middleseeds}).  Hence the open theory is not in general generated
+monomials with one internal marking: for $x^5+y^5$ the symmetric
+monomial $t_{3,3}^3x^4y^4$ has initial coefficient $\tfrac1{30}$
+(Example~\ref{ex:middleseeds}).  Hence the open theory is not in general generated
 by wall-crossing from these monomials, and for $x^5+y^5$ it is strictly richer;
 this has no analogue in the smooth Fano case of \cite{Gross10,CPS}, where the
 potential is generated by broken lines from its initial monomials.  With the
@@ -2096,7 +2149,7 @@ potential is the sum of the bend chains from the initial coefficients; by the
 uniqueness there, the part generated from $x^r+y^s$ and the monomials with one
 internal marking differs from the potential once an initial coefficient of a
 monomial with at least two internal markings is nonzero.  In
-Example~\ref{ex:middleseeds} the coefficient $\tfrac15$, over $t_{3,3}^{3}$,
+Example~\ref{ex:middleseeds} the coefficient $\tfrac1{30}$, over $t_{3,3}^{3}$,
 receives no bending,
 so by Consequence~(a) after Theorem~\ref{thm:transport7} it is such an initial
 coefficient.  The value $-\tfrac{25}{16}$, on the one-marking monomial
@@ -2108,12 +2161,16 @@ $t_{3,3,2}$, is an initial coefficient by Theorem~\ref{thm:linearorder}.
 Two things this example shows, for $x^5+y^5$: bending cannot generate
 everything, and, with the anchor convention of Definition~\ref{def:anchor},
 initial coefficients are not confined to strings without wall terms. For
-the first,
-the invariant
-$\langle(\tau_{0}^{(3,3)})^{3}\sigma_{1}^{4}\sigma_{2}^{4}\sigma_{12}\rangle
-=\tfrac15$ of \eqref{eq:newinvariants} has no bending source ($t$-monomials
-multiply along a bend chain, and the unique candidate wall term fixes the
-initial monomial of $t_{3,3}$ exactly), so such coefficients are initial data.
+the first, \eqref{eq:newinvariants} gives the labeled invariant
+$\nu_{(4,4)}=\tfrac15$.  The only possible bend uses the order-two
+field $X_{1,1}$ on $x^3y^3$, which it annihilates.  Since the three
+insertions are identical, the potential therefore gives
+\[
+ \mathrm{init}_{t_{3,3}^3x^4y^4}
+ =\frac{\nu_{(4,4)}}{3!}=\tfrac1{30}.
+\]
+Substitution of a sum of three distinct square-zero labels restores
+the factor $3!$.
 For the second, take the string of $t_{3,3,2}$ in the tower of the twist
 $(3,3)$ (Figure~\ref{fig:string}).  Here $N=2$, the balanced boundary degrees are $(3,13)$, $(8,8)$ and
 $(13,3)$, and the wall terms lie on the rays of $(4,9)$ and $(9,4)$, with wall
@@ -2520,7 +2577,7 @@ times arbitrarily. A resulting zero jump is harmless. This prescription is legit
 \cite[Lem.~3.40]{GKT} constrains the times only to be distinct in $(0,1)$, and its
 construction takes them as given: the zeros are moved onto a prescribed
 $T_{I(\Gamma)}$ by a diffeomorphism preserving the moduli factor, and the
-finitely many non-transverse times are kept off the $T_{A}$ by re-extending
+non-transverse times are kept off the $T_{A}$ by re-extending
 transversally at each prescribed time. Visible jumps sharing a ray commute by the abelianness proved in
 Proposition~\ref{prop:ordered}. Full freeness identifies the total jump
 with $g^{\min\to\max}$; after reduction, its grouping by ray is therefore the
@@ -2540,9 +2597,10 @@ marking set $J$, so they share the one time $T_{J}$ whatever order is chosen, wh
 is Proposition~\ref{prop:obstruction}.
 \end{remark}
 
-At the first two-wall degree, one global normal-form homotopy provably
-does not suffice. This explains why the concatenation of legs in
-Theorem~\ref{conj:geometric} is necessary.
+The count $N_2$ detects possible terms.  To obstruct a single homotopy
+one must also establish nonvanishing, taking account of all smaller
+supports.  We do this first for the quintic in arbitrary time order,
+then for every hyperbolic pair in slope order.
 
 \begin{proposition}[One normal-form homotopy cannot separate a string's wall terms]
 \label{prop:obstruction}
@@ -2643,7 +2701,7 @@ all. What is special about $x^{5}+y^{5}$ is that it is the first symmetric
 hyperbolic Fermat pair and this is its first primary occurrence.
 \end{example}
 
-\begin{corollary}[$=$ Theorem~\ref{thm:georealization}(ii)]
+\begin{corollary}[Quintic case of Theorem~\ref{thm:georealization}(iii)]
 \label{cor:nosimple}
 For $x^{5}+y^{5}$ modulo $\mathfrak m^{6}$, and $I$ carrying at least five
 labels of twist $(3,3)$, no normal-form homotopy supplied by
@@ -2670,7 +2728,7 @@ ray is $(1,1)$, carrying the marginal torus direction; the change it effects is
 the one exhibited in \cite[Ex.~4.9]{GKTsurvey}. In the hyperbolic regime strings
 with $N\ge2$ occur and the jump of a single normal-form homotopy can then carry
 several rays at once.
-The exact first degree is given by Proposition~\ref{prop:parabolicgeom}.
+The first possible degree is given by Proposition~\ref{prop:parabolicgeom}.
 Up to the symmetry $(r,s)\leftrightarrow(s,r)$, its complete hyperbolic
 classification is
 \[
@@ -2698,6 +2756,288 @@ Proposition~\ref{prop:parabolicgeom} is useful for a fixed pair but does not
 produce an unbounded sequence approaching the threshold: the exponents are
 discrete.
 \end{remark}
+
+\begin{theorem}[Sharp obstruction in slope order]\label{thm:sharp-order}
+Suppose $rs>2r+2s$ and put $n=N_2(r,s)$.  On $n$ labels of
+maximal twist $(r-2,s-2)$, both critical generators of full support have
+nonzero coefficients in the logarithms of their respective ray factors
+in increasing slope order.  Thus through primary degree $n$ no single
+normal-form homotopy between the extremal systems realizes the ordered
+factorization.  Through degree $n-1$ one suffices.
+\end{theorem}
+
+\begin{proof}
+Interchanging $x,y$ exchanges the endpoints and reverses the ray order.
+Inverting the transition reverses the order again, so take $r\le s$.
+Write $t=t_{r-2,s-2}$ and set all other parameters to zero.  Put
+\[
+\begin{gathered}
+ a_i=r\lceil 2i/r\rceil-2i,\qquad b_i=s\lceil 2i/s\rceil-2i,\\
+ N_i=i+1-\lceil 2i/r\rceil-\lceil 2i/s\rceil,\qquad
+ B_{ip}=(a_i+pr,b_i+(N_i-p)s).
+\end{gathered}
+\]
+The table in Remark~\ref{rem:thresholdgeom} follows by substitution
+for $1\le i\le21$, using monotonicity in each exponent for the unbounded
+ranges.  Since $N_i$ increases by at most one, $N_n=2$.
+
+Here are the recurrences and the arithmetic of the nonvanishing test.
+For each endpoint choose $B_i=B_{i0}$ or $B_{iN_i}$ throughout, omitting
+$i$ with $N_i<0$.  Set $C_1=1$ and let $C_i$ be the corresponding
+invariant divided by $i!$.  For $B=(u,v)$ of residues $(a_i,b_i)$ put
+\[
+ D_i(B)=
+ \prod_{h=0}^{(u-a_i)/r-1}\left(\frac{a_i+1}{r}+h\right)
+ \prod_{h=0}^{(v-b_i)/s-1}\left(\frac{b_i+1}{s}+h\right).
+\]
+Grouping the partitions in \eqref{eq:Apoly} by their block multiplicities
+$m_j$ gives, for $i>1$,
+\[
+ C_i=-\frac{1}{D_i(B_i)}
+ \sum_{\substack{\sum_{j<i}jm_j=i}}
+ D_i\Bigl(\sum_{j<i}m_jB_j\Bigr)
+ \prod_{j<i}\frac{C_j^{m_j}}{m_j!}.
+\]
+The coefficient of $t^i z^{B_i}$ in the potential is $(-1)^{i-1}C_i$,
+where $z^{(u,v)}=x^uy^v$.
+
+At step $i$ apply all previously found exponentials, in increasing
+slope order, to $W^{\min}$ modulo $t^{i+1}$.  Let $R_p$ be the
+coefficient at $t^iz^{B_{ip}}$ of $W^{\max}$ minus this result.
+For $0\le p<N_i$ set $k_p=B_{ip}-(0,s)$.  In increasing order of $p$
+record the term $c_pt^iX_{k_p}$ and change the next remainder by
+\[
+ c_p=-\frac{R_p}{s(k_{p,1}+1)},\qquad
+ R_{p+1}\longleftarrow R_{p+1}-r(k_{p,2}+1)c_p .
+\]
+Indeed each new term acts in degree $i$ only on $x^r+y^s$.
+The last remainder vanishes by the chamber equation.  To specify the
+finite computations fully, a previously recorded term $ct^jX_{u,v}$
+sends a monomial $M=t^d x^A y^B$ under its exponential to
+\[
+ M\sum_{l=0}^{\lfloor(i-d)/j\rfloor}
+ \frac{(ct^jx^uy^v)^l}{l!}
+ \prod_{h=0}^{l-1}\bigl((v+1)(A+hu)-(u+1)(B+hv)\bigr).
+\]
+This step includes actions on all lower coefficients as well as products
+of walls.
+
+Write $L=n!c_0$, $H=n!c_1$ at $i=n$, the coefficients on a prescribed
+set of $n$ distinct labels in the two ray logarithms.  Indeed $t^n$
+specializes to $n!$ times their product, and uniqueness of factorization
+commutes with this substitution.  In the four unbounded ranges the recurrences
+give the following values.
+\[
+\begin{array}{c|c|c|c}
+(r,s)&n&L&H\\ \hline
+(3,s),\ s\ge12&6&
+-\dfrac{2(s-2)(s^2-10s+27)}{9s^4}&
+\dfrac{(s-10)(s-9)(s-8)(s-7)}{3s^5}\\[6pt]
+(4,s),\ s\ge8&4&-\dfrac{1}{8s^2}&\dfrac{(s-6)(s-5)}{4s^3}\\[6pt]
+(5,s),\ s\ge8&4&\dfrac{2(s-5)}{25s^2}&\dfrac{(s-6)(s-5)}{5s^3}\\[6pt]
+6\le r\le s&3&\dfrac{r-4}{r^2s}&\dfrac{s-4}{rs^2}
+\end{array}
+\]
+For clarity, the intermediate labeled coefficients $i!c_0$, in
+increasing order of the wall-bearing sizes $i<n$, are
+\[
+\begin{array}{c|c|l}
+r&i& i!c_0\\ \hline
+3&3,4,5&(s-4)/(3s^2),\ (s-6)(s-5)/(3s^3),\
+(s-8)(s-7)(s-6)/(3s^4)\\
+4,5&2,3&1/(rs),\ (s-4)/(rs^2)\\
+r\ge6&2&1/(rs).
+\end{array}
+\]
+In each range $\lceil2i/s\rceil=1$ throughout.  Only two equal
+smallest sizes can combine at or below $n$, and their fields commute.
+Thus these four rows are independent even of the order of subset times.
+
+For the remaining pairs the same recurrences give the following residues
+modulo $101$.  All factorial arguments are at most $21$, and the
+denominators and Gamma products inverted in the recurrences are units
+modulo $101$ (each numerator in $D_i(B_i)$ is at most $2\max(r,s)$).
+Slopes are compared as rational numbers before reduction.
+\[
+\begin{array}{c|r|rr@{\qquad}c|r|rr}
+(r,s)&n&L&H&(r,s)&n&L&H\\ \hline
+(3,7)&21&4&66 &(4,5)&10&18&68\\
+(3,8)&12&97&57 &(4,6)&6&25&9\\
+(3,9)&9&68&86 &(4,7)&6&32&69\\
+(3,10)&9&9&27 &(5,5)&5&28&28\\
+(3,11)&9&62&11 &(5,6)&5&55&37\\
+&&&& (5,7)&5&15&53
+\end{array}
+\]
+Both columns are nonzero.  If the jumps of one normal-form homotopy
+were supported on single rays in slope order, grouping them by ray
+would give these very factors by uniqueness.  A ray group is abelian,
+so the logarithm of its product is a sum.  Its full-support term
+could come only from the single time assigned to the full set.  This
+time cannot supply both rays.  The assertion through degree $n-1$ is
+Proposition~\ref{prop:parabolicgeom}.
+\end{proof}
+
+\begin{example}[Cancellation without slope order]\label{ex:unordered}
+For $(r,s)=(3,10)$ take nine labels of twist $(1,8)$.  In the preceding
+calculation the labeled coefficient of $X_{3,2}$ is $-21/6250$.
+The only sum of proper wall degrees giving $(3,2)$ uses
+$(1,2)$ at size four and $(2,0)$ at size five.  Indeed the other possible
+splittings $3+6$ and $3+3+3$ use $(0,4)$ at size three.
+The size-four and size-five coefficients are $1/150$ and $1/1250$,
+unchanged by reordering since the first wall occurs at size three.
+In slope order the five-element block acts first.  Reversing the order
+of one complementary pair adds
+\[
+ \frac{[X_{1,2},X_{2,0}]}{150\cdot1250}
+ =\frac{7}{187500}X_{3,2}
+\]
+to the required full-support logarithm, by comparing the two products
+modulo overlapping labels.  The $\binom94=126$ complementary pairs are
+disjoint as pairs of subset times, so exactly $90$ can be reversed.
+The resulting coefficient is zero.  No other proper-support changes
+enter this bidegree by the splitting argument.  Thus this particular
+witness need not force two nonzero counts for arbitrary orders.
+Any smaller uniform twist decreases one of the two floors at size
+nine, leaving at most one critical graph.
+\end{example}
+
+\begin{theorem}[Arbitrary subset times]\label{thm:arbitrary-order}
+Suppose $rs>2r+2s$, and work on a set of exactly $n=N_2(r,s)$
+primary labels.  Some assignment of twists forces both full-support
+coefficients to be nonzero in every normal-form homotopy between
+the extremal systems if and only if
+$\{r,s\}\notin\{\{3,7\},\{4,5\}\}$.
+The maximal twist suffices except at $(3,10)$, up to exchange,
+where eight labels of twist $(1,8)$ and one of twist $(1,7)$ suffice.
+\end{theorem}
+
+\begin{proof}
+Take $r\le s$.  Throughout the proof a coefficient is labeled.
+For a fixed time order, the exact-support argument in the proof of
+Theorem~\ref{conj:geometric} determines the logarithm at each subset
+uniquely, starting with the smallest subsets.  Conversely every such
+order is allowed by the construction of \cite[Lem.~3.40]{GKT}.
+All proper subsets have at most one critical generator.  The four
+infinite ranges have already been treated in the proof of
+Theorem~\ref{thm:sharp-order}.
+
+\emph{Integral restrictions on reordering.}
+For logarithms $P,Q$ on nonempty supports the square-zero relations
+give
+\[
+ \exp(P)\exp(Q)=\exp(Q)\exp(P)\exp([P,Q]).
+\]
+Indeed the bracket vanishes on overlapping supports and otherwise
+commutes with both terms.  In reordering a word we may thus collect
+the terms by subset, introducing only brackets with integer
+multiplicities.  To see termination, first sort modulo supports
+of size two, then insert the size-two terms in the desired positions,
+and continue.  Each interchanged pair creates only terms on strictly
+larger supports.  A sum on one support exponentiates without cross
+terms.  Consequently the change of a coefficient is an integral
+combination of iterated brackets of proper-support terms of the
+slope factorization.
+
+For the maximal twist index a term by $(i,k)$, where $i$ is the
+size and $k$ the unshifted bidegree.  Write $c(i,k)$ for its labeled
+coefficient in the ordered ray logarithm, zero for a missing term.
+Let $\gcd$ of rationals mean the nonnegative generator of their
+additive subgroup, with empty value zero.  Starting at size one put
+\[
+\begin{aligned}
+ d(i,k)&=\gcd_{\substack{1\le j<i\\ u+v=k}}
+   \bigl(\det(u+(1,1),v+(1,1))\,b(j,u)b(i-j,v)\bigr),\\
+ b(i,k)&=\gcd\bigl(c(i,k),d(i,k)\bigr).
+\end{aligned}
+\]
+Only nonnegative bidegrees need be considered.  Splitting a bracket
+at its last operation proves inductively that the change belongs to
+$d(i,k)\ZZ$.  In particular there are no denominators from the
+Baker--Campbell--Hausdorff series in this bound.
+
+Here are $c(n,k)/d(n,k)$ at the two full bidegrees in the order
+$L,H$ above, by the displayed recurrence and the rational recurrences
+of Theorem~\ref{thm:sharp-order}.  A dash means $d=0$.
+\[
+\begin{array}{c|rr@{\qquad}c|rr}
+(r,s)&L/d_L&H/d_H&(r,s)&L/d_L&H/d_H\\ \hline
+(3,8)&-5367725/4&1100 &(4,7)&52&\text{--}\\
+(3,9)&2776/15&\text{--} &(5,5)&\text{--}&\text{--}\\
+(3,11)&400112/1995&-2247/25 &(5,6)&\text{--}&-90/13\\
+(4,6)&45&\text{--} &(5,7)&\text{--}&-41/6
+\end{array}
+\]
+A noninteger rules out cancellation.  At $(3,8)$ only sizes $4,8$
+can bracket to the second degree $(3,0)$, since three size-four
+fields commute.  Each reversed pair contributes one unit $d_H$ in
+absolute value, and $\binom{12}4=495<1100$.  Likewise at $(4,6)$
+and $(4,7)$ only sizes $2,4$ contribute to the first degree, and
+$\binom62=15<45$.  This proves the claim for all eight rows.
+
+\emph{Changing one twist.}
+At $(3,10)$ make the indicated change on one distinguished label.
+The recurrences above apply with size $i$ replaced by a pair
+$(i_0,i_1)$ counting ordinary and distinguished labels, $i=i_0+i_1$.
+Use twist sums $i,8i-i_1$, replace the partition constraint by the
+two componentwise constraints and use $i_0!i_1!$ in the conversion
+to labeled coefficients.  This gives $L=38531/675000$ at $(0,11)$
+and $H=-63/250000$ at $(3,1)$.  The proper terms that can enter are
+\[
+\begin{array}{c|c|r@{\qquad}c|c|r}
+(i_0,i_1)&k&c &(i_0,i_1)&k&c\\ \hline
+(3,0)&(0,4)&1/50 &(2,1)&(0,3)&1/60\\
+(6,0)&(0,8)&-3/625 &(5,1)&(0,7)&-17/3000\\
+(5,0)&(2,0)&1/1250 &(3,1)&(1,1)&1/250
+\end{array}
+\]
+For $L$ the two brackets of sizes $3,6$ and the iterated bracket
+of sizes $3,3,3$ have absolute coefficients $1/2500$, $17/50000$
+and $1/50000$.  But $50000L=77062/27$.  For $H$ the only bracket
+has size split $4,5$ and magnitude $4/(250\cdot1250)$, giving
+ratio $-315/16$.  This proves nonvanishing in every order.
+
+\emph{The exceptions.}
+For $(4,5)$ and $(3,7)$ the maximal twist sums at $n=10,21$,
+respectively, are both divisible by their corresponding exponents.
+Decreasing any twist lowers a floor, so only the all-maximal
+assignment admits two critical graphs.  To cancel $L$ it suffices
+to retain the terms of first bidegree coordinate zero, since the
+others form an ideal.  In this quotient the terms are $X_{0,i}$
+on sets of size $ai$, $1\le i\le m$, where
+$(a,m)=(2,5)$ or $(3,7)$, respectively.  Write $c_i$ for their
+labeled coefficients.  Bring complementary sizes together by using
+the chronological order
+\[
+ 1,m-1,2,m-2,\ldots,(m-1)/2,(m+1)/2
+\]
+in units of $a$.  This changes no coefficient, since the pairs
+passed in doing so have total size greater than $n$.  Within each
+adjacent pair of sizes $i,m-i$ we can reverse exactly $q_i$ of the
+$\binom n{ai}$ complementary pairs, independently.  Indeed the
+complement relation is a matching and all nonmatched pairs of
+these sizes overlap.  Brackets on the full set are central.
+Reversal adds $(m-2i)c_i c_{m-i}$ to $L$, by the swap identity.
+
+For $(4,5)$ divide all coefficients in this last linear equation
+by $3/800000$.  For $(3,7)$ divide by $25600/18312022966923$.
+The two cancellations are
+\[
+\begin{aligned}
+ 29568&=969\cdot28+14\cdot174,\\
+ 1868547462890&=3149917115\cdot504+7652660\cdot17079\\
+ &\qquad+512138\cdot293455 .
+\end{aligned}
+\]
+The multiplicities are within the bounds $(45,210)$ and
+$(1330,54264,293930)$.  Extend these orders arbitrarily to the
+other subsets.  The first full coefficient vanishes, so every jump
+is on at most one ray, as claimed.
+\end{proof}
+
+The last statement concerns one set of $N_2$ labels at a time.
+It does not give a simultaneous order on all $N_2$-element subsets
+of a larger label set.
 
 \begin{remark}[How the realization reads the quadrant]
 \label{rem:conjform}
@@ -2795,7 +3135,7 @@ data not considered here, for example an energy valuation, a period
 normalization, or a logarithmic degeneration with affine gluing.  The
 companion paper \cite{annular} constructs, for $x^4+y^4$, a singular
 integral-affine annulus over the Carl--Pumperla--Siebert base, with four
-singular points, and on it a wall structure consistent at its two joints,
+singular points, and a rooted wall structure consistent at every lift of its two joints,
 whose singleton walls are the ray factors of $g^{\min\to\max}$ for a single first-descendent marking of twist $(1,0)$ or $(0,1)$, but whose first wall carrying one marking of each of these twists is not; it constructs no theta functions.
 \end{remark}
 
@@ -2863,29 +3203,29 @@ coefficients entering \eqref{eq:seedchain} in that example.
 
 \bibitem[BCT24]{BCT21} A.~Buryak, E.~Clader, R.~J.~Tessler,
 \emph{Open $r$-spin theory II: The analogue of Witten's conjecture for
-$r$-spin disks}, J.\ Differential Geom.\ 128 (2024), no.~1, 1--75;
+$r$-spin disks}, J.\ Differential Geom.\ \textbf{128} (2024), no.~1, 1--75;
 arXiv:1809.02536.
 
 \bibitem[Bri17]{Bridgeland} T.~Bridgeland,
 \emph{Scattering diagrams, Hall algebras and stability conditions},
-Algebr.\ Geom.\ 4 (2017), no.~5, 523--561; arXiv:1603.00416.
+Algebr.\ Geom.\ \textbf{4} (2017), no.~5, 523--561; arXiv:1603.00416.
 
 \bibitem[Chi08]{Chiodo08} A.~Chiodo,
 \emph{Towards an enumerative geometry of the moduli space of twisted curves
-and $r$th roots}, Compos.\ Math.\ 144 (2008), no.~6, 1461--1496.
+and $r$th roots}, Compos.\ Math.\ \textbf{144} (2008), no.~6, 1461--1496.
 
 \bibitem[CPS24]{CPS} M.~Carl, M.~Pumperla, B.~Siebert,
 \emph{A tropical view on Landau--Ginzburg models},
-Acta Math.\ Sin.\ (Engl.\ Ser.)\ 40 (2024), no.~1, 329--382;
+Acta Math.\ Sin.\ (Engl.\ Ser.)\ \textbf{40} (2024), no.~1, 329--382;
 arXiv:2205.07753.
 
 \bibitem[FJR13]{FJR13} H.~Fan, T.~Jarvis, Y.~Ruan,
 \emph{The Witten equation, mirror symmetry, and quantum singularity theory},
-Ann.\ of Math.\ 178 (2013), no.~1, 1--106; arXiv:0712.4021.
+Ann.\ of Math.\ \textbf{178} (2013), no.~1, 1--106; arXiv:0712.4021.
 
 \bibitem[GHK15]{GHK15} M.~Gross, P.~Hacking, S.~Keel,
 \emph{Mirror symmetry for log Calabi--Yau surfaces I},
-Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.\ 122 (2015), 65--168;
+Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.\ \textbf{122} (2015), 65--168;
 arXiv:1106.4977.
 
 \bibitem[GHKK18]{GHKK} M.~Gross, P.~Hacking, S.~Keel, M.~Kontsevich,
@@ -2893,7 +3233,7 @@ arXiv:1106.4977.
 (2018), no.~2, 497--608; arXiv:1411.1394.
 
 \bibitem[GKT22]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
-\emph{Open FJRW theory and mirror symmetry}, Geom.\ Topol.\ 30 (2026),
+\emph{Open FJRW theory and mirror symmetry}, Geom.\ Topol.\ \textbf{30} (2026),
 no.~8, 2779--2960; doi:10.2140/gt.2026.30.2779;
 arXiv:2203.02435v3 (2022; revised 2026).
 
@@ -2902,28 +3242,28 @@ arXiv:2203.02435v3 (2022; revised 2026).
 arXiv:2602.12707v1 (2026).
 
 \bibitem[GPS10]{GPS10} M.~Gross, R.~Pandharipande, B.~Siebert,
-\emph{The tropical vertex}, Duke Math.\ J.\ 153 (2010), no.~2, 297--362;
+\emph{The tropical vertex}, Duke Math.\ J.\ \textbf{153} (2010), no.~2, 297--362;
 arXiv:0902.0779.
 
 \bibitem[Gro10]{Gross10} M.~Gross,
 \emph{Mirror symmetry for $\PP^{2}$ and tropical geometry},
-Adv.\ Math.\ 224 (2010), no.~1, 169--245; arXiv:0903.1378.
+Adv.\ Math.\ \textbf{224} (2010), no.~1, 169--245; arXiv:0903.1378.
 
 \bibitem[GS22]{GS-intrinsic} M.~Gross, B.~Siebert,
 \emph{The canonical wall structure and intrinsic mirror symmetry},
-Invent.\ Math.\ 229 (2022), no.~3, 1101--1202; arXiv:2105.02502.
+Invent.\ Math.\ \textbf{229} (2022), no.~3, 1101--1202; arXiv:2105.02502.
 
 \bibitem[HLSW22]{HLSW} W.~He, S.~Li, Y.~Shen, R.~Webb,
 \emph{Landau--Ginzburg mirror symmetry conjecture},
-J.\ Eur.\ Math.\ Soc.\ 24 (2022), no.~8, 2915--2978; arXiv:1503.01757.
+J.\ Eur.\ Math.\ Soc.\ \textbf{24} (2022), no.~8, 2915--2978; arXiv:1503.01757.
 
 \bibitem[Kee92]{Keel92} S.~Keel,
 \emph{Intersection theory of moduli space of stable $n$-pointed curves of
-genus zero}, Trans.\ Amer.\ Math.\ Soc.\ 330 (1992), no.~2, 545--574.
+genus zero}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{330} (1992), no.~2, 545--574.
 
 \bibitem[Kon92]{Kontsevich92} M.~Kontsevich,
 \emph{Intersection theory on the moduli space of curves and the matrix Airy
-function}, Comm.\ Math.\ Phys.\ 147 (1992), no.~1, 1--23.
+function}, Comm.\ Math.\ Phys.\ \textbf{147} (1992), no.~1, 1--23.
 
 \bibitem[KS06]{KS06} M.~Kontsevich, Y.~Soibelman,
 \emph{Affine structures and non-Archimedean analytic spaces}, in
@@ -2932,7 +3272,7 @@ arXiv:math/0406564.
 
 \bibitem[LLSS17]{LLSS} C.~Li, S.~Li, K.~Saito, Y.~Shen,
 \emph{Mirror symmetry for exceptional unimodular singularities},
-J.\ Eur.\ Math.\ Soc.\ 19 (2017), no.~4, 1189--1229; arXiv:1405.4530.
+J.\ Eur.\ Math.\ Soc.\ \textbf{19} (2017), no.~4, 1189--1229; arXiv:1405.4530.
 
 \bibitem[Mah24]{Maher} R.~Maher,
 \emph{Predictions in open Fan--Jarvis--Ruan--Witten theory via mirror symmetry,
@@ -2941,12 +3281,11 @@ modularity and wall-crossing}, Ph.D.\ thesis, University of Birmingham, 2024;
 
 \bibitem[Wue26a]{note} B.~J.~Wuebben,
 \emph{The central-charge threshold for wall-crossing in two-variable open FJRW
-theory}, companion note (2026),
-\url{https://github.com/bwuebben/open-fjrw-scattering}.
+theory}, preprint (2026), \href{https://doi.org/10.5281/zenodo.23643210}{doi:10.5281/zenodo.23643210}.
 
 \bibitem[Wue26b]{annular} B.~J.~Wuebben,
-\emph{Annular scattering in quartic open FJRW theory}, manuscript (2026),
-\url{https://github.com/bwuebben/open-fjrw-scattering}.
+\emph{Annular scattering in quartic open FJRW theory}, preprint (2026),
+\url{https://doi.org/10.5281/zenodo.23643218}.
 
 \end{thebibliography}
 

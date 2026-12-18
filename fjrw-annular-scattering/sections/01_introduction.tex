@@ -17,8 +17,9 @@ $\PP(1,1,2)$, the exponents of the wall-crossing generators attached to one
 internal marking, together with the integral exponents of the base of Carl,
 Pumperla and Siebert, determine an integral-affine
 annulus, a double cover of that base branched at two of its three singular
-points, and the annulus carries a wall structure that is consistent at its
-two joints, in a sense weaker than that of Gross and Siebert.  The
+points.  It carries consistent wall transport on functions.
+For the Jacobi bracket, consistency at the two joints holds on the
+tree of lifted paths.  Core holonomy obstructs descent.  The
 wall-crossing of this structure agrees with the transition of Gross, Kelly
 and Tessler between their two extremal boundary conditions (defined below)
 for one internal marking of twist $(1,0)$ or $(0,1)$ and descendent degree
@@ -32,9 +33,9 @@ $(W,G)=(x^r+y^s,\mu_r\times\mu_s)$ as relative Euler numbers on moduli spaces
 of $W$-spin disks \cite{grossetal2022open}.  The invariants depend on a choice
 of canonical boundary conditions, and changes of boundary conditions act
 through a formal wall-crossing group closely related to the tropical vertex
-group.  This action has the algebra of a scattering diagram but no
-integral-affine realization: no affine manifold, singular locus, or
-polyhedral decomposition carries its walls.  Gross, Kelly, and Tessler list a
+group.  The GKT construction gives the wall-crossing algebra
+without specifying an affine base, singular locus or polyhedral
+decomposition for its walls.  Gross, Kelly, and Tessler list a
 tropical version of open FJRW theory among the open problems of their survey
 \cite[\S6]{grossetal2026survey}, and Maher observes that it is not obvious
 how to incorporate Landau--Ginzburg mirror symmetry into the Gross--Siebert
@@ -99,8 +100,7 @@ factors ordered by the slope of their boundary rays
 an ordered family of wall-crossing operations, but no surface on which their
 rays lie and no affine monodromy.
 
-We construct such a surface, and a wall structure on it that is consistent at
-its two joints, for the
+We construct the surface and compare the two wall structures for the
 parabolic quartic $W=x^4+y^4$, the singularity $X_9$ (also denoted
 $\widetilde E_7$).  Its central charge
 $\widehat c=2-\frac2r-\frac2s$ equals one; by \cite{wuebben2026threshold} the
@@ -147,7 +147,7 @@ put
 The \emph{exponent map} $F$ sends $x^ay^b$ to the character $z^{F(a,b)}$,
 whose exponent has coordinates $(a,b)$ in the basis $F(1,0),F(0,1)$ of
 $\widetilde M$, its \emph{$F$-coordinates}.  It
-is the unique linear map that matches $x^4$ and $y^4$ with the rays of the
+is the unique linear map matching the exponents of $x^4$ and $y^4$ with the primitive ray generators of the
 coordinate divisors $\{X=0\}$ and $\{Y=0\}$ of $\PP(1,1,2)$
 (Section~\ref{subsec:exponent-lattices}).  The CPS complex has three
 singular points $A,B,C$ (Section~\ref{subsec:parity-cover}).  The slab
@@ -170,7 +170,7 @@ from bidegrees to $M^\vee\otimes\RR$ that intertwines the exchange of $x$
 and $y$ on bidegrees with its action on the plane of the polygon, gives the
 direction $Lq$ in that plane along which the wall of $X^\kappa_q$ is placed
 (Section~\ref{subsec:exponent-lattices}).  We write $X_{a,b}=X^\kappa_{\kappa+(a,b)}$ and
-$E_{a,b}=t_1^at_2^bX_{a,b}$, so that $\mathsf A=-\frac12E_{1,0}$ and
+$E_{a,b}=T_1^aT_2^bX_{a,b}$, so that $\mathsf A=-\frac12E_{1,0}$ and
 $\mathsf B=-\frac12E_{0,1}$.  The sans-serif letters $\mathsf A$ and
 $\mathsf B$ always denote these two Hamiltonian vector fields; outside the
 GKT notation of Section~\ref{sec:gkt-decoration} and
@@ -180,9 +180,12 @@ and as indices, refer to singular points of the affine structure, apart from
 the ring $A$ of the root-stack convention of Appendix~\ref{app:calculations},
 the logarithms $C_{\mathfrak r}$ of ray factors and the corrections $C_i$ of
 Appendix~\ref{app:residual-coherence}.  The
-\emph{singleton parameters} $t_1,t_2$ are
-the variables $t_i$ of a single label of twist $(1,0)$, respectively
-$(0,1)$, and descendent degree one.  The \emph{cuts} are
+\emph{singleton parameters} $T_1,T_2$ are independent formal
+variables for twists $(1,0),(0,1)$ and descendent degree one in
+the scattering construction.  In a GKT comparison each is
+specialized to the sum of the corresponding square-zero label
+variables, in particular to one square-zero variable when there is
+one such label.  The \emph{cuts} are
 six arcs, from the four singular points of the annulus of
 Theorem~\ref{thm:intro-reconstruction} to its boundary, that carry the
 transitions between charts (Section~\ref{subsec:kummer-charts}).  Their
@@ -210,9 +213,9 @@ The generators of the GKT critical Lie algebra of $x^4+y^4$ attached to a
 single label of twist $(1,0)$, respectively $(0,1)$, and descendent degree
 one are, in the notation of Section~\ref{subsec:intro-notation},
 \[
- \mathsf A=-\tfrac12t_1X^\kappa_{(2,1)},
+ \mathsf A=-\tfrac12T_1X^\kappa_{(2,1)},
  \qquad
- \mathsf B=-\tfrac12t_2X^\kappa_{(1,2)},
+ \mathsf B=-\tfrac12T_2X^\kappa_{(1,2)},
 \]
 the logarithms of the two singleton factors of the GKT transition between
 the extremal chamber indices (Section~\ref{subsec:first-mixed-ray}).  Their
@@ -221,6 +224,8 @@ $F(2,1)=(\frac14,-\frac12)$ and $F(1,2)=(-\frac14,-1)$ in $M\otimes\QQ$,
 are fractional: they do not lie in $M$, and together with $M$ they span the
 overlattice $\widetilde M$ of index eight.
 
+Write $\Acal^\circ$ for the interior of the annulus with its four
+singular points removed.
 Theorem~\ref{thm:intro-reconstruction} uses the terms \emph{wall structure}
 and \emph{consistency} in a weaker sense than in the Gross--Siebert
 program.  The walls of $\mathfrak D$, the wall structure of
@@ -259,7 +264,7 @@ structure is the pullback of a focus--focus germ under $z\mapsto z^2$; the
 pullback of the polarization of the discrete Legendre transform of the CPS
 complex becomes integral on it after multiplication by four
 (Theorem~\ref{thm:parity-cover}).  Its holonomy $K$ along the core loop
-$\gamma_{\mathrm{core}}$, which separates $\{\widetilde A,B_0\}$ from
+$\gamma_{\mathrm{core}}=\gamma_C\gamma_A^{-1}$ of Appendix~\ref{app:calculations}, which separates $\{\widetilde A,B_0\}$ from
 $\{B_1,\widetilde C\}$, is hyperbolic of trace $18$, and its monodromies around the two boundary circles are conjugate to
 $\bigl(\begin{smallmatrix}1&-4\\0&1\end{smallmatrix}\bigr)$ and
 $\bigl(\begin{smallmatrix}1&-16\\0&1\end{smallmatrix}\bigr)$.
@@ -282,23 +287,25 @@ $B_1$, and the transitions carried by the cuts do not preserve
 $dx\wedge dy$, so its Poisson bivector cannot serve in every chart
 (Proposition~\ref{prop:no-scalar-frame}).  The volume form glues as a form
 with values in a line bundle $\Lcal_\kappa$ over the covers obtained by
-adjoining the roots of part~(2), and its Poisson bracket, transported along paths
-from the frame of the sheet $S_0$, is a Jacobi bracket on $\Lcal_\kappa$ whose bivector
-part, with respect to the transported local generators of $\Lcal_\kappa$, is
-the bivector of $dx\wedge dy$ in the frame transported to every vertex of the path tree,
-the tree of reduced sequences of crossings of the cuts that start in
-$S_0$ (Proposition~\ref{prop:Jacobi-transport}).
+adjoining the roots of part~(2).  On the tree of reduced cut paths
+from $S_0$ the bracket of $dx\wedge dy$ transports to a Jacobi
+bracket.  It does not descend to the annulus or to any finite cover.
+No choice of first-order term with this principal bivector preserves
+both singleton flows fixing the local line generator and the specified core action
+(Proposition~\ref{prop:Jacobi-transport}).
 \item Place $e^{\mathsf A}$ and $e^{\mathsf B}$ on the two lines through a lift $O_0$
 of the central vertex in the directions $L(2,1)$ and $L(1,2)$.  On the ray
 from $O_0$ in direction $Lq$, place the inverse of the factor on the ray of
 $q$ in the ordered factorization of the group commutator
-$e^{\mathsf A}e^{-\mathsf B}e^{-\mathsf A}e^{\mathsf B}$, and transport the
-result to the other lift $O_1$.  This gives a wall structure $\mathfrak D$
-on the complement $\Acal^\circ$ of the singular points that, at every finite
-order, is locally finite, has properly embedded arcs as supports, and is
-consistent at $O_0$ and $O_1$, wall structures and consistency being taken
-in the weaker sense of Definition~\ref{def:Jacobi-wall} and the paragraph
-after it (Proposition~\ref{prop:proper-supports} and
+$e^{\mathsf A}e^{-\mathsf B}e^{-\mathsf A}e^{\mathsf B}$, with slopes
+increasing from left to right in this commutator product.  Transport the
+result to the other lift $O_1$.  The resulting rooted Jacobi wall
+structure $\mathfrak D$ is locally finite at every order, has properly
+embedded supports, and is consistent at every lift of both joints.
+Transport is homotopy invariant for fixed starting lift.  Repeating
+the factors in two fixed sheet charts gives a separate, lift-independent
+transport on functions over $\Acal^\circ$
+(Proposition~\ref{prop:proper-supports} and
 Theorem~\ref{thm:annular-consistency}).
 \item The holonomy $K$ acts hyperbolically on $\widetilde M$, with no
 nonzero finite orbit.  Consequently the local system $\widetilde M$ on
@@ -351,11 +358,11 @@ slab map gives each singleton field a nonzero divergence for $dx\wedge dy$,
 so that it is no longer Hamiltonian
 (Proposition~\ref{prop:no-scalar-frame}); the bracket is instead
 transported along the path tree of Section~\ref{subsec:root-orbit}, the tree of reduced sequences of crossings
-of the cuts that start in the sheet $S_0$.  Every vertex of a
-tree is reached from its root by a unique route, so the transport is
-unambiguous, and at each crossing the change of local generator of $\Lcal_\kappa$
-compensates the factor by which the transition rescales $dx\wedge dy$, so
-that the bivector part remains that of $dx\wedge dy$
+of the cuts that start in the sheet $S_0$.  The rescaling compensates the change of
+principal bivector.  But the core multiplier $y^{-8}$ introduces
+a first-order term in the bracket with the unit section.  The two
+singleton fields have zero common centralizer among vector fields,
+so an invariant correction is impossible
 (Proposition~\ref{prop:Jacobi-transport}).  In part~(4), beyond the
 Kontsevich--Soibelman factorization at a point, the content of $\mathfrak D$
 lies in the annular cover that carries it, the cyclic order of the cofactor
@@ -377,9 +384,10 @@ would be fixed by such a power (Section~\ref{subsec:core-holonomy}).
 As recalled above, each GKT generator $X_k$ is the Hamiltonian field of
 $x^{k_1+1}y^{k_2+1}$ for $dx\wedge dy$; in the notation of
 Section~\ref{subsec:intro-notation} it is $X^\kappa_{k+\kappa}$, indexed by
-the shift $k+\kappa$ of $k$, so the GKT critical Lie algebra of every finite set of labels embeds, without change
-of coefficients, in the Lie algebra $\mathfrak g_\kappa$ of Hamiltonian
-derivations for the Jacobi bracket (Theorem~\ref{thm:critical-embedding} and
+the shift $k+\kappa$ of $k$, so the critical Lie algebra embeds
+coefficientwise in the Hamiltonian wall algebra over each finite
+divisor-closed monomial quotient and hence in their inverse limit
+(Theorem~\ref{thm:critical-embedding} and
 Proposition~\ref{prop:endpoint-operations}).  The comparison of $\mathfrak D$
 with GKT wall-crossing is then as follows.
 
@@ -388,19 +396,22 @@ with GKT wall-crossing is then as follows.
 \begin{enumerate}
 \item The wall-crossing transformations of $\mathfrak D$ are not those of
 the GKT transition.  For two labels
-of twists $(1,0)$ and $(0,1)$ and descendent degree one, the \emph{first mixed
+of twists $(1,0)$ and $(0,1)$ and descendent degree one,
+write $t_1,t_2$ for their square-zero variables.
+The \emph{first mixed
 ray} $\RR_{\geq0}(1,1)$, the boundary ray of the generator $X_{1,1}$ attached
 to both labels, has coefficient $-3/4$ in $\mathfrak D$
 and $1/4$ in the slope-ordered factorization of the GKT transition
 (Proposition~\ref{prop:first-decoration}), and the path-ordered product of
-$\mathfrak D$ along a path passing the joint carries $W^{\min}$ to
+$\mathfrak D$ along either short path from $(-\varepsilon,0)$
+to $(\varepsilon,0)$ just above or below $O_0$ carries $W^{\min}$ to
 $\exp(-t_1t_2X_{1,1})\,W^{\max}$ rather than to $W^{\max}$
 (Proposition~\ref{prop:two-label-transport}).
 \item Fix a finite set of labels of twists $(1,0)$ and $(0,1)$ and
-descendent degree one, let $J$ be a subset consisting of $p_J$ labels of
+descendent degree one, let $J$ be a nonempty subset consisting of $p_J$ labels of
 twist $(1,0)$ and $q_J$ of twist $(0,1)$, and put
-$t_J=\prod_{i\in J}t_i$.  After the base change sending $t_1$
-and $t_2$ to the sums of the variables $t_i$ of the labels of twist $(1,0)$
+$t_J=\prod_{i\in J}t_i$.  After the base change sending $T_1$
+and $T_2$ to the sums of the variables $t_i$ of the labels of twist $(1,0)$
 and $(0,1)$, respectively, the $t_J$-component of the logarithms of the wall factors of $\mathfrak D$ is
 \[
  S_J=p_J!\,q_J!\,a_{p_J,q_J}\,t_JX_{p_J,q_J},
@@ -441,7 +452,8 @@ Appendix~\ref{app:gkt-completion}).
 \end{enumerate}
 \end{maintheorem}
 
-The two coefficients in part~(1) have different origins.  The coefficient
+In part~(1) specialize $T_1,T_2$ to $t_1,t_2$ respectively.
+The two coefficients have different origins.  The coefficient
 $-\frac34$ is forced by consistency at the joint: modulo $t_1^2$ and $t_2^2$
 the only other walls through $O_0$ lie on the two lines carrying
 $e^{\mathsf A}$ and $e^{\mathsf B}$, so the wall of the first mixed ray, the
@@ -458,7 +470,7 @@ since $W^{\max}$ has no such term; as $X_{1,1}(x^4+y^4)=8x^5y-8xy^5$, this
 factor is $\exp(\frac14t_1t_2X_{1,1})$
 (Proposition~\ref{prop:first-decoration}).
 In part~(2), $p_J!\,q_J!$ is the coefficient of $t_J$ in the image of
-$t_1^{p_J}t_2^{q_J}$ under the base change, because $t_i^2=0$ for every
+$T_1^{p_J}T_2^{q_J}$ under the base change, because $t_i^2=0$ for every
 label~$i$.  On the GKT side, the critical generators of a support act on
 its balanced monomials through the weighted incidence matrix of a path
 graph, which has full column rank and whose one left-kernel relation is the
@@ -536,11 +548,17 @@ set of such labels (Proposition~\ref{rem:normal-form-general}).  The same happen
 two labels of the same twist, where the GKT transition has a factor on a ray
 carrying no wall of $\mathfrak D$ (Proposition~\ref{prop:same-twist}).
 
+At the oriented facet $s_1=-1$ the primitive tangent defines a toric
+divisor.  Requiring the deformation to have smaller pole order there
+than the Fermat polynomial selects exactly this normal form.  The
+comparison survives arbitrary turns about $\widetilde A$ because
+the affine and slab contributions to the pole order cancel
+(Theorem~\ref{thm:facet-evaluation}).
+
 \begin{mainproblem}
-Construct, from the annular structure of
-Theorem~\ref{thm:intro-reconstruction}, an operation at a boundary circle of
-the annulus that realizes the maximal normal form, and so carries the
-transport of $W^{\min}$ to the transport of $W^{\max}$
+Extend the comparison at the marked facet to other cuts and wall
+crossings, and determine whether the annular data select the incoming
+coefficients without the chamber equations
 (Problem~\ref{prob:endpoint}).
 \end{mainproblem}
 
@@ -616,7 +634,7 @@ Deligne--Mumford stacks with simple normal crossings boundary
 preserves the primary Frobenius structure of the GKT open mirror theorem
 \cite[Thm.~0.3, Cor.~4.17, Cor.~5.14]{grossetal2022open}: the transported
 derivatives of the primary potential form a basis of the transported Jacobian
-algebra, with product, unit and residue pairing independent of the path
+algebra in the polynomial image ring, with product, unit and residue pairing independent of the path in these bases
 (Proposition~\ref{thm:primary-Frobenius}).  This is transport of structure.
 What is specific to the quartic is the normalization of the primary
 potential in the chart where the transport starts, which
@@ -654,7 +672,7 @@ form \cite[Lem.~5.15]{grossetal2022open} (Appendix~\ref{app:gkt-completion}).
 Section~\ref{sec:primary-frobenius} transports the primary Frobenius
 structure, and Section~\ref{sec:positive-descendents} compares transport through
 $\mathfrak D$ with the GKT transition along a path for two labels of
-descendent degree one, and states the maximal normalization problem.
+descendent degree one, then proves the marked-facet comparison.
 Appendix~\ref{app:calculations} records the affine and logarithmic
 calculations, Appendix~\ref{app:regular-presentation} the regular
 presentation, Appendix~\ref{app:residual-coherence} products of functions transported

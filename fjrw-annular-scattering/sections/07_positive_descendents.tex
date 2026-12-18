@@ -158,7 +158,7 @@ define
 \end{equation}
 On the family $V(a,b)$ this operation is the maximal normal form of
 Proposition~\ref{rem:normal-form-general} for the labels $i,j$; that normal
-form keeps, for each support, only the balanced coefficient of greatest
+form keeps, for each nonempty support, only the balanced coefficient of greatest
 $x$-degree.  The operation $\mathcal N^{\max}$ is idempotent and constant on
 the orbits of the flows $Z_c$.
 Deleting the $xy^5$ term instead would give $V(0,b)$, which differs from
@@ -354,7 +354,7 @@ Let $\Wcal$ be a labelled truncation (Definition~\ref{def:coefficient-window})
 whose monomial set consists of square-free monomials, so that $R_{\Wcal,N}$ is
 a quotient of $A_{\mathcal I}\otimes_\QQ\Bbbk$, with $A_{\mathcal I}$ the
 labelled ring \eqref{eq:labelled-ring}, under $u_{i,1}\mapsto t_i$ and
-$u_{i,d}\mapsto0$ for $d\neq1$.  For a support $J$, the \emph{balanced
+$u_{i,d}\mapsto0$ for $d\neq1$.  For a nonempty support $J$, the \emph{balanced
 string} of $J$ consists of the coefficients of the monomials
 $t_Jx^{k_1}y^{k_2}$ with $(k_1,k_2)$ one of the balanced profiles $b_{J,h}$
 of \eqref{eq:balanced-profiles}, which form an arithmetic progression with
@@ -364,7 +364,7 @@ over $R_{\Wcal,N}$ of the extremal GKT potentials of the labels of $\Wcal$.
 \item Let $V=x^4+y^4+\cdots$ be a potential over $R_{\Wcal,N}$ supported on
 balanced monomials.  The orbit of $V$ under the group of the GKT critical
 Lie algebra of $\Wcal$ contains exactly one potential whose coefficients on the
-balanced string of each support $J$ vanish except at $b_J^{\max}$.  We call it the
+balanced string of each nonempty support $J$ vanish except at $b_J^{\max}$.  We call it the
 \emph{maximal normal form} $\mathcal N^{\max}V$ of $V$.
 \item On the family $V(a,b)$, $\mathcal N^{\max}$ is the operation
 \eqref{eq:endpoint-normal-form}; for the two labels of twist $(1,0)$ of
@@ -417,31 +417,134 @@ Propositions~\ref{prop:two-label-transport}, \ref{prop:normal-form}
 and~\ref{prop:same-twist} make this correction explicit for two labels of
 twists $(1,0)$ and $(0,1)$ and for two labels of twist $(1,0)$.
 
-\begin{problem}[Maximal normalization]\label{prob:endpoint}
-Let $\gamma$ be a path from $o_-$ to a region of $\mathfrak D$ adjacent to a
-boundary circle of the annulus.  Construct, from the annular structure of
-Theorem~\ref{thm:intro-reconstruction}, an operation $\mathcal E_\gamma$ on
-potentials in the chart at the end of $\gamma$ such that, with
-$\mathcal E_\gamma$ read in the frame at $o_-$ by transport along $\gamma$,
-the operation $\Theta_\gamma^{-1}\mathcal E_\gamma\Theta_\gamma$ agrees with
-$\mathcal N^{\max}$ on every truncation of
-Proposition~\ref{rem:normal-form-general}.  For an intrinsic enumerative
-construction, the construction should moreover single out the coefficients
-of $W^{\min}$, for instance the value $m=12$ in
-Proposition~\ref{prop:normal-form}, without using the GKT chamber conditions
-of the supports involved.
+\subsection{Evaluation at a marked boundary facet}
+\label{subsec:marked-facet}
+
+There is a geometric way to select a representative at one end.
+Mark the facet $s_1=-1$ in the sheet $S_0$ near $(-1,0)$, with
+tangent pointing from $p_A$ towards $p_B$.  Its primitive tangent
+in $\widetilde M^\vee$ is $(0,2)$ in standard coordinates.  It is
+the corresponding kink in Appendix~\ref{app:calculations} and
+pairs with $F(a,b)$ to give $-b$.  The toric partial compactification
+for this ray is
+\[
+ \Spec\Bbbk[x^{\pm1},w],\qquad w=y^{-1},\qquad D=(w=0).
+\]
+We use orders at the generic point of $D$, coefficient by coefficient
+over the Artinian base.  The choice of this oriented ray is part of
+the construction.
+
+Start at $o_-$ in the root lift.  For $j\in\ZZ$ make $j$ turns about
+$\widetilde A$ in the sense of $\gamma_A^2$, then approach $(-1,0)$
+horizontally from $o_-$.  Denote this path, stopped in a collar of
+the facet, by $\lambda_j$.  For one positive turn go into the lower
+left quadrant and circle $A$ twice in the polygon, returning along
+the same approach.  The successive crossings over $c_A$ carry the
+identity and the $\widetilde A$ transition.  There is no other cut
+or wall crossing.  Indeed both chord equations have negative left
+side in this quadrant, and the outgoing rays lie above it.  The
+final horizontal segment is free of walls and cuts as well.
+
+In the terminal polynomial chart write the ordered Fermat coordinates
+as $U,V$, with undeformed potential $U^4+V^4$.  For a balanced
+deformation $P$ in that chart allow changes of coordinates tangent
+to the identity modulo the deformation ideal, preserving both axes,
+$dU\wedge dV$, and the grading.  More explicitly, the logarithmic
+coefficients of an infinitesimal change on support $J$ are polynomials
+in $U,V$ homogeneous of degree $p_J+q_J$ and of residues
+$(p_J,q_J)$ modulo four.  Here $p_J,q_J$ count the two twists as in
+\eqref{eq:balanced-profiles}.  Use their exponentials.  Define
+$\mathcal E_D(P)$ by requiring in this orbit that
+\begin{equation}\label{eq:facet-pole}
+ \operatorname{ord}_D\bigl([t_J](\mathcal E_D(P)-U^4-V^4)\bigr)>-4
+ \qquad(J\ne\varnothing).
+\end{equation}
+Thus the deformation must have strictly smaller pole than the
+undeformed function.  This prescription uses the marked polynomial
+chart and the actual toric divisor in the terminal sheet.
+
+\begin{theorem}[Boundary evaluation after winding about $\widetilde A$]
+\label{thm:facet-evaluation}
+On every truncation of Proposition~\ref{rem:normal-form-general}
+there is exactly one such representative.  For all $j\in\ZZ$,
+with $U=P_{\lambda_j}x$, $V=P_{\lambda_j}y$,
+\[
+ P_{\lambda_j}^{-1}\mathcal E_D P_{\lambda_j}=\mathcal N^{\max}.
+\]
+The operation agrees on overlaps of this facet collar and commutes
+with restriction of labels, refinement of the Kummer cover and
+further turns about $\widetilde A$.
+\end{theorem}
+
+\begin{proof}
+Write $u=(3,1)$ and $N=(1,-3)$.  The cut pullback of a character is
+$g_A^{\langle N,m\rangle}z^{(1-uN^T)m}$ with
+$g_A^2=1+x^6y^2$ by \eqref{eq:root-data}.  In the forward direction
+it is therefore
+\[
+ z^m\longmapsto h^{\langle N,m\rangle}z^m,\qquad
+ h=\frac{x^3y}{g_A},\qquad h^2=(1+x^{-6}w^2)^{-1}.
+\]
+In particular the two changes of pole order cancel.  The variable
+$h$ is an \'etale unit near $D$ on either branch.  For successive
+crossings use the root of each edge, with inverse powers for reversed
+crossings.  Since $\langle N,u\rangle=0$, $x^6y^2$ stays fixed.
+The resulting formula is $U=Hx$, $V=H^{-3}y$ for a product $H$
+of such units.  Thus $U$ is a unit and $V^{-1}$ a uniformizer at
+the generic points above $D$.  On further finite normalizations
+orders and the reference pole order are multiplied by the same
+ramification index, or equivalently we normalize by $\operatorname{ord}(w)$.
+The strict inequality therefore uses the same valuation on overlaps
+and for all these choices of lifts and roots.
+
+For a monomial $U^aV^b$ in the two logarithmic coefficients of
+a vector field, preservation of volume says
+$(a+1)A+(b+1)B=0$ for their scalar coefficients.  Hence the allowed
+infinitesimal changes are exactly the multiples of $X_{a,b}$ in
+these coordinates, with the stated grading.  Work in increasing
+support size.  On one support each balanced term has the same
+total degree and a distinct pole order $b$.  To cancel a term
+of greatest pole order $b\ge4$, use
+\[
+ X_{a,b-4}(U^4+V^4)
+ =-4(a+1)U^aV^b+4(b-3)U^{a+4}V^{b-4}.
+\]
+The field has the required grading.  The second pole order is
+strictly smaller, and all effects on nonconstant deformation terms
+have larger support or vanish.  This eliminates every pole of
+order at least four.  Conversely the largest such pole of any
+nonzero change on its first support cannot cancel.  This proves
+existence and uniqueness, also after restriction.  The sole allowed
+profile has $b=s_J$, hence is $b_J^{\max}$.  Reading back in the
+source coordinates proves the formula.  The unit calculation proves
+compatibility under further turns.
+\end{proof}
+
+For example, take the two outputs of the local joint calculations
+as inputs at $o_-$ in the same sheet frame.  For $(8,4)$ the
+order-five pole is removed by $Z_1$, giving $(0,12)$.  For $(6,5)$
+the order-four pole requires $\exp(\tfrac12tt'X_{2,0})$, giving
+$(0,7)$ even though the shifted ray $(3,1)$ is outside the
+singleton cone.  For arbitrary incoming coefficients the surviving
+values are respectively $m$ and $(n+1)/3$.  This comparison uses
+the common polynomial chart.  It does not identify the joint paths
+$\gamma_\pm$ with paths to the boundary.
+
+The mark matters.  No nonzero toric divisorial valuation on the
+character lattice is fixed by a positive power of the core, by
+\eqref{eq:K-spectrum}.  Even on $z^\kappa$ the pole order changes
+from $1$ to $9$ under the core pullback.  Thus this particular
+valuation cannot be used unchanged in every lift.
+
+\begin{problem}[Boundary comparison]\label{prob:endpoint}
+Extend the marked-facet comparison to paths crossing other cuts and
+walls, with explicit transition laws between end charts.  Determine
+whether the annular geometry can itself select the incoming coefficients,
+including $m=12$ and $n=20$, without the GKT chamber equations.
 \end{problem}
 
-The comparisons above are local and
-are made in one frame at $O$: the regions containing $o_-$ and $o_+$ are
-adjacent to the joint, not to the boundary circles, and the computations see
-neither the core holonomy $K$ nor the transitions at the singular points, so
-a solution must be global.  A comparison theorem could also take the GKT
-canonical systems as input, provided it identifies the boundary evaluation
-with the normal form by a geometric argument.  Theta functions defined by
-broken lines on the annulus, and a logarithmic compactification of the
-finite levels (Section~\ref{sec:compactification}), are further open
-problems.  The comparison between annular scattering and GKT open FJRW
-theory proved here, Theorem~\ref{thm:intro-comparison}, concerns wall
-factors and finite homotopies; Proposition~\ref{thm:primary-Frobenius}
-transports the primary Frobenius structure through the annular charts.
+The marked-facet construction uses the ordered axes and volume form.
+It supplies a comparison with given input.  An intrinsic enumerative
+construction remains open, as do broken lines on the annulus and a
+logarithmic compactification of the finite levels of
+Section~\ref{sec:compactification}.

@@ -208,8 +208,11 @@ expression in that frame is the Poisson bracket of $\pi_\kappa$.  In the
 frame at every vertex of $\Tcal$ its bivector part is $\pi_\kappa$.  Every
 transition carried by a cut, with the identification
 \eqref{eq:line-transition}, is a Jacobi isomorphism.  The construction is
-compatible with finite root restriction and equivariant under the deck
-action of $\Pi$.
+compatible with finite refinement.  It does not descend under $\Pi$,
+even after passage to a connected finite cover.  In fact no Jacobi
+bracket with this bivector part can be preserved both by the lifted
+core holonomy and by the two singleton flows acting trivially on the
+local generator $e$.
 \end{proposition}
 
 \begin{proof}
@@ -225,8 +228,7 @@ the transition $\phi$ of the cut, \eqref{eq:line-transition} and
 \eqref{eq:Jacobi-frame-change}.  Every vertex
 of the path tree has a unique route from the root, so the construction is
 unambiguous and compatible with restriction to finite subtrees.  Change of
-generator and pullback preserve the Jacobi identity.  The deck action transports
-the same data, giving deck equivariance.  If $\pi=\pi_\kappa$ before a
+generator and pullback preserve the Jacobi identity.  If $\pi=\pi_\kappa$ before a
 cut, then \eqref{eq:line-transition} is $\phi^*e'=G^{-1}e$ with
 $\phi^*\Omega_\kappa=G\,\Omega_\kappa$, so by
 \eqref{eq:Jacobi-frame-change} the bivector part with respect to the
@@ -235,6 +237,57 @@ $\phi$ of the bivector
 $\pi_\kappa$ of the chart beyond the cut.  By induction along the route from
 the root, the bivector part is $\pi_\kappa$ in the frame at every vertex of
 $\Tcal$.
+
+Here are the two identifications of lifts.  Use $i_v$ also for the
+pullback of sections, including the multiplier in
+\eqref{eq:line-transition}.  Parallel identification from $v$ to
+$\gamma v$ is $i_{\gamma v}^{-1}i_v$.  Deck translation $D_{\gamma,v}$
+instead repeats the same local formula in the translated sheet and
+translates the edge roots.  With $a_\gamma=z^\kappa/\Psi_\gamma(z^\kappa)$
+its square is
+\[
+\begin{tikzcd}
+ \Lcal_v \arrow[r,"D_{\gamma,v}"] \arrow[d,"i_v"'] &
+ \Lcal_{\gamma v}\arrow[d,"i_{\gamma v}"]\\
+ \Lcal_{\varnothing} \arrow[r,"T_\gamma"'] &
+ \Lcal_{\varnothing}
+\end{tikzcd}
+\qquad
+ T_\gamma(fe)=a_\gamma\Psi_\gamma(f)e .
+\]
+Indeed the coefficient square is that of
+Definition~\ref{def:pathwise-root-object}, and the line multipliers
+telescope.  Thus $a_{\gamma\delta}=a_\gamma\Psi_\gamma(a_\delta)$,
+giving the group law and compatibility with each edge, also after
+finite refinement.  The square is one of semilinear maps.  It is a
+bracket square precisely when $da_\gamma=0$ for the root pair
+$(\pi_\kappa,0)$.  The principal symbol requires the stated multiplier
+since $\Psi_\gamma(\Omega_\kappa)=a_\gamma^{-1}\Omega_\kappa$.
+Bracketing $T_\gamma(e)$ with $T_\gamma(fe)$ then gives the additional
+coefficient $a_\gamma\pi_\kappa(da_\gamma,d\Psi_\gamma(f))$.
+Nondegeneracy proves necessity, and the frame formula proves sufficiency.
+
+For $\gamma=\gamma_C\gamma_A^{-1}$ one has $a_\gamma=y^{-8}$ and
+$\Psi_\gamma(x)=x^{-1}y^{-10}$.  Thus
+\[
+ T_\gamma\{e,xe\}=0,\qquad
+ \{T_\gamma(e),T_\gamma(xe)\}=8x^{-2}y^{-27}e .
+\]
+Every finite-index subgroup contains a positive power $\gamma^j$, and
+$z^{\kappa-K^j\kappa}$ is nonconstant by \eqref{eq:K-spectrum} below.
+
+Finally put $X=X_{1,0}$ and $Y=X_{0,1}$.  Since both flows fix $e$,
+preservation of a pair $(\pi_\kappa,E)$ forces $[E,X]=[E,Y]=0$,
+by taking the linear terms in the two independent flow parameters.
+But
+\[
+ [X,Y]=-3X_{1,1}=-2(yX+xY).
+\]
+Commuting with $E$ gives $E(y)X+E(x)Y=0$.  The logarithmic
+determinant of $X,Y$ is $3xy$, a unit, so $E=0$, also on every
+\'etale Kummer chart.  The core calculation excludes this last possibility.
+The same argument applies to the reduction of a putative formal bracket
+modulo the parameters.
 \end{proof}
 
 The bracket depends on the choice of base frame.  The cut at $B_0$ is
@@ -247,6 +300,12 @@ nonconstant and $\pi_\kappa$ is nondegenerate, so by
 cut has a vector field which, expressed in the chart of $S_0$, is
 $\pi_\kappa^\sharp(da)\neq0$.  Starting instead from $(\pi_\kappa,0)$ in the
 frame beyond that cut therefore gives a different Jacobi bracket.
+The multipliers computed after \eqref{eq:line-transition} are nonconstant
+at all four punctures, including the nodal specializations.  In the
+invariant frame $\bar e=z^\kappa e$ the root pair becomes
+$(\pi_0,x\partial_x-y\partial_y)$.  The pair $(\pi_0,0)$ in that frame
+would descend through the cuts, but the singleton flows with the prescribed
+line action would no longer preserve it.
 
 The Jacobi bracket of $\Lcal_\kappa$ can equivalently be described by its
 Poissonization, a homogeneous Poisson structure on
@@ -256,7 +315,7 @@ line-bundle formulation because it displays the multiplier in
 
 \begin{definition}[Jacobi walls and consistency]\label{def:Jacobi-wall}
 Fix a finite rooted subtree $T\subset\Tcal$ and work on the Kummer covers
-over $T$ modulo $\mathfrak m^N$, where $\mathfrak m=(t_1,t_2)$ is the
+over $T$ modulo $\mathfrak m^N$, where $\mathfrak m=(T_1,T_2)$ is the
 singleton ideal of Definition~\ref{def:pathwise-root-object}.  A
 \emph{Jacobi wall} is a pair $(\mathfrak d,\Theta_{\mathfrak d})$, where
 $\mathfrak d$, the \emph{support} of the wall, is a cooriented rational
@@ -273,7 +332,9 @@ we do not require the exponents of $\Theta_{\mathfrak d}$ to be tangent to
 $\mathfrak d$; the placement rule is that of
 Section~\ref{subsec:exponent-lattices}.
 
-Let $\gamma$ be a path transverse to the walls.  A crossing is
+Fix a starting lift and let $\gamma$ be a piecewise smooth path
+transverse to the walls and cuts, avoiding joints and with endpoints off
+the walls and cuts.  A crossing is
 \emph{positive} if the velocity of $\gamma$ pairs positively with the
 coorientation of the wall; a positive crossing contributes
 $\Theta_{\mathfrak d}$ and a negative crossing contributes
@@ -301,9 +362,9 @@ compatible systems of the path-ordered products at finite levels.
 \subsection{Scattering of the two singleton Hamiltonian vector fields}
 \label{subsec:singleton-scattering}
 
-With the singleton parameters $t_1,t_2$, put
+With the singleton parameters $T_1,T_2$, put
 \begin{equation}\label{eq:singleton-generators}
- E_{a,b}=t_1^at_2^bX_{a,b}=t_1^at_2^bX_{\kappa+(a,b)}^\kappa,
+ E_{a,b}=T_1^aT_2^bX_{a,b}=T_1^aT_2^bX_{\kappa+(a,b)}^\kappa,
  \qquad (a,b)\in\NN^2\setminus\{(0,0)\}.
 \end{equation}
 The \emph{shifted exponent} of $E_{a,b}$ is $\kappa+(a,b)=(a+1,b+1)$.  The
@@ -331,7 +392,7 @@ $(1,2)$,
 Let $\widehat{\mathfrak g}_{\mathrm{sing}}$ be the product of the lines
 spanned by the $E_{a,b}$, completed in the total degree $a+b$; it is a Lie
 subalgebra of the $\mathfrak m$-adic completion of $\mathfrak g_\kappa\otimes_\Bbbk
-\Bbbk[t_1,t_2]$.  For a ray
+\Bbbk[T_1,T_2]$.  For a ray
 $\mathfrak r\subset\RR_{\geq0}^2$ we let $\widehat{\mathfrak g}_{\mathfrak r}$
 be the closed span of the $E_{a,b}$ whose shifted exponent lies on
 $\mathfrak r$.  By \eqref{eq:singleton-bracket} each
@@ -440,7 +501,7 @@ $\exp(-[\mathsf A,\mathsf B])=\exp(\tfrac34E_{1,1})$ by
 For the symmetry, let $\check\sigma$ be the linear map with
 $\check\sigma(E_{a,b})=-E_{b,a}$; it is induced by the exchange $\sigma$ of
 the coordinates (Section~\ref{subsec:exponent-lattices}) together with the
-exchange of $t_1$ and $t_2$, because $(\sigma q)^\perp=-\sigma(q^\perp)$.
+exchange of $T_1$ and $T_2$, because $(\sigma q)^\perp=-\sigma(q^\perp)$.
 The map $\check\sigma$ preserves \eqref{eq:singleton-bracket}, since
 exchanging the coordinates of both vectors changes the sign of the
 determinant.  It sends $\mathsf A$ to $-\mathsf B$ and $\mathsf B$ to
@@ -635,12 +696,16 @@ along the path of that vertex.
 
 \begin{theorem}[Consistency at the joints]\label{thm:annular-consistency}
 The transported factors on the supports of
-Proposition~\ref{prop:proper-supports} define a deck-equivariant wall
-structure $\mathfrak D$ on the Kummer covers over the path tree $\Tcal$.  It is
-consistent at $O_0$ and $O_1$.  For every $N$, the path-ordered product of a
+Proposition~\ref{prop:proper-supports} define a rooted Jacobi wall
+structure $\mathfrak D$ on the Kummer covers over the path tree $\Tcal$.
+It is consistent at every lift of $O_0$ and $O_1$.  For every $N$, the path-ordered product of a
 compact transverse path modulo $\mathfrak m^N$ is defined on the Kummer covers over
-one finite rooted subtree $T\subset\Tcal$ and depends only on the homotopy
-class of the path in $\Acal^\circ$ relative to its endpoints.
+a common finite refinement and depends only on the starting lift and the
+homotopy class of the path in $\Acal^\circ$ relative to its endpoints.
+There is also a wall structure on functions on the annular coefficient
+system, given by repeating the factors in the two fixed sheet charts.
+Its path transports are homotopy invariant and independent of the chosen
+lift under deck identification.
 \end{theorem}
 
 \begin{proof}
@@ -695,9 +760,7 @@ together with their crossing order and coorientations.  The factors on the
 supports through $O_1$ are the transports of those through $O_0$ by one
 Jacobi isomorphism, so the product around $O_1$ is the transport of the
 identity.  The same argument applies at
-every vertex of the path tree.  Transport along the path tree is by Jacobi
-isomorphisms (Proposition~\ref{prop:Jacobi-transport}), which gives deck
-equivariance.
+every vertex of the path tree, using that vertex's path from the root.
 
 A compact path crosses finitely many walls modulo $\mathfrak m^N$.  Theorem
 \ref{thm:forced-category} places all of its root and wall transitions over
@@ -707,9 +770,35 @@ change $\Theta_\gamma$ because the factors are locally constant along the walls;
 moves across $O_0$ or $O_1$, which do not change it by consistency; and
 moves across an arc carrying a transition, which do not change it because
 transport of frames is invariant under homotopy in $\Acal^\circ$ and no wall
-meets such an arc.  This gives homotopy invariance.
+meets such an arc.  This gives homotopy invariance for fixed starting
+lift.  Independence of the lift would require the parallel factors to
+commute with the deck maps in the root chart.  Already $X_{1,0}$ does
+not commute with $\Psi_{\gamma_{\mathrm{core}}}$, since conjugation
+changes its monomial degree from $(1,0)$ to $K(1,0)$.
+
+For the assertion on functions, fix the two sheet frames related by the
+identity cut over $c_A$.  On each sheet use exactly the factors under
+\emph{Coorientations}, in its own coordinates.  This prescription
+requires no comparison of factors across a cut, since the supports miss
+all cuts.  More explicitly, for such a local factor $F$ put
+$F_v=i_v F i_v^{-1}$ in the common coefficient ring, using only the
+function maps.  The infinitesimal derivations extend uniquely across
+localizations and \'etale root adjunctions, so this formula makes sense
+also on the other roots at each refinement.  Now
+\[
+ F_{\gamma v}=\Psi_\gamma F_v\Psi_\gamma^{-1}.
+\]
+This is precisely deck compatibility.  The same joint identity holds
+in each sheet, and the preceding homotopy argument applies, giving
+transport on the annulus.  The line can be carried along by the inverse
+volume multiplier.  These factors agree with the rooted ones at the
+two chosen lifts, but in the common ring the rooted factors are constant
+under parallel identification whereas $F_v$ varies by conjugation.
+The assertion on functions therefore gives no descent of the rooted
+Jacobi bracket.
 \end{proof}
 
+In the rest of the paper $\mathfrak D$ denotes the rooted structure.
 The consistency of $\mathfrak D$ is the local
 Kontsevich--Soibelman condition for walls in one chart at the two joints,
 together with homotopy invariance in $\Acal^\circ$; nothing is imposed around a singular point or around the
@@ -723,9 +812,9 @@ transport is the prescribed transition at $B_i$ composed with the diagonal
 wall factor $\exp\bigl(-C_{\mathfrak r_{1,1}}\bigr)$ or its inverse.
 
 \begin{definition}[Admissible paths]\label{def:framed-path}
-An \emph{admissible path} $\mathfrak p$ is a triple consisting of a reduced
-edge path in the graph $\mathfrak C$ beginning at the sheet $S_0$ (a vertex
-of the path tree $\Tcal$), a finite rooted subtree $T\subset\Tcal$ and a
+An \emph{admissible path} $\mathfrak p$ consists of a transverse path
+as above starting in the root lift of $S_0$, its lift (whose terminal
+vertex is given by the reduced cut sequence), a finite rooted subtree $T\subset\Tcal$ and a
 deformation order $N$, such that all transition maps along the path, modulo
 $\mathfrak m^N$, are defined over
 $R_T^{\mathrm{root}}\otimes_\Bbbk R/\mathfrak m^N$, that is, over $U_T$ on
@@ -835,9 +924,9 @@ holonomies act trivially.  The \emph{twist cover} is the connected cover of
 $\Acal^\circ$ on which the local system $Q$ becomes constant, that is, the
 cover defined by the kernel of the monodromy action on $Q$.  It has degree
 four, the order of $P_{\mathrm{res}}$, and since $4\widetilde M\subset M$ it
-factors through $p_{\mathrm{fr}}$.  The transported Kummer roots of the
-annular coefficient system (Definition~\ref{def:pathwise-root-object}), the
-volume line and the wall structure pull back to both covers.  The hyperbolic
+factors through $p_{\mathrm{fr}}$.  The annular coefficient system, volume line and wall factors on
+functions pull back to both covers.  The Jacobi structure still requires
+a starting lift.  The hyperbolic
 exponent holonomy persists on both: the first closed lift of
 $\gamma_{\mathrm{core}}$ to the twist cover acts by $K^2$.
 
@@ -849,5 +938,5 @@ Since the ground field has characteristic zero, the idempotents
 split the pushforward along $p_{\mathrm{fr}}$ of a deck-linearized object on
 the fractional-exponent cover into its $\delta_{\mathrm{deck}}$-invariant and
 $\delta_{\mathrm{deck}}$-anti-invariant summands;
-Remark~\ref{rem:reflection-deck} applies this splitting to the transported
+Remark~\ref{rem:reflection-deck} gives such a splitting after a choice of identification between two transported
 Jacobian algebras.
