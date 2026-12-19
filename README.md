@@ -1,6 +1,6 @@
 # Open FJRW wall crossing and annular scattering
 
-**Bernd Johannes Wuebben** · Preprints · 18 December 2026
+**Bernd Johannes Wuebben** · Preprints · 19 December 2026
 
 | Manuscript | Original date | All versions on Zenodo |
 | --- | --- | --- |
@@ -9,6 +9,7 @@
 | [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 | [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
 | [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | [10.5281/zenodo.25403261](https://doi.org/10.5281/zenodo.25403261) |
+| [Signed residue correspondences and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-signed-residues/) | 19 December 2026 | [10.5281/zenodo.25418860](https://doi.org/10.5281/zenodo.25418860) |
 
 The archive links identify the preprint series. The versions of Papers 2 and
 3 here include Section 8 on compatible homotopies and Sections 8–9 on
@@ -26,10 +27,11 @@ and a wall-crossing group describing their dependence on canonical boundary
 conditions. These papers determine where wall-crossing begins, factor the
 wall-crossing transformations along rays of boundary degrees, and, for the
 quartic theory, construct an integral-affine annulus carrying a wall
-structure and compare it with GKT wall-crossing. The last two papers
+structure and compare it with GKT wall-crossing. Papers 4 and 5
 compute wall coefficients by prescribing residues of rational differentials
 and compare those counts with zeros of Witten multisections on graded spin
-disks. References to GKT use
+disks. Paper 6 determines when these signed configurations can vary
+with the targets while the two ends of the homotopy stay fixed. References to GKT use
 version 3 of [*Open FJRW theory and mirror
 symmetry*](https://arxiv.org/abs/2203.02435), published in *Geometry &
 Topology* 30 (2026), 2779--2960.
@@ -114,6 +116,18 @@ strata the signs can be compared over each individual residue solution.
 The geometric realization along a single degenerating homotopy with the
 extremal ends fixed remains open.
 
+### Paper 6. Signed residue correspondences and wall-crossing on graded spin disks
+
+[The signed correspondence](fjrw-signed-residues/fjrw-signed-residues.pdf)
+uses two first descendents in the quartic theory. With one simple zero
+of weight ½ at each singleton event, fixed extremal ends and no additional
+moving zeros on the critical disk, the prescribed radial placement is
+regularly realizable on every parameter slice exactly when A²B admits a
+logarithm. For a loop of winding m the two rooted zero surfaces have
+signed intersections −2m and 2m with the sphere divisor. The theorem
+uses ordinary real-face assembly. The choice of a preferred section
+through a degeneration remains open.
+
 ## Repository layout
 
 ```text
@@ -122,6 +136,7 @@ slope-ordered-factorization/   Paper 2 source and PDF
 fjrw-annular-scattering/       Paper 3 source, PDF, and exact checks
 fjrw-simultaneous-residues/    Paper 4 source, PDF, and exact checks
 fjrw-graded-spin-disks/        Paper 5 source, PDF, and exact checks
+fjrw-signed-residues/          Paper 6 source, PDF, and checks
 src/                            shared verification programs (Papers 1 and 2;
                                 two Paper 3 checks import src/a_invariants.py)
 ```
@@ -177,6 +192,15 @@ coefficient and residue routines from Papers 3 and 4.
 cd fjrw-graded-spin-disks/src
 for f in cuts.py geometry.py check.py check_phases.py; do python3 -B "$f"; done
 sage -python -B intrinsic.py
+```
+
+For Paper 6, run these commands from the repository root with SymPy 1.14.
+The first checks the specialized graphs on the exceptional walls.
+The second includes exact root counts and numerical tracking of phases.
+
+```sh
+python3 fjrw-signed-residues/src/check_wall.py
+python3 fjrw-signed-residues/src/check.py
 ```
 
 ### Code map
