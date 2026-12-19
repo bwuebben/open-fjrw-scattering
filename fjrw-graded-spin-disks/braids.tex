@@ -1,0 +1,146 @@
+\subsection{Moving the marks on the disk}
+
+The jets on one disk are related. For instance for the $a$
+marks of the first type, in the common frame $dz$,
+\begin{equation}\label{eq:parity}
+ \prod_{i=1}^{a} f_i
+  =(-1)^{\binom{a}{2}} C_1^a\prod_{i<j\le a}(p_i-p_j)^2 .
+\end{equation}
+When $a$ is even the product is already a square on the
+labelled configuration space. We now work directly over
+smooth framed disks. We impose locality on each projection
+of the multisection, leaving the joint choices free.
+
+Fix the boundary points in the rooted disk, take both types
+present and vary the distinct marks in the upper half-plane
+and the two complex frames in $(\CC^*)^2$. Use $dz$ with
+the root at infinity. By a rule on this space we mean a
+holomorphic map to $\operatorname{Sym}^N(\CC^n)$, $N>0$,
+equivariant under permutations within each type. We assume
+the following about the projection to a single output
+coordinate, retaining multiplicities.
+\begin{enumerate}
+\item The monic polynomial of this projection is
+$P_c(T;f_i,g_i)$, the same for all marks of type $c$.
+Its coefficients are polynomials in the two leading
+coefficients only. It is homogeneous of weight $N$ for
+weights $1,2,1$ on $T,f,g$.
+\item Its constant term is nonzero on both punctured axes.
+It admits a local holomorphic factorization into linear
+factors wherever $fg\ne0$.
+\end{enumerate}
+The first condition is locality and invariance under changes
+of parameter for the individual coordinate. The second asks
+for extension across the axes with no vanishing \emph{coordinate}
+there. This is a one-mark condition. Every pair with $f_i g_i\ne0$
+is realized by varying the frames. We require no extension of
+the joint rule to independent pairs.
+
+\begin{theorem}\label{thm:braids}
+On this space of disks $2^n$ divides $N$. If $N=2^n$,
+the branches are indexed by all choices of $v_i^2=f_i$.
+In a group of marks of the same type the entries have the form
+\[
+                       A g_i+B v_i,\qquad AB\ne0 ,
+\]
+with common constants $A,B$, except for the following possibility.
+In a group of exactly two marks one may use two distinct
+pairs of constants, interchanged when the product of the
+two signs changes in a local choice of square roots. This exception occurs. In particular, if the
+polynomial for each type has just one distinct irreducible
+factor in $\CC[f,g,T]$ there is
+no exception and the equations are \eqref{eq:res} with a
+single nonzero target per type.
+\end{theorem}
+
+\begin{proof}
+Each irreducible monic factor of $P_c$ has even degree $e$,
+by the two axes as in Theorem~\ref{thm:minimal}. Set
+$t=f/g^2$ and $U=T/g$. On $fg\ne0$ the equation of the
+factor is an irreducible equation of degree $e$ in $U$
+over $\CC(t)$. Indeed localization at $fg$ preserves the
+factor and homogeneity removes $g$. Its normalized cover of
+$\CC^*$ is connected and unramified. Even at coincidences
+of roots, the local factorization separates the graphs of
+the distinct germs on the normalization. Since
+$\pi_1(\CC^*)=\ZZ$, the roots over a general point form a
+single cycle of length $e$ under one turn of $t$.
+In particular they map, compatibly with continuation, to
+the two choices of $\sqrt{t}$ by reduction modulo two.
+Choose this map once for each factor of each type. Multiplying
+by $g$ assigns to each output coordinate a choice of $\sqrt f$.
+
+Work at a general configuration with distinct roots of the
+distinct factors, ignoring repeated copies. The resulting
+multiset of sign tuples is preserved by continuation and
+relabeling. Indeed, away from root coincidences each joint
+multiplicity is locally constant. The excluded equations
+are proper analytic subsets since the two frames vary freely.
+Paths can be perturbed off these sets, with no change to
+the continuation on the normalized covers.
+
+For a group of $a$ marks of one type, a full turn of one
+mark around a second in a small disk changes precisely those
+two signs. This follows from $f_i=C_1 P'(p_i)$ for the first
+type and the analogous formula for the second. Such turns
+generate all even changes in the group. A half turn exchanging
+two marks, followed by relabeling, reverses the product of
+their group's square roots by \eqref{eq:parity}, since the
+Vandermonde changes sign. The other group's signs are fixed.
+For a singleton, a turn of its own frame changes its sign
+alone. These operations act transitively on the $2^n$ tuples.
+Thus they occur equally often.
+
+In case of equality each sign tuple has a unique lift.
+Turn the frame of one type twice. All the signs return.
+For a mark of that type $t$ winds twice, so its chosen root
+can return only if $e$ divides two. Thus every occurring
+factor is quadratic. Moreover the tuple of chosen factors
+is constant on sign tuples up to the same permutations as
+the marks. A single frame turn of a type with an odd number
+of marks and the pure turns of pairs generate all sign
+changes in that type. For an even number they generate
+the even changes. In either case the tuple of factors
+is the same for all sign patterns of a fixed parity in
+each type. For even size at least four, a product of two
+transpositions preserves parity and these permutations act
+transitively on the marks. For size two, the two possible
+parities could a priori exchange two different factors.
+This is the only ambiguity. Motions of the other group act
+transitively on its signs without changing our factors or
+signs. For size different from two all factors in the group
+agree, by permutation equivariance and the preceding parity
+argument. For size two they are interchanged by a half turn.
+Each quadratic gives $Ag+Bv$ by the discriminant argument of
+Theorem~\ref{thm:minimal}, with the sign of $B$ fixed by
+the chosen identification with the square roots of $f$.
+The formula at general configurations extends across root
+coincidences by continuity into the symmetric power.
+
+To see the exception, take two marks of the first type.
+For each tuple of square roots put
+\[
+             \epsilon=\frac{v_1v_2}
+                     {\mathrm i C_1(p_1-p_2)}\in\{1,-1\}.
+\]
+Use $g_1+v_1,g_2+2v_2$ if $\epsilon=1$ and
+$g_1+2v_1,g_2+v_2$ otherwise. Use $g_i+v_i$ elsewhere.
+Each of the four first-coordinate choices has equal
+multiplicity, and likewise for the second coordinate.
+The sign $\epsilon$ reverses under exchange, so the entire
+rule is equivariant. It is holomorphic as an unordered
+multiset since the square roots are locally holomorphic.
+This proves sharpness.
+\end{proof}
+
+Two consequences illustrate the role of locality. First,
+if the normalized one-mark distributions depend only on
+the type and the leading coefficients for \emph{all} sizes,
+and the least degree is attained for all sizes, the two-mark
+exception disappears by comparison with a group of three.
+Second, for labelled points without permutation equivariance
+one can keep just $\epsilon=1$ in the ordinary square-root
+rule on a two-mark group. The marginal distributions are
+unchanged but the degree drops by half. Thus motions on the
+disk alone detect an actual difference between labelled and
+symmetric rules.

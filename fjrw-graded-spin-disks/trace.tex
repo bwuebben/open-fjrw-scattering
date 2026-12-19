@@ -1,0 +1,117 @@
+\section{An obstruction to fixed ends}\label{sec:trace}
+
+Theorems~\ref{thm:paired} and \ref{thm:carry} prescribe
+coverings. We ask whether the
+same marked solutions can occur as the residue target varies
+while both end sections stay fixed.
+
+\begin{lemma}\label{lem:trace}
+Let $M=M^\circ$ in \eqref{eq:chart} have real dimension $d$.
+On $S^1\times[0,1]\times M$ take a smooth weighted multisection
+of the pullback of the critical bundle, transverse on every
+parameter slice. Suppose its zeros are compact and interior.
+Suppose it is independent of the circle parameter at both ends
+and outside a fixed compact subset of $M$. For every smooth
+$f:M\to\CC^*$ the signed weighted zero trace $Z$ satisfies
+\[
+        \int_Z\frac1{2\pi}\operatorname{Im}\frac{df}{f}=0.
+\]
+Orient the trace by the parameter circle with the signs of the
+cylinder zeros.
+\end{lemma}
+\begin{proof}
+Choose a compact smooth domain $D\subset M$ containing in its
+interior the spatial projections of the zeros and the support of
+the variation. In the frame of Section~\ref{sec:realizations} take
+a smooth form of integral one supported near the origin of
+$\RR^{d+1}$. Write it as $d\beta$ using ordinary de Rham
+cohomology. Pull back by the branches and average with their
+weights, writing the resulting form as $d\bar\beta$. These
+averages agree on overlaps. Indeed, after a common repetition
+of branches they agree on the dense open set on which the
+coincidences of the finitely many smooth germs are locally
+constant, hence everywhere by continuity.
+
+Write $\theta$ for the indicated closed one-form. Apply Stokes'
+theorem to $\theta\wedge\bar\beta$ on $S^1\times[0,1]\times D$.
+On each boundary face the form factors through the $d$-dimensional
+quotient by the circle. Thus $\int\theta\wedge d\bar\beta=0$.
+Shrinking the support to zero by dilation gives the formula by
+the local change of variables on each branch, with the circle
+coordinate first. This also defines the integral in case several
+branches meet.
+\end{proof}
+
+\begin{theorem}\label{thm:obstruction}
+Consider smooth families transverse on each parameter slice with
+all zeros in $(0,1)\times M^\circ$. For $n\ge2$ neither marked
+covering in
+Theorems~\ref{thm:paired} and \ref{thm:carry} can be realized
+over the full indicated open set with both ends fixed, spatial
+variation locally uniformly compact in $M^\circ$, and the same
+nonzero total signed count. Here we require the same positions
+$z_i$ over each target, using \eqref{eq:radial}, and
+no other zeros. On a sufficiently small ball both ends can be fixed.
+
+For the paired problem with $n\ge3$, and the double-pole problem
+with $n\ge4$, the impossibility holds even if one only requires
+the prescribed ratio of two same-list simple residues at the
+marks, using the distinguished boundary point as infinity.
+\end{theorem}
+\begin{proof}
+On each parameter circle below the variation is supported
+in a common compact set by a finite subcover. A zero outside
+this set would persist at the same spatial point throughout
+the circle, impossible for the rotating difference or the
+varying ratio below. Thus the trace is compact.
+
+Start at a general target. For \eqref{eq:paired} replace $C_2$
+by $\lambda C_2$ and leave $C_1,w_i$ fixed. This multiplies the
+target lists by $\lambda^2,\lambda^{-1}$. For \eqref{eq:one}
+multiply the offsets by $\lambda$, hence all residues by
+$\lambda^s$. In either case the orbit in the algebraic torus
+misses the open set at only finitely many values of $\lambda$.
+Take a circle about zero avoiding them. The entire fiber is
+carried along by the indicated action. For every pair of labels
+the difference $f=z_i-z_j$ rotates once, since the inverse radial
+rescaling is positive. Each sheet closes up. The integral
+in Lemma~\ref{lem:trace} is therefore the signed count $\Delta$,
+a contradiction. This argument allows a different distribution
+of locally constant signed weights on those sheets.
+
+For the last assertion take the ratio of two entries of the
+first or second list of \eqref{eq:paired} with the scalars
+cancelled, or of two simple residues of \eqref{eq:one} with the
+zero at $z_j$. These are globally defined nonvanishing functions
+on $M^\circ$ since every difference is between distinct marks.
+The ratios are independent of affine coordinate. Fix general
+values of all targets except the numerator and wind it once
+around zero, avoiding the finitely many exceptions. On the
+trace, $f$ is the pullback of a function of winding one.
+The weighted degree of the trace over the parameter is $\Delta$,
+even if sheets are permuted. This again contradicts the lemma.
+
+Finally take a closed ball in a target coordinate chart centered
+at $\xi_0$. Use common spatial cutoffs for all solutions over
+the ball by compactness. In \eqref{eq:section} replace $\xi$
+by $\xi_0+\chi(t)(\xi-\xi_0)$, with $\chi=1$ near $t_0$ and
+zero on the end collars. Any zero must be on the common plateau
+since the interpolated parameter lies in the ball. The equations
+then force $t=t_0$. The end sections are independent of $\xi$.
+\end{proof}
+
+In Example~\ref{ex:168} write $x,y,z$ for the offsets of the
+double and two simple poles from the marked zero. The ratio is
+\[
+                  -\left(\frac yz\right)^7
+                    \left(\frac{z-x}{y-x}\right)^2 .
+\]
+A single turn of the prescribed ratio gives trace integral $-42$.
+The obstruction concerns a family with the stated support and end
+conditions. It leaves open comparisons involving other strata or
+additional zeros. With the same compactness and fixed ends,
+any added traces must contribute $+42$ in this example.
+For the three scalar lifts in the two-label case, the
+corresponding requirement for the difference of marks is
+$-3/4$, since the three cylinder weights are $+1/4$.
+An additional stationary zero set alone contributes zero.

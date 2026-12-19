@@ -1,0 +1,230 @@
+\section{The cotangent multisection}\label{sec:cotangent}
+
+For each elementary marking $p_i$ let $\Phi_i$ be the differential
+of its own type and $\Psi_i$ that of the opposite type.
+Write $L_i=K_C|_{p_i}$, the coarse cotangent line of
+\cite[Obs.~2.15, Def.~2.16]{GKT}. Prescribe nonzero targets
+$\xi_i$. On the smooth framed locus consider the following
+multisection of $\bigoplus_i L_i$:
+\begin{equation}\label{eq:branch}
+        \big(\Psi_i(p_i)-v_i\big)_i,\qquad
+        v_i\in L_i,\qquad v_i^{\otimes 2}=\xi_i\,d\Phi_i(p_i).
+\end{equation}
+Use the uniform measure on the product of the two-element
+sets. This uses the first jet at a zero, so no connection on
+a cotangent line is involved.
+
+\begin{theorem}\label{thm:branch}
+The zeros of \eqref{eq:branch} are exactly the solutions of
+\eqref{eq:res} with the prescribed entries. On each solution
+just one branch vanishes, with weight $2^{-n}$ for $n$ labels.
+Where the framed residue map is \'etale in affine-normalized
+coordinates, the vanishing branch is transverse in those
+coordinates and has positive complex intersection sign.
+\end{theorem}
+\begin{proof}
+The sets of square roots give unramified double covers since
+the zeros of $\Phi_i$ are simple. The opposite values are nonzero.
+At a solution, $v_i=\Psi_i(p_i)$ is the unique choice giving zero.
+Locally on this branch
+\[
+       \Psi_i(p_i)-v_i
+       =\frac{d\Phi_i(p_i)}{\Psi_i(p_i)+v_i}\,(R_i-\xi_i).
+\]
+The first factor is a nonvanishing section of $L_i$.
+This proves the assertion, including transversality. Continuing
+a target once around zero interchanges the roots, so the
+uniform weights are also forced by invariance under these
+independent continuations for the square-root construction.
+\end{proof}
+
+\subsection{What forces the weight?}
+The value $2^{-n}$ admits a characterization which allows
+correlations between the choices at different markings.
+Trivialize each $L_i$ and write $f_i=d\Phi_i(p_i)$ and
+$g_i=\Psi_i(p_i)$ in the resulting frames. Treat the pairs as
+independent jet variables. A regular rule of degree $N>0$ is
+an algebraic map
+\[
+      \prod_{i=1}^n\CC^2\longrightarrow \operatorname{Sym}^N(\CC^n),
+        \qquad (f,g)\longmapsto [w^{(1)},\ldots,w^{(N)}]
+\]
+equivariant under independent rescalings of the frames, with
+weights $(2,1)$ on $(f_i,g_i)$ and weight one on $w_i$.
+Thus it gives an unordered multiset of output tuples, with
+each occurrence weighted $1/N$. Require the following conditions.
+\begin{enumerate}
+\item If every input pair differs from $(0,0)$ and at least
+one lies on a coordinate axis, no output tuple is zero.
+\item Where all $f_i g_i\ne0$ there are local holomorphic
+branch presentations. Each vanishing output coordinate
+has nonzero derivative in its own input pair.
+\end{enumerate}
+The first condition asks that a joint zero require two
+nonzero leading terms at every mark. It refers to the
+extended rule on jets, including jets where the original
+spin evaluations may degenerate. Equation \eqref{eq:branch}
+defines such a rule. Its unordered values are algebraic even
+over $f_i=0$, since symmetric polynomials in the tuples are
+invariant under the independent changes of square-root sign.
+
+\begin{theorem}\label{thm:weight}
+For any such rule, the ratio vectors $(g_i^2/f_i)_i$ giving
+a zero tuple form a finite subset of $(\CC^*)^n$. The sum
+over those vectors of the weights of the zero tuples is
+$2^{-n}$. In particular $2^n$ divides $N$. In the least
+possible degree $2^n$ there is a single ratio vector, with
+one zero occurrence. After specifying this vector to be
+$(\xi_i)_i$, the equations and the weight are those of
+Theorem~\ref{thm:branch}.
+\end{theorem}
+\begin{proof}
+Equivariance permits the choice $g_i=1$ when computing
+the weight at any fixed ratio vector. Projecting away a
+set of output coordinates gives a multiset independent
+of the corresponding input pairs. Indeed all polynomial
+invariants of that projection have weight zero in the
+omitted pairs, whose input weights are strictly positive.
+They are constant in those variables and separate multisets.
+
+Fix all pairs except the last. The projected tuples on
+the first $n-1$ slots are constant as the last pair varies.
+If the zero tuple occurs there $l>0$ times, consider the
+product of the last outputs over just these $l$ occurrences.
+This is a polynomial in the last pair. To see this, choose
+a polynomial on the projected slots equal to one at zero
+and zero at the other distinct projected values. For each
+power $j$ the sum over all branches of that polynomial
+times the $j$th power of the last output is a symmetric
+polynomial. Newton's identities give the desired product.
+It is homogeneous of weight $l$.
+
+The projected rule also satisfies the first condition.
+Otherwise with a projected input on the prohibited locus
+the product just constructed would have to be nonvanishing
+on the entire punctured last plane. A positive-weight
+homogeneous polynomial in two variables cannot do this.
+The local branch condition descends by restricting the
+omitted pair to any fixed nonzero values. We may therefore
+argue by induction, starting with the empty projection in
+which all $N$ tuples agree.
+
+Over a projected zero with all inputs off the axes, the
+conditional product cannot vanish on either punctured axis
+of the last plane. Thus $l$ is even and the product is
+\[
+              c\prod_{\nu=1}^{l/2}(g_n^2-\lambda_\nu f_n),
+                     \qquad c,\lambda_\nu\ne0 .
+\]
+Indeed its pure powers of $f_n$ and $g_n$ both occur.
+In a local presentation the projected branches on the slice
+are constant by continuity into a finite set. Hence the
+selected occurrences stay the same locally. The multiplicity
+at each ratio counts exactly the zero occurrences by the
+local transversality assumption. Here
+one may restrict to $g_n=1$, since the rescaling orbit
+is tangent to the zero set of every vanishing branch.
+For this last assertion, along the orbit the multiset is
+rescaled, so a continuous branch starting at zero stays
+zero locally. Thus the sum over the last ratios is $l/2$.
+Summing over the finitely many projected ratios proves
+the formula and the divisibility.
+\end{proof}
+
+Regularity on the two axes is essential. On $g_i\ne0$ the
+ordinary section $g_i-\xi_i f_i/g_i$ has the same transverse
+zero locus as \eqref{eq:branch} and weight one. Thus the
+theorem is a rigidity statement for regular local rules,
+not an assertion about arbitrary smooth perturbations.
+
+\subsection{Classification in the least degree}
+We now allow arbitrary finite jets. At the $i$th mark write
+the two differentials, in the order own type and opposite
+type, as
+\[
+ (f_i t+f_{i,2}t^2+\cdots)\,dt,\qquad
+ (g_i+g_{i,1}t+\cdots)\,dt .
+\]
+The coefficients displayed first have weights two and one.
+A pure jet has all higher coefficients zero. Allow independent
+input jets at the different marks, of any fixed truncation
+orders retaining $f_i,g_i$. A natural rule is an algebraic
+map on this whole affine jet space to
+$\operatorname{Sym}^N(\CC^n)$, $N>0$, equivariant for independent
+changes of local parameter, with outputs transforming as
+cotangent vectors.
+
+\begin{theorem}\label{thm:minimal}
+Suppose a natural rule has no zero tuple on pure jets when
+all pairs are nonzero and at least one pair lies on an axis.
+Then $2^n$ divides $N$. Suppose
+also that the rule admits local holomorphic branch presentations
+on the pure jets with all $f_i g_i\ne0$.
+If $N=2^n$ the entire rule, up to
+nonzero constant factors in the output lines, is
+\[
+       \left(g_i\ \pm\sqrt{\xi_i f_i}\right)_{i=1}^n
+       \quad\text{with every sign tuple once}
+\]
+for some constants $\xi_i\in\CC^*$. In particular the zero
+equations are exactly \eqref{eq:res} with these targets.
+No transversality, prescribed ratio or independence of the
+branches is assumed here.
+\end{theorem}
+\begin{proof}
+Let $P_i(T)$ be the monic polynomial whose roots are the
+$i$th coordinates of the $N$ output tuples with multiplicity.
+Its coefficients depend only on the $i$th jet by the positive
+weights of all input variables, as in the proof of
+Theorem~\ref{thm:weight}. With $T$ of weight one, $P_i$
+is weighted homogeneous. Its monic irreducible factors are
+also weighted homogeneous, since the highest and lowest
+weights add under multiplication. On restricting to pure
+jets the first condition descends to every single projection
+by the conditional product argument above, which did not
+use transversality. Consequently every factor has nonzero
+constant term in $T$ on both punctured pure axes. Its
+degree in $T$ equals its weight, hence is even and at least
+two by restriction to $g_i=0$.
+
+Over a geometric generic input choose one output tuple, and
+for each coordinate let $Q_i$ be the irreducible factor
+containing it. All combinations of the roots of the $Q_i$
+occur in the multiset. Indeed their hypersurfaces are in
+disjoint variables. Their product over $\CC$ is irreducible
+and finite over the input space with degree $\prod_i\deg Q_i$,
+by monicity in separate variables. The generic fiber is
+therefore a single conjugacy orbit in characteristic zero.
+The output multiset is defined over the input function field
+and contains the whole orbit with constant multiplicity.
+Each orbit therefore contributes a multiple of $2^n$. Equality
+forces quadratic factors and exhausts the multiset, without
+repetitions at a general point.
+
+Drop the index $i$. The possible terms in a monic factor are
+\[
+                T^2+a g T+b f+c g^2+e g_1,\qquad bc\ne0 ,
+\]
+omitting $g_1$ when absent. Under the substitution
+$t\mapsto t+\lambda t^2$, the coefficient $g_1$ changes by
+$2\lambda g$ while $f,g$ and the output are fixed. Since
+$P_i$ is a power of this single monic factor, $e=0$.
+If $a^2\ne4c$ the discriminant
+$(a^2-4c)g^2-4bf$ has a simple zero with $fg\ne0$.
+There a local holomorphic root on the pure jets is impossible.
+Thus $a^2=4c$, and the two roots are
+$-ag/2\pm\sqrt{-bf}$. This proves the stated form by
+rescaling. Equality on the generic fiber extends to the
+whole affine space by regularity.
+\end{proof}
+
+The branch hypothesis is stronger than regularity into a
+symmetric power. For example the roots of
+$T^2+gT+f+g^2$ define a regular unordered pair satisfying
+the axis condition. They branch at $f=-3g^2/4$. Conversely
+the square-root rule has branching at $f=0$ and is used as a
+smooth multisection only where $f\ne0$. Neither a least degree
+nor regularity across the axes is required by the definition
+of a canonical open section.
+
+\input{braids}

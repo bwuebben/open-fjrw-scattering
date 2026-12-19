@@ -7,7 +7,8 @@
 | [The central-charge threshold for wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
 | [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
-| [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | First edition |
+| [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
+| [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | First edition |
 
 The archive links identify the preprint series. The versions of Papers 2 and
 3 here include Section 8 on compatible homotopies and Sections 8–9 on
@@ -99,6 +100,17 @@ the logarithms in the ordered product of two elementary Hamiltonian flows.
 The paper also computes the monodromy of a collision of poles and interprets
 chamber transport by counting solutions with prescribed limiting behavior.
 
+### Paper 5. Witten bundles, residue equations and wall-crossing on graded spin disks
+
+[The graded spin disk construction](fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf)
+computes signed critical counts by cutting homotopies at the critical
+times. A local exchange of two times explains the change of the mixed
+coefficient. Determinants of multiplication on spin divisors give the
+residue equations after choices of frames and pole. At normalized boundary
+strata the signs can be compared over each individual residue solution.
+The geometric realization along a single degenerating homotopy with the
+extremal ends fixed remains open.
+
 ## Repository layout
 
 ```text
@@ -106,6 +118,7 @@ central-charge-threshold/      Paper 1 source and PDF
 slope-ordered-factorization/   Paper 2 source and PDF
 fjrw-annular-scattering/       Paper 3 source, PDF, and exact checks
 fjrw-simultaneous-residues/    Paper 4 source, PDF, and exact checks
+fjrw-graded-spin-disks/        Paper 5 source, PDF, and exact checks
 src/                            shared verification programs (Papers 1 and 2;
                                 two Paper 3 checks import src/a_invariants.py)
 ```
@@ -152,6 +165,15 @@ cd fjrw-simultaneous-residues/src
 for f in check_degrees.py curves.py common.py transport.py check_monodromy.py; do python3 -B "$f"; done
 sage -python -B check_residue_fibers.py 6
 sage -python -B check_collisions.py
+```
+
+Run the Paper 5 checks from the repository root. These import the reduced
+coefficient and residue routines from Papers 3 and 4.
+
+```sh
+cd fjrw-graded-spin-disks/src
+for f in cuts.py geometry.py check.py check_phases.py; do python3 -B "$f"; done
+sage -python -B intrinsic.py
 ```
 
 ### Code map

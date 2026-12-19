@@ -1,0 +1,176 @@
+\subsection{Direct realization of a reduction step}
+Here we use a different residue map and prescribe the initial
+chamber. Put
+\[
+ A=\sum a_i,\quad B_i=b_i+s(d_i-1),\quad B=\sum B_i,\quad
+ K=\lfloor A/r\rfloor,\quad \rho=A-rK,\quad b_*=B+sK.
+\]
+All $d_i$ are positive. Assume either $A<r$ or $J$ is minimal
+under inclusion with $A\ge r$. In the latter case $K=1$ and
+$n\ge2$. We refer to the substitution $A\mapsto A-r$,
+$B\mapsto B+s$ as one carry. Take the critical graph $u=(1+\rho,1+b_*)$.
+Assume $u_1+u_2\ge4$, as in Lemma~\ref{lem:slice}. Write
+\begin{equation}\label{eq:weights}
+ \begin{aligned}
+ L&=s+B+n-1,&
+ G&=\frac{L!}{(s+B+K)!},\\
+ H_i&=(1+b_i)\prod_{h=1}^{d_i-1}
+                  \left(h+\frac{1+b_i}{s}\right),&
+ w&=\frac{s^{K-1}}{r^K(1+\rho)^{1-K}\prod_i H_i}.
+ \end{aligned}
+\end{equation}
+In particular $0<w\le1$.
+
+For each nonempty set of labels $I\subseteq J$ form
+$\rho_I,b_{*,I}$ by the same formulas restricted to $I$.
+The \emph{balanced profiles} on $I$ are the exponent pairs
+allowed in the coefficient of $t_I$ in the potential. By
+\cite[Notation~2.40]{GKT} they are
+\[
+     (\rho_I+rp,\,s+b_{*,I}-sp),\qquad
+      0\le p\le 1+\lfloor b_{*,I}/s\rfloor .
+\]
+Call the choice allowing only $p=0$ on each $I$ the
+\emph{minimum}. With all coefficients at the other profiles
+zero, the chamber equation on $I$ uniquely determines the
+remaining coefficient from the proper subsets of $I$.
+
+\begin{theorem}\label{thm:carry}
+On each nonempty proper subset of $J$ keep all coefficients
+at the minimum. On $J$ start with only the profile
+$(\rho+r,b_*)$ allowed. There is a change of canonical
+multisection on the specified critical graph taking these
+data to the minimum, with only $(\rho,s+b_*)$ allowed on $J$.
+The homotopy zeros form a covering over a nonempty Zariski
+open set of the $n-K$ prescribed finite residues of the
+differential \eqref{eq:one} below, with its indicated scalar
+normalization and zero fixed at $\zeta=0$.
+\begin{enumerate}
+\item For $K=0$ the poles of a differential on the double are
+the $n$ interior marks, all simple, and the distinguished point
+at infinity of order $s+B+1$. The zero of order $L$ is at
+$\mathrm i$ in the normalized half-plane.
+\item For $K=1$ fix distinct labels $i,j$. The zero of order $L$
+is the mark $j$, the mark $i$ is a double pole, and the remaining
+$n-2$ interior marks are simple poles. The pole at infinity is
+unchanged.
+\end{enumerate}
+The covering has $sG$ sheets, each with weight $w$ and sign
+$(-1)^{n+b_*+1+\sum d_i}$. The resulting coefficient at
+$x^\rho y^{s+b_*}$ is
+\begin{equation}\label{eq:minimum}
+ C_J=(-1)^{\sum d_i}
+          \frac{s^{K+1}(1+\rho)^K}{r^K\prod_i H_i}\,G .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Use the coordinate $\zeta$ of \eqref{eq:radial} throughout
+this proof. In the first case put $\zeta_*=0$, $m_h=1$ and $B'_h=B_h$
+on all labels. In the second put $\zeta_*=\zeta_j$ and index the finite
+poles by $h\ne j$. Take $m_i=2$, $B'_i=B_i+B_j$, and
+$m_h=1$, $B'_h=B_h$ elsewhere. In both cases put
+\begin{equation}\label{eq:one}
+ \omega=\frac{(\zeta-\zeta_*)^L\,d\zeta}{
+      \prod_h(\zeta_h-\zeta_*)^{B'_h}\prod_h(\zeta-\zeta_h)^{m_h}}.
+\end{equation}
+At a double pole the residue is the derivative of
+$(\zeta-\zeta_i)^2\omega/d\zeta$ evaluated at $\zeta_i$.
+The target consists of the $n-K$ finite residues, with the last
+residue at infinity determined by their sum. We prescribe new
+data in the double-pole problem. We do not collide two poles
+with fixed individual residues.
+
+The one-zero theorem of Gendron and Tahar
+\cite[Thm.~1.2]{GT} gives $G$ isomorphism classes for general
+residues, since the number of labelled poles is $n+1-K$.
+Place the zero at coordinate zero and the distinguished pole
+at infinity. This fixes translation also in the double-pole
+case, where we impose $\zeta_j=0$.
+Under a dilation by $\alpha$ about $\zeta_*$ the free leading
+constant of the differential transforms by $\alpha^{-(s+B)}$.
+Its product with $\prod(\zeta_h-\zeta_*)^{B'_h}$ transforms by
+$\alpha^{-s}$. Setting that product equal to one gives $s$
+coordinates. At least one labelled finite pole is present, so
+none is identified by an automorphism. Thus \eqref{eq:one} in
+a fixed coordinate has degree $sG$. Work over a nonempty Zariski open set
+where it is finite \'etale.
+
+In the $\zeta_i$ the complex Jacobian is invertible, using the
+offsets and $\zeta_j$ in the second case. Pulling back by
+\eqref{eq:radial} preserves its real sign and identifies the
+coverings, including monodromy. The unused descendent
+copies of $L_i$ belong to $E'$ in Lemma~\ref{lem:slice}.
+
+For the initial data, setting every other coefficient at $J$ to
+zero leaves one equation with positive multiplier for the chosen
+profile, by the chamber equations \cite[Notation~3.42, Def.~3.47]{GKT}.
+There are at least two profiles since all $d_i\ge1$.
+Realize the resulting data by \cite[Thm.~5.13]{GKT} with the
+presentations of \cite[\S8]{II}. Apply Lemma~\ref{lem:slice}
+with the indicated sign and weight. By \eqref{eq:jump} the
+change of the first coefficient is
+\[
+       -s(1+\rho)(-1)^{n+b_*}\Delta,\qquad
+       \Delta=(-1)^{n+b_*+1+\sum d_i}w\,sG.
+\]
+This gives \eqref{eq:minimum}. To see that the second coefficient
+vanishes, the minimal coefficient of \cite[Prop.~9.3]{III}
+is $(-1)^{\sum d_i}sG/\prod H_i$ before a carry. When $J$ is
+minimal with a carry, only $S=J$ contributes in that proposition.
+The extra factor is $(1+\rho)s/(r(s+B+1))$ and
+$L!/(s+B)!$ becomes $L!/(s+B+1)!$ after division by $s+B+1$.
+Thus \eqref{eq:minimum} agrees with the minimum. Only the first
+two coefficients can change, and the chamber equation forces the
+second to be zero. This uses a previously known numerical identity
+to specify the endpoint. The family of zeros and the projection
+to the marked double follow from \eqref{eq:one}.
+\end{proof}
+
+\begin{example}\label{ex:168}
+For four quartic first descendents of twist $(1,0)$,
+$u=(1,5)$, $K=1$, $L=7$ and $w=1/4$. There are $7!/5!=42$
+unframed differentials. The $168$ smooth critical disks have
+weight $1/4$ and negative sign, giving $\Delta=-42$.
+The chart has dimension $11$, with three free boundary
+coordinates. The four Witten directions impose the boundary
+coordinates and the time, and the four cotangent directions impose
+the zero position and three residues. In the potential the change
+is $168y^8-840x^4y^4$ on the four labels. Thus the change removes
+the entire middle term. For the mixed pair $(1,0),(0,1)$ of
+first descendents one has $K=0$, $G=6$, $w=1/16$ and
+$\Delta=24/16$. This change gives $12xy^5$ at the minimum,
+starting with the second profile. The homotopies here keep all
+proper supports fixed.
+\end{example}
+
+
+There is a symmetric version at the level of weighted
+configurations. For $K=1$ use the product of the general
+residue target sets for all ordered pairs $(i,j)$, restricting
+to a common open invariant under the permutations preserving
+the insertion data. Pull back each covering along its own
+projection and take the disjoint union, with weight
+$w/(n(n-1))$ per sheet. The permutation group carries each
+summand to the relabelled one by \eqref{eq:one}. Use the
+same boundary coordinates in all summands, since
+\eqref{eq:radial} is symmetric. Each summand has degree $sG$
+and the same sign, so the total signed weight is unchanged.
+For identical insertions with $n\ge3$ there is no continuous
+equivariant choice of a pair on the entire smooth chart.
+Such a choice is constant by connectedness, and no pair
+is fixed by all permutations. Averaging gives a correspondence
+with extra target data, leaving the choice of sections open.
+
+Compare this construction with \cite[Thm.~4.6]{IV}.
+There the two marked residues diverge with fixed sum, the zero
+remains separate, and precisely $1/(s+B+1)$ of the affine
+solutions specialize without ramification to the double-pole
+fiber. To compare with \eqref{eq:one}, forget the bubble on
+the coarse double and assign the old label $j$ to that zero.
+This identifies the residue data after relabelling. It does
+not identify the spin bundles in the original family with
+those on the relabelled disks. In Example~\ref{ex:168}
+the other $672$ sheets escape in $56$ cycles of length $12$.
+The specializations in the residue problem supply no compactness
+assertion for a family of open homotopies.

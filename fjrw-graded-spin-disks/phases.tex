@@ -1,0 +1,211 @@
+\section{From cut flags to individual residue solutions}\label{sec:phases}
+
+We refine the determinant sum by keeping the arguments of the
+leading coefficients of a degenerating configuration. The
+refinement uses a choice of initial points on circles in a
+two-torus. Its signed multiplicities will be independent of
+these choices.
+
+\subsection{The leading equations}
+Put $X=(2,1)$ and $Y=(1,2)$. Call the $a+b$ labels of the two
+residue lists \emph{ordinary} to distinguish them from the
+balanced input of Section~\ref{sec:transport}. Take a smooth
+critical disk for each ordinary label, with its twist and first
+descendent of Section~\ref{sec:realizations}, and single counts
+$u_i=X$ or $Y$. Invert the second list of \eqref{eq:paired} and
+write the resulting coordinates as
+\begin{equation}\label{eq:evaluate}
+ E_i=C_1^{-u_{i2}} C_2^{u_{i1}}
+       \prod_{j\ne i}(w_i-w_j)^{\det(u_i,u_j-\kappa)} .
+\end{equation}
+Write $C=(C_1,C_2)$. Changing $w$ by $\alpha w+\beta$
+requires changing $C$ by
+$\alpha^{-U}C$ componentwise, where
+$U_I=\kappa+\sum_{i\in I}(u_i-\kappa)$ and $U$ uses all labels.
+The vector $U_I$ is exactly the pair of surviving tail counts.
+
+Use Puiseux series over $\CC$ with generic rational orders $h_i$
+of the targets. Recall the tree calculation
+\cite[Lem.~2.2]{IV}. In this calculation $P$ denotes a point of the real evaluation plane.
+The leaf lines are
+$\det(u_i,P)=h_i$. Intersect each pair of child lines at $P_v$
+and draw the output line in direction $U_{I_v}$ for the leaves
+$I_v$ below $v$. A tree is admissible if no siblings are parallel
+and at every internal vertex other than the top,
+\[
+               P_v=P_{\rm parent}+\ell_v U_{I_v},\qquad \ell_v>0.
+\]
+Order siblings by increasing slope. For each such tree, normalize
+the first leaves of the two top children to $0,1$. The scale at
+a lower vertex is the difference of the right and left child
+centers divided by the parent difference, using first leaves as
+centers. It has order $\ell_v$. Every solution has one such tree.
+Indeed successive coincidences of the reductions of the marks
+give the clusters. The orders of $C$ and the lower scales
+supply at most $n$ variables, with equality only for binary trees.
+Generic orders exclude all lower ranks. The order equations
+add $\ell_v\det(u_i,U_{I_v})$ to each descendant row. Their
+determinant in absolute value is the product of sibling
+determinants. Indeed for a bottom pair of directions $u,v$
+and $w=u+v-\kappa$, expansion along the pair's scale column
+combines their rows by the identity
+\[
+ \det(v,w)u-\det(u,w)v=-\det(u,v)w .
+\]
+All the other entries of these rows come from common ancestors
+and are linear in the direction. This replaces the pair by
+$w$ up to the determinant factor. At the top only the two
+columns of the orders of $C$ remain.
+
+Use additive arguments in $\RR/\ZZ$ and put
+$\mathbb T=\RR^2/\ZZ^2$. Divide the leading target at $i$ by
+\[
+               \epsilon_i=(-1)^{\sum_{j>i}\det(u_i,u_j-\kappa)}
+\]
+in the planar leaf order, and call its argument $\alpha_i$.
+The sign comes from subtracting a right center from a left one.
+Let $p\in\mathbb T$ be the arguments of the leading constants
+of $C$, and $\sigma_v$ those of the lower scales. Put
+$b_{\rm top}=p$ and $b_v=b_{\rm parent}+\sigma_v U_{I_v}$.
+The phase equations are
+\begin{equation}\label{eq:phases}
+                   \det(u_i,b_{\rm parent(i)})=\alpha_i .
+\end{equation}
+The logarithms of absolute values have a unique real solution
+by the same determinant. Each phase solution gives one and only
+one Puiseux solution. After the orders have been removed the
+leading map is monomial with invertible logarithmic Jacobian.
+Clearing denominators and applying the formal implicit function
+theorem proves the assertion.
+
+Choose $A_i\in\mathbb T$ with $\det(u_i,A_i)=\alpha_i$.
+Represent the leaf by the loop $A_i+t u_i$, $t\in\RR/\ZZ$.
+It parametrizes the entire solution circle once by primitivity.
+At a vertex choose a pair of parameters giving the same point
+on the two child loops. Use this point as the base of the
+output loop of velocity $U_{I_v}$. These successive intersections
+give exactly \eqref{eq:phases}. At a lower internal vertex the
+parameter of its output loop at the next intersection is
+$-\sigma_v$. Thus parameters must be retained even when a loop
+covers its image several times.
+
+\subsection{Signed multiplicity over a solution}
+\begin{theorem}\label{thm:flags}
+Fix an admissible tree and Puiseux targets with generic orders
+and leading constants. For each
+choice of cyclic orders of the disk tails, there is a map from
+the histories of Section~\ref{sec:corners} to the Puiseux
+solutions of \eqref{eq:evaluate} with that tree. Over each
+solution the sum of $\prod_v\delta_v$ is one. In particular the
+sum of the spatial comparison signs over that solution is
+$(-1)^{n-1}$. The map depends on starting flags and points on
+the solution circles.
+\end{theorem}
+
+\begin{proof}
+Choose a starting flag on every leaf disk. At $A_i$ draw its
+cyclic word as a piecewise linear loop, each $H$ a full positive
+horizontal turn and each $V$ a full positive vertical turn.
+Take the first coordinates of the $A_i$ pairwise distinct and
+likewise the second coordinates. Both entries of each $u_i$
+are positive, so these choices are possible. For disjoint
+subtrees the bases will retain this separation. Indeed at a
+crossing the new base inherits one coordinate from each child.
+Two loops therefore intersect exactly once per pair of
+complementary occurrences, in the interiors of their steps.
+Associate to a cut the corresponding intersection. At that
+base draw the surviving word as above in the boundary order
+of the smoothing. This is a new loop, of homology class
+$u+v-\kappa$ for child velocities $u,v$.
+
+We describe the comparison at a single vertex. Suppose paths
+from the two word bases to the corresponding straight loop bases
+are given. At the leaves they are constant. Lift the paths to
+$\RR^2$ with endpoints $a',b'$, and lift the two word loops
+$A(s),B(t)$ from their initial bases, parametrized on $\RR$
+with unit period modulo the lattice. At the chosen intersection
+let
+\[
+                 \nu=\widetilde A(s)-\widetilde B(t)\in\ZZ^2 .
+\]
+Solve the real linear equation
+\[
+                  a'+s'u-b'-t'v=\nu .
+\]
+Reducing the two parameters modulo one gives a straight
+intersection. The segment from $\widetilde A(s)$ to $a'+s'u$
+projects to the path required at the next joining. Using the
+other child translates the segment by an integer vector.
+Changes of lifts or of parameter representatives also translate
+the segment by an integer vector and preserve the parameter pair
+modulo one. This defines the map inductively.
+
+Let $\Lambda=\ZZ u+\ZZ v$. The straight parameter pairs are in
+bijection with $\ZZ^2/\Lambda$ by the equation just solved.
+The sum of intersection signs in each such class is one.
+Indeed consider
+\[
+ (\RR/\ZZ)^2\longrightarrow\RR^2/\Lambda,\qquad
+ (t,s)\longmapsto\widetilde A(s)-\widetilde B(t)\pmod\Lambda .
+\]
+On homology the columns $-v,u$ form a positive basis of
+$\Lambda$, since $\det(u,v)>0$. The degree is one. Each integral
+class has all its preimages in interiors of steps, with local
+sign $\det(e_A,e_B)$. For each fixed history below the vertex
+the sum is thus one over the specified straight intersection,
+regardless of the paths already produced. Summing first at the
+top and then down the tree proves the theorem.
+\end{proof}
+
+\begin{example}
+Take the words $HHV,HVV$, with base difference given by placing
+the first at zero and the second at $(\alpha,\beta)$ with
+$0<\alpha,\beta<1$. The class of $\nu$ is
+$\nu_1+\nu_2\bmod 3$. The four positive intersections have
+classes $1,0,2,1$ in order of horizontal and then vertical
+occurrence. The negative intersection has class $1$. Hence
+one solution has three preimages and the other two have one
+each. All have the same signed multiplicity. Forgetting the
+two scalars in \eqref{eq:paired} identifies the three solutions.
+\end{example}
+
+\subsection{Returning to the five faces}
+Consider again the family of Section~\ref{sec:swap} with
+one zero on each singleton cylinder.
+\begin{corollary}\label{cor:localfive}
+On a fixed positive slice, over a sufficiently small ball of
+general residue targets, the five extra branches can be
+placed at the marked configurations of the three scalar lifts
+of \eqref{eq:paired}, with signed weight $1/4$ per lift.
+They continue to the five gluing faces of Section~\ref{sec:swap}. The placement
+uses choices of boundary charts and interior isotopies.
+\end{corollary}
+\begin{proof}
+Use the three classes of the example following
+Theorem~\ref{thm:flags}, of signed multiplicity one each.
+Locally the three lifts are distinct smooth functions of
+the targets. In each cyclic word choose a first $H$ and
+normalize three boundary points as in \eqref{eq:chart}.
+For $HVHV$ this uses a local lift of the cyclic labelling.
+In these charts use the two inverse radial positions of
+Theorem~\ref{thm:paired} for the assigned lift. Choose
+different fourth boundary coordinates for repeated images
+and avoid the persistent zero points. The target points are
+then distinct in the smooth spaces, shrinking the ball if
+necessary.
+
+In either component the smooth spatial configuration space
+is connected of dimension five. A finite collection of distinct
+points can be moved to any other such collection by a compactly
+supported isotopy avoiding a further finite set. Move them
+one at a time along embedded paths avoiding the others, using
+temporary distinct points if needed. Extend the motion to
+nearby targets in disjoint final charts. Lift by a connection
+on the bundle and transport the entire branch presentations.
+Use a time cutoff equal to one at $t_0$ and zero near the
+time ends. Also turn off the isotopy for $\lambda$ close
+to zero. This preserves the face limits and all signs.
+At the chosen slice these are actual marked positions.
+The residue targets are not kept fixed along the collar,
+and the persisting zeros remain present.
+\end{proof}

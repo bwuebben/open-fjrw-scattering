@@ -1,0 +1,118 @@
+\section{Orientations of disk corners}\label{sec:corners}
+
+There is another comparison which uses no choice of section.
+Here we retain the boundary markings used at each node. All
+orientation comparisons concern the graded determinant line of
+$TM\oplus E$, with outward normal first. This is the relative
+orientation convention of \cite[Ex.~2.42, Def.~2.54]{GKT}.
+We use the usual signs for interchanging determinant lines.
+A critical line has odd parity and a balanced line even parity.
+
+\subsection{One node}
+Consider two critical disks $A,B$ with disjoint nonempty label
+sets and counts $u,v$. Select one single tail on each, with
+complementary types. Write $H=(1,0)$ for the $r$-type and
+$V=(0,1)$ for the $s$-type, and set $\delta=\det(e_A,e_B)$
+for the chosen pair in that order. Gluing gives a boundary
+face of the critical space $C$ with counts $u+v-\kappa$.
+Indeed \eqref{eq:crit} adds, the twists at the node sum to
+$(r-2,s-2)$ and each grading alternates on exactly one side.
+One can also take $A$ balanced with single counts $m$. The
+result is then balanced with single counts $m+v-\kappa$.
+
+We work first with numbered flags on the normalization. These
+are Neveu--Schwarz boundary nodes for both gradings. Detachment
+identifies the open stratum with the product for the two disks.
+There is no internal edge, no forgotten flag and no degree
+from gluing spin structures
+\cite[Prop.~1.26, Defs.~1.29, 1.49, 1.52, 2.6 and p.~42]{GKT}.
+The restrictions of the Witten and cotangent bundles split as
+the external sum by \cite[Prop.~2.14(i), Obs.~2.15, 3.11]{GKT}.
+These identifications commute with further such cuts by
+restriction to the normalized components. We descend to
+unnumbered tails by counting the actual choices on fixed disks
+with trivial stabilizers. We keep the cut flags and the order
+of operations. Two histories giving the same point after
+forgetting this information remain distinct.
+
+\begin{proposition}\label{prop:node}
+Let $o$ denote the relative orientation and $N_{AB}$ the outward
+normal. On the above face of a critical parent,
+\[
+                 o_C=-\delta\, N_{AB}\, o_A o_B .
+\]
+Consequently the sum of the comparison signs on the choices
+of cut flags is $-\det(u,v)$.
+\end{proposition}
+\begin{proof}
+For a balanced near component and critical far component $T$,
+the rooted formula \cite[Thm.~2.58(2)]{GKT} gives the sign
+$(-1)^{K_2(T)}\delta$ with $K_2(T)$ the number of $s$-tails
+including half-nodes, less one. Complex cotangent factors have
+even rank. We deduce the rootless formula by a second gluing.
+
+Choose a remaining tail of $A$, which exists since $u_1,u_2\ge1$.
+Attach a balanced disk $R$ there, containing the root and one
+fresh interior marking of twist $(0,0)$ and degree one.
+Use single counts $(r,0)$ or $(0,s)$ to supply the complementary
+flag. Denote the sign of the ordered pair of flags from $R,A$
+by $\delta_0$. The two nodes have independent outward normals.
+Cutting first between $R$ and $C$ gives the sign
+$(-1)^{K_2(C)}\delta_0$ times the unknown sign for $A,B$,
+with normals in the order $N_{RA},N_{AB}$. Here the second
+normal crosses the even line of $R$. Cutting first on the
+$B$ side gives
+$(-1)^{K_2(B)+K_2(A)}\delta\delta_0$ with the reverse order
+of normals. Both calculations end with $o_R o_A o_B$.
+Since $K_2(C)=K_2(A)+K_2(B)$, the transposition gives the
+asserted minus sign. There are $u_1v_2$ choices of the first
+type and $u_2v_1$ of the second.
+\end{proof}
+
+\subsection{Several nodes}
+Fix an ordered binary tree of critical disks and call a
+\emph{history} a choice of the two surviving complementary
+flags at every joining of two subtrees. The cyclic word after
+a joining is read by deleting the two chosen flags and
+concatenating the remaining words starting just after the
+respective cuts. This is the boundary order under smoothing.
+Each flag is still a particular marking on a leaf disk. The
+construction gives an actual corner, with the binary tree
+recording successive cuts of its normalization. The tree of
+operations can differ from the dual graph of the nodal disk.
+
+Order the leaves from left to right. Each joining separates
+two consecutive blocks, hence labels one gap between successive
+leaves. Put all the outward normals first in order of gaps from
+right to left, followed by the leaf lines from left to right.
+If there are $n$ critical leaves the comparison sign is
+\begin{equation}\label{eq:unrooted}
+                    (-1)^{n-1}\prod_v\delta_v .
+\end{equation}
+Indeed, to put the right subtree normals before the new normal
+and the left subtree, each passes the new normal and an odd
+total line. The two signs cancel. Apply
+Proposition~\ref{prop:node} recursively.
+
+Alternatively add a balanced leftmost leaf and require that
+it stay on the left at every joining along its path to the top.
+The comparison sign is now
+\begin{equation}\label{eq:rooted}
+                  (-1)^{\sum_i (u_{i2}-1)}\prod_v\delta_v
+\end{equation}
+where $i$ runs over the critical leaves alone. At each joining
+on the path the left line is even. Moving the right normals
+therefore cancels exactly the minus signs of
+\eqref{eq:unrooted} within that right subtree. The rooted
+formula in the preceding proof supplies the remaining parity.
+
+The sum over histories factors into the determinants at the
+vertices with the displayed overall sign. Indeed the counts
+of surviving flags depend only on the subtree. In particular
+the unsigned number of choices can exceed the determinant,
+even when no disk has an automorphism. These statements concern
+the relative orientations of spatial corners. Products of
+critical cylinder counts would require a separate time variable
+on every critical leaf. In the one-time families constructed in
+\cite[Lem.~3.40(1)(c)]{GKT}, simultaneous zeros on disjoint
+critical components are excluded.

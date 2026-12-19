@@ -1,0 +1,67 @@
+\section{Balanced and critical disks}\label{sec:cylinder}
+
+\subsection{Conventions on disks}
+Fix $r,s\ge3$. We use the genus-zero theory of $x^r+y^s$
+of Gross, Kelly and Tessler \cite{GKT}, abbreviated GKT.
+Interior markings have distinct labels $i\in J$,
+twists $(a_i,b_i)$ with $0\le a_i\le r-2$ and
+$0\le b_i\le s-2$, and descendent degrees $d_i$.
+A boundary marking alternating only for the first or only for
+the second grading is called an $r$- or an $s$-tail, respectively.
+A root alternates for both. These types have twists
+$(r-2,0),(0,s-2),(r-2,s-2)$. We use the moduli spaces with
+unnumbered boundary markings and all cyclic orders.
+
+Write $M_\Gamma$ for the partial compactification
+$\mathcal{PM}_\Gamma$ of \cite[Notation~3.1]{GKT}. On it the real
+descendent Witten bundle is
+\[
+ E_\Gamma=W_r\oplus W_s\oplus\bigoplus_{i\in J} L_i^{\oplus d_i},
+\]
+where $L_i$ is the complex cotangent line at the coarse interior
+marking. For a relevant smooth connected graph, call the difference
+of real rank and dimension its excess. A critical graph has no
+root and excess one. A balanced graph has one root and excess
+zero. Write $u=(u_1,u_2)$ for the numbers of single tails of a
+critical graph and $\kappa=(1,1)$. The vector $k=u-\kappa$ is
+its critical exponent. The conditions of \cite[Prop.~2.39]{GKT}
+are
+\begin{equation}\label{eq:crit}
+ k\ge0,\quad k\equiv\left(\sum a_i,\sum b_i\right)\bmod(r,s),
+ \qquad
+ \frac{k_1}r+\frac{k_2}s=
+ \sum_i\left(\frac{a_i}r+\frac{b_i}s+d_i-1\right).
+\end{equation}
+The balanced exponents have one more on the right and count
+single tails directly. We call each admissible pair of single
+tail counts on fixed labels and degrees a \emph{profile},
+specifying whether the graph is critical or balanced.
+The coefficient of the potential at a balanced exponent
+on $n=|J|$ labels is $(-1)^{n-1}$ times the signed
+zero count on the balanced space.
+
+A canonical multisection satisfies the strong positivity and
+boundary assembly conditions of \cite[Defs.~3.18, 3.27--3.28]{GKT}.
+Canonicity in this sense permits choices. Let $\Delta$ be the
+signed weighted zero count on a critical cylinder $[0,1]\times
+M_\Gamma$, with increasing time first. Under a change supported
+in the smooth interior of this graph, with the boundary data of
+affected graphs reassembled, the infinitesimal generator in the
+square-zero label variables is
+\begin{equation}\label{eq:jump}
+ (-1)^{n+k_2}\Delta\, t_J D_u,\qquad
+ D_u z^m=\det(m,u)z^{m+u-\kappa},\qquad t_J=\prod_{i\in J}t_i .
+\end{equation}
+Here $z^m=x^{m_1}y^{m_2}$. We use the action including the
+admissible torus terms \cite[Prop.~1.4]{I}, \cite[Lem.~2.5]{II}. On a fixed maximal
+support $J$ only the empty potential $x^r+y^s$ is affected by
+this generator. Indeed the invariant changes at $k+(0,s)$ and
+$k+(r,0)$ are
+\[
+ (-1)^{k_2}s u_1\Delta,\qquad (-1)^{k_2+1}r u_2\Delta
+\]
+by \cite[(5.22)--(5.25)]{GKT}, including the empty disk count
+$-1$. This proves the convention in \eqref{eq:jump}. With
+actual tail counts in \cite[(5.52)--(5.54)]{GKT}, the parameter
+there is $-\Delta$ in this convention
+\cite[Rem.~2.3]{II}.

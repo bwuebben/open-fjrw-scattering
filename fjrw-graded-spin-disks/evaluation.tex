@@ -1,0 +1,125 @@
+\section{Evaluation on a rooted disk}\label{sec:eval}
+
+\subsection{Spin lines and the two sets of evaluations}
+Write $r_1=r,r_2=s$.
+The coarse double $C$ of a smooth disk is a projective line.
+Its real locus separates the chosen half from its conjugate.
+Write $p_i$ for the distinct labelled marks of the chosen half,
+$k_i=(a_i,b_i)$ for their twists, and
+\[
+ 0\le k_{ic}\le r_c-2,\qquad
+ h_c=\sum_i k_{ic},\qquad
+ D_c=\sum_i k_{ic}[p_i],\qquad c=1,2 .
+\]
+The $r$-tails have type $1$ and the $s$-tails type $2$.
+We start with one root $b$ and $h_c$ single
+tails of type $c$, with divisor $T_c$. Assume stability and take
+all cyclic orders. The congruences and grading condition of
+\cite[Prop.~1.26, Obs.~2.26]{GKT} hold.
+
+Here is one source of this rooted disk. Put
+$\kappa=(1,1)$ and $h=(h_1,h_2)$. With first descendents on
+all the interior labels the rootless graph with single counts
+$h+\kappa$ is critical, meaning its bundle rank exceeds its
+dimension by one \cite[Prop.~2.39]{GKT}. Split off adjacent
+tails of opposite types onto a three-pointed disk. The half-node
+on that disk has zero twists and the other half-node becomes
+the root on the main component. This is the exchange boundary
+of \cite[Def.~1.54, Rem.~1.55]{GKT}. The three-pointed disk
+has Witten rank zero. On the normalization the main component
+has exactly the data above. With all first descendents it has
+excess two. None of the orientation comparisons below requires
+it to have excess zero.
+
+Write $S_c$ for the coarse twisted spin line and
+$J_c=K_C\otimes S_c^\vee$. The coarse spin equation is
+\begin{equation}\label{eq:root}
+ S_c^{\otimes r_c}\simeq K_C\big(-D_c-\overline D_c
+                 -(r_c-2)(T_c+[b])\big).
+\end{equation}
+This is \cite[Prop.~1.6, (1.11)]{GKT}. In particular $D_c$
+is the part on the chosen half of the zero scheme of
+$S_c^{\otimes r_c}\to K_C$. The complexification $W_c$ of
+the real Witten space is $H^0(C,J_c)$ by
+\cite[\S2.2.1, Def.~2.11]{GKT}. In fact, in an orbifold
+coordinate $x=t^d$, invariant generators of the spin line and
+its dual tensored with the canonical line have factors $t^m$
+and $t^{d-1-m}dt$ for $0\le m<d$. Their product is $dx/d$.
+Thus the displayed coarse $J_c$ is the correct line for
+evaluation even at a twisted marking. In particular the upper
+interior summand of the cokernel of $S_c^{\otimes r_c}\to K_C$,
+tensored with $S_c^\vee$, is $J_c|_{D_c}$. This description
+gives the algebra action used below directly from the spin map.
+
+\begin{lemma}\label{lem:evaluation}
+Both restriction maps
+\[
+ H^0(D_c,J_c|_{D_c})\ \longleftarrow\
+          W_c\ \longrightarrow\ \bigoplus_{x\in T_c}J_c|_x
+\]
+are isomorphisms. The left side uses the full jets along $D_c$.
+\end{lemma}
+\begin{proof}
+Equation \eqref{eq:root} gives $\deg S_c=-h_c-1$ and
+$\deg J_c=h_c-1$. Subtracting either divisor leaves degree
+$-1$, for which both cohomology groups vanish. This includes
+$h_c=0$.
+\end{proof}
+
+\subsection{The determinant of multiplication}
+The affine line $C-\{b\}$ has translation space
+$A^\vee$, where $A=H^0(C,K_C(2b))$.
+Indeed $dz$ spans $A$ for any coordinate $z$ with simple pole
+at $b$. For $y$ in this affine line the function
+\[
+                   t\longmapsto\frac{z(y)-z(t)}{dz}
+\]
+takes values in $A^\vee$ and is independent of $z$.
+Multiply by it on the left in Lemma~\ref{lem:evaluation} and
+transport the operator to the right. Denote this map from the
+sum of tail fibers to itself tensored with $A^\vee$ by $M_c(y)$.
+It is complex linear and generally mixes the tail fibers.
+
+To convert the determinant to a one-form, take a nonzero
+element $\gamma_c$ of the line
+\begin{equation}\label{eq:frame}
+             T_b C\otimes\bigotimes_{x\in T_c}K_C|_x
+                       \simeq A^{\otimes(h_c+1)} .
+\end{equation}
+Each finite factor is identified by evaluation. At the root
+use the leading polar term, with the convention that $dz$
+corresponds to $-\partial/\partial(1/z)$ there. Thus there is
+one factor for every boundary marking alternating for $c$.
+These are complex frames. The real grading alone does not fix
+them. Define
+\begin{equation}\label{eq:F}
+                 F_c(y)=\gamma_c\det M_c(y)\in A .
+\end{equation}
+Evaluate this element of $A$ at $y$. In the trivialization
+$\gamma_c=C_c(dz)^{h_c+1}$ the resulting differential is
+\begin{equation}\label{eq:spectral}
+          F_c=C_c\prod_i(z-z_i)^{k_{ic}}\,dz,\qquad z_i=z(p_i).
+\end{equation}
+Indeed multiplication by $z$ on a jet of length $k_{ic}$
+has diagonal $z_i$ with nilpotent remainder. The determinant
+is one for a zero-dimensional space. The divisor of $F_c$ is
+$D_c-(h_c+2)[b]$. Under $z'=\lambda z+\beta$ the scalar becomes
+$\lambda^{-h_c-1}C_c$, as required by \eqref{eq:frame}.
+All these maps commute with isomorphisms of the framed disks.
+In families the restriction maps are bundle isomorphisms by
+the same vanishing, or directly by interpolation in a local
+coordinate.
+
+There is a second description using only the evaluation of
+sections. The map
+\[
+ H^0(C,J_c(b))\longrightarrow H^0(D_c,J_c(b)|_{D_c})
+\]
+has a one-dimensional kernel. The zero divisor of each nonzero
+element is $D_c$. Identifying $J_c(b)$ with $K_C((h_c+2)b)$
+up to a scalar gives the same projective differential.
+Consequently, after passage to these lines, the other boundary
+positions and the conjugate marks can be forgotten. In particular
+the projective construction can be evaluated on a smooth
+critical disk after choosing a boundary pole, without taking a
+limit to the exchange face.

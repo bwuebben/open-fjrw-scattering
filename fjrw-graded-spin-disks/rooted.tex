@@ -1,0 +1,326 @@
+\section{Chamber coefficients on rooted corners}\label{sec:transport}
+
+\subsection{A count with independent parameters}
+We recall the chamber convention of \cite[\S3]{IV}. Here
+$T_1,T_2$ are ordinary formal variables, one per type. In the
+evaluation plane use the rays in directions $-U$ carrying the
+slope-ordered factors of
+\[
+                 e^{-T_1D_X/2}e^{-T_2D_Y/2}
+\]
+in decreasing order of slope from left to right. The positive
+halves carry just the initial singleton factors. The chamber
+where both $\det(X,P)$ and $\det(Y,P)$ are negative is east,
+the opposite chamber west. Travel from east, using the inverse
+of each factor as its determinant becomes positive. The two
+paths around the origin agree by factorization. For $a,b\ge0$,
+$n=a+b>0$, let $\Theta$ be transport to a chamber $\mathfrak c$
+through order $n$, and put
+\[
+ B_{\mathfrak c}(m)=
+  2^n a!b!\,[T_1^aT_2^b z^{m+(a,b)}]\Theta(z^m).
+\]
+
+For $m\in\ZZ_{\ge0}^2$ take a smooth balanced disk with single
+counts $m$ as the leftmost leaf. Such disks exist. Use $m_1$
+interior twists $(1,0)$ and $m_2$ twists $(0,1)$ on new labels
+with total descendent degree $m_1+m_2-1$ if $m\ne0$, or one
+primary of twist $(0,0)$ for $m=0$. The congruences and rank
+condition are those of \cite[Prop.~2.31]{GKT}.
+Fix this disk, with its determinant line as a reference.
+
+Choose a path from east crossing the intervening directions
+once each, all from negative to positive determinant.
+Use either the negative rays in decreasing slope order or
+the positive rays in increasing slope order, stopping in
+$\mathfrak c$. At a crossed negative ray use the admissible trees in its
+direction on any subset of ordinary labels, with fixed generic
+orders as in Section~\ref{sec:phases}. This includes singletons.
+At a crossed positive ray use only singletons. At each crossing
+choose a collection of trees on disjoint labels and attach them
+in succession along the path from the balanced leaf. Use every
+label once in all. Fix any order for parallel trees at the same
+crossing. Count all histories of this construction. In particular
+a joining with determinant zero is allowed.
+
+For each critical leaf take a transverse homotopy with a single
+smooth zero of weight $1/2$, positive on $X$ and negative on
+$Y$. These signs give generator $-D_{u_i}/2$ in
+\eqref{eq:jump}. They can be realized in any small ball with
+trivial isotropy by the construction of
+\cite[Lem.~5.17]{GKT}. Explicitly, contract the old normalized
+branches to a common constant inside the ball by choosing a
+missed antipode at its center. On a smaller ball interpolate on
+half the weight as in \eqref{eq:section}, with all spatial
+coordinates in place of its last two blocks. This gives one
+zero of the required sign. More generally one may take any
+finite transverse counts on the free smooth loci with these
+signed totals.
+
+On every normalized corner take the product of the critical
+cylinders, one time per ordinary leaf, and the external sum of
+their sections. This is a section of the restriction of the
+parent bundle modulo the fixed balanced summand. Take the
+product zero orientation on these already parametrized
+cylinders, multiplied by the spatial comparison sign
+\eqref{eq:rooted}. Equivalently, first use the leaf product
+convention for the time and bundle factors, then compare the
+spatial determinant with the parent after removing the ordered
+normals. In particular we insert the time lines in the order
+$(dt_1\,o_1)\cdots(dt_n\,o_n)$ after removing the balanced
+line. This specifies the count, denoted by
+$Z_{\mathfrak c}(m)$. If the balanced leaf admits a transverse canonical
+section of signed count one with zeros on the free smooth locus,
+one may instead include that factor in the product.
+
+\begin{samepage}
+\begin{theorem}\label{thm:cornercount}
+For every such balanced input,
+\[
+                   Z_{\mathfrak c}(m)=2^{-n}B_{\mathfrak c}(m).
+\]
+This signed count is independent of the orders of parallel
+attachments, the leaf representatives and their cyclic orders.
+\end{theorem}
+\end{samepage}
+\begin{proof}
+The leaf counts multiply to $(-1)^b2^{-n}$. The parity in
+\eqref{eq:rooted} is $(-1)^b$. All remaining signs are the
+ordered flag signs. At each ordinary vertex summing them gives
+the positive determinant of the two sibling directions. At an
+attachment to a balanced disk of current single counts $r'$ the
+sum is $\det(r',u)$ for the attached direction $u$, and the new
+counts are $r'+u-\kappa$. This follows by summing from the top
+down, since the number of surviving tails of each type is fixed
+at every step.
+
+Replace $T_1,T_2$ by sums of distinct square-zero variables.
+We recall why the logarithm of an inverse ordered factor
+is the sum of the ordinary tree contributions
+$2^{-|I|}t_I D_{U_I}$ times the products of their determinants
+\cite[Thm.~2.3]{IV}. Sweep the leaf lines from right to left,
+reading factors from bottom to top. At an intersection
+of directions $u,v$ with $\det(u,v)>0$, the two factors
+exchange order. For disjoint supports the exchange is
+\[
+ e^{-c D_u}e^{-d D_v}
+  =e^{-d D_v} e^{-cd\det(u,v)D_{u+v-\kappa}} e^{-c D_u},
+\]
+where $c,d$ include the corresponding label monomials. Indeed
+$[D_u,D_v]=-\det(u,v)D_{u+v-\kappa}$ and all higher brackets
+repeat a label. Overlapping supports commute. Draw the new
+factor on the output ray extending left from the intersection.
+This gives exactly the positive length condition of
+Section~\ref{sec:phases}. The new factor commutes with both
+parents and can be placed according to its own slope.
+
+For completeness, the finite collection of possible subtree
+lines has no triple concurrence on pairwise disjoint sets of
+labels for generic offsets. Translating all lines of one
+subtree translates its output independently of the other two.
+Thus at a multiple intersection each new factor commutes with
+all factors there, including other new ones. Reversing the
+order of slopes counts each disjoint crossing pair once.
+At the end of the sweep the slopes decrease from left to right
+in the product. This recovers the ordered factors, unique since
+in each successive total degree the remaining error splits
+uniquely by direction. Inversion gives the asserted positive
+tree weights. On a positive half only the singleton occurs.
+
+Summands in one direction commute. Exponentiating selects
+unordered collections of disjoint trees. The action on the
+current monomial supplies exactly the attachment determinant
+and shift. Extracting the full label monomial supplies the
+factorials in the assertion.
+\end{proof}
+
+\begin{example}\label{ex:theta}
+In the chamber of $P_*=(-3,-2)$ only the $Y$ and diagonal
+directions have been crossed through degree two. Take $a=b=1$
+and $m=(0,1)$. The balanced disk with one primary of twist
+$(0,1)$ has signed count one by \cite[Thm.~5.1]{GKT}.
+The diagonal is the only possible attachment using both labels.
+There are five choices at the ordinary node and two at the
+balanced node. Both of the latter have negative flag sign.
+Thus eight histories contribute $-1/4$ and two contribute
+$1/4$, giving $-3/2$. To relate this to theta functions, recall
+the two annuli of \cite[\S8]{IV} in the wall structures for
+$(4,4)$ and $(3,6)$. Their monodromy on exponents is
+\[
+ K_\nu=\begin{pmatrix}-1&2\\-\nu&2\nu-1\end{pmatrix},
+        \qquad \nu=10,20
+\]
+respectively. The theta function for the orbit of $(0,1)$
+is the transport of the eastern sum
+$\sum_{j\in\ZZ} z^{K_\nu^j(0,1)}$, with exponents read as
+column vectors. Only the input $(0,1)$ contributes to
+$T_1T_2 z^{(1,2)}$ since the shift is $(1,1)$
+\cite[Cor.~8.2]{IV}. Thus the coefficient is $-3/2$ on each
+annulus.
+Here the count is on the critical cylinders over the normalized
+corners, with a fixed balanced input. The same value results
+after including the balanced zero count.
+\end{example}
+
+For arbitrary integral $m$ the normalized coefficient is a
+polynomial of total degree at most $n$ in $m$. Each application
+of a derivation consumes at least one label and contributes an
+affine factor. Hence Newton interpolation on
+$\{0,\ldots,n\}^2$ expresses $2^{-n}B_{\mathfrak c}(m)$ as an
+integral linear combination of these disk counts, since binomial
+coefficients of integral arguments are integral. A negative
+exponent need never be interpreted as a number of markings.
+
+\subsection{A range with individual lifts}
+For some balanced inputs there is a further interpretation
+without interpolation. Use the weighted residue map of
+\cite[Thm.~3.1]{IV} on distinct nonzero finite marks, with
+$P,Q$ as in \eqref{eq:paired} but without affine normalization.
+Put $h=m_1-2m_2,\ k=2m_1-m_2$. The entries are
+\begin{equation}\label{eq:weighted}
+ \left(p_i^{-h}Q(p_i)^2/P'(p_i)\right)_i,\qquad
+ \left(q_j^kP(q_j)^2/Q'(q_j)\right)_j .
+\end{equation}
+For a generic rational point $P_*$ of $\mathfrak c$ take target
+orders $\eta_i-R\det(X,P_*)$ and $-\eta_j+R\det(Y,P_*)$,
+with fixed generic rational offsets and sufficiently large
+integers $R$. Use generic leading constants. A specializing
+solution has all its marks tending to zero.
+
+A central crossing is an intersection with a wall through
+the origin, including its continuation by the identity if
+one half is absent. For displaced crossings replace the
+singleton lines by $\det(u_i,P)=\eta_i$. At every admissible
+intersection of two disjoint trees draw the negative output
+ray from that intersection as in Section~\ref{sec:phases}.
+These lines and rays separate parallel contributions to the
+same central crossing. Compare their offsets after dividing
+the line equations by the first coordinate of their direction.
+
+\begin{proposition}\label{prop:positive}
+Suppose $m\in\ZZ_{\ge0}^2$ and
+\[
+                         m_1+1>2(m_2+b+1).
+\]
+There are $B_{\mathfrak c}(m)$ specializing solutions of
+\eqref{eq:weighted}. Take one fixed disk per critical leaf.
+Use the central crossings along the half-line from $P_*$
+in direction $m+(a,b)+\kappa$, read in reverse. Order parallel
+attachments by the corresponding displaced crossings for
+offsets $\eta_i$. There is a map from the histories used in
+Theorem~\ref{thm:cornercount} to these solutions with sum of
+flag signs $\prod_v\delta_v$ equal to one over every solution.
+The generic degree of \eqref{eq:weighted} is
+\[
+              \prod_{i=0}^{a-1}(h+i)\prod_{j=0}^{b-1}(k+2a-j).
+\]
+\end{proposition}
+\begin{proof}
+We give the changes in the degeneration argument of
+\cite[Thm.~3.1]{IV}, which treats $m_1>0,\ m_2<-b-1$.
+Insert a free leaf at zero of direction $m+\kappa$ with no
+equation. In \eqref{eq:evaluate} set the orders of $C$ to
+$RP_*$ and the leading units to one. Removing the scalar
+powers and inverting the second list gives \eqref{eq:weighted}.
+There is now a scale also at the top vertex with no quotient
+by dilation. Its order is positive exactly for the specializing
+solutions. As before, generic orders force binary trees.
+Order the children along the path from the free leaf with
+that leaf on the left. Contract the ordinary subtrees in the
+order matrix. This contributes the ordinary determinants and
+leaves a triangular matrix with diagonal $\det(u,r'+u)$ when
+an ordinary subtree $u$ attaches to current exponent $r'$.
+Here $r'=m+(i,j)$ with $0\le i\le a,\ 0\le j\le b$.
+Every $\det(r',u)>0$. Indeed all ordinary directions have
+slopes between $1/2$ and $2$ by \cite[Thms.~2.1, 2.3]{IV}
+and positivity of ordinary tree weights.
+
+The scale equations read backwards from $RP_*$ give a broken
+path. At an attachment it travels in direction $r'+u$, with
+$r'+u-\kappa$ the current backward exponent. A positive
+length leads to the line of a singleton or the negative output
+ray of a displaced ordinary subtree. One may pass or take this
+attachment. Conversely the consecutive intersections determine
+all lengths uniquely. The orders $\eta_i$ specify the displaced
+ordinary lines $\det(u_i,P)=\eta_i$.
+
+To compare the displaced and central crossings we need to
+keep the backward path away from the origin even as its
+direction changes. Choose
+$\theta$ strictly between the maximum slope of
+$m+(i,j)+\kappa$ in the indicated rectangle and $1/2$.
+All ordinary line forms decrease strictly along the backward
+path, as does $P_2-\theta P_1$. Complete missing halves by the
+identity. The first central crossing, if present, is away from
+the origin by genericity of $P_*$. All offsets and initial
+points of displaced rays are bounded. The first group is
+therefore within bounded distance of $R$ times this crossing,
+by uniform transversality for the finite list of velocities.
+On the right the first coordinate stays at least $cR$ for
+some $c>0$. On the left $P_2-\theta P_1$ stays below $-cR$.
+At any subsequent crossing $P_2=\lambda P_1+O(1)$ with
+$1/2\le\lambda\le2$, so in the latter case $P_1\le-c'R$
+for some $c'>0$. Thus all crossings stay on the same side
+and away from nonparallel intersections of the displaced lines.
+The order is the central order, with ties resolved by the
+parallel offsets. Coincident lines of the same direction
+require overlapping labels by genericity and cannot both
+be used. The signs at $P_*$ determine the lines met since all
+the forms eventually become negative. This proves the claimed
+correspondence with the selected trees, reading the path in
+reverse for the action. The determinant calculation and the
+simple lifting of Section~\ref{sec:phases} give the count.
+In the west $\det(u,P_*)>0$ for every ordinary attachment,
+so even unrestricted solutions have positive top order by
+$\det(u,r'+u)<0$. Acting first by the inverse singleton
+$X$ flow and then by the inverse $Y$ flow gives the degree.
+
+It remains to specify the map on the individual lifts.
+Compute $\epsilon_i$ in the entire planar order, including
+the free leaf first and all later ordinary subtrees. Use these
+corrected leaf arguments in the construction of
+Theorem~\ref{thm:flags} on each ordinary subtree, keeping
+its output loop. A singleton supplies its primitive loop.
+The straight phase equations on the path are solved from
+the top down. Given the outer phase $b_+$, initially zero,
+and the ordinary output loop $a'+s u$, one must solve
+\[
+                    b_++\sigma(r'+u)=a'+s u .
+\]
+The left side is the inner phase for the next step.
+This is the intersection of $b_++t r'$ with $a'+q u$
+under the invertible change $\sigma=t,\ s=q+t$.
+Use the word loop of the balanced component before this
+attachment, starting at a chosen point of the torus for the
+initial disk and at the preceding word crossing thereafter.
+Choose its initial coordinates distinct from the leaf
+coordinates. For every pair of endpoints fix a path once and for all,
+for instance by joining their representatives in $[0,1)^2$.
+Use that path from the balanced word base to $b_+$.
+For a fixed target lift only the earlier word choices enter
+this rule, since the prescribed lift already determines $b_+$.
+The ordinary base path is provided by the proof of
+Theorem~\ref{thm:flags}. The same lattice degree argument now
+gives signed multiplicity one for each intersection, since
+$\det(r',u)>0$. Fixing a target solution, sum first over the
+last attachment for each fixed earlier history, then over
+the preceding attachments and finally over ordinary histories.
+At each step the signed sum is one. This proves the refinement.
+\end{proof}
+
+\begin{example}
+Use the quartic empty balanced disk $m=(4,0)$ with $a=b=1$
+in the chamber of Example~\ref{ex:theta}. For orders $R,4R$
+write $\alpha,\beta,\gamma$ for the orders of $p,q,p-q$.
+Then $2\gamma-4\alpha=R,\ 2\gamma+8\beta=4R$.
+The specializing solution of the order equations has
+$\alpha=\beta=R/4,\ \gamma=R$. It gives $24$ lifts in
+coordinates $p,q-p$. The other possibility has
+$\gamma=\alpha=-R/2,\ \beta=5R/8$ and gives $16$ lifts in
+$p,q$. Indeed $\gamma=\beta\le\alpha$ is impossible.
+At the ordinary node there are five choices. At the balanced
+node there are eight, all positive. Hence $32-8=24$, and
+each of the $24$ specializing solutions receives signed
+multiplicity one. The equality of the raw number of histories
+and the full degree $40$ in this example plays no role.
+\end{example}

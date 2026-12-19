@@ -1,0 +1,116 @@
+\subsection{Two and three labels}\label{sec:mixed}
+
+A first descendent of twist $(a,b)$ has one critical profile
+$u=(a+1,b+1)$. Its two allowed endpoint monomials have
+coefficients $-s/u_2$ and $-r/u_1$, respectively, by
+\eqref{eq:moment}. Thus $c_u=-1/(u_1u_2)$.
+There is a closed two-label calculation whenever neither
+twist sum reaches the corresponding Fermat exponent.
+
+\begin{corollary}\label{cor:between}
+Let $u,v$ be two such first-descendent profiles with
+$\operatorname{slope}(u)<\operatorname{slope}(v)$.
+If the slope of $w=u+v-\kappa$ lies strictly between them,
+the two labelled coefficients on $w$ are
+\[
+       r_{11}=\frac{1}{u_2 v_1},\qquad
+       g_{11}=\frac{1}{u_1 v_2}.
+\]
+Here the two indices count the two different labels.
+\end{corollary}
+\begin{proof}
+In decreasing order $v$ acts before $w$. The coefficient on
+the first singleton is still at its minimum and the second
+has reached its maximum. The earlier attachment acts on the
+minimum and lands on the lower profile. The later one acts
+on the maximum and lands on the upper profile. Hence
+$F_H=F_L=0$. The moment of the sum of the singleton profiles
+is $w_1w_2/(rs)$ and their coefficients multiply to
+$rs/(u_2v_1)$. Since $D_1=w_1w_2$, this proves the first
+identity. The increasing order exchanges $u,v$.
+\end{proof}
+
+Take $X=(2,1),Y=(1,2)$, and use the labels $X,Y$ also
+for the corresponding first descendents. The two answers
+are $1$ and $1/4$ for every $r,s\ge3$. In the quartic case
+the calculation on the two balanced cylinders is
+\[
+\begin{array}{c|cc|ccc|rr}
+\text{first event}& C_X&C_Y&A& F_H& F_L& c_{XY}&\Delta_{XY}\\ \hline
+ Y&-4&-4&4&0&0&1&-1\\
+ X&-2&-2&1&0&0&1/4&-1/4
+\end{array}
+\]
+The columns $C_X,C_Y$ give the nonzero singleton coefficients
+at the cut. In either row the profile sum is $(5,5)$ with
+moment $1/4$. In particular the contribution $+1$ uses the
+product of two balanced degrees at a time when one singleton
+has changed and the other has not.
+
+To check the dependence on endpoint data, keep an unknown
+incoming coefficient $m$ of $xy^5$ and zero at $x^5y$.
+In the first row the $Y$ event changes the low coefficient
+by $-4$. The moment at the cut imposes $(m-4)/2=4$.
+This determines $m=12$. The mixed event adds $(-8,8)$ in
+the ordered basis $(xy^5,x^5y)$, and the last $X$ adds
+$(0,4)$. Omitting the mixed event gives $(8,4)$ instead
+of $(0,12)$. With $m$ free, eliminating just the low
+coefficient of $(m-4,4)$ would leave $(0,m)$. It is the
+open moment of the actual slice that specifies the missing
+number. Reordering the two singleton operators alone gives
+the mixed logarithm $-3/4$ by the bracket, with no one-block
+term. The actions on $x,y$ of a mixed coefficient $c$ are
+$2cx^2y,-2cxy^2$ at this order.
+
+For three quartic labels one also needs the cuts on equal
+pairs. We give the intermediate values in the original
+labelled variables. Write $R$ for decreasing and $G$ for
+increasing slope in time. In a tie use the singleton labels
+in their given order.
+\[
+\begin{array}{c|c|rrrr|r}
+ & &A&F_H&F_L&D&c\\ \hline
+ XX&R&21/4&15/4&0&3&1/2\\
+ XX&G&5&0&-7/2&3&1/2\\
+ YY&R&21/4&0&-15/4&3&1/2\\
+ YY&G&5&7/2&0&3&1/2\\
+ XXY,\ XYY&R&-18&0&0&6&-3\\
+ XXY,\ XYY&G&-3&0&0&6&-1/2
+\end{array}
+\]
+For instance in the first row both singletons have acted.
+Their maximum coefficients multiply to $4$, with moment
+$M(10,0)=21/16$. The second singleton acts on the first
+maximum, giving $5$ on the upper profile with moment $3/4$.
+In the next row both singletons act later. The first acts on
+the other minimum, giving $-14$ with moment $1/4$.
+
+For $XXY$ the decreasing order at the cut has singleton
+values $-4,-4$ for the two types, with $XX$ at $(2,4)$
+of value $20$ and $XY$ at $(5,1)$ of value $8$. The
+increasing order gives $-2,-2$ with $XX$ at $(6,0)$ of
+value $7$ and $XY$ at $(1,5)$ of value $2$.
+These follow by applying \eqref{eq:face} to the singleton
+and two-label events. The earlier proper events have only
+lower targets and the later ones only upper targets whenever
+the corresponding input is nonzero. In \eqref{eq:partition}
+the equal pair, the two mixed pairs and the discrete partition
+therefore give respectively
+\[
+       -30-2\cdot12+36=-18,\qquad
+       -21/4-2\cdot(3/2)+21/4=-3 .
+\]
+Exchanging axes and reversing time gives $XYY$ in the same
+slope order. Both the determinant and the time orientation
+change sign. In terms of critical zero counts the sign
+$(-1)^{3+u_2-1}$ is positive for $XXY$ and negative for $XYY$.
+
+For comparison with \cite[\S4.1]{IV}, write $T_i$ for the
+label variable used here and substitute $T_i=2t_i$ with
+$t_i$ the temporary variable of that calculation. The labelled values
+in degree three become $-24$ and $-4$. In the reversal formula
+the terms with two blocks give $10+16$, from the equal pair
+and the two mixed choices. The three singleton blocks give
+$-6$. Thus the three contributions are $-24+26-6=-4$ in
+each bidegree. The division by the factorial of the repeated
+type is made only on forgetting the labels.

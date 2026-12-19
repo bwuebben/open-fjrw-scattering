@@ -1,0 +1,82 @@
+\subsection{An obstruction to boundary assembly}
+
+We ask whether one may use the same cotangent equations up to
+a boundary face. We allow arbitrary variation of the scalar
+frames. In the following statement the common polynomial at
+two marks may itself vary from disk to disk. At each disk it
+must satisfy the two one-mark conditions of
+Section~\ref{sec:cotangent} used in Theorem~\ref{thm:braids},
+with a fixed finite degree.
+
+\begin{theorem}\label{thm:collapse}
+Suppose a cluster splits off away from the chosen boundary pole.
+Let $i$ be a mark in the cluster and $j$ an exterior mark of
+the same elementary type. Suppose their cotangent projections
+are given by the same homogeneous one-mark polynomial on
+a sequence of smooth disks tending to a general point of the
+face. If the projection at $j$ stays bounded, the projection
+at $i$ converges to the multiset supported at zero.
+Consequently continuous assembly by external sums is impossible
+if the disk carrying $i$ must itself have a projection of this
+class with nonzero leading terms.
+\end{theorem}
+
+\begin{proof}
+Use regular cotangent frames on the two components. Write
+$a,b$ for the numbers of marks in the cluster of the type
+of $i$ and of the other type. With $\tau$ the coarse smoothing
+parameter, \eqref{eq:spectral} gives
+\[
+       |f_i/f_j|\asymp|\tau|^{a+1},\qquad
+       |g_i/g_j|\asymp|\tau|^{b+1}.
+\]
+Indeed the first jet has $a-1$ differences and two differentials
+in the rescaled coordinate, and the value has $b$ differences
+and one differential. The scalar frames cancel. For
+$Ag\pm B\sqrt f$, boundedness of both exterior signs bounds
+$Ag_j$ and $B\sqrt{f_j}$ separately, proving collapse in
+this case.
+
+In general take an irreducible factor of degree $e$ at the given
+disk. As in Theorem~\ref{thm:braids}, its cover after normalization
+over $t=f/g^2\ne0$ is connected and unramified. Put
+$t=\lambda^e$. Its $e$ roots, with multiplicities even at
+coincidences, have the form
+\[
+                    g h(\zeta\lambda),\qquad \zeta^e=1 .
+\]
+Here $h$ is holomorphic on $\CC^*$. It is bounded at zero
+by monicity at $g=1$. To bound it near infinity, rescale
+the pair $(\lambda^e,1)$ to $(1,\lambda^{-e/2})$ using
+homogeneity. The roots there are bounded, so $h$ is a
+polynomial of degree at most $e/2$. These two bounds need
+only hold for the individual polynomial.
+
+If all exterior values have modulus at most $K$, discrete
+Fourier inversion bounds every term
+$g_j h_l\lambda_j^l$ by $K$, where $h_l$ is the coefficient
+of degree $l$. At $i$ the corresponding term has modulus at most
+\[
+                 K |f_i/f_j|^{l/e}|g_i/g_j|^{1-2l/e}.
+\]
+All terms tend to zero uniformly over the factors since the
+degree is bounded. Finally $h$ is not identically zero by the
+axis condition and cannot vanish at all $e$ distinct arguments
+over any nonzero $t$. Thus a projected rule of this class on
+the separated disk cannot have all its values zero.
+\end{proof}
+
+For example take a critical disk with two first-type and one
+second-type marks. Write $H,V$ for the two tail types. Glue
+the near critical word $(H,H_{\rm node},V)$ to the far word
+$(V_{\rm node},H,H,V)$, with one first-type mark on the
+near disk and one mark of each type on the far disk. The
+smoothed word is $HHHVV$ with a distinguished first $H$
+on the near disk. This is a Neveu--Schwarz face with both
+disks stable, no forgotten tails and the external sum on the
+normalization. The two first-type projections suffice for the
+contradiction. The argument permits the two-mark exception of
+Theorem~\ref{thm:braids}. It applies to the actual marginal
+multisets along the given sequence. A rule used only near
+interior zeros, or one with different polynomials on the two
+sides of the cut, need not have this property.

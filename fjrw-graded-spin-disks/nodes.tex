@@ -1,0 +1,110 @@
+\section{Orders at a disk splitting}\label{sec:nodes}
+
+Put $u_i=k_i+\kappa$ and $U_I=\kappa+\sum_{j\in I} k_j$.
+For a general twist we take the character of
+Proposition~\ref{prop:local}, undoing the sign $\sigma(u_i)$.
+The scalar is the leading coefficient at $p_i$ of
+$F^{-u_{i2}}G^{u_{i1}}$. Indeed its order is $b_i-a_i$
+and its power of $K_C$ is $a_i-b_i$, so the two coordinate
+weights cancel. Formula \eqref{eq:spectral} gives
+\begin{equation}\label{eq:unit}
+ E_i=C_1^{-u_{i2}}C_2^{u_{i1}}\prod_{j\ne i}
+                   (z_i-z_j)^{\det(u_i,k_j)} .
+\end{equation}
+This recovers the evaluation of \cite[\S2]{IV}. For the
+two elementary twists one has $E_p=R_p$, $E_q=R_q^{-1}$.
+All positive integral contacts can also be obtained by grouping
+elementary marks with prescribed multiplicities and using the
+resulting divisors on the affine line. The latter operation
+does not require that a large multiplicity be an allowed
+twist at one smooth spin marking.
+
+\begin{proposition}\label{prop:cluster}
+Let a cluster $I$ split off away from $b$, in a coarse
+smoothing coordinate $\tau$. Use frames regular and nonzero
+in $A^{h_c+1}$ on the component of $b$. For $i\in I$,
+\[
+         \operatorname{ord}_\tau E_i=\det(u_i,U_I).
+\]
+For $i\notin I$ the order is zero. The order for $i\in I$
+is the sum of the relative orientation signs of complementary
+gluings of a critical disk of counts $U_I$ to an auxiliary
+critical disk of counts $u_i$, in this order.
+\end{proposition}
+\begin{proof}
+At a general point of the divisor one has
+$z_j=z_0+\tau w_j+O(\tau^2)$ for $j\in I$ with distinct
+$w_j$. The other points stay distinct and away from $z_0$.
+In \eqref{eq:unit} the order is
+$\det(u_i,\sum_{j\in I\setminus\{i\}} k_j)
+=\det(u_i,U_I)$. Equivalently the pullbacks of the two
+differentials have factors $\tau^{U_{I1}},\tau^{U_{I2}}$
+on the rescaled component, the extra one coming from $dz$.
+This gives the same calculation successively for nested
+clusters.
+
+By Proposition~\ref{prop:node} the signed count of the
+ordered gluings is $-\det(U_I,u_i)=\det(u_i,U_I)$.
+\end{proof}
+
+For an actual boundary splitting on the rooted disk, choose
+the far component to be critical with counts $U_I$, including
+its half-node, and the near one rooted with single counts
+$\sum_{j\notin I}k_j$, including the complementary half-node.
+This is possible when the near side has an available single
+tail, in particular for every nonempty proper cluster of the
+elementary twists if all cyclic orders are allowed. One can
+use a real center $z_0$ and upper half-plane $w_j$ in this
+case. The auxiliary disk in the sign computation is a separate
+copy, not the near component of the degeneration. The formula
+also holds on the complex configuration space without a
+realization of a particular splitting by boundary flags.
+
+The frame convention matters. If $f_c$ single tails of type
+$c$ lie on the far component, $dz$ evaluates as $\tau\,dw$
+there to first order. A frame regular in the product of the
+individual tail cotangents in \eqref{eq:frame} instead has
+scalar of order $-f_c$ in the root coordinate. This adds
+$u_{i2} f_1-u_{i1} f_2$ to the stated order.
+All orders are measured on the coarse family.
+
+\begin{corollary}\label{cor:rigidity}
+On the affine configuration space of $n$ distinct labelled
+points with both scalar coordinates nonzero, a regular
+nowhere-vanishing function of the character of $E_i$ and the
+orders of Proposition~\ref{prop:cluster} on pair diagonals
+is a constant multiple of $E_i$. For two labels use the
+dilation weight with fixed scalars in place of the total
+collision order.
+\end{corollary}
+\begin{proof}
+The coordinate ring is a polynomial ring localized at the
+scalars and all pair differences. These are pairwise
+nonassociate primes after choosing one order for each
+difference. Unique factorization gives the assertion.
+For two points there is only one difference.
+\end{proof}
+
+\begin{example}
+For $p_1=0,p_2=1,q_1=v,q_2=w$ the two same-type ratios are
+\[
+ -\left(\frac{vw}{(1-v)(1-w)}\right)^2,\qquad
+ -\left(\frac{v(1-v)}{w(1-w)}\right)^2 .
+\]
+A mixed pair approaching each other gives order two in the
+corresponding residues. Two disjoint mixed collisions can
+approach with arbitrary relative speed. Thus a projective
+list may have different limits at their intersection,
+as in \cite[Prop.~2.4]{IV}. The order formula is a
+divisorial statement.
+\end{example}
+
+An extra divisor of multiplicities $m_1,m_2\ge0$ at the
+origin multiplies $F,G$ by $z^{m_1},z^{m_2}$ in a fixed
+coordinate. The two residue lists acquire factors
+$p^{2m_2-m_1}$ and $q^{2m_1-m_2}$, respectively. Thus the
+weighted equations for chamber transport follow from the
+same operations. Signed multiplicities at the origin give a
+meromorphic extension of this calculation to Laurent inputs.
+Negative multiplicities have no interpretation here as
+effective spin twists.

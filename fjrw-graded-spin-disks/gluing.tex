@@ -1,0 +1,147 @@
+\section{The determinant and the residue pairing}\label{sec:glue}
+
+\subsection{Complementary boundary markings}
+Take an auxiliary rootless critical disk on disjoint labels with
+single counts $u=(u_1,u_2)$, both positive. Such a disk can be
+made from $u_1-1$ first descendents of twist $(1,0)$ and $u_2-1$
+of twist $(0,1)$, or from a single first descendent of twist
+$(0,0)$ for $u=\kappa$. Keep the individual occurrences of
+boundary markings. For every single tail of the rooted disk and
+every complementary tail of the auxiliary disk, glue the two
+points. The twists add to $(r-2,s-2)$, with precisely one
+alternating branch in each grading. These are genuine
+Neveu--Schwarz faces. The normalization on the open stratum
+is the product of the two moduli spaces and the Witten bundles
+split there \cite[Notation~2.13, Prop.~2.14(i)]{GKT}.
+We can count on fixed disks with trivial stabilizers, or work
+with numbered tails before taking the quotient.
+
+Give each gluing the sign comparing the parent orientation
+with the outward normal followed by the rooted and then the
+rootless orientations. With
+$\sigma(u)=(-1)^{u_2-1}$, the signs are
+\begin{equation}\label{eq:signs}
+ \begin{array}{c|cc}
+     \text{type on the rooted disk}&1&2\\ \hline
+     \text{number of partners per tail}&u_2&u_1\\
+     \text{comparison sign}&\sigma(u)&-\sigma(u)
+ \end{array}
+\end{equation}
+by \cite[Notation~2.57, Thm.~2.58(2)]{GKT}. In that formula
+$K_2$ includes the half-node. Cotangent summands have even real
+rank and leave the signs unchanged.
+
+For each fixed auxiliary flag, take the direct sum of the
+evaluation lines of all its possible partners. This sum carries
+$M_c(y)$ from Section~\ref{sec:eval}, where $c$ is the partner
+type. There is one copy of the entire operator per auxiliary
+flag, rather than a restriction of the operator to one tail
+fiber. For a positive sign use the determinant and for a negative
+sign the reciprocal section of the dual line, first where the
+determinant is nonzero and then by meromorphic continuation. This is the determinant of a virtual difference
+of spaces. Equivalently it is the determinant on the positive
+direct sum divided by that on the negative direct sum.
+Use \eqref{eq:F} to give each block its differential normalization.
+For a zero-dimensional block this retains just the frame.
+
+Write $\mathcal V_u$ for the resulting meromorphic tensor.
+This defines an operation on the Witten evaluations and
+oriented gluing correspondence. GKT supplies the evaluations
+and relative signs, while the formation of this determinant is
+an additional construction.
+
+\begin{theorem}\label{thm:pair}
+For the two elementary critical disks $X=(2,1)$ and $Y=(1,2)$
+the tensors $\mathcal V_X,\mathcal V_Y$ are meromorphic vector
+fields. Suppose the interior markings have just the twists
+$(1,0)$ and $(0,1)$, both present. Write $P$ and $Q$ for
+the monic polynomials of their respective positions in $z$.
+At the marks of the corresponding type the vector field has
+a simple zero. The reciprocals of its linearizations are
+\begin{equation}\label{eq:res}
+ R_p=\frac{C_2^2}{C_1}\frac{Q(p)^2}{P'(p)},\qquad
+ R_q=\frac{C_1^2}{C_2}\frac{P(q)^2}{Q'(q)} .
+\end{equation}
+Equivalently these are the local duality pairings of the
+opposite differential with itself on the two spin zero schemes.
+The two projective lists are independent of the frames.
+Over each point of a general projective fiber with nonzero
+entries there are exactly three frame pairs for any specified
+representatives of the two lists.
+\end{theorem}
+\begin{proof}
+Write $F=F_1$ and $G=F_2$. Multiplication of the signed
+determinants in \eqref{eq:signs} gives
+\begin{equation}\label{eq:virtual}
+            \mathcal V_u=(F^{u_2}G^{-u_1})^{\sigma(u)}.
+\end{equation}
+Thus $\mathcal V_X=F/G^2$ and $\mathcal V_Y=G/F^2$.
+Both are meromorphic sections of $K_C^{-1}$. At a simple
+zero of a vector field $v(t)\partial_t$, the endomorphism of
+the tangent line is multiplication by $v'(0)$ and
+$\operatorname{Res}_0(dt/v(t))=1/v'(0)$. Substituting
+\eqref{eq:spectral} gives \eqref{eq:res}.
+
+For the duality description fix the finite zero divisor $D$
+of $F$. Multiplication of two sections $\alpha,\beta$ of
+$K_C|_D$ followed by division by $F$ gives a well-defined
+principal part in $K_C(D)|_D$. Indeed changing either local
+lift by a multiple of $F$ changes the quotient by a regular
+form. Take its residue at a point of $D$. This is the local
+trace pairing, nondegenerate since at a zero of order $m$
+it pairs powers $t^i,t^{m-1-i}$ with a nonzero leading
+coefficient and vanishes for higher total powers. At a simple
+zero $p$ it is the scalar
+\[
+                    \frac{\alpha(p)\beta(p)}{dF(p)} ,
+\]
+where $dF(p)$ denotes the first jet of a section vanishing at
+$p$, in $K_C|_p^{\otimes 2}$. Applying it to $G,G$ gives the
+first list. Exchanging the two spin lines gives the second.
+This construction of the squares does not use
+\eqref{eq:signs}.
+
+Finally the map on the scalar pair is
+$(C_1,C_2)\mapsto(C_2^2/C_1,C_1^2/C_2)$.
+For any two prescribed nonzero multipliers, elimination gives
+a cubic with three distinct roots. The kernel is
+$\{(\zeta^2,\zeta):\zeta^3=1\}$. It acts on the frames.
+It is unrelated to isotropy of the smooth graded disk, which
+is trivial for fixed markings by \cite[Prop.~1.26]{GKT}.
+\end{proof}
+
+\subsection{Local uniqueness}
+There is little freedom in realizing the same characters by
+other local formulas. Take germs of two differentials at a
+mark, of exact orders $a_i,b_i$, and put
+$u_i=k_i+\kappa$. A local rule of finite order is a scalar
+function of a finite jet of the two germs, independent of
+the choice of local parameter. The domain includes the pure
+monomial germs of the indicated orders. We assume continuity
+on this domain. Its character is $(l_1,l_2)$ if rescaling the
+two differentials by $\lambda_1,\lambda_2$ multiplies the
+value by $\lambda_1^{l_1}\lambda_2^{l_2}$.
+
+\begin{proposition}\label{prop:local}
+For character $(-u_{i2},u_{i1})$ there is a unique such rule
+with value one on $(t^{a_i}dt,t^{b_i}dt)$. For the opposite
+character it is the reciprocal. In particular the signed
+characters of the inverse determinants force
+\eqref{eq:res} for the elementary types.
+\end{proposition}
+\begin{proof}
+Write the leading coefficients as $f_0,g_0$ and first make
+them one. Pull back by $t\mapsto\lambda t$ and restore the
+leading coefficients to one by rescaling by
+$\lambda^{-u_{i1}},\lambda^{-u_{i2}}$. The character cancels.
+As $\lambda\to0$ the normalized jets converge to the pure
+monomials. Undoing the initial normalization gives
+$f_0^{-u_{i2}}g_0^{u_{i1}}$. This expression is independent
+of the local parameter since the leading coefficients
+transform with weights $u_{i1},u_{i2}$. For the inverse of
+\eqref{eq:virtual} use this rule to the power $\sigma(u_i)$.
+\end{proof}
+
+The local hypothesis excludes multiplication by global
+cross-ratios. Below we give a separate characterization by
+orders on the configuration space.

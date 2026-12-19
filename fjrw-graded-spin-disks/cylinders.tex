@@ -1,0 +1,160 @@
+\section{Realizations in the smooth locus}\label{sec:realizations}
+\subsection{A slice in smooth disk moduli}
+
+Suppose $d_i\ge1$, $l=u_1+u_2\ge4$. Take the cyclic component
+with one run of $r$-tails followed by one run of $s$-tails.
+The start of the first run distinguishes a tail. Send it to
+$\infty$ and the next two boundary points in cyclic order to
+$0,1$ in the upper half-plane $\mathbb H$. Denote by $B$ the
+remaining ordered boundary coordinates. We have a chart on the
+whole smooth component
+\begin{equation}\label{eq:chart}
+ M^\circ=\mathcal B\times\operatorname{Conf}_n(\mathbb H),
+ \qquad \mathcal B=\{1<B_1<\cdots<B_{l-3}\}.
+\end{equation}
+Here configurations are ordered by the labels. The cyclic word
+has no nontrivial rotational symmetry. The graded lifts exist by
+\eqref{eq:crit} and are unique up to isomorphism. There is no
+isotropy on this chart by \cite[Prop.~1.26, \S2.1]{GKT}.
+We denote the interior positions by $z_i$, now using $z$ as a
+coordinate on the double.
+
+Take one copy of each $L_i$, and call the remaining bundle $E'$.
+Its rank is $l-2$ since $\dim M^\circ=2n+l-3$. It is trivial on
+this chart. Indeed $dz$ frames the cotangent lines. The fiber of
+a Witten summand of positive rank $h$ consists of the real
+invariant sections of the corresponding $J$-line on the double
+\cite[\S2.2.1]{GKT}. On $\PP^1$ the space of complex sections of the coarse
+line has dimension $h$, so the line has degree $h-1$.
+Evaluation at $h$ distinct ordinary real points in $(-\infty,0)$
+is an isomorphism by the zero bound. At these points the grading
+orients each real evaluation line, which we frame using a metric.
+This gives a smooth real frame on the whole component.
+One can reverse a real coordinate to prescribe the sign relative
+to the canonical relative orientation \cite[Def.~2.54]{GKT}.
+
+\begin{lemma}\label{lem:slice}
+Let $V$ be a smooth parameter manifold. In an open subset of
+$V\times\operatorname{Conf}_n(\mathbb H)$ suppose that $n$
+complex-valued equations $F_\xi(z)=0$ are smooth and their
+real Jacobian in $z$ has positive determinant at every solution. Suppose
+their solution set is proper over $V$. Fix $B^0\in\mathcal B$.
+From a fixed nowhere-zero critical multisection belonging to a
+transverse canonical family one can construct critical homotopies
+depending smoothly on $\xi\in V$ with the following properties.
+\begin{enumerate}
+\item They are unchanged off a closed subset of $V\times M^\circ$
+proper over $V$. Each parameter gives a canonical cylinder with
+its original spatial boundary data.
+\item The complete zero set on the cylinder is
+\[
+             t=t_0,\qquad B=B^0,\qquad F_\xi(z)=0 .
+\]
+All zeros are transverse, at a common interior time, with any
+one prescribed sign and common rational weight $0<w\le1$.
+Near them the complex equations are the components in the
+chosen $L_i$ frames.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Use the above frame to identify the critical bundle with
+$\RR^{2n+l-2}$. Over the slice $B=B^0$ the normalized branches
+of the starting multisection have images of measure zero on
+the unit sphere, by Sard's theorem since $2n<2n+l-3$.
+Countably many local presentations suffice. Choose a unit vector
+whose antipode is missed. Convex interpolation to that vector is
+zero-free on a neighborhood of the slice. A further rotation
+along a fixed path on the sphere takes the vector to the negative
+first coordinate vector of $E'$. Both steps can be localized by
+successive cutoffs, the second supported where the first is
+complete. They work for all branches at once.
+
+Here and below choose nested neighborhoods of the displayed
+spatial solution set, closed in the ambient space after taking
+closures and proper over $V$, inside the prescribed open sets.
+Such neighborhoods exist by taking relatively compact parameter
+charts with locally finite closures and using properness over
+each closure. On a smaller neighborhood the multisection is now
+the single vector $-e_1$. Take a smooth cutoff $\lambda$ equal to
+one near all solutions and supported there. Leave weight $1-w$ fixed
+if $w<1$. On weight $w$ use the section
+\begin{equation}\label{eq:section}
+ \left(-1+2\lambda\,\tau(t),\quad
+       \lambda(B-B^0),\quad \lambda F_\xi(z)\right).
+\end{equation}
+First turn on the last two entries with the first equal to $-1$.
+Then increase $\tau$ from zero to one, taking $1/2$ just at
+$t_0$ with positive derivative. Use constant end collars. The
+weighted union is defined by \cite[Def.~2.19]{GKT} and agrees
+with the old presentation off the change. The products involving
+$\lambda$ extend by zero where the equations are undefined.
+A zero requires $\lambda>0$, then $B=B^0$ and $F_\xi=0$, so
+$\lambda=1$. The derivative has the time, real identity and
+positive real Jacobian blocks. Its sign is constant and may be selected
+by the real frame. The final section has no zeros. All changes
+are interior, which preserves strong positivity and the boundary
+identities. This proves the assertion on this graph.
+\end{proof}
+
+\begin{remark}[The two affected balanced profiles]\label{rem:assembly}
+We use the lemma on a maximal label set, with one choice of
+degrees. Start with the presented families of \cite[\S8]{II}.
+The cutoffs act on each local branch and the new binary choice
+is a single joint choice for all components of the section, of
+weights $w,1-w$ when $w<1$, with just one branch for $w=1$. Its
+contribution is supported away from every face.
+
+Work at each parameter separately when completing the
+endpoints to canonical families. Reassemble dependent data in
+the graph induction of \cite[pp.~112--115]{GKT}, using the
+extension of matching face presentations of
+\cite[Lem.~8.3 and proof of Lem.~8.4]{II}. All proper supports
+remain fixed. For the jump calculation retain the prescribed
+critical cylinder in the induction of
+\cite[proof of Lem.~8.5]{II}, with time $T_J=t_0$.
+Its boundary germs are unchanged, all its zeros lie at that
+time and are transverse, and the other critical profiles can
+be held constant as shown below. The affected balanced cylinders
+then have the prescribed boundary data in the proof of
+\eqref{eq:jump}. We do not require a transverse extension over
+the parameter space on these other graphs.
+
+We check which profiles can be affected, including through a
+chain of extensions on the same label set. On a component with
+$l_i$ single tails and $c$ fully twisted tails write
+$N=s(l_1+c)+r(l_2+c)$. In a boundary assembly step from a
+changed component to a connected parent all other components
+are empty of interior labels. On each such component the
+congruences of \cite[(2.22)--(2.23)]{GKT} give
+\[
+ l_1+c=1+p_1r,\qquad l_2+c=1+p_2s,\qquad p_i\ge0 .
+\]
+In particular there is an alternating flag for each grading.
+After forgetting the flags with zero twist and alternation, a
+stable empty component has $p_1+p_2\ge1$. A partially stable
+or deleted component has $p_1=p_2=0$. Counting half-nodes
+before detachment, \cite[(5.49)]{GKT} now gives
+\[
+ N_{\rm parent}-N_{\rm child}
+       =rs\sum_{\text{stable empty}}(p_1+p_2),\qquad
+ c_{\rm parent}-c_{\rm child}
+       =\sum_{\text{stable empty}}c_v-q .
+\]
+Here $q$ is the number of forgotten flags less the number of
+deleted disks. Each forgotten flag has fully twisted opposite
+and each deleted disk retains a single fully twisted flag.
+Each partially stable disk loses at least one flag and each
+deleted disk at least two, so $q$ bounds their combined number
+from above \cite[proof of Lem.~8.5]{II}.
+
+A proper step preserving $N$ must therefore strictly decrease
+$c$. Starting at $c=0$ this is impossible. All critical profiles
+have the same $N$, and balanced profiles have $N$ larger by
+$rs$. Thus a chain to a balanced profile has just one increasing
+step, necessarily first. Its sole stable empty component has
+$p_1+p_2=1$, hence $c_v\le1$. To end with $c=1$ requires
+$q=0$, $c_v=1$ and no subsequent steps. This is precisely
+gluing to an empty rooted disk with $r$ or $s$ single tails.
+Thus the change at balanced profiles is confined to the two
+types of faces used in \eqref{eq:jump}.
+\end{remark}

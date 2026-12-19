@@ -1,0 +1,228 @@
+\section{A formula for a critical count}\label{sec:cuts}
+
+Fix a finite set of labels and one descendent degree per label.
+Work in $\QQ[t_i:i\in J]/(t_i^2:i\in J)$ and retain every
+subset. For a nonempty subset $I$ put
+\[
+ a_I=\sum_{i\in I}a_i,\quad b_I=\sum_{i\in I}b_i,\quad
+ N_I=1+\lfloor a_I/r\rfloor+\lfloor b_I/s\rfloor+
+                        \sum_{i\in I}(d_i-1).
+\]
+Write $\rho_I,\sigma_I$ for the least residues of $a_I,b_I$
+modulo $r,s$. The balanced profiles and the intervening
+critical profiles on this set are
+\begin{align*}
+ \beta_k&=(\rho_I+rk,\ \sigma_I+s(N_I-k)),
+                              &&0\le k\le N_I,\\
+ u_j&=\beta_{j-1}-(0,s)+\kappa=\beta_j-(r,0)+\kappa,
+                              &&1\le j\le N_I.
+\end{align*}
+The dependence on $I$ is implicit. For $N_I<0$ neither list
+has entries. Call the endpoint with only the least
+$x$-exponent allowed on each set the minimum, and the one
+with only the greatest allowed the maximum. We will use the
+vanishing of coefficients at the other profiles.
+
+\subsection{Ordering the critical times}
+An event is a critical profile $v$ on a specified set $B$.
+Its time is denoted by $t(B,v)$, distinguished from the
+formal parameters by the parentheses. At that time take the
+signed count $\Delta_{B,v}$ on the corresponding critical
+cylinder and put
+\[
+             c_{B,v}=(-1)^{|B|+v_2-1}\Delta_{B,v}.
+\]
+Off the event times let $C_I(m;t)$ be the coefficient of
+$t_I z^m$ in the balanced potential at a regular slice.
+The time variable in this notation is real. Extend these
+numbers by constancy on each intervening interval.
+Use $C_\varnothing((r,0);t)=C_\varnothing((0,s);t)=1$.
+
+\begin{lemma}\label{lem:clock}
+One can join the two endpoints with critical times in any
+prescribed total order on this finite system. Across the event
+$(B,v)$ the change on $I\supseteq B$ is the sum over profiles
+$m$ of $I\setminus B$ of the terms
+\begin{equation}\label{eq:face}
+       c_{B,v}\det(m,v) C_{I\setminus B}(m;t(B,v))
+       \quad\text{at profile }m+v-\kappa.
+\end{equation}
+The displayed coefficients are taken on the disjoint support
+and are constant through the event. For $I=B$ the changes
+at the lower and upper adjacent profiles are $-s v_1 c_{B,v}$
+and $r v_2 c_{B,v}$.
+\end{lemma}
+
+\begin{proof}
+We detail the scheduling since \cite[Lem.~3.40]{GKT} assigns
+one time per subset, and a single subset can have several
+critical profiles. Use the finite closure and matching branch
+presentations of \cite[\S8]{II}. A presentation retains the
+local branch indices, their weights and their identifications
+on the assembled faces. Work with both endpoints transverse.
+The chamber equations on an extremal support have just one
+unknown with a nonzero multiplier. Existence follows from
+\cite[Thm.~5.13]{GKT} with the presentation construction
+of \cite[Lem.~8.4]{II}. Equivalently, in that construction
+start with arbitrary transverse extensions on each successive
+support. Eliminate coefficients $N_I,\ldots,1$ in this order for
+the minimum, using the adjacent modification on the critical
+disk of that index. For the maximum eliminate $0,\ldots,N_I-1$
+using the next index. The multipliers in \eqref{eq:jump}
+are nonzero and the changes leave the proper supports fixed.
+The scope of each modification is recalled in
+Remark~\ref{rem:assembly}. This uses neither a prescribed
+value at the surviving profile nor any prescribed count for
+the homotopy between the endpoints.
+
+Use the induction in the proof of \cite[Lem.~8.5]{II}
+directly between these endpoints. Assign distinct times to
+the connected data of excess one with zero or two roots,
+keeping all cyclic orders of a datum together. Insert the
+auxiliary times in any gaps. We recall why this refinement
+is possible. Positivity excludes zeros near the contracted
+and irrelevant loci. First take a relevant boundary type
+without internal edges. Write $\ell$ for
+the number of stable components of its detached base, $q$
+the number of forgotten flags minus the number of deleted
+components, $e$ the parent excess and $c$ the number of roots.
+Then
+\[
+       \sum e_i=e+q+\ell-1,\qquad \sum c_i=c+q .
+\]
+Here $q\ge0$ bounds the number of partially stable and deleted
+components together. These are the dimension and flag counts
+in \cite[proof of Lem.~8.5]{II}. The assembly restricts
+to further internal strata. An interior node adds real
+codimension two, so transversality there excludes it from
+the zero sets of excess zero and one on a cylinder.
+For $e\ge2$ some component
+has excess at least two. For $e=1$ a possible zero requires
+$q=0$ and every $e_i=1$. Restrict now to $c\le2$. Each such component
+has a nonempty label set by \cite[Lem.~3.39]{GKT}. Their
+distinct times exclude simultaneous zeros. Thus the isolated
+interior zeros of a connected excess-one cylinder can be
+moved to its assigned time by the spatial separations and
+increasing time diffeomorphisms in that proof. Boundary
+presentations are unchanged.
+
+For a balanced parent the same dimension argument leaves
+the exchange faces and one balanced component joined to one
+critical component. Indeed two excess-one factors cannot
+vanish together, $q\le1$, and $q=1$ with a zero leaves just
+one excess-one component and a partially stable exchange
+disk. The two exchange orders restrict to the same datum
+and cancel \cite[Lem.~5.3]{GKT}. On the other faces impose
+transversality of balanced slices at every assigned time,
+as in \cite[proof of Lem.~8.5]{II}. The inward derivative
+can be chosen to supply the time direction there. All
+perturbations are relative to the prescribed face and end
+data, with the same positivity neighborhoods. This argument
+requires separation on disjoint supports and never uses
+equality of times on different connected profiles.
+
+Apply the relative Euler class identity of \cite[Lem.~2.22,
+(5.35)--(5.37)]{GKT} to one interval containing just the
+specified event. The sum over complementary flags gives
+$(-1)^{v_2-1}\det(m,v)$ in the convention of the balanced
+zero counts. The two factors of the face count are the
+critical count and the balanced count at the event.
+Passing to potential coefficients supplies $(-1)^{|B|}$,
+also for the empty support whose zero count is $-1$.
+This proves \eqref{eq:face}.
+\end{proof}
+
+\subsection{Cutting the balanced cylinders}\label{sec:moment}
+Define the moment of an exponent by
+\[
+ M(u,v)=M_r(u)M_s(v),\qquad
+ M_r(u)=\prod_{h=0}^{\lfloor u/r\rfloor-1}
+              \left(\frac{1+(u\bmod r)}{r}+h\right),
+\]
+and likewise for $s$. Write $M_k=M(\beta_k)$ on $J$.
+On any regular interval put
+\begin{equation}\label{eq:partition}
+ A_J(t)=\sum_{\substack{\pi\vdash J\\|\pi|\ge2}}
+ (-1)^{|\pi|}\sum_{(m_B)_{B\in\pi}}
+ M\left(\sum_{B\in\pi}m_B\right)
+       \prod_{B\in\pi}C_B(m_B;t)
+\end{equation}
+for $|J|\ge2$. The inner sum uses every choice of balanced
+profiles on the blocks. A block without a profile contributes
+nothing. Set $A_{\{i\}}=(-1)^{d_i}$. Thus $A_J$ is the part
+of the moment equation computable without the full-support
+coefficients. For $N_J\ge0$ this equation is
+\begin{equation}\label{eq:moment}
+                 \sum_k M_k C_J(\beta_k;t)=A_J(t).
+\end{equation}
+Indeed the coefficient of $t_J$ in the exponential of
+the negative nonconstant part in the labels is the sum in
+\eqref{eq:partition} before applying $M$, together with
+the negative one-block term. Its moment is zero for
+$|J|>1$ and $(-1)^{d_i+1}$ for a singleton
+\cite[Notation~3.42, Def.~3.47]{GKT}, \cite[\S9]{III}.
+The identity holds initially and is preserved by each
+square-zero jump by \cite[Lem.~2.5]{II}. In particular no
+simultaneous transversality on infinitely many graph data
+is needed at a cut.
+
+Fix the event $(J,u_j)$ at time $t_*$.
+Separate the balanced profiles of $J$ into the upper part
+$k\ge j$ and the lower part $k<j$. Define two signed sums
+of boundary counts by \eqref{eq:face}, multiplying each
+term by $M_k$ at its target $\beta_k$:
+\begin{itemize}
+\item $F_H$ uses the upper part strictly before $t_*$,
+\item $F_L$ uses the lower part strictly after $t_*$.
+\end{itemize}
+In both sums include only $B\subsetneq J$, $B\ne\varnothing$.
+The signed multiplicities are those of actual normalized
+faces of the indicated balanced cylinders.
+
+\begin{theorem}\label{thm:cut}
+For the transition from the minimum to the maximum,
+\begin{equation}\label{eq:cut}
+ c_{J,u_j}=\frac{A_J(t_*^-)-F_H+F_L}{D_j},\qquad
+ D_j=s(u_j)_1 M_{j-1}=r(u_j)_2 M_j .
+\end{equation}
+This determines all critical counts recursively on the size
+of the label set, including primary insertions and sets with
+several critical profiles. Ordering events by decreasing or
+increasing slope of $u$ gives respectively the labelled
+coefficients $r_{J,u}$ and $g_{J,u}$ of \cite[Cor.~4.1]{IV}.
+\end{theorem}
+\begin{proof}
+The equality of the two expressions for $D_j$ follows by
+taking the last factor in each of the two moment products.
+Integrate the relative Euler identity on the upper cylinders
+from time zero up to the cut just before the event. All
+initial upper counts vanish. Every full-support jump earlier
+than $t_*$ has its two profiles on the same side of the cut.
+If on the upper side, their weighted changes cancel by the
+same moment ratio. Thus the upper weighted sum is $F_H$.
+Integrate on the lower cylinders from just after the event
+to time one. All final lower counts vanish. The lower weighted
+sum just after is therefore $-F_L$. Its change at the event
+is $-D_j c_{J,u_j}$. Adding the two sums just before and
+using \eqref{eq:moment} proves \eqref{eq:cut}.
+
+The partitions use only proper subsets. Both factors of
+every term in $F_H,F_L$ also have smaller support. After
+computing the events on a set, initialize its balanced
+coefficients by $C_J(\beta_0;0)=A_J(0)/M_0$ and zero on
+the other profiles. Update by \eqref{eq:face}. This includes
+$N_J=0$ with no critical event. For $N_J<0$ the list is
+empty and there is no moment equation to impose.
+This proves the recursion without importing either value on
+the full support. Finally the jumps in order act by the
+exponentials of \eqref{eq:jump}. Parallel factors commute
+and their logarithms add. Uniqueness of ordered factorization
+\cite[\S8]{II} proves the last assertion and independence
+of the order chosen among ties.
+\end{proof}
+
+The cut computes a signed degree, with the GKT chamber identity
+and the support of the endpoints as inputs. It imposes no
+conditions on the positions of the zeros. Individual face
+counts may depend on the schedule even when their weighted
+combination is fixed.

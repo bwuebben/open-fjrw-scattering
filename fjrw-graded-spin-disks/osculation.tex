@@ -1,0 +1,187 @@
+\section{A single differential from the second spin line}\label{sec:one}
+
+We turn to the residue equations for reduction of the open
+potential in \cite[\S4]{IV}. This uses a different disk and
+a different construction from Section~\ref{sec:glue}.
+Let $d_i\ge1$ be the descendent degree at $p_i$, so that
+the open bundle contains $d_i$ copies of $L_i$. Retain the
+same twist notation. Write
+\[
+ A_0=\sum_i a_i,\qquad B_i=b_i+s(d_i-1),\qquad B=\sum_i B_i,
+ \qquad m=s+B,\qquad L=m+n-1 .
+\]
+Take the rooted graph with single counts $(A_0,m)$.
+It is balanced, meaning that the rank of the descendent Witten
+bundle equals the real dimension. Indeed its congruences hold
+and
+\[
+  \frac{A_0}{r}+\frac{m}{s}
+      =1+\sum_i\left(\frac{a_i}{r}+\frac{b_i}{s}+d_i-1\right)
+\]
+as required by \cite[Prop.~2.31]{GKT}. Fix a point $o$ on the
+chosen half away from the marks. The root $b$ and $o$ will be
+the pole at infinity and the zero of a differential.
+
+\subsection{A complete linear system}
+Reserve one copy of each cotangent line $L_i$ and take the
+determinant of the other $d_i-1$ copies. This determinant
+has a simple realization as a modification of a line on the
+double. The ideal of $p_i$ restricts there to $L_i$ by
+adjunction. Consequently the divisor
+\[
+ \Xi=\sum_i(d_i-1)([p_i]+[\bar p_i])
+\]
+is the unique real divisor supported on these pairs for which
+$\mathcal O(-\Xi)$ has the required cotangent character at
+every $p_i$ under changes of local parameter. Define
+\[
+ M=(S_2(-\Xi))^\vee,\qquad
+ D=\sum_i[p_i],\qquad \mathcal D=\sum_i B_i[p_i].
+\]
+The principal part at each remaining simple pole has space
+$M(p_i)|_{p_i}=M|_{p_i}\otimes L_i^\vee$,
+the maps from the reserved cotangent line to $M|_{p_i}$.
+This motivates passing to $M(D)$. We use the determinant of
+the extra cotangent copies, without identifying their direct
+sum in \cite[Def.~2.16]{GKT} with a jet bundle.
+
+\begin{lemma}\label{lem:M}
+One has $\deg M=m-1$, and the upper interior zero divisor
+of the modified spin map is $\mathcal D$. In particular $M(D)$
+has degree $L$.
+\end{lemma}
+\begin{proof}
+Write $T$ for the divisor of the $m+1$ boundary points
+alternating for the second structure, including $b$.
+The spin map for $S_2(-\Xi)$ gives
+\[
+ K_C\otimes M^{\otimes s}\simeq
+           \mathcal O(\mathcal D+\overline{\mathcal D}+(s-2)T).
+\]
+Taking the $s$th power multiplies the ideal exponent by $s$,
+which explains $B_i$. Taking degrees gives
+$s\deg M=2+2B+(s-2)(m+1)=s(m-1)$.
+\end{proof}
+
+Choose a line in $H^0(C,M(D))$ by the following naturality
+condition. At this step use just the complete linear system
+and the point $o$, functorially for isomorphisms of the pointed
+line and its line bundle. This condition forgets the presentation
+of the bundle as a tensor product. To normalize the resulting
+differential, use an affine coordinate $z$ with $z(o)=0$,
+$z(b)=\infty$. Require the scalar multiplying the monic
+representative to be an algebraic unit of the effective
+divisor $\mathcal D$ on the whole of $\operatorname{Sym}^B(\CC^*)$,
+including nonreduced divisors.
+Require weight $s$ for the resulting form under dilation of
+the coordinate, and scalar one at $\mathcal D=B[1]$. The weight
+means that the form in coordinate $\lambda z$, pulled back
+by dilation, is $\lambda^s$ times the form in $z$. Equivalently
+we keep the form with the inverse $s$th power of the affine
+differential frame. This weight is an additional normalization on the affine
+frame, independent of the isomorphism defining the spin line.
+
+\begin{theorem}\label{thm:one}
+These choices determine a unique normalized differential.
+With $x_i=z(p_i)$ it is
+\begin{equation}\label{eq:oneform}
+         \omega=\frac{z^L\,dz}
+          {\displaystyle N\prod_{i=1}^n(z-x_i)},\qquad
+         N=\det\big(m_z\mid H^0(\mathcal D,\mathcal O_{\mathcal D})\big)
+             =\prod_i x_i^{B_i},
+\end{equation}
+where $m_z$ is multiplication by $z$. In particular the
+prescribed finite residue equations are
+\[
+           R_i=\frac{x_i^L}{N\prod_{j\ne i}(x_i-x_j)} .
+\]
+\end{theorem}
+\begin{proof}
+A degree $L$ complete linear system on a projective line has
+a unique line of sections vanishing to order $L$ at $o$.
+It is also the only line with the stated naturality. In
+polynomial coordinates, the transformations fixing zero
+include $z\mapsto z/(1+tz)$, acting by
+$P\mapsto(1+tz)^L P(z/(1+tz))$. The infinitesimal action
+sends $z^j$ to $(L-j)z^{j+1}$. Its only eigenline is
+$\CC z^L$. Equivalently one can retain both points $o,b$,
+require invariance under dilation and require a section
+nonvanishing at $b$ as a section of the bundle.
+
+By Lemma~\ref{lem:M} there is an isomorphism, unique up to
+a constant, of $M(D)$ with $K_C((m+1)b+D)$. The selected
+line therefore gives the monic form $z^Ldz/\prod(z-x_i)$
+up to scale. Its dilation weight is $L+1-n=m$.
+For $B>0$ the symmetric power $\operatorname{Sym}^B(\CC^*)$
+has coordinate ring
+$\CC[e_1,\ldots,e_{B-1},e_B^{\pm1}]$ in the elementary
+symmetric functions. All its units are $c e_B^k$. Here
+$e_B=N$ has weight $B$ by the same jet calculation as in
+\eqref{eq:spectral}. Hence $m+kB=s$ forces $k=-1$,
+and the value at $B[1]$ fixes the constant. For $B=0$ take
+the determinant of the empty space, which is one.
+\end{proof}
+
+The norm is the value at $o$ of the monic upper spin
+polynomial up to $(-1)^B$. The weight $s$ also follows if
+the scalar normalization is defined by division by this norm.
+Without the restriction to the upper divisor and the
+normalization of weight, the projective construction alone
+does not specify this scalar. On a projective line the
+projective linear system remembers only its degree.
+
+\subsection{An interior node}
+Let the marks $i,j$ approach $x\ne0$ while $o$ is kept
+separate. The main component of the normalized spin disk
+has a point $x$ and its conjugate in place of the two pairs.
+The simple pole divisor limits on the coarse line to
+\[
+ D'=2[x]+\sum_{h\ne i,j}[p_h],
+ \qquad
+ \mathcal D'=(B_i+B_j)[x]+\sum_{h\ne i,j}B_h[p_h] .
+\]
+Here and below we also use affine coordinates for points.
+
+\begin{proposition}\label{prop:spin-node}
+Write $b_i+b_j=sq+c$, $0\le c<s$. On the main component
+replace the two corresponding terms of $\Xi$ by
+\[
+             (d_i+d_j-2+q)([x]+[\bar x]).
+\]
+The construction with the normalized main spin line and
+$D'$ then agrees with the limit of \eqref{eq:oneform},
+including its scalar. In particular the finite residue at
+the double pole is the derivative at $x$ of
+\[
+       \frac{z^L}{N'\prod_{h\ne i,j}(z-x_h)},\qquad
+       N'=x^{B_i+B_j}\prod_{h\ne i,j}x_h^{B_h}.
+\]
+\end{proposition}
+\begin{proof}
+On the closed three-pointed bubble the twist at the anchor
+is $s-2-c$, by \cite[(1.14)--(1.15)]{GKT} and the convention
+for anchors. Thus the main half-node has twist $c$.
+When $c=s-1$ the anchor has twist $-1$ and the main twist
+is $s-1$ by \cite[(1.18)--(1.19), (2.13)]{GKT}.
+This already incorporates the Ramond correction. On taking
+the spin power, the new upper multiplicity is
+$c+s(d_i+d_j-2+q)=B_i+B_j$. Hence the modified main line
+has the same degree as before and gives the claimed norm.
+Two simple principal parts limit to length two at $x$,
+as follows from the equation $(z-x_i)(z-x_j)$ for their
+union before the collision. The corresponding filtration
+has quotients $M_x\otimes T_x C$ and $M_x\otimes(T_x C)^{\otimes2}$,
+using the modified main line for $M$. This gives the stated
+derivative by the Laurent expansion.
+\end{proof}
+
+The comparison is on the reconstructed coarse linear systems.
+At a Ramond internal node the Witten bundles themselves are
+related by an exact sequence \cite[Prop.~2.14(iii)(a)]{GKT}.
+In particular we have not split that sequence or counted an
+orbifold gluing degree. The choice of a pair is genuine.
+For $n\ge3$ identical labels the ordered configurations on
+a fixed smooth component are connected. A continuous choice
+of one unordered pair would be constant, in contradiction
+to equivariance under all permutations. One may keep the
+correspondence of all choices.
