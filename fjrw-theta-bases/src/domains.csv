@@ -1,0 +1,671 @@
+edges,cycle,trace,cover,result,lifted,excluded,bank_reversed
+A0 A1 A2 A3 A4 B0,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 A4 B1,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 A4 B2,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 A4 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 A4 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 A4 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 A4 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 B0 B2,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 B0 C3,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 B1 B2,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 B1 C3,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A0 A1 A2 A3 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 B2 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A1 A2 A3 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A3 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B0 B1,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A4 B0 B2,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A4 B0 C2,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A4 B0 C3,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 A4 B1 B2,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B1 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B1 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A2 A4 B1 C3,1A2 2A3 3C5 5A4 4B1,542,1,lift,+-,++ -+ --,lift
+A0 A1 A2 A4 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A2 A4 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A1 A2 A4 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 A4 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B0 B1 B2,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 B0 B1 C3,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 B0 B2 C2,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 B0 C2 C3,0A1 1A2 2A3 3B0,38,1,lift,++ +-,--,lift
+A0 A1 A2 B1 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B1 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B1 B2 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A2 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A1 A2 B1 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B1 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A2 B2 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B2 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 B2 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A1 A2 C0 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A2 C1 C2 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B0 B1,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B0 B2,0A1 1A2 2B5 5A4 4A3 3B0,578,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B0 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A3 A4 B0 C2,0A1 1A2 2C4 4A3 3B0,542,1,lift,++ +-,-+ --,lift
+A0 A1 A3 A4 B0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B1 B2,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B1 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B1 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A3 A4 B1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A3 A4 B1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 B2 C1,1A2 2B5 5A4 4A3 3C1,326,1,lift,+-,++ -+ --,undecided
+A0 A1 A3 A4 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A3 A4 B2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 C0 C1,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 A4 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B0 B1 B2,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B0 B1 C3,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B0 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B0 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A3 B0 B2 C2,0A1 1A2 2C4 4A3 3B0,542,1,lift,++ +-,-+ --,lift
+A0 A1 A3 B0 B2 C3,0A1 1A2 2B5 5C3 3B0,38,1,lift,++ +-,-+ --,obstructed
+A0 A1 A3 B0 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A3 B0 C2 C3,0A1 1A2 2C4 4A3 3B0,542,1,lift,++ +-,-+ --,lift
+A0 A1 A3 B1 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A3 B1 B2 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A3 B1 B2 C3,1A2 2B5 5C3 3A4 4B1,-322,2,lift,+- -+,++ --,undecided
+A0 A1 A3 B1 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B1 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A3 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A3 B2 C0 C1,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B2 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B2 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B2 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A0 A1 A3 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A0 A1 A3 B2 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A0 A1 A3 C0 C1 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 C0 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A3 C1 C2 C3,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 B1 B2,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 B1 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 B1 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A4 B0 B1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A4 B0 B1 C3,0A1 1B4 4A5 5C3 3B0,110,1,lift,++ +-,-+ --,obstructed
+A0 A1 A4 B0 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A4 B0 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A4 B0 B2 C3,0A1 1A2 2B5 5C3 3B0,38,1,lift,++ +-,-+ --,obstructed
+A0 A1 A4 B0 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B0 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A4 B0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 A4 B0 C2 C3,0A1 1A2 2C4 4A5 5C3 3B0,290,1,lift,++ +-,-+ --,lift
+A0 A1 A4 B1 B2 C1,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B1 B2 C3,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B1 C0 C1,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B1 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B1 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A4 B1 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 A1 A4 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 A4 B2 C0 C1,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B2 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A4 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A0 A1 A4 B2 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A1 A4 C0 C1 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 C0 C1 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 C0 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 A4 C1 C2 C3,1A2 2C4 4A5 5C3 3C1,-610,2,lift,++ +- -+ --,,lift
+A0 A1 B0 B1 B2 C0,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B0 B1 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 B0 B1 B2 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 B0 B1 B2 C3,0A1 1A2 2B5 5C3 3B0,38,1,lift,++ +-,-+ --,obstructed
+A0 A1 B0 B1 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B0 B1 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 B0 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 B0 B2 C0 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B0 B2 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 B0 B2 C2 C3,0A1 1A2 2B5 5C3 3B0,38,1,lift,++ +-,-+ --,obstructed
+A0 A1 B0 C0 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B0 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A1 B1 B2 C0 C1,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B1 B2 C0 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B1 B2 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 B1 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A0 A1 B1 B2 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 B1 C0 C1 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B1 C1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A0 A1 B2 C0 C1 C2,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B2 C0 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A1 B2 C1 C2 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A0 A1 C0 C1 C2 C3,0A1 1A2 2C0,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B0 B1,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B0 B2,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A0 A2 A3 A4 B0 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A3 A4 B0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A3 A4 B0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B1 B2,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A0 A2 A3 A4 B1 C0,0A1 1B4 4A3 3A2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 A2 A3 A4 B1 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A3 A4 B1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 B2 C0,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A0 A2 A3 A4 B2 C1,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A0 A2 A3 A4 C0 C1,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 A4 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B0 B1 B2,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B0 B1 C3,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B0 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A3 B0 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A3 B0 B2 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B0 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A3 B0 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A3 B0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A3 B0 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B1 B2 C0,0A1 1B4 4A3 3A2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 A2 A3 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A3 B1 B2 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A3 B1 C0 C3,0A1 1B4 4A3 3A2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 A2 A3 B1 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A3 B1 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B2 C0 C1,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B2 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A3 B2 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A3 C0 C1 C3,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A3 C0 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A3 C1 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A0 A2 A4 B0 B1 B2,0A1 1B4 4A5 5B2 2A3 3B0,-1978,2,undecided,,++ --,undecided
+A0 A2 A4 B0 B1 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A4 B0 B1 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A4 B0 B1 C2,0A1 1B4 4C2 2A3 3B0,-322,2,undecided,,++ --,undecided
+A0 A2 A4 B0 B1 C3,0A1 1B4 4A5 5C3 3B0,110,1,lift,++ +-,-+ --,obstructed
+A0 A2 A4 B0 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A4 B0 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A4 B0 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A4 B0 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A4 B0 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A4 B0 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 A4 B0 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A4 B0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 A4 B0 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 B1 B2 C0,0A1 1B4 4A5 5B2 2C0,-610,2,undecided,,++ --,undecided
+A0 A2 A4 B1 B2 C1,1B4 4A5 5B2 2A3 3C1,686,1,obstructed,,++ +- -+ --,lift
+A0 A2 A4 B1 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A4 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A4 B1 C0 C1,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 B1 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A2 A4 B1 C0 C3,0A1 1B4 4A5 5C3 3A2 2C0,3170,1,lift,+-,++ --,lift
+A0 A2 A4 B1 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A0 A2 A4 B1 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 A2 A4 B1 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 B2 C0 C1,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A4 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A4 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A2 A4 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 A4 C0 C1 C2,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 C0 C1 C3,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 C0 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A0 A2 A4 C1 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A0 A2 B0 B1 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 B0 B1 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 B0 B1 B2 C2,0A1 1B4 4C2 2A3 3B0,-322,2,undecided,,++ --,undecided
+A0 A2 B0 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B0 B1 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 B0 B1 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 B0 B1 C2 C3,0A1 1B4 4C2 2A3 3B0,-322,2,undecided,,++ --,undecided
+A0 A2 B0 B2 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 B0 B2 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 B0 B2 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B0 C0 C2 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A0 A2 B0 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A2 B1 B2 C0 C1,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 B1 B2 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A2 B1 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B1 B2 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A0 A2 B1 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B1 B2 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B1 C0 C1 C3,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 B1 C0 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A2 B1 C1 C2 C3,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A0 A2 B2 C0 C1 C2,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A2 B2 C0 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 B2 C1 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A0 A2 C0 C1 C2 C3,0A1 1C3 3A2 2C0,326,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 B1 B2,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 B1 C0,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 B1 C2,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 B2 C0,0B3 3A4 4A5 5B2 2C0,326,1,lift,--,++ +- -+,lift
+A0 A3 A4 B0 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 A4 B0 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B0 B2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 C0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 A4 B0 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A0 A3 A4 B0 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B0 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 A4 B0 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B1 B2 C0,0A1 1B4 4A5 5B2 2C0,-610,2,undecided,,++ --,undecided
+A0 A3 A4 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B1 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B1 B2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B1 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B1 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A3 A4 B1 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B1 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B1 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B2 C0 C1,0A1 1C3 3A4 4A5 5B2 2C0,-2158,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B2 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A3 A4 B2 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 C0 C1 C2,0A1 1C3 3A4 4C2 2C0,-610,2,lift,++ +- -+ --,,lift
+A0 A3 A4 C0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 C0 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 A4 C1 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B1 B2 C0,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B1 B2 C2,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B1 B2 C3,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B1 C0 C3,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B1 C2 C3,0A1 1B4 4A3 3B0,146,1,lift,++ +- -+ --,,lift
+A0 A3 B0 B2 C0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 B0 B2 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A0 A3 B0 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A0 A3 B0 B2 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 B0 B2 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 B0 B2 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A0 A3 B0 C0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 B0 C0 C2 C3,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A0 A3 B0 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A3 B1 B2 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 B1 B2 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A3 B1 B2 C0 C3,0A1 1B4 4A3 3C5 5B2 2C0,1766,1,lift,+-,++ -+ --,undecided
+A0 A3 B1 B2 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 B1 B2 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 B1 B2 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A0 A3 B1 C0 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 B1 C0 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A3 B1 C1 C2 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A0 A3 B2 C0 C1 C2,0A1 1C3 3A4 4C2 2C0,-610,2,lift,++ +- -+ --,,lift
+A0 A3 B2 C0 C1 C3,0A1 1C3 3C5 5B2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 A3 B2 C0 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A0 A3 B2 C1 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A0 A3 C0 C1 C2 C3,0A1 1C3 3A4 4C2 2C0,-610,2,lift,++ +- -+ --,,lift
+A0 A4 B0 B1 B2 C0,0A1 1B4 4A5 5B2 2C0,-610,2,undecided,,++ --,undecided
+A0 A4 B0 B1 B2 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 B1 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B0 B1 B2 C3,0A1 1B4 4A5 5C3 3B0,110,1,lift,++ +-,-+ --,obstructed
+A0 A4 B0 B1 C0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 B1 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A4 B0 B1 C0 C3,0A1 1B4 4A5 5C3 3B0,110,1,lift,++ +-,-+ --,obstructed
+A0 A4 B0 B1 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 B1 C2 C3,0A1 1B4 4A5 5C3 3B0,110,1,lift,++ +-,-+ --,obstructed
+A0 A4 B0 B2 C0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B0 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A0 A4 B0 B2 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 B2 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B0 C0 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 C0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B0 C0 C2 C3,0B3 3C5 5A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A0 A4 B0 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 A4 B1 B2 C0 C1,0A1 1B4 4A5 5B2 2C0,-610,2,undecided,,++ --,undecided
+A0 A4 B1 B2 C0 C3,0A1 1B4 4A5 5B2 2C0,-610,2,undecided,,++ --,undecided
+A0 A4 B1 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B1 B2 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 A4 B1 B2 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B1 C0 C1 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A4 B1 C0 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 A4 B1 C0 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 A4 B1 C1 C2 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 A4 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B2 C0 C1 C3,0A1 1C3 3C5 5B2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 A4 B2 C0 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 B2 C1 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A0 A4 C0 C1 C2 C3,0A1 1C3 3C5 5A4 4C2 2C0,1298,1,lift,++ +- -+ --,,lift
+A0 B0 B1 B2 C0 C1,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B1 B2 C0 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 B0 B1 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A0 B0 B1 B2 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B1 B2 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B1 B2 C2 C3,0A1 1B4 4C2 2B5 5C3 3B0,146,1,lift,++,+- -+ --,obstructed
+A0 B0 B1 C0 C1 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B1 C0 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 B0 B1 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B2 C0 C1 C2,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 B2 C0 C2 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A0 B0 B2 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B0 C0 C1 C2 C3,0A1 1C3 3B0,38,1,lift,++ +-,-+ --,lift
+A0 B1 B2 C0 C1 C2,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 B1 B2 C0 C1 C3,0A1 1C3 3C5 5B2 2C0,326,1,lift,+-,++ -+ --,undecided
+A0 B1 B2 C0 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 B1 B2 C1 C2 C3,1B4 4C2 2B5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A0 B1 C0 C1 C2 C3,0A1 1B4 4C2 2C0,-34,2,undecided,,++ --,undecided
+A0 B2 C0 C1 C2 C3,0A1 1C3 3C5 5B2 2C0,326,1,lift,+-,++ -+ --,undecided
+A1 A2 A3 A4 B0 B1,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 A4 B0 B2,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A1 A2 A3 A4 B0 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A3 A4 B0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 A4 B0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 A4 B0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 A4 B1 C0,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 A4 B2 C0,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A1 A2 A3 A4 C0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 A4 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 A4 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B0 B1 B2,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 B0 B1 C3,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 B0 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A3 B0 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B0 B2 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B0 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 A3 B0 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A3 B0 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B0 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B1 B2 C0,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 B1 C0 C3,1A2 2A3 3A4 4B1,38,1,lift,++ +-,--,lift
+A1 A2 A3 B2 C0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B2 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 A3 C0 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A3 C0 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 B1 B2,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 B1 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A4 B0 B1 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 B1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 A4 B0 B1 C3,1A2 2A3 3C5 5A4 4B1,542,1,lift,+-,++ -+ --,lift
+A1 A2 A4 B0 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A4 B0 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A2 A4 B0 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 A4 B0 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A4 B0 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 A4 B0 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B0 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B1 B2 C0,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B1 C0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B1 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 A4 B1 C0 C3,1A2 2A3 3C5 5A4 4B1,542,1,lift,+-,++ -+ --,lift
+A1 A2 A4 B2 C0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A2 A4 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 A4 C0 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 C0 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 A4 C0 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A1 A2 B0 B1 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 B0 B1 B2 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B0 B1 B2 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 B0 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 B0 B1 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 B0 B1 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B0 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 B0 B2 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 B0 B2 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B0 B2 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 B0 C0 C2 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A1 A2 B0 C1 C2 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B1 B2 C0 C1,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B1 B2 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 B1 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 B1 C0 C1 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B1 C0 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A2 B2 C0 C1 C2,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A2 B2 C0 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A1 A2 C0 C1 C2 C3,1A2 2A3 3C1,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 B1 B2,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 B1 C0,0B3 3A4 4B1 1A2 2C0,686,1,lift,--,++ +- -+,lift
+A1 A3 A4 B0 B1 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 A4 B0 B1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 A4 B0 B1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 B2 C0,0B3 3A4 4A5 5B2 2C0,326,1,lift,--,++ +- -+,lift
+A1 A3 A4 B0 B2 C1,1A2 2B5 5A4 4A3 3C1,326,1,lift,+-,++ -+ --,undecided
+A1 A3 A4 B0 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A3 A4 B0 B2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 C0 C1,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A3 A4 B0 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A1 A3 A4 B0 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B0 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B1 B2 C0,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B1 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 A4 B1 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 A4 B1 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 B2 C0 C1,1A2 2B5 5A4 4A3 3C1,326,1,lift,+-,++ -+ --,undecided
+A1 A3 A4 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A3 A4 B2 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 C0 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A3 A4 C0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 A4 C0 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A1 A3 B0 B1 B2 C0,0B3 3A4 4B1 1A2 2C0,686,1,lift,--,++ +- -+,lift
+A1 A3 B0 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 B0 B1 B2 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 B0 B1 B2 C3,1A2 2B5 5C3 3A4 4B1,-322,2,lift,+- -+,++ --,undecided
+A1 A3 B0 B1 C0 C3,0B3 3A4 4B1 1A2 2C0,686,1,lift,--,++ +- -+,lift
+A1 A3 B0 B1 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 B0 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 B0 B2 C0 C1,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A3 B0 B2 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A1 A3 B0 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A1 A3 B0 B2 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A3 B0 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 A3 B0 B2 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A1 A3 B0 C0 C1 C3,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A3 B0 C0 C2 C3,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A1 A3 B0 C1 C2 C3,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A3 B1 B2 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 B1 B2 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 B1 B2 C0 C3,1A2 2B5 5C3 3A4 4B1,-322,2,lift,+- -+,++ --,undecided
+A1 A3 B1 C0 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A1 A3 B1 C0 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A3 B2 C0 C1 C2,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A3 B2 C0 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 A3 B2 C0 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A1 A3 C0 C1 C2 C3,1A2 2C4 4A3 3C1,326,1,lift,++ +- -+ --,,lift
+A1 A4 B0 B1 B2 C0,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A4 B0 B1 B2 C1,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A4 B0 B1 B2 C3,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A4 B0 B1 C0 C1,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A4 B0 B1 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A4 B0 B1 C0 C3,0B3 3C5 5A4 4B1 1A2 2C0,902,1,lift,--,++ +- -+,obstructed
+A1 A4 B0 B1 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A4 B0 B1 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A1 A4 B0 B1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A4 B0 B2 C0 C1,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A4 B0 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A4 B0 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A1 A4 B0 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A4 B0 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 A4 B0 B2 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A4 B0 C0 C1 C2,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A4 B0 C0 C1 C3,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 A4 B0 C0 C2 C3,0B3 3C5 5A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A1 A4 B0 C1 C2 C3,1A2 2C4 4A5 5C3 3C1,-610,2,lift,++ +- -+ --,,lift
+A1 A4 B1 B2 C0 C1,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A4 B1 B2 C0 C3,1A2 2B5 5A4 4B1,146,1,lift,++ +- -+ --,,lift
+A1 A4 B1 C0 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A4 B1 C0 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A1 A4 B1 C0 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 A4 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A4 B2 C0 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 A4 B2 C0 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A1 A4 C0 C1 C2 C3,1A2 2C4 4A5 5C3 3C1,-610,2,lift,++ +- -+ --,,lift
+A1 B0 B1 B2 C0 C1,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 B0 B1 B2 C0 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B0 B1 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A1 B0 B1 B2 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B0 B1 B2 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 B0 B1 B2 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B0 B1 C0 C1 C3,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 B0 B1 C0 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B0 B1 C1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B0 B2 C0 C1 C2,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 B0 B2 C0 C2 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A1 B0 B2 C1 C2 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 B0 C0 C1 C2 C3,0B3 3C1 1A2 2C0,146,1,lift,+- --,++ -+,lift
+A1 B1 B2 C0 C1 C2,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B1 B2 C0 C1 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A1 B1 B2 C0 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B1 C0 C1 C2 C3,1A2 2C4 4B1,38,1,lift,+-,++ -+ --,undecided
+A1 B2 C0 C1 C2 C3,1A2 2B5 5C3 3C1,-34,2,undecided,,++ --,undecided
+A2 A3 A4 B0 B1 B2,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A2 A3 A4 B0 B1 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 A4 B0 B1 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 A4 B0 B1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B0 B1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B0 B2 C1,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A2 A3 A4 B0 C0 C1,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 A4 B0 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B1 B2 C0,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A2 A3 A4 B1 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 A4 B1 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B1 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 B2 C0 C1,2A3 3A4 4A5 5B2,38,1,lift,++ +-,--,lift
+A2 A3 A4 C0 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 A4 C0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A2 A3 B0 B1 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 B0 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 B0 B1 B2 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B0 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A3 B0 B1 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 B0 B1 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 B0 B1 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B0 B2 C0 C1,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 B0 B2 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B0 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A3 B0 C0 C1 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A3 B0 C1 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B1 B2 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 B1 B2 C0 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B1 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A3 B1 C0 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A2 A3 B1 C0 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B2 C0 C1 C2,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A3 B2 C0 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A3 C0 C1 C2 C3,2A3 3A4 4C2,38,1,lift,++ +- -+ --,,lift
+A2 A4 B0 B1 B2 C0,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 B1 B2 C1,1B4 4A5 5B2 2A3 3C1,686,1,obstructed,,++ +- -+ --,lift
+A2 A4 B0 B1 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A2 A4 B0 B1 B2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A4 B0 B1 C0 C1,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 B1 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 B1 C0 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 B1 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 A4 B0 B1 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A2 A4 B0 B1 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A2 A4 B0 B2 C0 C1,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A2 A4 B0 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A4 B0 C0 C1 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 C0 C1 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 A4 B0 C1 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A2 A4 B1 B2 C0 C1,1B4 4A5 5B2 2A3 3C1,686,1,obstructed,,++ +- -+ --,lift
+A2 A4 B1 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A2 A4 B1 B2 C0 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A4 B1 C0 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 A4 B1 C0 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A2 A4 B1 C0 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A2 A4 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A2 A4 B2 C0 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 A4 C0 C1 C2 C3,2A3 3C5 5A4 4C2,326,1,lift,++ +- -+ --,,lift
+A2 B0 B1 B2 C0 C1,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B0 B1 B2 C0 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B0 B1 B2 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 B0 B1 B2 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 B0 B1 B2 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 B0 B1 C0 C1 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B0 B1 C0 C2 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B0 B1 C1 C2 C3,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 B0 B2 C0 C1 C2,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B0 B2 C1 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 B0 C0 C1 C2 C3,0B3 3A2 2C0,-34,2,obstructed,,++ +- -+ --,obstructed
+A2 B1 B2 C0 C1 C2,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 B1 B2 C0 C1 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 B1 B2 C0 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A2 B1 C0 C1 C2 C3,1B4 4C2 2A3 3C1,146,1,lift,+-,++ -+ --,undecided
+A2 B2 C0 C1 C2 C3,2A3 3C5 5B2,38,1,lift,+-,++ -+ --,lift
+A3 A4 B0 B1 B2 C0,0B3 3A4 4A5 5B2 2C0,326,1,lift,--,++ +- -+,lift
+A3 A4 B0 B1 B2 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B0 B1 B2 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B0 B1 B2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B0 B1 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B0 B1 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 A4 B0 B1 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B0 B1 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B0 B1 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B0 B2 C0 C1,0B3 3A4 4A5 5B2 2C0,326,1,lift,--,++ +- -+,lift
+A3 A4 B0 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B0 B2 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B0 C0 C1 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 A4 B0 C0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B0 C1 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B1 B2 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B1 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B1 B2 C0 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B1 C0 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B1 C0 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A3 A4 B2 C0 C1 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 A4 C0 C1 C2 C3,3A4 4A5 5C3,38,1,lift,++ +- -+ --,,lift
+A3 B0 B1 B2 C0 C1,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B0 B1 B2 C0 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 B0 B1 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A3 B0 B1 B2 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B0 B1 B2 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B0 B1 B2 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A3 B0 B1 C0 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B0 B1 C0 C2 C3,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 B0 B1 C1 C2 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B0 B2 C0 C1 C2,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 B0 B2 C0 C1 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A3 B0 B2 C1 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A3 B0 C0 C1 C2 C3,0B3 3A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A3 B1 B2 C0 C1 C2,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B1 B2 C0 C1 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B1 B2 C0 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A3 B1 C0 C1 C2 C3,1B4 4A3 3C1,-34,2,lift,+- -+,++ --,undecided
+A3 B2 C0 C1 C2 C3,2B5 5C3 3A4 4C2,146,1,lift,+-,++ -+ --,undecided
+A4 B0 B1 B2 C0 C1,0B3 3C1 1B4 4A5 5B2 2C0,1298,1,obstructed,,++ +- -+ --,undecided
+A4 B0 B1 B2 C0 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B0 B1 B2 C0 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A4 B0 B1 B2 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B0 B1 B2 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A4 B0 B1 B2 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B0 B1 C0 C1 C2,0B3 3C1 1B4 4C2 2C0,110,1,lift,+-,++ -+ --,undecided
+A4 B0 B1 C0 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A4 B0 B1 C0 C2 C3,0B3 3C5 5A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A4 B0 B1 C1 C2 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A4 B0 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B0 B2 C0 C1 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+A4 B0 B2 C1 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B0 C0 C1 C2 C3,0B3 3C5 5A4 4C2 2C0,110,1,lift,+- --,++ -+,lift
+A4 B1 B2 C0 C1 C2,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B1 B2 C0 C1 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A4 B1 B2 C0 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+A4 B1 C0 C1 C2 C3,1B4 4A5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+A4 B2 C0 C1 C2 C3,2B5 5A4 4C2,-34,2,lift,+- -+,++ --,undecided
+B0 B1 B2 C0 C1 C2,0B3 3C1 1B4 4C2 2C0,110,1,lift,+-,++ -+ --,undecided
+B0 B1 B2 C0 C1 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+B0 B1 B2 C0 C2 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+B0 B1 B2 C1 C2 C3,1B4 4C2 2B5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided
+B0 B1 C0 C1 C2 C3,0B3 3C1 1B4 4C2 2C0,110,1,lift,+-,++ -+ --,undecided
+B0 B2 C0 C1 C2 C3,0B3 3C5 5B2 2C0,38,1,lift,--,++ +- -+,obstructed
+B1 B2 C0 C1 C2 C3,1B4 4C2 2B5 5C3 3C1,110,1,lift,+-,++ -+ --,undecided

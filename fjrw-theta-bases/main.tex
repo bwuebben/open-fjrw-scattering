@@ -1,0 +1,208 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.2in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\PP}{\mathbb P}
+\raggedbottom
+\title[Theta bases for hyperbolic monodromy]{Theta bases for hyperbolic monodromy on a sextic scattering surface}
+\author{Bernd Johannes Wuebben}
+\date{December 19, 2026.\protect\\This version: December 19, 2026}
+\subjclass[2020]{14J33 (primary); 14H52, 14M25, 37G05 (secondary)}
+\keywords{Scattering diagrams, hyperbolic monodromy, theta functions,
+formal conjugacy, marked elliptic curves}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+pdftitle={Theta bases for hyperbolic monodromy on a sextic scattering surface},
+pdfsubject={Formal invariant algebras and scattering diagrams}}
+\begin{document}
+\begin{abstract}
+We give a sufficient condition for a formal deformation of a
+positive hyperbolic monomial substitution in two variables to
+be conjugate to its monomial part. We allow Laurent supports
+bounded below in both eigenvector coordinates at each parameter
+degree. The condition orders linear forms positive on the exponent
+shifts of successive wall factors. Splitting the successive errors
+between the two ends of the infinite cyclic cover gives a continuous
+conjugacy and lifts the entire basis of orbit sums with its
+multiplication. A separate obstruction at the constant coefficient can prevent
+a full lift at first order, even after passage to finite covers.
+For the six-sheeted sextic scattering surface we classify the
+connected spanning subgraphs of the twelve monomial seams with
+one circuit. Of the 499 with positive hyperbolic trace, 495 admit
+a full lift in some sector and four fail in every sector. The
+other 171 have negative trace and admit only scalar invariants
+on the base among series with locally finite convolution powers.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+A hyperbolic integral matrix with positive eigenvalues gives
+a simple way to construct a function on an annulus with monomial
+transition maps. Choose a lattice point between consecutive
+eigenrays and add all the monomials in its orbit. At one end
+of the orbit the exponents approach one boundary ray in direction.
+At the other end they approach the other ray. Both ends go to
+infinity, so the sum is a well-defined formal function. The
+return merely shifts its index by one.
+
+Suppose now that crossing the annulus also requires crossing
+walls. Each wall adds terms of higher parameter degree and
+changes the exponents. The index shift no longer accounts for
+the entire return. Can all the orbit sums be corrected at once,
+and can they still be multiplied by the old rule? We call a basis
+of such lifts a theta basis. We ask for its existence without
+requiring that the individual lifts be canonical.
+
+The answer depends on the circuit. On the six sheets of the
+sextic example there are 499 connected choices of monomial seams
+with a single circuit of positive hyperbolic trace. For 495
+choices one can transport a whole algebra of orbit sums to all
+orders. For the remaining four, whichever sector one chooses,
+some orbit sum fails at the first step. The difference can be
+seen by looking at just one Laurent coefficient, the constant
+term.
+
+\subsection{A conjugacy and an obstruction}
+Write $P$ for the monomial return and $H$ for the full one.
+For an exponent $m$ strictly inside the chosen sector the initial
+function is
+\[
+                    \sum_{j\in\ZZ}z^{P^j m}.
+\]
+We allow the support at each order of a deformation to move into
+a translate of that sector. This permits multiplication and all
+finite paths of wall crossings. There is a further issue on the
+infinite cyclic cover. When an error term is corrected by summing
+its translates, one must decide in which direction to sum.
+A shift may point outside the chosen sector. Iterating the wrong
+way can then produce arbitrarily negative exponents in one
+eigenvector coordinate.
+
+Theorem~\ref{thm:conj} gives a sufficient condition in terms of
+the order of the wall factors. Assign a linear form to each
+factor, positive on all its shifts, and require the forms to
+turn monotonically from one eigenvector direction to the other
+on the cover. At the first degree still to be corrected, the
+error is a derivation. Split it according to which coordinate
+contributes more to its assigned form. Send the two pieces in
+opposite directions. This gives both convergence and positivity
+at the next step. In the limit a single change of coordinates
+conjugates $H$ to $P$. It carries the orbit basis, its arbitrary
+convergent sums and its multiplication to the full return.
+
+The opposite test requires no choice of bounds on the first
+correction. A difference $f-Pf$ always has zero constant
+coefficient. A wall acting on the initial orbit can produce a
+constant term by translating one of its exponents to the origin.
+Unless those contributions cancel, no correction exists
+(Proposition~\ref{prop:constant}). The obstruction survives
+iteration. It concerns a specified orbit, so failure of a full
+basis leaves open the existence of individual nonconstant
+invariants.
+
+\subsection{The sextic surface}
+The initial walls come from the two first descendents for the
+$(3,6)$ example of open FJRW theory, in the normalization of
+\cite[\S7]{IV}. The geometric starting point is the wall-crossing
+of Gross, Kelly and Tessler \cite{GKT}. In the associated
+six-sheeted cover a path encounters two kinds of transformations.
+Inside a sheet the walls act by formal Hamiltonian flows. Across
+each of twelve specified cuts, called monomial seams, the gluing
+is an integral monomial substitution. Deleting some of these
+seams lets us vary the fundamental group while keeping every
+wall in every sheet fixed.
+
+The annulus of \cite[\S8]{IV} has a chamber in which the wall
+factors cancel in pairs. Its return there is already monomial.
+For other circuits the intervening lattice changes can prevent
+this cancellation. Section~\ref{sec:sextic} describes the three
+chambers used at seam endpoints. Keeping track of which side of
+a cut is entered is necessary even to determine the first
+variation. The inequalities for the conjugacy reduce to integer
+determinants, while the obstructions reduce to signed sums of
+crossings. Theorem~\ref{thm:graphs} gives the classification.
+Section~\ref{sub:exceptions} displays the two exceptional
+circuits with their shifts. An attached
+tree accounts for the multiplicity of one of these circuits.
+
+The other 171 one-circuit domains have negative trace.
+Their double covers again give positive hyperbolic matrices.
+The tests give 95 full lifts on the double covers and exclude
+41 domains on every finite cover, leaving 35 cases open. Adding independent circuits
+is more restrictive. The invariant series criterion of
+\cite[Thm.~5.1]{IV} already forces scalars in higher rank under
+local finiteness of powers. Thus the list on the base is also
+a list of maximal domains in the specified graph.
+
+\subsection{Theta functions and the marked curve}
+Ordered products of wall automorphisms occur in the tropical
+vertex of Gross, Pandharipande and Siebert \cite{GPS}. Here
+the Hamiltonians use the ordinary affine area form, so the
+exponent of a bracket is the sum of the two exponents less
+$(1,1)$. The name theta function refers here to an orbit sum
+or its image under the conjugacy. This choice of basis depends
+on the construction. Identifying it with functions defined
+by broken lines or curve counts would require a geometric
+comparison of the kind suggested by the work of Gross, Hacking
+and Keel \cite{GHK} and Gross, Hacking and Siebert \cite{GHS}.
+
+There is a concrete limit to the information carried by the
+invariants. The six-sheeted construction also has circuits about
+punctures with polynomial multipliers. The coefficients in those
+multipliers can vary while all twelve monomial seams and all the
+interior wall factors stay fixed. Section~\ref{sec:elliptic}
+shows how two such peripheral maps recover a marked elliptic
+curve when the interior coefficient of its Laurent equation
+vanishes. Even unspecified nonzero powers of the maps suffice.
+Yet imposing invariance under one complete peripheral circuit
+in addition to hyperbolic monodromy forces scalar series under
+the cleared coefficient identity specified there. The distinction
+between retaining a local map and taking its fixed functions
+is consequential in this example.
+
+\input{lift}
+\input{tests}
+\input{sextic}
+\input{elliptic}
+\enlargethispage{\baselineskip}\subsection*{Acknowledgements}
+The author used language models for mathematical exploration,
+literature searches, drafting, computation and critical reading.
+
+\begin{thebibliography}{GKT26}
+\bibitem[GHK15]{GHK} M.~Gross, P.~Hacking, M.~Keel,
+\emph{Mirror symmetry for log Calabi--Yau surfaces I},
+Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{122} (2015), 65--168,
+\href{https://arxiv.org/abs/1106.4977}{arXiv:1106.4977}.
+\bibitem[GHS22]{GHS} M.~Gross, P.~Hacking, B.~Siebert,
+\emph{Theta functions on varieties with effective anti-canonical class},
+Mem. Amer. Math. Soc. \textbf{278} (2022), no.~1367,
+\href{https://arxiv.org/abs/1601.07081v4}{arXiv:1601.07081v4}.
+\bibitem[GKT26]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
+\emph{Open FJRW theory and mirror symmetry}, Geom. Topol.
+\textbf{30} (2026), 2779--2960,
+\href{https://doi.org/10.2140/gt.2026.30.2779}{doi:10.2140/gt.2026.30.2779}.
+Numbering follows \href{https://arxiv.org/abs/2203.02435v3}{arXiv:2203.02435v3}.
+\bibitem[GPS10]{GPS} M.~Gross, R.~Pandharipande, B.~Siebert,
+\emph{The tropical vertex}, Duke Math. J. \textbf{153} (2010), 297--362,
+\href{https://arxiv.org/abs/0902.0779}{arXiv:0902.0779}.
+\bibitem[IV]{IV} B.~J.~Wuebben,
+\emph{Simultaneous residues of rational differentials and Hamiltonian
+wall-crossing}, first edition, December 18, 2026,
+\href{https://doi.org/10.5281/zenodo.25403221}{doi:10.5281/zenodo.25403221}.
+\end{thebibliography}
+\end{document}

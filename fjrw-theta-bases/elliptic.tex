@@ -1,0 +1,175 @@
+\section{Peripheral returns and a marked elliptic curve}\label{sec:elliptic}
+
+The twelve matrices and the two initial walls contain no
+variable edge coefficients. What information becomes available
+if we retain the maps around the punctures? We answer this
+question at parameter degree zero. We first specify the marking
+that the coefficients describe.
+
+\subsection{The boundary polynomials}
+Use the triangle with vertices $(1,0),(-2,-3),(0,1)$ in that
+order. Give the vertices coefficient one and prescribe edge
+polynomials
+\[
+ f_B(t)=1+b_1t+b_2t^2+t^3,\qquad
+ f_C(t)=1+at+t^2,\qquad f_A(t)=1+t
+\]
+on the successive edges, starting at $(1,0)$. Write $\tau$
+for the coefficient at the interior lattice point. The unimodular
+change with columns $(2,-1),(-1,1)$ followed by multiplication
+by $xy$ gives the equation
+\begin{equation}\label{eq:curve}
+         y^2+(a+\tau x)y+1+b_2x+b_1x^2+x^3=0.
+\end{equation}
+The cubic edge runs in order of decreasing powers of $x$.
+Assume that
+\[
+ x^3+(b_1-\tau^2/4)x^2+(b_2-a\tau/2)x+1-a^2/4
+\]
+has nonzero discriminant. Completing the square gives a smooth
+elliptic curve $E$ on projective completion with origin $O$ at
+infinity. Mark the zero divisors $D_2,D_3$ of $x,y$,
+respectively, as unordered effective divisors with multiplicities.
+
+\begin{lemma}\label{lem:marked}
+The isomorphism classes of complex tuples $(E,O,D_2,D_3)$ with
+$D_i\in|iO|$ and supports disjoint from one another and $O$
+are the coefficient orbits in the smooth locus under
+\begin{equation}\label{eq:action}
+ (a,\tau,b_2,b_1)\longmapsto
+    (\xi a,\xi\zeta\tau,\zeta b_2,\zeta^2 b_1),\qquad
+                       \xi^2=\zeta^3=1 .
+\end{equation}
+The stabilizer is the automorphism group of the tuple.
+\end{lemma}
+\begin{proof}
+The functions have pole orders 2 and 3 at $O$, and the constant
+term prevents a common zero. Conversely choose functions with
+divisors $D_i-iO$, unique up to scale. The six functions
+$1,x,y,x^2,xy,x^3$ have distinct pole orders and form a basis
+of $L(6O)$ by Riemann--Roch. Express $y^2$ in this basis.
+The cubic coefficient is nonzero by the pole order. The map
+given by $1,x,y$ embeds the curve as a plane cubic since $|3O|$
+separates every subscheme of length two by Riemann--Roch.
+Thus disjointness makes the constant coefficient nonzero.
+Divide by it and rescale $x,y$ to normalize the cubic and square
+coefficients. This gives \eqref{eq:curve}. An isomorphism of
+tuples scales both functions separately. Comparing the unique
+relation leaves precisely \eqref{eq:action}, and each such
+substitution identifies the corresponding tuples.
+\end{proof}
+
+The condition $\tau=0$ has a meaning on the marked curve. Inversion
+$\iota$ about $O$ is the deck involution of $x$ and sends $y$ to
+$-y-a-\tau x$. Thus $y+\iota^*y$ must be constant, independently
+of the chosen scales. Full order-six symmetry of the tuple requires
+all four coefficients to vanish by \eqref{eq:action}. The condition
+$j(E)=0$ is weaker. At $a=1$, $\tau=b_1=b_2=0$, completing the
+square gives $Y^2+x^3+3/4=0$, with only the cubic stabilizer
+of the tuple.
+
+\subsection{Reading coefficients from powers of two maps}
+Consider the two complete peripheral circuits based on sheet
+zero, of types $B,C$. The data of \cite[Appendix A]{IV} are
+\[
+\begin{array}{c|rrr}
+ & U&N&w\\ \hline
+ B&(-1,2)^t&(-2,-1)&3\\
+ C&(-1,-4)^t&(4,-1)&2 .
+\end{array}
+\]
+In each row $U,N$ are primitive and $NU=0$. For $t=z^U$,
+invert $f(t)$ and adjoin $g^w=f(t)$ with the polynomial of that
+row. The return on this ring is
+\begin{equation}\label{eq:root}
+             Rz^m=z^m(t/g)^{Nm},\qquad Rg=g .
+\end{equation}
+One may work on a chosen component when the root algebra splits.
+Retain the embedded Laurent algebra before localization, with its
+characters up to monomial coordinate changes and translation.
+
+\begin{theorem}\label{thm:recover}
+For $\tau=0$ the two labelled returns determine the isomorphism
+class of the marked curve. One may give any nonzero power of
+each return, without its exponent, and make independent monomial
+coordinate changes and translations on the two tori. The
+monomial seams and fixed walls alone do not determine the
+elliptic modulus. Even with the two returns the modulus is
+undetermined if $\tau$ is free.
+\end{theorem}
+\begin{proof}
+For $j\ne0$ the fixed character lattice of $R^j$ is exactly
+$\ker N$, since $(t/g)^w$ is nonconstant. Take a primitive
+generator of this lattice and lift a generator of $\Lambda/\ker N$ to $m$. Thus $|Nm|=1$. Of the two reciprocal
+ratios
+\[
+              \left(\frac{z^m}{R^j z^m}\right)^w
+                  \quad\text{and its inverse}
+\]
+exactly one is Laurent before localization. It is
+$(t^{-w}f(t))^{|j|}$. Its reciprocal has a pole at a nonzero
+root of $f$, also for repeated roots. Changing the lift makes
+no difference and taking the $w$th power removes the branch.
+
+Orient the fixed generator so the nonconstant powers are negative.
+The difference between the largest and smallest exponents is
+$w|j|$. Extract the unique $|j|$th root with constant term one
+in $t^{-1}$, for example by successive coefficient comparison.
+A translated monomial substitution replaces $t$ by $ct$ for
+$c\ne0$ in this ratio, leaving the constant term one. Normalizing
+the leading coefficient in $t^{-1}$ to one leaves exactly a
+$w$th root of unity. Thus the cubic recovers $(b_1,b_2)$ up to
+$(\zeta^2 b_1,\zeta b_2)$ and the quadratic recovers $a$ up to
+sign. Lemma~\ref{lem:marked} gives the assertion.
+
+For $\tau=a=b_2=0$ change $b_1$ from zero to one. The twelve
+monomial seams and the wall operators are unchanged but $j(E)$
+changes from zero to $-256/31$. For $a=b_1=b_2=0$ change
+$\tau$ from zero to two. Now both peripheral maps also stay
+fixed while $j(E)$ changes from zero to $-256/23$. In both
+cases use $j=-256c^6/(4c^3+27)$ for $Y^2+x^3+cx^2+1=0$,
+obtained by translating $x$ to remove its quadratic term.
+\end{proof}
+
+\subsection{Compatibility with invariant series}
+We now enlarge domains by allowing the omitted seams around the
+punctures. Since localization need not act on bilateral series,
+we specify the compatibility required for invariance.
+
+\begin{proposition}\label{prop:peripheral}
+Suppose an enlarged domain has a hyperbolic monomial return at order zero
+and a complete circuit of either type in \eqref{eq:root}, with
+basepoints joined by monomial transport at that order. Require
+locally finite powers of each Laurent coefficient. Assume that
+invariance of the first nonscalar coefficient under $R^j$, for
+the power present on the domain, implies the cleared identity
+on each entire slice $Nm=l$,
+\begin{equation}\label{eq:cleared}
+        \big((t^{-w}f(t))^{|jl|}-1\big)F_l=0 ,
+\end{equation}
+where $F_l$ is the bilateral series obtained after removing one
+character of the slice. Then every invariant is scalar. The
+conclusion persists on finite covers with this compatibility.
+\end{proposition}
+\begin{proof}
+The identity is the one obtained by iterating the multiplier
+$w$ times and clearing denominators. For $l\ne0$ its polynomial
+is nonzero. At width zero it is an invertible monomial times a
+constant. At width $d>0$ both end coefficients are nonzero, so
+$d$ consecutive zeros would force the entire sequence to vanish
+by the recurrence in both directions. A nonzero sequence thus
+has bounded gaps in both directions. For arbitrarily large
+positive support indices $k$ choose another in $[-k,-k+d-1]$.
+Some fixed sum occurs infinitely often, contradicting local
+finiteness of the square on the original lattice. Only the
+rational line $\ker N$ remains. No nonzero orbit of a hyperbolic
+integral matrix lies in a rational line. This excludes the first
+nonscalar coefficient, also after passing to powers of both loops.
+\end{proof}
+
+For example keep the five $A$ edges and $B_0$. This domain
+admits a full basis by Theorem~\ref{thm:graphs}. Adding the omitted seam $B_3$ from sheet 3 back to 0
+completes the cubic circuit and forces scalar invariants under
+\eqref{eq:cleared}. The marked curve is recovered from the two
+local maps, even though imposing invariance under just one of
+them together with hyperbolic transport has this consequence.

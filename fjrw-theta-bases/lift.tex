@@ -1,0 +1,173 @@
+\section{The sector algebra and ordered positive forms}\label{sec:algebra}
+
+Let $\Lambda=\ZZ^2$, and let $P\in\mathrm{SL}_2(\ZZ)$ have
+trace greater than two. We use the same letter for the substitution
+$Pz^m=z^{Pm}$. Choose real left eigenvectors
+\[
+ XP=\lambda X,\qquad YP=\lambda^{-1}Y,\qquad \lambda>1.
+\]
+Neither kernel contains a nonzero lattice point, since a rational
+eigenvalue would be an integral unit. The four sign choices give
+the four sectors. Fix one and set $S=\{m\in\Lambda:X(m),Y(m)\ge0\}$.
+
+\subsection{Support and topology}
+Work over $\mathcal A=\CC[[T_1,T_2]]$. Let $\mathcal R$ consist of formal
+series in these parameters with Laurent series coefficients whose
+supports have both $X,Y$ bounded below. The bounds may depend on
+the parameter multidegree. Equivalently each coefficient is supported
+in some translate of $S$, since there are lattice points arbitrarily
+far inside the opposite sector. At a fixed exponent each convolution
+sum is finite. Both coordinates of either summand are bounded above
+by subtracting the lower bounds of the other, leaving a bounded
+rectangle in a lattice.
+
+Use coefficientwise convergence with discrete coefficients on fixed
+support bounds at each multidegree, and completion in total parameter
+degree. All maps below are $\mathcal A$-linear. By continuity on these
+bounds we mean that each bounded set of supports maps into one
+with fixed lower bounds and the induced map there is continuous
+for coefficientwise convergence. The substitution $P$ and its
+inverse are continuous in this sense.
+
+An operator with shifts in $V$ sends $z^m$ to a sum of terms
+at $m+v$ with $v\in V$, with coefficients that may depend on
+$m$. We specify $V$ separately at each parameter multidegree and
+uniformly in $m$. Bounds below on both coordinates of $V$ suffice
+for continuity of the coefficientwise action, by the same rectangle
+argument. Composing two such operators adds bounds at the contributing
+degrees and one takes minima over the finitely many degree splits.
+
+\subsection{The return}
+Consider
+\begin{equation}\label{eq:return}
+                 H=W_0W_1\cdots W_{r-1}P ,
+\end{equation}
+where the rightmost factor acts first. Each $W_i$ is a continuous
+algebra automorphism equal to the identity in degree zero and
+has finitely many shifts at each degree. For $r>0$ extend the
+list by $W_{i+r}=PW_iP^{-1}$ for all $i\in\ZZ$. A shift $v$
+at $i$ becomes $Pv$ at $i+r$.
+
+\begin{definition}\label{def:height}
+An ordered family of positive forms for \eqref{eq:return} is a
+sequence $L_i=t_iX+Y$ such that
+\begin{equation}\label{eq:height}
+ t_i>0,\qquad t_i\ge t_{i+1},\qquad t_{i+r}=\lambda^{-2}t_i,
+ \qquad L_i(v)>0
+\end{equation}
+for every shift of $W_i-1$. Here $1$ denotes the identity
+operator. It suffices to test a finite list of nonzero lattice vectors at each
+index if every actual shift is a nonnegative combination of
+these vectors with at least one coefficient positive.
+\end{definition}
+
+For $m\ne0$ in $S$ write $[m]$ for its $P$-orbit and put
+\[
+               \vartheta_{[m]}=\sum_{j\in\ZZ}z^{P^jm}.
+\]
+A full lift in this sector consists of invariant series reducing to
+these orbit sums, which together with 1 form a topological basis
+of the invariant algebra over $\mathcal A$ and satisfy the same product
+formula. Here a topological basis gives unique expansions with
+convergence over finite subsets of indices at each formal order.
+We call such a basis a theta basis.
+
+\begin{theorem}\label{thm:conj}
+If $r=0$ or \eqref{eq:return} admits an ordered family of positive
+forms, there exists a continuous algebra automorphism $G$ of
+$\mathcal R$, equal to the identity in degree zero, such that
+\[
+                      H=GPG^{-1}.
+\]
+In particular $\Theta_{[m]}=G\vartheta_{[m]}$ gives a full lift,
+with
+\begin{equation}\label{eq:product}
+ \Theta_{[m]}\Theta_{[n]}=
+             \sum_{j\in\ZZ}\Theta_{[m+P^j n]} .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+First consider $P$ itself. A negative $X$ or $Y$ coordinate in
+the support of a fixed series would violate a lower bound under
+iteration in one of the two directions. Conversely invariant
+coefficients on $S$ are constant on complete orbits. Off the
+origin both coordinates are positive, so $X+Y$ tends to infinity
+along either end of an orbit. Grouping pairs of powers by their
+difference proves \eqref{eq:product} for $G=1$, with finite
+contributions at each exponent, as in \cite[Thm.~8.1]{IV}.
+This also handles $r=0$.
+
+For $r>0$ we construct changes of coordinates $G_i$ satisfying
+\[
+ G_{i+r}=PG_iP^{-1},\qquad G_i^{-1}W_iG_{i+1}=1.
+\]
+Start with all $G_i=1$. Suppose the residual factors
+$U_i=G_i^{-1}W_iG_{i+1}$ equal the identity through degree
+$d-1$, for $d\ge1$. Maintain two properties at every order.
+The shifts of $U_i-1$ are positive for $L_i$, and the shift
+sets of all factors and changes of coordinates have lower bounds
+in both coordinates independent of the input exponent. These
+properties hold initially.
+
+\smallskip
+\noindent\emph{The equation in degree $d$.}
+Let $D_i$ be the homogeneous degree $d$ part of $U_i-1$.
+Multiplicativity gives the derivation rule. For each parameter
+monomial the action is a sum of terms
+\[
+                   z^m\longmapsto\ell_v(m)z^{m+v}
+\]
+with $\ell_v$ linear. Indeed the rule gives additivity on the
+lattice, and continuity extends the resulting formula from
+Laurent polynomials. We seek homogeneous derivations $B_i$
+solving $B_i-B_{i+1}=D_i$. Their shifts must be positive for
+both neighboring forms $L_{i-1},L_i$ to allow another step.
+
+Split $D_i=D_i^++D_i^-$ by assigning $v$ to the positive
+superscript when $t_iX(v)\ge Y(v)$ and to the negative one
+otherwise. The larger of these components is strictly positive.
+Both scale by $\lambda^{-1}$ under $(i,v)\mapsto(i+r,Pv)$.
+Set
+\begin{equation}\label{eq:split}
+              B_i=\sum_{j\ge i}D_j^+-\sum_{j<i}D_j^- .
+\end{equation}
+
+\smallskip
+\noindent\emph{Convergence on the infinite sequence.}
+In the first sum consider the indices $i,\ldots,i+r-1$.
+For each such $j$ the positive values of $X(v)$ in $D_j^+$
+are bounded away from zero. Otherwise there would be infinitely
+many lattice points with $X$ approaching zero and $Y$ between
+a fixed lower bound and $t_jX$, in a bounded rectangle. The
+translates by $k$ periods multiply $X$ by $\lambda^k$ and
+$Y$ by $\lambda^{-k}$ for $k\ge0$. Thus both coordinates have
+uniform lower bounds, and the surviving shifts escape every
+bounded rectangle as $k$ increases. Use $i-r,\ldots,i-1$ and
+$Y$ for the second sum. For fixed output and given input bounds
+the shifts also have upper bounds. Only finitely many indices
+and shifts contribute. This proves convergence as operators and
+gives the required uniform shift bounds on $B_i$. Selecting
+the larger component was essential to this estimate.
+
+\smallskip
+\noindent\emph{Positivity and iteration.}
+A term from $j\ge i$ has $X>0$ and moves to $t_i,t_{i-1}$
+at least as large as $t_j$. A term from $j<i$ has $Y>0$.
+If $X<0$, decreasing $t_j$ only improves positivity, and if
+$X\ge0$ both forms are positive already. Thus both neighboring
+inequalities hold. The sums telescope to $B_i-B_{i+1}=D_i$
+and satisfy $B_{i+r}=PB_iP^{-1}$.
+
+Replace $G_i$ by $G_i\exp B_i$. The new residual factor
+$\exp(-B_i)U_i\exp B_{i+1}$ has no term of degree $d$. Every
+remaining shift of positive degree is a nonempty sum of shifts
+positive for $L_i$. Exponentials of these derivations and their
+inverses exist by positive parameter degree. The composition
+bounds above apply at each order, also to the inverses. This
+proves the induction. Only finitely many updates enter any given
+degree, yielding continuous inverse changes of coordinates in
+the limit. Multiplication around one period gives
+$H=G_0G_r^{-1}P=G_0PG_0^{-1}$. Applying $G_0$ to the monomial
+basis and its convergent products concludes the proof.
+\end{proof}

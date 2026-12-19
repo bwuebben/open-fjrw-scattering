@@ -1,0 +1,225 @@
+\section{Two frames on a pointed line}\label{sec:frames}
+
+Write $\kappa=(1,1)$ and $Ju=(-u_2,u_1)$. Give the $n\ge2$ labels
+contacts $u_i\in\ZZ_{>0}^2$ and put
+\[
+ k_i=u_i-\kappa,\qquad U_I=\kappa+\sum_{i\in I}k_i,\qquad
+ U=U_{\{1,\ldots,n\}} .
+\]
+On a projective line with pole at infinity and distinct finite marks
+$z_i$ take the differentials
+\[
+ \omega_j=C_j\prod_i(z-z_i)^{k_{ij}}\,dz,\qquad j=1,2.
+\]
+A frame means a choice of a nonzero element of the indicated line
+of differentials. In these coordinates the two choices are recorded
+by $C\in(\CC^*)^2$. For elementary contacts $X=(2,1)$ and $Y=(1,2)$
+use the residues of $\omega_2^2/\omega_1$ at the $X$ marks and of
+$\omega_1^2/\omega_2$ at the $Y$ marks. For general contacts use
+the evaluation of \cite[\S2]{IV},
+\begin{equation}\label{eq:eval}
+ E_i(z,C)=C^{Ju_i}\prod_{l\ne i}(z_i-z_l)^{\det(u_i,k_l)},
+ \qquad C^\nu=C_1^{\nu_1}C_2^{\nu_2}.
+\end{equation}
+For elementary contacts this inverts the second residue list. We
+restore the ordinary residues whenever signs are at issue.
+
+Let $\delta=z_2-z_1$, $w_i=(z_i-z_1)/\delta$. In the $w$ coordinate
+the two leading coefficients are
+\begin{equation}\label{eq:change}
+ c_j=C_j\delta^{U_j},\qquad E_i(w,c)=E_i(z,C).
+\end{equation}
+Indeed the sum of the difference exponents is $\det(u_i,U)$.
+Thus the evaluation with freely varying frames is a map
+\[
+ E:M\times(\CC^*)^2\longrightarrow T=(\CC^*)^n,\qquad
+ M=M_{0,n+1}=\operatorname{Conf}_{n-2}(\CC\setminus\{0,1\}).
+\]
+Here and below configurations are ordered. For a nonzero function
+$f$ let $[f]$ denote pullback of the positive angular class in
+$H^1(\CC^*;\ZZ)$. We identify $H_n(T;\ZZ)$ with $\ZZ$ by the
+product of the angular classes in label order. The image in this
+group of ordinary integral $n$-dimensional homology will be called
+the \emph{period ideal} of a map to $T$.
+
+\subsection{The smooth disk}
+Choose a cyclic word of at least three numbered boundary flags,
+one as pole, and use two others to fix the affine coordinate.
+The remaining boundary coordinates form a contractible cell.
+On the smooth chart $\mathcal X$ the other coordinates are
+$z_i\in\mathbb H$ pairwise distinct. In the application to graded
+spin disks take allowable twists $k_i$ for the two spin structures.
+The coarse spin maps on the double have zero divisors
+$\sum_i k_{ij}[z_i]$ in the chosen half
+\cite[Prop.~1.6 and (1.11)]{GKT}. Keeping these divisors and
+prescribing the pole gives the two lines above, as in
+\cite[\S\S6--9]{V}. This operation forgets the conjugate and
+boundary divisors. A \emph{frame rule} on a subspace of $\mathcal X$
+chooses $C$ continuously there, independently of the targets.
+We compute the period ideal of the resulting evaluation. All
+statements about $\mathcal X$ refer to these numbered coordinates.
+
+Set
+\[
+ D=1+\sum_i\frac{|z_i-\mathrm i|^2}{\Im z_i},\quad
+ \zeta_i=D(z_i-\mathrm i),\quad x=\zeta_1,\quad y=\zeta_2-\zeta_1.
+\]
+The radial change to the $\zeta_i$ is an orientation-preserving
+diffeomorphism $\mathbb H^n\to\CC^n$ preserving all diagonals.
+On a ray from the center with direction $v$, each summand of
+$D-1$ becomes $r^2|v_i|^2/(1+r\Im v_i)$. It is increasing for
+$v_i\ne0$ on the positive interval of definition. The new radius
+$rD$ has positive derivative and goes to infinity at its far end.
+The inverse is smooth also at the center. Since $\zeta_i=x+yw_i$,
+suppressing the boundary cell gives
+\begin{equation}\label{eq:chart}
+ \mathcal X\simeq\CC\times\CC^*\times M,\qquad
+ \mathcal X^*=\mathcal X\setminus\{z_1=\mathrm i\}
+ \simeq(\CC^*)^2\times M .
+\end{equation}
+The deleted point depends on the chosen boundary coordinates.
+
+\begin{proposition}\label{prop:zero}
+Every continuous map to $T$ from $\mathcal X$ or from any finite
+cover of $\mathcal X$ has zero period ideal.
+\end{proposition}
+\begin{proof}
+Forgetting the last point of $M$ gives a bundle with fiber a
+punctured plane \cite{FN}. One can move the earlier punctures
+in disjoint small disks to trivialize it locally. The fiber has
+the homotopy type of a graph. Starting with $M_{0,3}$, the
+homology spectral sequence with local coefficients gives
+vanishing above degree $n-2$ for every local system on $M$.
+Indeed only rows zero and one occur and the inductive bound applies
+to their local systems on the base. The extra circle in
+\eqref{eq:chart} raises the bound to $n-1$. Apply this to the
+permutation system of the cover.
+\end{proof}
+
+In particular a compact cycle of solutions with a common frame
+rule cannot have nonzero degree over a torus of target phases.
+Its projection to the target factors through the chart. Rational
+weights give the same conclusion by clearing denominators, and
+remembering a finite numbering multiplies degrees by the covering
+order. A nonempty Zariski open of $T$ contains a product of
+circles representing the positive generator. Take a nonzero
+Laurent polynomial whose nonvanishing suffices, separate the
+weights of its terms by an integral vector and take the radii to
+be the corresponding powers of a small positive parameter. One
+term dominates uniformly. Thus restriction to generic targets would
+still detect the obstruction. A chain ending on a deleted stratum
+need not give a cycle in this argument.
+
+\section{The integral image}\label{sec:image}
+
+For a rooted full binary tree $\mathcal T$ on the labels let
+$I_v,J_v$ be the leaf sets of the two children of an internal
+vertex $v$. Put
+\begin{equation}\label{eq:g}
+ g(u)=\gcd_{\mathcal T}\ \prod_v|\det(U_{I_v},U_{J_v})|.
+\end{equation}
+Take all such trees, with no metric conditions, and set the gcd
+of an all-zero list equal to zero.
+
+\begin{theorem}\label{thm:image}
+The free evaluation \eqref{eq:eval} has period ideal $g(u)\ZZ$.
+For a frame rule on $\mathcal X^*$ let $h,k\in\ZZ^2$ be the
+winding columns of $C$ on the $x,y$ circles respectively with
+the other coordinates fixed. Its period ideal is
+\[
+             |\det[h\ \ U+k]|\,g(u)\ZZ .
+\]
+\end{theorem}
+\begin{proof}
+We first describe the integral classes that have to be paired
+with the target volume class. At each forgetful step the angular
+classes of the differences from all earlier marks restrict to
+the integral basis of fiber cohomology in degree one dual to the
+small positive circles. Leray--Hirsch gives free cohomology,
+with a basis in degree $n-2$ obtained by choosing one such
+difference per step and multiplying in order. This is the
+usual configuration space calculation \cite{Arn}. Homology is
+finitely generated by the same fibrations and free by universal
+coefficients. Dual tori are constructed inductively by placing each
+new point on a small circle about its chosen predecessor. The
+radius can be chosen uniformly over the preceding compact torus.
+Integration along the last circle gives the corresponding
+Kronecker delta. The K\"unneth formula now identifies a basis
+in degree $n$ on the free source by adjoining both frame circles.
+
+Each torus just constructed comes from a binary tree. Start with
+labels 1 and 2 and split the chosen predecessor leaf at each
+step. The new separation is much smaller than every older one.
+Using its ratio to the parent separation instead changes the
+angle basis by an integral triangular matrix with diagonal one.
+
+Conversely take any tree. Place the root children at 0 and 1.
+At every lower split retain the center for one child and translate
+the other by the parent separation times a small independently
+rotating complex number. The leading difference of any two leaves
+dominates the sum of subsequent displacements, uniformly in
+the angles. Include two free coefficient circles in this coordinate.
+In all cases apply
+\eqref{eq:change} afterwards to obtain a cycle in the given
+normalization. Evaluation is unchanged.
+
+The winding matrix has two columns with row $Ju_i$ and one
+column per nonroot internal cluster $I$. The latter is zero off
+$I$ and has entries $\det(u_i,U_I)$ on $I$, since precisely the
+differences internal to $I$ turn with this angle. Its determinant
+is, up to sign, the tree product in \eqref{eq:g}. Indeed contract
+a sibling pair $u,v$ to $w=u+v-\kappa$. Expansion in its cluster
+column combines the remaining two rows by
+\[
+ \det(v,w)u-\det(u,w)v=-\det(u,v)w.
+\]
+All ancestral cluster vectors remain unchanged, so the identity
+applies to each surviving column. The last two rows give the
+root determinant. This is the determinant calculation of
+\cite[Lemma~2.2]{IV}, valid also for singular matrices. The basis
+tori give one divisibility and the cycles for arbitrary trees give
+the reverse one.
+
+Finally the map from $\mathcal X^*$ to the free source preserves
+shape. In each shape fiber the windings of $c$ are $h,U+k$ by
+\eqref{eq:change}, since $y=D\delta$ with $D>0$. Any shape
+summand in a frame class vanishes upon multiplication by a top
+shape class. Thus on the only K\"unneth summand in degree $n$
+the map acts by the asserted determinant.
+\end{proof}
+
+\subsection{Sharpness and generic degree}
+Let $N(u)$ be the generic degree of the free map, zero for a
+nondominant map. The chamber sum of \cite[\S2]{IV} gives
+$N(u)\in g(u)\ZZ$. Equivalently, lift a product of circles in the
+finite \'etale locus. Conversely a nonzero top period makes the
+integral of the product of the logarithmic differentials
+$dE_i/(2\pi\mathrm i E_i)$ nonzero on some torus. The complex
+Jacobian is therefore invertible somewhere and the map is
+dominant. This proves $g(u)>0$ exactly when $N(u)>0$.
+
+Given columns $h,d\in\ZZ^2$ with $k_0=\det[h\ d]\ne0$, take
+\begin{equation}\label{eq:power}
+ c=x^h y^d,\qquad C_j=c_j\delta^{-U_j}.
+\end{equation}
+At fixed shape this is an isogeny onto the frame torus of degree
+$|k_0|$. Over the generic finite \'etale locus there are
+$|k_0|N(u)$ positions at fixed boundary coordinates, with positive
+real Jacobian sign in complex coordinates $(x,y,w)$. This count
+also holds without the sign assertion if the frame map on each
+shape fiber is a proper local diffeomorphism. It is then a
+covering of the connected torus and the index of its fundamental
+group image is the absolute winding determinant.
+
+If $C$ extends by units at a generic total interior collision
+away from $x=0$, the $y$ meridian there has $k=0$ in
+Theorem~\ref{thm:image}. Thus the period ideal is contained in
+$\gcd(U_1,U_2)g(u)\ZZ$. Equality is possible by B\'ezout,
+taking $d=U$ in \eqref{eq:power}. Indeed $C_j=x^{h_j}D^{U_j}$
+then extends even at partial interior collisions away from the
+deletion. For elementary contacts each simple solution carries
+the local cotangent weight $2^{-n}$ of \cite[\S9]{V}. There is one
+vanishing choice of the independent square roots, and differentiating
+the squared equations at a nonzero root changes the derivative
+by invertible complex factors. This local assertion alone gives
+no extension to the boundary of a disk moduli space.

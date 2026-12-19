@@ -1,0 +1,84 @@
+\section{Two finite tests}\label{sec:tests}
+
+\subsection{Existence of the forms}
+Suppose $r>0$. For each index $0\le i<r$ take a finite list as in
+Definition~\ref{def:height}, omitting zero vectors. Reject a
+sector if a listed vector has both coordinates negative.
+Positive coordinates impose no condition. A vector $v$ with
+$X(v)>0>Y(v)$ gives a lower bound $t_i>R(v)=-Y(v)/X(v)$.
+A vector $w$ with $X(w)<0<Y(w)$ gives an upper bound
+$t_j<R(w)$ at its own index $j$.
+
+\begin{lemma}\label{lem:test}
+The strict inequalities on the lists admit an ordered family
+if and only if the sector survives the preceding rejection and
+for every lower and upper pair
+\begin{equation}\label{eq:compare}
+ R(v)<R(w'),\qquad
+ w'=\begin{cases} w& j\le i,\\ P^{-1}w& j>i.\end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Unfold the indices. The most restrictive translate of this upper
+bound at or before $i$ is the last one, since previous copies
+are larger by powers of $\lambda^2$. This proves necessity.
+Conversely at each index take the maximum of all future lower
+bounds and the minimum of all past upper bounds, including the
+present index in both. When both types occur, these extrema exist
+by geometric scaling, are nonincreasing, and transform by
+$\lambda^{-2}$ under a period. The lower envelope value is
+strictly below the upper one by \eqref{eq:compare} applied at
+the maximizing lower index. Their geometric mean works. With
+just one type, double the maximum or halve the minimum. With
+neither take $t_i=\lambda^{-2i/r}$.
+\end{proof}
+
+For $P=(p_{ij})$ choose
+\[
+ X=s_x(p_{21},\lambda-p_{11}),\qquad
+ Y=s_y(p_{21},\lambda^{-1}-p_{11}),\qquad s_x,s_y\in\{1,-1\}.
+\]
+Here $p_{21}\ne0$ by hyperbolicity. Clearing denominators of
+opposite signs, \eqref{eq:compare} becomes
+\begin{equation}\label{eq:det}
+                  -p_{21}s_xs_y\det(v,w')>0.
+\end{equation}
+The signs of $X,Y$ on a vector use only comparisons of integers
+and their squares, since the discriminant is
+$(\operatorname{tr}P)^2-4$.
+
+\subsection{An obstruction at the constant coefficient}
+Write $H=(1+\sum_j T_j D_j+O((T_1,T_2)^2))P$ and let
+$D_j z^m=\sum_v\ell_{j,v}(m)z^{m+v}$. Each sum has a fixed finite
+list of shifts. The following test allows arbitrary Laurent
+coefficient functions for the correction.
+
+\begin{proposition}\label{prop:constant}
+If the whole orbit basis lifts in $S$, then for every $P$-orbit
+$O$ of nonzero shifts with $-O\subset S$ and each $j$,
+\begin{equation}\label{eq:obstruction}
+                   \sum_{v\in O}\ell_{j,v}(-v)=0 ,
+\end{equation}
+where absent coefficients are zero. A violation obstructs a
+full lift in this sector also for every positive power of $H$.
+\end{proposition}
+\begin{proof}
+The coefficient $f_j$ of $T_j$ in a lift of $\vartheta_{[-v]}$
+must satisfy $(1-P)f_j=D_j\vartheta_{[-v]}$. The left side has
+constant coefficient zero. On the right precisely the terms
+in \eqref{eq:obstruction} can reach the origin. For $H^k$ the
+first variation before $P^k$ is the sum of the conjugates
+$P^aD_jP^{-a}$ for $0\le a<k$. On the same initial series the
+constant coefficient is multiplied by $k$. That series splits
+into $k$ orbit sums for $P^k$, so at least one summand cannot lift.
+\end{proof}
+
+The tests can both be inconclusive, as happens for the 35
+undecided double covers in Corollary~\ref{cor:cover}. Failure to find forms
+for a specified list gives no obstruction. A nonzero
+constant coefficient can prevent a full basis even if other
+individual invariant series exist. For computation one may group
+shifts by the signs of their two eigenvector coordinates and the
+integer $\det(v,Pv)$. Both are constant along an orbit. A nonzero
+sum in such a group forces a nonzero orbit sum without finding
+the orbits individually.

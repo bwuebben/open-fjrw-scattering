@@ -31,7 +31,9 @@ structure and compare it with GKT wall-crossing. Papers 4 and 5
 compute wall coefficients by prescribing residues of rational differentials
 and compare those counts with zeros of Witten multisections on graded spin
 disks. Paper 6 determines when these signed configurations can vary
-with the targets while the two ends of the homotopy stay fixed. References to GKT use
+with the targets while the two ends of the homotopy stay fixed. Paper 7 computes the integral degrees of cycles over the residue phases.
+Paper 8 determines which one-circuit domains on the sextic surface admit a full
+theta basis. References to GKT use
 version 3 of [*Open FJRW theory and mirror
 symmetry*](https://arxiv.org/abs/2203.02435), published in *Geometry &
 Topology* 30 (2026), 2779--2960.
@@ -128,6 +130,25 @@ signed intersections −2m and 2m with the sphere divisor. The theorem
 uses ordinary real-face assembly. The choice of a preferred section
 through a degeneration remains open.
 
+### Paper 7. Integral periods of simultaneous residues on pointed lines and graded spin disks
+
+[The period calculation](fjrw-residue-periods/fjrw-residue-periods.pdf)
+compares the generic degree with the gcd over all binary trees. With three
+zeros of one color and two of the other the numbers are 144 and 36. The
+smooth numbered disk chart gives zero image for any continuous choice of
+scales independent of the residue targets. The two-mark calculation shows
+how changing the placement changes the signed sphere intersections.
+
+### Paper 8. Theta bases for hyperbolic monodromy on a sextic scattering surface
+
+[The lifting theorem](fjrw-theta-bases/fjrw-theta-bases.pdf)
+corrects all orbit sums at once by conjugating the return. Among the
+670 connected spanning graphs with one circuit on the twelve monomial
+seams, 495 admit a full basis, four positive-trace exceptions fail at
+first order, and 171 have negative trace. After allowing covers, 35 cases
+remain undecided. The two peripheral maps recover the marked elliptic
+curve when its interior coefficient is zero.
+
 ## Repository layout
 
 ```text
@@ -137,6 +158,8 @@ fjrw-annular-scattering/       Paper 3 source, PDF, and exact checks
 fjrw-simultaneous-residues/    Paper 4 source, PDF, and exact checks
 fjrw-graded-spin-disks/        Paper 5 source, PDF, and exact checks
 fjrw-signed-residues/          Paper 6 source, PDF, and checks
+fjrw-residue-periods/          Paper 7 source, PDF, and checks
+fjrw-theta-bases/              Paper 8 source, PDF, checks, and circuit table
 src/                            shared verification programs (Papers 1 and 2;
                                 two Paper 3 checks import src/a_invariants.py)
 ```
@@ -201,6 +224,18 @@ The second includes exact root counts and numerical tracking of phases.
 ```sh
 python3 fjrw-signed-residues/src/check_wall.py
 python3 fjrw-signed-residues/src/check.py
+```
+
+The Paper 7 and 8 checks use Python 3.10 or later with its standard library.
+The enumeration regenerates the circuit table. The next command verifies
+the height certificates and obstructions by a second calculation.
+
+```sh
+python3 -B fjrw-residue-periods/src/check.py
+python3 -B fjrw-residue-periods/src/exchange_check.py
+python3 -B fjrw-theta-bases/src/domains.py
+python3 -B fjrw-theta-bases/src/verify.py
+python3 -B fjrw-theta-bases/src/peripheral.py
 ```
 
 ### Code map
