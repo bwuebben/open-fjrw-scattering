@@ -1,0 +1,264 @@
+\section{The two marked disks and the period theorem}\label{sec:problem}
+
+\subsection{The finite system}
+We specify the part of the open theory used below. We follow Gross,
+Kelly and Tessler \cite{GKT}, abbreviated GKT, with numbering from
+the third arXiv version. Take $W=x^4+y^4$. An open vertex represents
+a graded disk and a closed vertex a sphere. The real double carries
+two spin lines. A single boundary tail of type $H$ has twist $(2,0)$
+and alternates for the first grading, one of type $V$ has twist
+$(0,2)$ and alternates for the second. A root has twist $(2,2)$ and
+alternates for both. We retain all cyclic orders and divide by
+isomorphisms. Our two interior labels $p,q$ have twists $(1,0),(0,1)$,
+respectively, and descendent degree one. We use the same letters for
+their positions in a coordinate on the upper half-plane $\mathbb H$.
+
+Write $M_\Gamma$ for the partial compactification of a disk type
+$\Gamma$ as in \cite[Notation~3.1]{GKT}, with the real boundary
+convention below. Its bundle and excess are
+\[
+ E_\Gamma=W_1^{\RR}\oplus W_2^{\RR}\oplus
+          \bigoplus_{j\text{ present}}L_j,\qquad
+ e_\Gamma=\operatorname{rank}_{\RR} E_\Gamma-\dim_{\RR} M_\Gamma .
+\]
+Here the first two summands are real Witten bundles and $L_j$ is
+the coarse complex cotangent line at $j$. A cylinder is
+$[0,1]\times M_\Gamma$. For critical and balanced counts use
+increasing time $t$ first and the relative orientation of
+\cite[Def.~2.54]{GKT}. A critical disk has no root and excess one.
+A balanced disk has one root and excess zero. The profile lists the
+numbers of single tails of the two colors, omitting the root.
+
+The profiles we need follow from \cite[Props.~2.31, 2.39]{GKT}.
+For interior twist sums $(a,b)$ the critical profile less $(1,1)$
+is congruent to $(a,b)$ modulo four in each coordinate and has
+coordinate sum $a+b$. The nonnegative balanced profiles are
+congruent to $(a,b)$ and have sum $a+b+4$. Thus the critical profiles
+on the nonempty supports are
+\[
+ X=(2,1),\quad Y=(1,2),\quad U=(2,2)
+\]
+on $\{p\},\{q\},\{p,q\}$ in that order. Write
+\[
+ L=(1,5),\qquad H'=(5,1)
+\]
+for the two balanced profiles carrying both marks. The prime
+distinguishes $H'$ from a single tail. The real dimensions of the
+three critical spaces are $2,2,5$, and those of the last two
+balanced spaces are both eight. Indeed $l$ boundary and $n$
+interior marks give dimension $l+2n-3$. By the \emph{finite system}
+we mean these data together with the prerequisites of their
+boundary decompositions, with the indicated descendent degrees,
+as in \cite[\S8]{II}. Disconnected data are external sums.
+
+We impose the real boundary conditions explicitly. On each retained
+open face take the pullback of the external sum on the detached
+base, with the \emph{same} time on every component. Use the positive
+evaluations near deleted real strata of \cite[Def.~3.18]{GKT}.
+In the test for a component without an alternating or twisted
+boundary flag in one grading \cite[Def.~1.57(3)]{GKT}, we test
+\emph{open} vertices. This convention matters. Quantifying over all
+vertices there would include a sphere by the empty quantifier and
+would require a positive evaluation on a nonempty part of its real
+boundary in Definition~3.18(3a). The sphere used below has no such
+boundary and has Witten rank zero. We retain that internal stratum.
+We use ordinary open-face assembly \cite[Defs.~3.24, 3.36]{GKT}.
+In particular we do not require the extra pullback from a closed
+vertex in \cite[(3.7)]{GKT}. All statements about sections below
+use this convention.
+
+\subsection{The fixed data}\label{sub:fixed}
+An ordinary branch zero contributes its relative sign times its
+weight, divided in a uniformizing chart by the order of the chart
+group when summing over lifts. We use presentations in the sense of
+\cite[\S8]{II}. For clarity, on a base $Y_0$ one specifies an ordinary
+section $s_0$, a Hausdorff local homeomorphism $P\to Y_0$ of indices
+and a finite cover of $P$ of choices with locally constant positive
+rational probabilities summing to one on each fibre. The values are
+\[
+ s_0(y)+\sum_{\ell\in P_y}v(c_\ell)
+\]
+for independent choices $c_\ell$, with product probabilities. The
+smooth contribution $v$ has support proper over $Y_0$, so locally
+only finitely many indices matter. All data are equivariant. We
+use actual identifications on faces compatible at corners and
+constant collars at the time ends. We assume the matching
+presentations and positivity neighborhoods of \cite[Lemmas~8.3--8.5]{II}.
+In particular an affine operation on all values acts affinely on
+$s_0$ and linearly on the contributions.
+
+Fix the exchange of \cite[Thm.~5.1 and the example following it]{V}
+between extremal endpoint families. At the minimum only the least
+allowed first coordinate of the balanced profile occurs
+on each nonempty support, at the maximum
+only the greatest. The two singleton events take place at
+$t_0-\lambda,t_0+\lambda$, and the mixed event at $t_0$.
+Fix a sufficiently small $\lambda>0$ on the regular side. The
+homotopies on proper supports, the time schedule and all time ends
+are fixed hereafter. The input on $U$ is the resulting presented
+cylinder, denoted by $S_0$. We recall precisely which results on
+this input are used.
+
+Let $d_i,e_j$ denote the signed weights of the finitely many
+vanishing branch germs at the first and second singleton events.
+Their disks are smooth. By \cite[\S3]{V},
+\[
+ \sum_i d_i=\tfrac12,\qquad \sum_j e_j=-\tfrac12 .
+\]
+Indeed the logarithmic coefficients are both $-1/2$ and the
+conversion from cylinder degrees on $n$ labels with profile $u$
+has sign $(-1)^{n+u_2-1}$. Label the two $H$ tails starting after
+$V$ on $X$, and the two $V$ tails starting after $H$ on $Y$.
+For each pair of germs, cutting at complementary flags gives the
+following zeros entering as $\lambda$ becomes positive. Write
+$D$ for the component of cyclic word $HHVV$ and $E$ for $HVHV$.
+The last column multiplies $-d_i e_j$.
+\begin{equation}\label{eq:five}
+\begin{array}{c|cc|c|r}
+ & X&Y&\text{component}&\delta\\ \hline
+ 11&H_1&V_1&D&1\\
+ 12&H_1&V_2&E&1\\
+ 21&H_2&V_1&E&1\\
+ 22&H_2&V_2&D&1\\
+ - &V&H&D&-1
+\end{array}
+\end{equation}
+The minus in $-d_i e_j$ uses the common cylinder time in the
+two-parameter exchange. The other zeros, called persisting zeros,
+have total degree $-1$ on $U$ and stay separate from these
+neighborhoods. Thus $3/4$ enters, giving degree $-1/4$ in all.
+We always use raw cylinder signs, before conversion to logarithmic
+coefficients.
+
+For existence on cylinders we use the elementary case of this
+input, one location on each singleton with one simple vanishing
+branch of weight $1/2$, giving five distinct locations.
+When stated, the \emph{binary hypothesis} further requires one
+independent choice between two equally weighted branches near
+each singleton zero, after omitting locally zero contributions.
+This can be arranged when making the singleton events. On a ball
+where the original nonzero section is made constant, change one
+half by a map to the unit sphere of degree $1$ or $-1$ constant
+near the boundary, taking the antipode once regularly. Linear
+interpolation has just the indicated simple zero. This is the
+local construction of \cite[proof of Lemma~8.4]{II} used before
+extending the endpoints in \cite[\S5]{V}. A numerical weight
+alone does not imply a particular presentation.
+
+
+\subsection{Prescribing the marks}
+On $D$ start at the first $H$ following the two $V$'s. On $E$
+choose a starting $H$ on the double cover remembering this flag.
+Put the successive boundary tails at $\infty,0,1,s$ with $s>1$.
+A change of starting flag on $E$ applies
+\[
+ g_s(z)=(z-s)/(z-1)
+\]
+to both marks and preserves $s$. This involution fixes only
+$1+\mathrm i\sqrt{s-1}$ in $\mathbb H$, so it acts freely when
+the two marks are distinct.
+
+Define the coordinates of \cite[\S10]{V} by
+\begin{equation}\label{eq:placement}
+ d=1+\frac{|p-\mathrm i|^2}{\Im p}+
+      \frac{|q-\mathrm i|^2}{\Im q},\qquad
+ x=d(p-\mathrm i),\qquad y=d(q-p).
+\end{equation}
+Hereafter $x,y$ denote coordinates, not variables of the potential.
+This is an orientation-preserving diffeomorphism
+$\mathbb H^2\to\CC^2$ carrying $q=p$ to $y=0$.
+Indeed, before taking the difference in the second coordinate
+the map is radial about $(\mathrm i,\mathrm i)$. On a ray of
+parameter $r$ each added term in $d$ is
+$r^2|v|^2/(1+r\Im v)$, nondecreasing on its interval of definition.
+The new radius $rd$ increases with positive derivative from zero
+to infinity, also for a ray reaching the real axis at finite distance.
+
+For two targets $A,B\in\CC^*$ the \emph{framed solutions} are the
+three pairs
+\begin{equation}\label{eq:frames}
+ c_2^2/c_1=A,\qquad c_1^2/c_2=B,
+ \qquad\text{equivalently}\qquad
+ c_2^3=A^2B,\quad c_1=c_2^2/A .
+\end{equation}
+The word framed means that the scalar multipliers of the two
+differentials are retained. In the coordinate $\zeta$ on the double
+putting the marks at $0,1$ and the pole at infinity, take
+$F=c_1\zeta\,d\zeta$ and $G=c_2(\zeta-1)\,d\zeta$.
+The residues of $G^2/F$ at zero and $F^2/G$ at one are the two
+left hand sides. We prescribe $(x,y)=(c_1,c_2)$ in
+\eqref{eq:placement}. No condition on $s$ is imposed by the
+residues.
+
+\begin{definition}\label{def:realization}
+Let $K$ be a compact connected smooth manifold with smooth
+$A,B:K\to\CC^*$. A realization consists of one smooth family of
+homotopies over $K$ on the finite system with the fixed data of
+Section~\ref{sub:fixed}. The input has matching presentations.
+After descent, face identities are equalities of weighted
+multisections. We do not require a single independent-index
+presentation for a mixture over a finite cover. Impose the
+following conditions.
+\begin{enumerate}
+\item On $U$ keep the persisting germs fixed. The remaining zeros
+are at $t_0$, with distinct marks prescribed by
+\eqref{eq:placement}--\eqref{eq:frames}. Their signed degrees on
+$D,E$ are $1/4,1/2$ and their total over each framed solution
+is $1/4$. The assignment travels with the branches. On every loop
+they give closed weighted traces in the numbered charts, allowing
+finite covers with division by their degrees. In particular one
+cannot change the numbering when two projections happen to agree.
+There is no other moving trace.
+\item Use the real boundary convention above, with the face
+identities of simple homotopies, and compact zero sets over the
+whole parameter space away from deleted strata. The time ends
+and open faces carry the regularity of the ordered homotopies of
+\cite[\S3]{V}. Thus on balanced cylinders real boundary zeros
+are transverse on a single face away from corners and internal
+nodes. Besides exchanged faces they occur on products of a critical
+and a balanced factor. The latter is transverse spatially at
+the event time. All signs and weights refer to branches.
+\item For a \emph{regular} realization impose on each parameter slice
+the ordered transversality conditions of \cite[Lemma~3.40]{GKT}
+with the separate event times of \cite[\S3]{V}. Include cylinder
+transversality on internal strata and transversality of the balanced
+spatial sections at the designated times as in \cite[\S8]{II}.
+In particular the balanced zero curves miss the internal sphere
+stratum, of real codimension two.
+\end{enumerate}
+\end{definition}
+
+On a loop we also consider families satisfying the first two
+conditions with regular critical cylinders. For the balanced data
+allow exceptional parameters, requiring transverse zero surfaces
+on the total cylinders over the loop and transversality on their
+internal strata there. At exceptional parameters we waive both
+ambient and internal cylinder transversality on the individual
+balanced slice. Orient by loop, time, space, with kernel first
+in the determinant sequence. Let $N_L,N_{H'}$ be the resulting
+signed weighted intersections with the interior divisor carrying
+$p,q$ on a sphere, using the \emph{coarse} normal multiplicity.
+We give the local convention in Section~\ref{sec:flux}.
+
+\begin{theorem}\label{thm:main}
+For the elementary exchange of Section~\ref{sub:fixed}, a regular
+realization exists if and only if $A^2B$ admits a continuous
+logarithm on $K$. On a loop with
+$m=2\operatorname{wind} A+\operatorname{wind} B$, every family
+with the total transversality just specified satisfies
+\begin{equation}\label{eq:answer}
+             (N_L,N_{H'})=(-2m,2m).
+\end{equation}
+Such a total family exists on every smooth loop, regular outside
+finitely many parameters. In both existence assertions one can
+keep all five entering zeros on the cover choosing a framed
+solution. Under the binary hypothesis three suffice on that
+cover, one for each solution, with the original persisting
+germs unchanged. The direct image can have more locations.
+\end{theorem}
+
+The existence statements on a cover allow normalized direct image
+downstairs. Equations on a branch near a zero will be prescribed
+before this operation. We first prove the necessary condition,
+which uses only periods and the boundary data.
+

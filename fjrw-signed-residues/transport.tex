@@ -1,0 +1,253 @@
+\section{Realization on the critical cylinder}\label{sec:transport}
+
+Write $\widehat T\to T=(\CC^*)^2$ for the cover selecting one
+pair $(C_1,C_2)$ in \eqref{eq:frames}. It is itself a two-dimensional
+algebraic torus. With $\rho=\exp(2\pi\mathrm i/3)$ the solutions are
+\[
+ (c_1,c_2)=(\rho^{2j}C_1,\rho^j C_2),\qquad j=0,1,2 .
+\]
+Assign $11,22,-$ to the reference solution and $12,21$ to
+the other two in order. This continues the labeling from a
+regular chamber of Section~\ref{sec:inc}. Recomputing the
+assignment across a wall can change the reference solution.
+
+\begin{proposition}\label{prop:move}
+On $\widehat T$ the elementary mixed cylinder can be deformed,
+relative to its ends, real faces and persisting germs, to a
+smooth family realizing the assigned marked positions with
+unchanged signs, weights and event time. The final cylinders
+are regular. On the way the moving zeros can meet the sphere
+stratum. The supports of the changes are compact over compact
+parameter sets. The same holds for the three survivors of
+Proposition~\ref{prop:cancel}.
+\end{proposition}
+
+\subsection{A frame at the collision}
+Allow the upper sphere of Section~\ref{sec:flux} and its conjugate,
+without adding any real faces. The numbered coarse chart is now
+\[
+        (1,\infty)\times\mathbb H^2,\qquad Z=\{p=q\}.
+\]
+The real bundle on $U$ is the sum of two Witten lines and
+$L_p,L_q$. We need a frame on the spin chart in which coefficients
+that are smooth functions of the coarse variables can be used
+even on $Z$.
+
+\begin{lemma}\label{lem:frame}
+In the numbered chart the two real Witten lines are framed by
+evaluation at an ordinary negative real point using the gradings
+and a metric. The cotangent lines are framed by the sections
+pointing at the other mark. The order-four group at $Z$ acts
+trivially in all four frames.
+\end{lemma}
+\begin{proof}
+For each index the coarse twisted spin line $S$ on the smooth
+double has degree $(-2-6)/4=-2$. Its dual tensored with the
+canonical line, $J=K_{\PP^1}S^\vee$, has degree zero. The real
+Witten line consists of invariant sections. At $Z$ the node
+twist is one on both sides. On the normalized upper sphere
+the total twist is two, so the spin and $J$ degrees are both
+$-1$. The same holds on the conjugate sphere. On the central
+component the two interior twists have been replaced by the
+node twists, so $J$ still has degree zero. The normalization
+isomorphism for these nodes \cite[Prop.~2.14]{GKT} identifies
+the sections with those on the central component. Evaluation
+there stays invertible. The automorphism acts at the ordinary
+evaluation point by a positive real fourth root of unity,
+hence trivially. This argument uses evaluation on the original
+curve, without identifying all representations on detachment.
+
+The cotangent lines are coarse. For the coordinate $z$ on the
+half-plane the section of $L_p$ pointing at $q$ is
+\[
+ t_q(p)=\left(\frac1{p-q}-\frac1{p-\bar p}\right)dz|_p
+\]
+by \cite[Notation~6.1, (6.4)]{GKT}. In the bubble coordinate
+$\zeta$ it limits to $-d\zeta$ at zero, and $t_p(q)$ limits
+to $d\zeta$ at one. They are nonvanishing throughout the chart.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:move}]
+Move the entering zeros by small spatial isotopies to distinct
+values $s_h$ of the fourth boundary coordinate avoiding those
+of the persisting zeros. Use time cutoffs constant near $t_0$,
+and lift the isotopies by a connection, transporting the
+entire presentation. Work thereafter in disjoint intervals
+about the $s_h$, each containing one entering location and
+no other zero. Choose a lift for each alternating location.
+
+\smallskip
+\noindent\emph{Preparation near the sphere.}
+Fix one interval. Near $(t_0,s_h,x=0,y=0)$ all the branches
+avoid zero. On $E$ this point is disjoint from its other
+numbering by the formula for $g_s$. In the invariant frame
+choose a vector missing the negative rays of the finitely
+many branch values at the point. On a smaller box interpolate
+affinely to this vector with a smooth coarse cutoff, one on
+an inner box. No zero occurs. On the region of constancy
+discard the old index domains over a smaller closed box,
+as in Proposition~\ref{prop:cancel}. Thus on a still smaller
+open box $B_0$ there is an ordinary presentation.
+
+Move the chosen zero at fixed $s_h$ to $(0,\epsilon v)$
+in $B_0$ for a small $\epsilon>0$ and a fixed unit $v$.
+This is possible along a path in $\CC\times\CC^*$ by
+\eqref{eq:placement}. Use a flow supported off $Z$, with a
+bundle lift. In the alternating case the path is chosen in
+the numbered chart and the flow projected as described below.
+After this operation the presentation on $B_0$ need no longer
+be ordinary everywhere, but it is smooth in coarse variables
+in the given frames. Indeed it was unchanged and ordinary
+near $B_0\cap Z$, while off $Z$ the spin projection is locally
+a diffeomorphism. This preparation avoids any descent assumption
+on the original smooth spin-chart coefficients.
+
+\smallskip
+\noindent\emph{Moving the marks.}
+For the assigned solution use the following two paths in succession,
+each with $0\le\sigma\le1$,
+\begin{align}
+ x&=0,& y&=\epsilon\big((1-\sigma)v+\sigma c_2/|c_2|\big),
+       \label{eq:cross}\\
+ x&=\sigma c_1,& y&=((1-\sigma)\epsilon+\sigma|c_2|)\,c_2/|c_2|.
+       \label{eq:out}
+\end{align}
+Reparametrize smoothly, flat at the joins, with positive speed
+at the midpoint. For \eqref{eq:cross} use a moving bump in $B_0$
+equal to one near the path times its spatial velocity. Keep
+$t,s$ fixed, using cutoffs constant near $t_0,s_h$. The flow
+is an orientation-preserving diffeomorphism of the coarse
+box supported in its interior. Pull back the coarse coefficients
+and index spaces by the inverse flow in the fixed frames.
+Lift these data to the spin chart by the coarse projection.
+An index transported onto $Z$ in this way carries trivial
+action there. Everything agrees on the exterior overlap.
+We have moved coefficients of a section. No diffeomorphism
+of the spin chart across its ramification divisor is used.
+
+For \eqref{eq:out} we have $y\ne0$, so ordinary bundle transport
+suffices again. For a path off $Z$ on $E$, at each time take
+a small ball disjoint from its deck translate and extend the
+field by its translate. The field descends and moves the
+prescribed lift. A positive smooth minorant of the distances
+to the translate, the diagonal and the interval boundary in
+an invariant metric gives admissible radii, reduced also to
+stay in relatively compact coordinate balls. This construction
+is smooth over the parameter space. On each compact subset
+the path images are compact, and the supports can be taken
+in a common compact subset of the allowed region by locally
+finite shrinking. Positivity neighborhoods may shrink as
+the parameters leave compact sets.
+
+All movements transport the whole set of values. On the coarse
+box the active branch has invertible coarse derivative along
+its moving zero, including at $y=0$. In the spin chart an
+intermediate collision can lose transversality. The final
+zeros are off $Z$ with the original orientation signs and
+weights, and no other zero has moved or appeared.
+\end{proof}
+
+
+\subsection{The four cotangent branches}
+
+\begin{proposition}\label{prop:germs}
+For binary input after cancellation the family on $\widehat T$
+can be chosen near each survivor with the two real equations
+$t-t_0,s-s_h$ and four pairs of cotangent
+coefficients given in the $d\zeta$ frames by
+\begin{equation}\label{eq:four}
+ \left(-y\ \pm c_2\sqrt{x/c_1},\
+          x\ \pm c_1\sqrt{y/c_2}\right).
+\end{equation}
+The choices are independent with equal probabilities, and the
+roots are taken near one. The extra deformation preserves the
+zeros and is supported off $Z$.
+\end{proposition}
+\begin{proof}
+Use $\zeta=(z-p)/(q-p)$ and the differentials
+$x\zeta\,d\zeta$, $y(\zeta-1)\,d\zeta$. Their first jets are
+$x,y$ in the squared frames at their respective zeros. Their
+opposite values are $x,-y$ at one and zero. Since $Ac_1=c_2^2$
+and $Bc_2=c_1^2$, \eqref{eq:four} gives exactly the two
+square-root choices of \cite[\S9]{V}. The active signs are
+$+,-$. Their derivative in $x,y$ at the solution is
+\[
+ J_*=\begin{pmatrix}c_2/(2c_1)&-1\\ 1&-c_1/(2c_2)\end{pmatrix},
+ \qquad \det J_*=\tfrac34 .
+\]
+Choose the real frame orientation giving positive cylinder sign.
+
+We must match derivatives over the whole parameter space.
+In displacement coordinates
+$(t-t_0,s-s_h,x-c_1,y-c_2)$ and the frames of
+Lemma~\ref{lem:frame}, the transported active derivative
+is homotopic to a constant in its real determinant component.
+Follow the graph backwards through Proposition~\ref{prop:move},
+using the coarse derivative in the prepared box. Those
+derivatives are invertible, and the original derivative is
+independent of the parameters. Keep the chosen numbering
+throughout. The desired derivative has the same property.
+Elimination with the constant pivot $-1$ reduces $J_*$ by
+triangular additions to a constant matrix since its determinant
+is constant. Each addition contracts by scaling. The diagonal
+frame changes from $d\zeta$ to the pointing frames are
+\[
+       -\frac{p-\bar p}{q-\bar p},\qquad
+        \frac{q-\bar q}{p-\bar q}.
+\]
+They extend without zeros over the contractible $\mathbb H^2$.
+Thus the two real derivatives are joined by a smooth path of
+invertible matrices over the parameters.
+
+Write each active germ as a matrix times the displacement by
+integrating its derivative on the radial segment. On a small
+tube these matrices are invertible. Contract the first to its
+central value by scaling the displacement, take the path just
+constructed and expand the second. Multiply every value by
+the current matrix times the inverse initial one, evaluating
+the path at a cutoff amount. This realizes the active germ
+without changing any zero.
+
+Finally change the two inactive increments to the independent
+sign changes in \eqref{eq:four}. On the graph the increments
+and their sum must never be zero. As in the proof of
+Proposition~\ref{prop:cancel}, each bad equality has codimension
+six. Here the graph base has real dimension four, so its
+product with the interpolation interval still has dimension
+less than six. Adding a single small constant pair times an
+interior bump suffices by Sard's theorem applied to the three
+projections of the forbidden inverse images, using a countable
+exhaustion. Both endpoints already avoid the equalities.
+By compactness of the interpolation interval, a smooth positive
+variable tube radius ensures nonvanishing of the three inactive
+values nearby throughout. Localize in this tube. The binary
+indices have their trivializations transported from the initial
+germs, so the two increments can be changed separately.
+\end{proof}
+
+\subsection{Forgetting the reference solution}\label{sub:descent}
+For a finite parameter cover of degree $d_0$ take the union
+of the branch distributions over the inverse images, each
+with factor $1/d_0$. This is the normalized direct image of
+\cite[Notation~2.21]{GKT}. On the triple cover above it gives
+mass $1/12$ on $D$ and $1/6$ on $E$ over each solution,
+preserving all persisting germs. Indeed the three reference
+choices act by cyclic translation. Conversely a locally
+constant distribution on the three sheets invariant under
+continuation on $T$ must be uniform, since winding $B$ once
+permutes the sheets transitively. This proves uniqueness of
+these component masses under that requirement only.
+
+For the finite system we perform this operation \emph{after}
+extension on the cover, and only on connected data carrying
+both labels. Every detached product has at most one such factor.
+If there is none, all terms being averaged have the same
+restriction. Otherwise external sum with the remaining fixed
+factors commutes with the weighted union. Defining disconnected
+data by external sum therefore gives exactly the required face
+identities. This is a statement about multisections. A common
+independent-index presentation of the mixture is unnecessary.
+The full four-value assertion of Proposition~\ref{prop:germs}
+is made on the cover, since a mixture can also contain nonzero
+values from other sheets at the same location.
+

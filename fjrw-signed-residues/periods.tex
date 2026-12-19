@@ -1,0 +1,190 @@
+\section{The two boundary periods}\label{sec:flux}
+
+\subsection{An angle on rooted disks}
+Use the root of a balanced disk as pole in the upper half-plane.
+On the distinct-mark locus put
+\[
+ \Theta=\frac{q-p}{|q-p|},\qquad
+ \theta=\frac{1}{2\pi}\,d\arg(q-p).
+\]
+The remaining transformations are real affine with positive
+slope, so these definitions are intrinsic. On $U$ use the
+numbered pole of Section~\ref{sec:problem}. Write $I$ for the
+integral of $\theta$ on its signed zero trace over an oriented
+loop, summed over both cyclic orders. We will first allow an
+arbitrary closed weighted trace in the distinct-mark locus with
+the prescribed boundary regularity.
+
+\begin{lemma}\label{lem:pole}
+The angle extends over the open one-edge real faces met by the
+balanced boundary zeros. On a loop in such a face its period
+is zero if the two marks split. If they remain together the
+period is the one on their component, using the root or the
+node toward the root as pole. On $U$ it agrees with the
+numbered period after any choice of gluing flag.
+\end{lemma}
+\begin{proof}
+When both marks remain on the rooted component the assertion is
+immediate in its coordinate. When they are on the other disk
+use its node as pole. In a real smoothing with attachment at
+$a\in\RR$ the positions have expansions
+$a+\epsilon p'+o(\epsilon)$ and $a+\epsilon q'+o(\epsilon)$
+in these coordinates, with $\epsilon>0$. This follows by
+using reciprocal coordinates at infinity on the second disk
+and the inward real plumbing parameter. The difference divided
+by $\epsilon$ tends to $q'-p'$. Taking a positive root of the
+plumbing parameter does not affect the limit. A split pair
+gives the direction from a point of $\mathbb H$ to the real
+axis or the reverse. It lies in one open semicircle.
+
+For the last assertion change the normalized pole by a real
+projectivity with determinant one. The difference is multiplied
+by $((cp+d_0)(cq+d_0))^{-1}$, where $(c,d_0)$ is its bottom row.
+The matrix for a given flag can be chosen continuously over
+$1<s<\infty$. Both factors are nonzero on the product of that
+interval with $\mathbb H^2$, hence have logarithms there.
+When flags permute pass to the finite cover remembering them
+and divide the integrals by its degree. This also deals with
+the two numberings on $E$.
+\end{proof}
+
+\subsection{The interior normal}
+Away from real faces the only degeneration of our two marked
+disks is the collision of the marks on a three-pointed sphere,
+together with its conjugate in the double. Indeed a stable tree
+attached at one point needs at least two labels and equality
+forces one sphere. Locally put
+\[
+ \delta=q-p,\qquad \zeta=(z-p)/\delta .
+\]
+Blowing up the intersection of the two sections gives the
+sphere with marks $0,1$ and node $\infty$. The coarse normal
+parameter is $\delta$. On the spin chart it has the form
+$\delta=u r^4$ for a nonvanishing unit $u$ and a complex
+parameter $r$. The coarse coordinates at a balanced twisted
+node with local equation $ab=r$ satisfy
+$a^4 b^4=r^4$.
+
+We recall why this uses one group of order four. The twist
+at the sphere half-node for each index satisfies
+$2+1+\mathrm{tw}\equiv0\bmod4$, hence is one, with complementary
+twist one. Both structures have Neveu--Schwarz type. The rotation
+is at the node of the common curve and the conjugate rotation is
+determined by it. Each rotation lifts to the two spin structures
+by the node description in \cite[Remark~1.12, Prop.~1.26 and
+proof of Lemma~6.4]{GKT}. Equivalently, on normalization one uses
+the identity on the disk and compensating fourth roots on the
+sphere lines for the two fibre identifications. Two lifts would
+differ over the identity by constant scalars preserving the
+gradings on the disk, hence by the identity. There is no independent
+rotation of a second curve. On balanced disks the root excludes
+cyclic permutations. Thus the local quotient at the collision has
+order four. Automorphisms of the separately detached sphere do
+not enter this calculation.
+
+At a transverse zero of the restriction to the sphere stratum
+on the total family over a loop, the implicit function theorem
+gives $r$ as a real two-dimensional coordinate on the zero
+surface in the uniformizer. The sign is that of the restriction
+with the complex orientation on the normal. On its positive
+link the coarse angle makes four turns with this sign. Dividing
+by the group order gives the sign itself, multiplied by the
+weight of the branch. This is the intersection convention for
+\eqref{eq:answer}.
+
+\begin{proposition}\label{prop:period}
+Under the boundary and total transversality assumptions of
+Definition~\ref{def:realization} and the paragraph following it,
+with arbitrary mixed trace as above, the intersection numbers are
+\[
+                   (N_L,N_{H'})=(-8I,8I).
+\]
+\end{proposition}
+
+\begin{proof}
+Apply Stokes' theorem to the angular form on each of the two
+compact oriented zero surfaces with small open disks about the
+internal intersections removed. The integral on the original
+boundary equals the sum on the positive links. For real faces
+one may take a parallel boundary and use the homotopy of angles
+given by Lemma~\ref{lem:pole}. Thus continuity at the limiting
+face suffices. For weighted multisections the local zero currents
+agree on overlaps. For instance, use a Thom form with shrinking
+support and average the branch pullbacks as in
+\cite[\S12]{V}. After common repetitions the averages agree
+where coincidences are locally constant, a dense open set, and
+then everywhere by smoothness. Transversality gives the oriented
+zero currents in the limit, also on the boundary. This argument
+allows branch coincidences.
+
+The fixed time ends have period zero. At a spatial boundary
+use outward normal first. In the ambient order loop, time,
+outward normal, face, moving the normal to the front takes two
+transpositions. With kernel first, the resulting boundary
+orientation is that of the loop with the time-first face sign
+of \cite[Lemma~2.22 and Remark~2.23]{GKT}.
+
+On exchanged faces one reverses the order on an empty three-tail
+disk. The two exchanged single flags leave both marks and the
+root on the other component. The angular maps coincide, so
+the opposite orientations of \cite[Prop.~2.56 and Lemma~5.3]{GKT} cancel
+their integrals. On the remaining contributing faces one
+critical factor is attached to a balanced one. This is the
+one-edge classification of \cite[\S3]{V}, recalled in
+Definition~\ref{def:realization}. A critical component has
+nonempty support by \cite[Lemma~3.39]{GKT}. If it carries just
+one label, Lemma~\ref{lem:pole} gives zero.
+
+For full support the other factor is a rooted empty disk
+with four single tails of the same color. At $t_0$ it has
+signed count $-1$. Each gluing pulls back the mixed angular
+class by Lemma~\ref{lem:pole}. The orientation factor for each
+choice of complementary flags is constant on that side, so
+one can multiply the angular integral by the signed multiplicity
+in the raw boundary count. More explicitly, number the four
+choices on the empty disk and the two on the critical disk.
+On the product with each empty zero only the critical trace
+carries the angle. Sum over the choices and empty zeros and
+descend. For the critical exponent $k=U-(1,1)=(1,1)$,
+\cite[Thm.~2.58(2), (5.22)--(5.25)]{GKT} give respectively
+\[
+ L:\quad (-1)^{k_2}4(k_1+1)=-8,\qquad
+ H':\quad (-1)^{k_2+1}4(k_2+1)=8 .
+\]
+These factors already include the empty sign. There are no
+corner or escape terms under the compactness and boundary
+hypotheses. Summing gives the asserted formula.
+\end{proof}
+
+\begin{proof}[Proof of necessity in Theorem~\ref{thm:main}]
+Put $\beta=A^2B$. On each numbered entering trace
+$\Theta^3=\beta/|\beta|$ by \eqref{eq:placement}. The persisting
+zeros have zero period. Pairing with the closed weighted cycles
+gives
+\[
+ I_D=\frac{m}{12},\qquad I_E=\frac{m}{6},\qquad
+ I=\left(\frac14+\frac12\right)\frac{m}{3}=\frac m4 .
+\]
+Proposition~\ref{prop:period} gives \eqref{eq:answer}. In a regular
+family the balanced cylinders have dimension nine and bundle rank
+eight. On the internal stratum the dimension falls to seven, so
+transversality there excludes zeros on each slice. Restricting a
+regular family to any loop therefore gives $m=0$. The lifting
+criterion for $\exp:\CC\to\CC^*$ gives the logarithm.
+\end{proof}
+
+\begin{remark}\label{rem:placement}
+The period obstruction also applies to a change of placement.
+Use a continuous map from $\CC\times\CC^*$ to ordered distinct
+marks, depending continuously on $s$, of meridian degree $k$.
+This means that as the second coordinate runs once around zero
+the difference of the two marks winds $k$ times. The domain
+including $s$ retracts to this circle. The pulled back angular
+class is therefore $k$ times the class of $c_2$, and the
+intersection vector becomes $(-2km,2km)$. In particular a
+diffeomorphism has $k=\pm1$ by \eqref{eq:placement}. The
+extension over $c_1=0$ in this argument is essential for excluding
+a second period. If a further mixed trace of period $J$ is
+permitted, the same computation replaces $I$ by $I+J$.
+\end{remark}
+

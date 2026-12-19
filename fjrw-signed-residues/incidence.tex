@@ -1,0 +1,222 @@
+\section{The signed correspondence on the two doubles}\label{sec:inc}
+
+Fix one pair of singleton germs from Section~\ref{sub:fixed}.
+We compare its five cuts with the three solutions without moving
+a zero of the mixed cylinder. Write $a=A/|A|$ and $b=B/|B|$.
+Take the phase coordinates in the order of $c_2,c_1$, so that
+the map to target phases and its exponent matrix are
+\begin{equation}\label{eq:cover}
+ \pi(z,w)=(z^2/w,w^2/z),\qquad
+ M=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
+\end{equation}
+Both tori have their product orientation. The positive moduli
+are determined uniquely by the same matrix in logarithms.
+
+\subsection{Reflected divisors}
+Put the mark on each singleton at the center of the unit disk.
+Send its unique tail of the minority color to $1$. These data
+fix the coordinates. Write $h_1,h_2$ and $v_1,v_2$ for the
+remaining tails in positive order after $1$. The boundary part
+of each spin divisor on the double has multiplicity two at
+the tails of its color, by \cite[Prop.~1.6, (1.11)]{GKT}.
+Take half this part. To each of its points $\lambda$ associate
+the factor
+\[
+ D_{r,\lambda}(z)=\frac{z-r\lambda}{1-r\bar\lambda z},
+ \qquad 0\le r<1.
+\]
+Its zero lies on the radius to the indicated tail, its pole
+is the reflection in the unit circle, and its derivative at
+the center is positive real. The inward displacement is a
+choice. Put
+\[
+ H_r=D_{r,h_1}D_{r,h_2},\qquad V_r=D_{r,v_1}D_{r,v_2},
+ \qquad L_r=D_{r,1}.
+\]
+On the two boundary circles form
+\begin{equation}\label{eq:blaschke}
+ F_r(z,w)=\left(\frac{H_r(z)}{L_r(w)},\frac{V_r(w)}{L_r(z)}\right).
+\end{equation}
+Thus $F_0=\pi$. Put $P=h_1h_2$, $Q=v_1v_2$. The walls for this
+pair are $a=-P$ and $b=-Q$.
+
+\begin{proposition}\label{prop:flat}
+For fixed phases the two cross-multiplied equations
+$F_r=(a,b)$ on $\PP^1\times\PP^1$, after removing any common
+parameter factor in each equation at $r=1$, give a finite flat
+family of length five near $[0,1]$ in the complex parameter line.
+At zero the fibre consists of the three points of
+$\pi^{-1}(a,b)$ and the reflected pair $(0,0),(\infty,\infty)$.
+At one, off the walls, the fibre consists of the five simple
+pairs of flags in \eqref{eq:five}. The real local signs near
+this end are the entries $\delta$ of that table.
+\end{proposition}
+\begin{proof}
+For real $r<1$ the two equations are graphs
+\[
+ w=f_r(z)=L_r^{-1}(H_r(z)/a),\qquad
+ z=g_r(w)=L_r^{-1}(V_r(w)/b)
+\]
+of degree two. Their intersection is the fixed scheme of
+$g_r\circ f_r$, of degree four as a map. Its homogeneous
+fixed-point equation has degree five and is nonzero. At
+zero it gives $z^3=a^2b$, $w=z^2/a$ on the torus, and the
+two further simple points in the statement. Reflection acts
+by $(z,w)\mapsto(1/\bar z,1/\bar w)$.
+
+At $r=1$ each factor away from its tail tends to $-\lambda$.
+Off the walls the equations become
+\[
+ (z-h_1)(z-h_2)(w-1)=0,\qquad
+ (w-v_1)(w-v_2)(z-1)=0.
+\]
+The intersections $(h_i,v_j)$ and $(1,1)$ are simple. On the
+first wall put $\epsilon=1-r$ and
+$U_h(z)=\sum_i(z+h_i)/(z-h_i)$. Away from the tails,
+\[
+ H_r=P(1+\epsilon U_h+O(\epsilon^2)),\qquad
+ L_r(w)=-1-\epsilon\frac{w+1}{w-1}+O(\epsilon^2).
+\]
+After dividing the first cross product by $\epsilon$, its
+limit is the graph $w=(U_h+1)/(U_h-1)$. Indeed clearing the
+two tail denominators gives the limiting bihomogeneous form
+up to a nonzero constant. Each pole of $U_h$ has nonzero
+residue, so it has degree two and the graph has no extra
+ruling. The same calculation holds on the second wall.
+A graph of this form shares no component with a union of
+rulings, and two such graphs again give a fixed scheme of
+length five. Thus the intersection remains proper of length
+$(2,1)\cdot(1,2)=5$ throughout. Projectivity and openness of
+the quasi-finite locus give finiteness near the interval.
+Over the smooth base curve a finite module of generic rank
+five with fibre length five has no torsion. This proves
+flatness.
+
+Off the walls the simple flag points continue for real $r$
+near one and remain real by reflection and uniqueness. Angular
+differentiation of a factor has speed
+\[
+ P_{r,\lambda}(z)=\frac{1-r^2}{|z-r\lambda|^2}.
+\]
+By simplicity the displacements from the flags are $O(1-r)$.
+At $(h_i,v_j)$ the diagonal speeds of \eqref{eq:blaschke}
+therefore have order $(1-r)^{-1}$ and the off-diagonal
+speeds tend to zero. At $(1,1)$ these roles reverse, the
+off-diagonal entries both being negative. This gives the
+claimed real signs.
+\end{proof}
+
+\subsection{Degree over a single solution}
+We now retain the directions of approach to all flags while
+varying the target. On each source circle start in a gap and
+use as parameter the cumulative probability measure
+\[
+ \frac13\sum_{\lambda}P_{r,\lambda}(z)\frac{d\arg z}{2\pi},
+\]
+summing over its three tails. Denote the reparametrized map by
+$G_r$. At zero the changes of parameter are rotations.
+
+\begin{lemma}\label{lem:thirds}
+The maps $G_r$ extend continuously to $r=1$. In the limit
+each source circle has three intervals of length $1/3$.
+On each interval just one factor turns once positively at
+constant speed, with the others constant.
+\end{lemma}
+\begin{proof}
+The angular speeds in the new parameter are bounded by three.
+The original measures concentrate at the tails with mass
+$1/3$ each, by the formula for $P_{r,\lambda}$. On a compact
+subinterval strictly inside the corresponding third, the
+inverse parameters therefore converge uniformly to the given
+tail. The other factors tend uniformly to their constants.
+The product of all three has speed exactly three and limiting
+initial value the product of the constants. Dividing gives
+the assertion in the interior of each third. The Lipschitz
+bound extends convergence uniformly to the endpoints.
+\end{proof}
+
+Lift $G_r$ along $\pi$, starting with the pair of rotations at
+zero. Write $J_r$ for the lift. Off the walls each complementary
+rectangle of the two subdivisions maps once onto the target
+with the walls removed, of sign $\delta$. The remaining
+rectangles and all edges map into the walls. Hence $J_1$
+associates to each of the five cuts a framed solution off
+the walls. At a wall, for each $c\in\pi^{-1}(a,b)$ use the
+local degree of $J_1$ on an isolating neighborhood of its
+whole inverse image of $c$. One may take the inverse image
+of a small disk about $c$ with closure disjoint from the other
+two points.
+
+\begin{proposition}\label{prop:degree}
+For any finite singleton collections as in Section~\ref{sub:fixed},
+the signed cycle obtained by the preceding comparison is
+\[
+ -\Big(\sum_i d_i\Big)\Big(\sum_j e_j\Big)
+       \sum_{\pi(c)=(a,b)}[c]
+       =\frac14\sum_{\pi(c)=(a,b)}[c].
+\]
+The identification here includes the unique positive moduli.
+At regular phases, for each pair of germs the three occurrences
+on $D$ belong to one solution and those on $E$ to the two others.
+\end{proposition}
+
+\begin{proof}
+The degree of $J_r$ is one by the initial rotations. Since
+$\pi$ is locally orientation preserving this is the signed
+sum over each individual solution. At a wall the same degree
+is obtained by excision, or by perturbing $c$ inside its small
+disk. Multiplying by $-d_i e_j$ and summing proves the formula.
+This use of degrees on a covering is the usual decomposition
+into Nielsen root classes \cite[Thms.~3.4--3.5]{BS}.
+
+For the last assertion choose starting gaps giving the orders
+$HHV$ and $HVV$. Measure the target displacement from $(-P,-Q)$
+in turns $(u,v)\in(0,1)^2$. The first word has directions
+$e_1,e_1,-e_2$ and the second $-e_1,e_2,e_2$.
+At $H_i,V_j$ the displacements add to
+$(i-1+u,0)+(-1,j-1+v)$. At the negative cut they add to
+$(2,-(1-v))+(-(1-u),0)$. The integer offsets from $(u,v)$ are
+therefore
+\[
+ \nu_{ij}=(i-2,j-1),\qquad \nu_-=(1,-1).
+\]
+Modulo $M\ZZ^2$ the class is $2\nu_1+\nu_2\bmod3$. This
+gives $1,2,0,1,1$ in table order, up to a common translation.
+\end{proof}
+
+The translation can depend on the germ pair. There is also
+a distinction between the two limits at a wall. For example,
+with $h_1=v_1=\mathrm i$, $h_2=v_2=-\mathrm i$ and $a=b=-1$,
+the two graphs after cancellation at one are both given by
+$(1/3-z^2)/(1-z^2/3)$ in their respective variables.
+Their intersection is finite. In the angular construction,
+equal-color turns can cancel along an interval in a rectangle.
+Such intervals describe approach directions for the joint map.
+They supply no new zeros of a disk section.
+
+\subsection{A real fibre losing two points}
+Keep these four tails and put $a=b=1$. Now $f_r=g_r=f$ with
+\[
+ f(z)=\frac{z^2+u}{1+uz^2},\qquad u=\frac{r}{1-r+r^2}.
+\]
+Conjugation by $T(z)=(z+u)/(1+uz)$ gives
+$T^{-1}fT(z)=T(z)^2$, the Blaschke family of
+Jones \cite[\S2]{Jones}. Clearing denominators in
+$f(f(z))=z$ gives, up to a constant,
+\[
+ (z-1)\big[uz^2+(u-1)z+u\big]\big[z^2+(1-u)z+1\big].
+\]
+The last factor gives the two period-two points, tending to
+the two alternating cuts as $r$ increases to one. The middle
+one has discriminant $(1+u)(1-3u)$ and gives the other two
+fixed points, tending to the two positive cuts on $D$.
+As $r$ decreases through $2-\sqrt3$, these two meet the
+negative cut at $1$ and leave the circle as a reflected pair.
+Indeed the multiplier of $f\circ f$ at $1$ is
+$4(1-u)^2/(1+u)^2$, crossing one there. The sign at $1$
+is the sign of this multiplier minus one, by the angular
+Jacobian in \eqref{eq:blaschke}. Thus $1+1-1$ is replaced
+by $1$. This triple collision uses symmetry. The cancellation
+of actual cylinder zeros in the next section has a different
+local equation.
+

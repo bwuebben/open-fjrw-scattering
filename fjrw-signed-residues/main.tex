@@ -1,0 +1,90 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.2in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\PP}{\mathbb P}
+\raggedbottom
+\title[Signed residue correspondences]{Signed residue correspondences and
+wall-crossing on graded spin disks}
+\author{Bernd Johannes Wuebben}
+\date{December 19, 2026.\protect\\This version: December 19, 2026}
+\subjclass[2020]{14N10 (primary); 14H81, 14J33, 55M25 (secondary)}
+\keywords{Open FJRW theory, graded spin disks, Witten bundles,
+wall-crossing, residues, intersection numbers}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+pdftitle={Signed residue correspondences and wall-crossing on graded spin disks},
+pdfsubject={Enumerative geometry and open FJRW theory}}
+\begin{document}
+\begin{abstract}
+We determine when the zeros entering a wall-crossing on graded
+spin disks can follow the three solutions of a residue problem
+in a family of homotopies of descendent Witten multisections.
+For $x^4+y^4$ take the first descendents of twists $(1,0)$ and
+$(0,1)$, with one simple zero of weight $1/2$ at each one-mark
+event. Fix the extremal ends, the homotopies on proper subsets
+and the persisting zeros. We impose gluing on real faces without
+requiring pullback from closed components. For smooth nonzero
+targets $A,B$ on a compact connected manifold, prescribe the
+entering zeros on the unrooted disk of excess rank one by radial
+placement, with direction between the marks given by the phase
+of a cube root of $A^2B$. With no further moving zeros there,
+transversality on every parameter slice and its internal strata
+is attainable exactly when $A^2B$ admits a logarithm.
+Over a loop of winding $m$ for this product we construct a
+transverse total family. Every such family has signed weighted
+intersections $-2m,2m$ with the coarse sphere divisor on the
+rooted profiles $(1,5),(5,1)$, respectively. A correspondence
+on the doubled disks gives signed weight $1/4$ per solution.
+\end{abstract}
+\maketitle
+\input{intro}
+\input{disks}
+\input{periods}
+\input{incidence}
+\input{cancellation}
+\input{transport}
+\input{extension}
+
+\subsection*{Acknowledgements}
+The author used language models for mathematical exploration,
+literature searches, drafting, computation and critical reading.
+
+\begin{thebibliography}{GKT26}
+\bibitem[BS01]{BS} R.~F.~Brown, H.~Schirmer,
+\emph{Nielsen root theory and Hopf degree theory}, Pacific J. Math.
+\textbf{198} (2001), 49--80,
+\href{https://doi.org/10.2140/pjm.2001.198.49}{doi:10.2140/pjm.2001.198.49}.
+\bibitem[GKT26]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
+\emph{Open FJRW theory and mirror symmetry}, Geom. Topol.
+\textbf{30} (2026), 2779--2960,
+\href{https://doi.org/10.2140/gt.2026.30.2779}{doi:10.2140/gt.2026.30.2779}.
+Numbering follows \href{https://arxiv.org/abs/2203.02435v3}{arXiv:2203.02435v3}.
+\bibitem[Jon97]{Jones} G.~L.~Jones,
+\emph{The exponent of convergence of a finite Blaschke product},
+\href{https://www.acadsci.fi/mathematica/Vol22/jones.pdf}{Ann. Acad. Sci. Fenn. Math.
+\textbf{22} (1997), 245--254}.
+\bibitem[II]{II} B.~J.~Wuebben,
+\emph{Slope-ordered factorization of wall-crossing in two-variable
+open FJRW theory}, third edition, December 18, 2026,
+\href{https://doi.org/10.5281/zenodo.23643214}{doi:10.5281/zenodo.23643214}.
+\bibitem[V]{V} B.~J.~Wuebben,
+\emph{Witten bundles, residue equations and wall-crossing on graded
+spin disks}, first edition, December 18, 2026,
+\href{https://doi.org/10.5281/zenodo.25403261}{doi:10.5281/zenodo.25403261}.
+\end{thebibliography}
+\end{document}

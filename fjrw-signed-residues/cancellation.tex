@@ -1,0 +1,133 @@
+\section{Cancellation at fixed ends}\label{sec:cancel}
+
+The opposite signs in \eqref{eq:five} belong to actual zeros
+of an excess-one cylinder. To cancel two of them one must
+continue the relevant choices of branches through the region
+between the zeros. Equality of their weights by itself would
+give no such continuation.
+
+\begin{proposition}\label{prop:cancel}
+Under the binary hypothesis there is an interior deformation
+of $S_0$ cancelling $22$ and $-$ through one quadratic fold.
+One may use $11$ in place of $22$. The other three entering
+germs, all persisting germs, the real faces and the time ends
+are unchanged. No other zero is created and all zeros remain
+at time $t_0$ while present.
+\end{proposition}
+
+\begin{proof}
+By external sum on the exchange collar, near either chosen
+point the four values of weight $1/4$ have the form
+\begin{equation}\label{eq:binary}
+        F,\qquad F+U_1,\qquad F+U_2,\qquad F+U_1+U_2 ,
+\end{equation}
+where $F$ vanishes simply. Here $F$ denotes a branch of the
+rank-six section. Choose an embedded arc at time $t_0$
+from the negative to the positive zero on $D$ missing all
+other zeros. This is possible in the connected smooth
+five-dimensional chart of distinct marks. Extend the arc
+a little past its ends. Use tube coordinates
+$(u,\eta)\in\RR\times\RR^5$ with the zeros at
+$(-a,0),(a,0)$, $a>0$, and $t-t_0$ one of the transverse
+coordinates. Fix a bundle frame so ordinary signs compute
+the relative signs in these coordinates.
+
+\smallskip
+\noindent\emph{Continuing the two indices.}
+On a compact middle interval entering both binary charts but
+missing the zeros, choose a constant unit vector whose antipode
+is missed by every normalized branch. A finite cover by local
+presentations suffices, since finitely many smooth curve images
+have measure zero in $S^5$. Avoidance persists in a thinner tube.
+Interpolate affinely to this vector with a cutoff, equal to
+one on a smaller middle tube and zero before reaching the
+zeros and near the outer boundary. No value vanishes. On the
+region of constancy every index contribution is identically
+zero.
+
+Here are the details of changing the index space on this
+region. Remove the old index domains over a closed cylinder
+$[l,r]\times\overline{B_R^5}$ strictly inside the region of
+constancy, with its two ends and short exterior strips inside
+the binary charts. Insert two new indices on
+\[
+       (l-\epsilon,r+\epsilon)\times B_{R'}^5,\qquad R'<R,
+\]
+each with two equally weighted choices. On the two exterior
+strips glue them to the two original indices, matching the
+distinguished choices at each end. These are the whole overlap
+with the retained domains. On this overlap the contributions
+agree since all vanish. The selected sheets are open and
+closed relative to the overlap. Indeed each is a continuous
+section of a Hausdorff local homeomorphism. Thus two distinct
+points above a common base point can still be separated, and
+the new index space is Hausdorff. Other inactive indices can
+be left in place. The radius difference allows supports
+strictly inside the new patch or its continued sheets. The
+deleted cylinder had an open neighborhood of zero contributions,
+so properness of the support is preserved.
+
+For a presentation in the deformation parameter as well,
+first keep the ordinary region constant on a parameter interval.
+Remove the old domains over the closed cylinder from a closed
+terminal subinterval onward, then start the inserted domains
+on a slightly later relatively open terminal interval. During
+the intervening time the ordinary vector suffices there. Start
+changing contributions only after both gluings are in force.
+Consequently \eqref{eq:binary} holds on a thinner tube with
+smooth $F,U_1,U_2$ continuing the actual two choices. No global
+numbering of the original multisection is required.
+
+\smallskip
+\noindent\emph{The active equation.}
+Put $T=(u^2-a^2,\eta)$. On reducing the tube there is a
+smooth matrix $G$ with positive determinant such that $F=GT$.
+Near each zero integrate the derivative of $F\circ T^{-1}$
+along rays in the local $T$ coordinates. The resulting matrix
+has positive determinant by the two local signs. On the
+intervening tube the two vectors are nonzero. In moving frames
+starting with $T$ and $F$, the possible matrices form the
+stabilizer of the first basis vector in $\mathrm{GL}^+(6,\RR)$.
+It is connected, with factors a vector space and
+$\mathrm{GL}^+(5,\RR)$. The intervening tube is contractible.
+In these frames contract the transverse arguments of the two
+given matrix functions to zero on interior strips, freeze
+their interval arguments by smooth reparametrization and
+join the two constant matrices by a path. This agrees with
+the given functions near the joins.
+
+For a cutoff $\chi$ equal to one near $[-a,a]\times\{0\}$
+with support in the tube, the proposed change is
+\[
+ F_\tau=G(u,\eta)(u^2-a^2+\tau\chi,\eta),
+                  \qquad 0\le\tau\le 2a^2 .
+\]
+First prepare the inactive values. Choose constant vectors
+$P_1,P_2$ such that each of $P_1,P_2,P_1+P_2$ has norm larger
+than a common bound for $|F_\tau|$ on a compact preliminary
+tube for any $0\le\chi\le1$. Deform $(U_1,U_2)$ to this pair
+near the segment keeping $F$ fixed. On the center interval
+the forbidden equations are
+\[
+ U_1=-F,\qquad U_2=-F,\qquad U_1+U_2=-F .
+\]
+Each has codimension six. Interpolate smoothly and add a
+small constant pair times a bump positive in the interior of
+the interpolation interval and flat at its ends. Each difference
+is submersive in this pair there. Parametric transversality
+avoids all three equations since the two intervals have product
+dimension two. Both ends were already admissible. The same
+formula using the actual initial increments works on a thinner
+tube by compactness. Evaluate the interpolation at a cutoff
+amount, one on a smaller tube containing the support chosen
+for $\chi$. This only changes the differences of the binary
+choices.
+
+Finally add $F_\tau-F$ to the ordinary part. The size bound
+excludes all inactive zeros. An active zero has $\eta=0$
+and lies on the indicated segment, where $u^2=a^2-\tau$.
+At $\tau=a^2$ the parameter derivative gives the missing
+direction of the total section. This proves the asserted
+fold and the relative statements.
+\end{proof}
+

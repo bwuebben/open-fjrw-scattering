@@ -1,0 +1,215 @@
+\section{Extension over the balanced disks}\label{sec:extension}
+
+The time ends of the balanced homotopies are prescribed. Their
+interiors can be chosen. We use this freedom first at a single
+reference cylinder, then on collars of the faces where a change
+of that cylinder must be seen. A perturbation on the total
+parameter space alone would give no control of transversality
+on all its slices.
+
+\subsection{The faces that must change}
+Let $S$ be $S_0$ or the regular cylinder \emph{after} the
+cancellation in Proposition~\ref{prop:cancel}. In the second case
+we choose the reference balanced extensions anew with the same
+endpoints. The fold is never inserted in a regular family.
+
+We recall the propagation argument of \cite[\S10]{V}. A change
+on full support can only be joined to factors without labels.
+For a component with $\ell_1,\ell_2$ single tails and $c$ roots
+put $N=4(\ell_1+c)+4(\ell_2+c)$. An empty factor has
+$\ell_i+c=1+4p_i$, $p_i\ge0$, by the spin congruences.
+A stable empty factor after forgetting the zero flags has
+$p_1+p_2\ge1$. Counting both halves of every edge as in
+\cite[(5.49)]{GKT} and \cite[proof of Lemma~8.5]{II} gives
+\[
+ N_{\rm parent}-N_{\rm child}=16\sum_v(p_1+p_2)_v,\qquad
+ c_{\rm parent}-c_{\rm child}=\sum_v c_v-f ,
+\]
+where the sums run over stable empty factors and $f$ is the
+number of forgotten flags less the number of deleted disks.
+Each partially stable disk loses at least one flag and each
+deleted disk at least two. In a proper step preserving $N$,
+$c$ therefore strictly decreases. Since $U$ has $c=0$, the
+first step increases $N$. To reach either balanced profile
+the total increase is sixteen and the final root count is
+one. Thus there is only one increasing step, with one stable
+empty factor of $p_1+p_2=1$ and $c_v\le1$. Necessarily
+$c_v=1$, $f=0$ and there is no subsequent step. There is
+no other affected connected prerequisite. We must prescribe
+the external sum precisely where the critical disk meets a
+rooted empty disk $R$ with four single tails of one color.
+
+\subsection{A relative collar construction}
+Suppose $S_{k,u}$ is a smooth deformation of presentations over
+$k\in K$, $0\le u\le1$, from $S_{k,0}=S$, constant near the two
+$u$ ends. Its changes have support in a compact spatial set
+away from all real faces and in a small interval about $t_0$
+containing no other event. Suppose all zeros remain at $t_0$.
+We allow the spatial set to include the internal divisor.
+Denote by $R_t$ the fixed empty homotopy on the corresponding
+factor. Its spatial zeros at $t_0$ are transverse.
+
+\begin{lemma}\label{lem:collar}
+If all $S_{k,u}$ are regular critical cylinders missing the
+internal divisor at their zeros, $S_{k,1}$ extends regularly
+on the finite system over $K$. For a loop one can instead
+allow isolated crossings of the divisor during the deformation,
+provided the critical section is transverse there on the total
+space with variables $k,u,t$ and position, also on restriction
+to the divisor, and is regular elsewhere. Here $S_{k,1}$ must
+again be regular. The resulting balanced cylinders are transverse
+on the total space and on its internal stratum.
+\end{lemma}
+\begin{proof}
+Enlarge the support to a relatively compact open set in the
+critical spatial chart, still away from real faces. On its
+product with $R$ work with the gluing flag remembered.
+There is no further real face in $R$ in the partial space.
+There is no nonexchangeable face by \cite[Example~3.4]{GKT},
+and a single color precludes an exchange. There is no interior
+sphere there. Hence these parts of the faces avoid all real
+corners in the partial space. Take disjoint inward collars
+of variable width on them, with spatial coordinate $a\ge0$.
+At the internal divisor choose the inward fields tangent to
+it. Such fields exist in the real and complex gluing charts,
+and the inward and tangency conditions persist under invariant
+partitions of unity. Use an invariant bundle connection for
+the identification along the collar.
+
+First extend $S$ on the two balanced cylinders relative to the
+original ends. Prescribe on a smaller collar, with a buffer
+in time and critical position around the support, the germ
+\begin{equation}\label{eq:reference}
+ S(t',z)\boxplus R_{t'}(b),\qquad
+          t'=t+\omega(t)a .
+\end{equation}
+Here $z,b$ are the two spatial face variables and $\omega$
+is one near $t_0$, supported inside the time patch. Take the
+width small enough that $t'$ is increasing in $t$ and other
+event slices cannot reach $t_0$. The inward derivative at a
+face zero supplies the time derivative. The critical block
+is transverse in time and position and the empty block is
+spatially transverse, so this germ is admissible also for
+the spatial requirement at $t_0$.
+
+We give the relative extension details. In the construction
+of \cite[Lemma~8.3 and proof of Lemma~8.5]{II}, the index
+spaces on a collar are pulled back by a retraction onto
+the prescribed locus. In this one-face patch take the time
+component of that retraction to be $t'$, tapering its shift
+to zero in the buffer. This leaves the projection on the
+face unchanged and is disjoint from other face and end
+prescriptions. On the smaller patch extend the ordinary part
+and each contribution by the displayed product. In the buffer
+use the local extensions on the resulting identified sheets
+and a partition of unity, retaining the product near the
+required closed subset. This order of the two operations
+matters for indices defined on open domains. On the rest
+use the relative extension and perturbation of the same lemma,
+keeping the transverse germ with its buffer shrunk if necessary.
+
+Over the compact critical region approaches to a deleted
+stratum in this product come only from $R$. Take the intervals
+of positive evaluation there from the empty factor as in
+\cite[\S8]{II}. At the face these inequalities are on the
+affected components of $R$ and are independent of all values
+on the critical disk. On smaller evaluation intervals they
+persist in a collar by continuity, uniformly in $k,u$ at
+each face point by compactness. Take a positive smooth minorant
+of the local widths, allowing it to tend to zero at deleted
+strata. Use these same positivity intervals on overlaps with
+the positive extension outside the collar. The inequalities
+are preserved by averaging identified extensions. This is
+also the choice of widths for the varying product below.
+In particular no limit of zeros is lost at a deleted end.
+
+Choose $w(z,b)>0$ inside the resulting widths, independent of
+time and parameters. In \eqref{eq:reference} replace the first
+summand to obtain
+\begin{equation}\label{eq:collar}
+ S_{k,\chi(\xi)}(t',z)\boxplus R_{t'}(b),\qquad
+ \xi=a/w(z,b).
+\end{equation}
+Here $\chi$ is one near zero, zero before one, and has
+$\chi'<0$ wherever $0<\chi<1$. Pull back the full varying
+presentation by this map. It agrees with the reference
+presentation before leaving the collar and outside the support
+of the deformation. At $a=0$ it gives exactly the required
+external sum.
+
+At a zero $t'=t_0$. Use $\xi,t'$ instead of $a,t$ as
+coordinates. The change has positive Jacobian. At fixed $\xi$
+the derivative in $(t',z,b)$ is block triangular with the
+critical derivative and the empty spatial derivative on the
+diagonal. It is invertible in the regular case. The slice
+$t=t_0$ meets these zeros only on the face, with the prescribed
+inward derivative, and the other designated slices miss them.
+The empty zeros at $t_0$ and the union of the critical zero
+sets over the deformation are compact. This also proves joint
+compactness in the modified part. In the crossing case the
+variables $k,\xi$ give the same transverse total restriction
+as $k,u$ since $\chi'\ne0$ there. The empty block remains
+invertible. Away from these collars the reference extension
+is unchanged. The preceding count of faces completes the proof.
+\end{proof}
+
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+If $\beta=A^2B$ has a logarithm, it has a smooth one by the local
+inverse theorem. Choose $C_2=\exp((\log\beta)/3)$ and
+$C_1=C_2^2/A$. All assigned $c_2$ have logarithms. Separate the
+fourth coordinates as in Proposition~\ref{prop:move}. At each
+location $(x_0,y_0)$ in its numbered chart use the path
+\[
+ x(u)=(1-u)x_0+u c_1,\qquad
+ y(u)=\exp((1-u)\log y_0+u\log c_2).
+\]
+The second coordinate never vanishes, even when $A$ winds.
+The spatial flows and their lifts of Section~\ref{sec:transport}
+give a compactly supported deformation over $K$ through regular
+cylinders. Reparametrize to be constant near the ends and apply
+Lemma~\ref{lem:collar}. This proves sufficiency.
+
+For a general loop pull back to the finite cover choosing
+$(C_1,C_2)$, possibly disconnected. Use the whole deformation
+of Proposition~\ref{prop:move}. For each entering occurrence
+choose $-v$ to be a regular value of $c_2/|c_2|$ on the
+covering circles. In \eqref{eq:cross} a collision occurs
+exactly at $\sigma=1/2$ and $c_2/|c_2|=-v$. There are only
+finitely many. The two derivatives of $y$ in the path and
+loop variables span the real normal plane. Indeed one is
+$-2\epsilon v$ and the other is a nonzero imaginary multiple
+of $v$. The reparametrization has strictly positive speed
+there. In the prepared coarse chart the active section is
+an invertible matrix times displacement from its moving zero
+graph, by integration of its derivative along segments.
+On restriction to the divisor, the four remaining cylinder
+directions and the two parameter derivatives therefore have
+full rank. This calculation on the divisor applies directly
+in the spin chart.
+
+Lemma~\ref{lem:collar} now gives the asserted total family
+upstairs. Apply Section~\ref{sub:descent} to descend, dividing
+the counts by the degree of the cover. The calculation of
+Proposition~\ref{prop:period} applies downstairs. At an actual
+crossing the fixed-parameter balanced cylinder in this
+construction fails even ambient transversality. In the two
+spin-normal directions the derivative of the coarse displacement
+vanishes at $r=0$, leaving only seven real directions for rank
+eight. The loop direction restores the missing rank. This is
+why the assertion for general loops concerns the total family.
+\end{proof}
+
+\subsection{What the ends determine}
+The signed cycle of Proposition~\ref{prop:degree} uses the
+chosen reflected divisors. Proposition~\ref{prop:move} could
+equally well transport to other smooth pairs with nonzero
+second coordinate, or one could leave $S_0$ unchanged.
+The same endpoints admit these choices. Once the positions
+are prescribed, however, the two balanced disks detect
+their winding separately. An intrinsic identification with
+a particular Witten multisection would require a geometric
+condition selecting the residue equations and controlling
+their restriction to the separating faces. The local
+cotangent germs alone give no such condition.
+
