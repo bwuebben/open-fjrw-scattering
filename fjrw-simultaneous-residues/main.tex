@@ -1,0 +1,367 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.2in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\QQ}{\mathbb Q}
+\title[Simultaneous residues and Hamiltonian wall-crossing]{Simultaneous residues of rational differentials\\ and Hamiltonian wall-crossing}
+\author{Bernd Johannes Wuebben}
+\date{December 18, 2026.\protect\\This version: December 18, 2026}
+\subjclass[2020]{14N10 (primary); 14T90, 14H81, 14J33 (secondary)}
+\keywords{Residues, marked rational curves, Hamiltonian wall-crossing,
+tropical multiplicities, open FJRW theory, theta functions}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+pdftitle={Simultaneous residues of rational differentials and Hamiltonian wall-crossing},
+pdfsubject={Enumerative geometry and open FJRW theory},
+pdfkeywords={residues, rational differentials, wall-crossing, theta functions}}
+\begin{document}
+\begin{abstract}
+We compute the generic degree $d_{a,b}$ of the map taking
+two monic polynomials $P,Q$ of degrees $a,b>0$ with distinct
+labelled roots, modulo affine changes of variable, to the two
+projective lists of finite residues of $Q^2\,dz/P$ and $P^2\,dz/Q$.
+The map is dominant precisely when $a\le 2b+1$ and $b\le 2a+1$.
+With $\iota_{X_H}(dx\wedge dy)=dH$, form the product of the flows of
+$-T_1x^2y/2$ and $-T_2xy^2/2$ in that order, the rightmost acting
+first. Refactor it so that the flows act in increasing order of
+exponent slope. In the logarithm of the factor of slope
+$(b+1)/(a+1)$ the Hamiltonian coefficient of
+$T_1^aT_2^b x^{a+1}y^{b+1}$ is $-3d_{a,b}/(2^{a+b}a!b!)$.
+The determinants in the successive brackets count lifts of
+degenerating marked curves.
+
+For a rational differential with one zero, $n\ge3$ simple poles
+and one pole of order $m+1$, $m\ge2$, let two simple residues
+diverge with fixed sum and the others remain fixed. If no
+nonempty subsum of the merged finite list vanishes, a fraction
+$1/(m+1)$ of the solutions modulo dilation extend unramified
+to double poles. The remaining sheets form cycles of length
+$m+2$ around the degeneration.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Prescribe two collections of nonzero complex numbers, of sizes
+$a$ and $b$, each up to a common scalar. On a rational curve
+with a distinguished point at infinity, seek $a+b$ labelled
+points such that the first list is the list of residues at the
+first $a$ points of a differential with simple poles there and
+double zeros at the other $b$ points. Require a second differential
+with the roles of the two sets exchanged and the second list of
+residues. Neither differential has any other finite zero or pole.
+The question is how many configurations up to affine equivalence
+realize general data.
+
+There are two reasons to expect a finite answer. First, marking
+infinity removes the ambiguity of a projective change of coordinate
+except for translation and dilation. The space of configurations
+therefore has dimension $a+b-2$, the dimension of the two projective
+lists together. Second, each of the two differentials is already
+determined up to scale once the points are known. Indeed, with
+$P,Q$ the monic polynomials vanishing at the respective groups
+of marks, the differentials are
+\[
+                 \frac{Q^2}{P}\,dz,\qquad \frac{P^2}{Q}\,dz .
+\]
+The difficulty is that the zeros of either differential are the
+poles of the other. Solving one residue problem leaves a family
+on which the other list has to be prescribed.
+
+For example, if $a=b=1$ we may put the two points at $0,1$.
+Both target spaces are points and the answer is one. If $a=2$
+and $b=1$, put the first two marks at $0,1$ and the last at $q$.
+The ratio of the first two residues is
+\[
+                         -\frac{q^2}{(1-q)^2}.
+\]
+A general value has two preimages. These give distinct configurations
+because the first two marks are labelled. In contrast, if $a=4$
+and $b=1$, the first differential is regular at infinity and the
+four prescribed residues must sum to zero.
+
+\subsection*{The degree and the two flows}
+Write $d_{a,b}$ for the generic degree, taken to be zero if the
+map is not dominant. By the residue theorem, if either
+differential is regular at infinity, the corresponding list must
+sum to zero. Theorem~\ref{thm:residue} shows that these are the
+only obstructions to dominance. It computes the degree by ordering
+two Hamiltonian flows for the area form $dx\wedge dy$. Start with
+the product for $-T_1x^2y/2$ and $-T_2xy^2/2$, in that order from
+left to right, and let the factors of the new product act in
+increasing order of the slopes of the Hamiltonian exponents.
+More precisely, let $D_u$ denote the Hamiltonian derivation of
+$x^{u_1}y^{u_2}$ with $\iota_{D_u}(dx\wedge dy)=d(x^{u_1}y^{u_2})$.
+Set $X=(2,1)$ and $Y=(1,2)$. We write the product
+\[
+                      e^{-T_1D_X/2}e^{-T_2D_Y/2}
+\]
+with the rightmost operator acting first. The factor of slope
+$\lambda$ in the new expression is the exponential of a sum of
+derivations $D_u$ with $u_2/u_1=\lambda$. One can determine these
+sums successively by total degree in $T_1,T_2$.
+The coefficient of $T_1^aT_2^b x^{a+1}y^{b+1}$ in the Hamiltonian
+of the logarithm of the factor of slope $(b+1)/(a+1)$ is
+\[
+                    -\frac{3 d_{a,b}}{2^{a+b} a! b!}.
+\]
+At bidegree $(1,1)$ only one commutator occurs. Since
+$[D_X,D_Y]=-3D_{(2,2)}$, the coefficient is $-3/4$, as
+predicted by the single configuration. For example, $d_{2,2}=8$ and $d_{4,4}=16128$. The factor three
+comes from an isogeny relating the two scalar normalizations to
+the torus acting on the parametrized curves. In fact, once
+two marks have been fixed at $0,1$, replacing $P\,dz,Q\,dz$
+by $C_1P\,dz,C_2Q\,dz$ multiplies the residue lists by
+$C_2^2/C_1,C_1^2/C_2$, respectively. Specifying these two
+nonzero scalars leaves precisely three choices of $(C_1,C_2)$.
+The factorials have a different origin. Polarizing $T_1,T_2$
+into sums of variables of square zero distinguishes the $a$ and
+$b$ labels within the two groups.
+
+\subsection*{The shift in the bracket}
+The tropical vertex construction of Gross, Pandharipande and
+Siebert \cite{GPS} relates ordered products for the logarithmic
+area form to tropical curves and relative curve counts. Here a
+bracket of monomials with exponents $u,v$ has exponent
+$u+v-(1,1)$. The determinant persists but the usual balancing
+law fails by the same vector at every vertex. For an arbitrary
+list of positive integral exponents we construct a rational map
+to a torus whose boundary evaluations account for this shift.
+If $H$ vanishes simply at the finite marks, the auxiliary poles
+are the zeros of $d\log H$. Thus their positions are determined
+on the smooth marked curve, before any degeneration is chosen.
+
+To see why these poles suffice, write $\kappa=(1,1)$.
+A cluster of marks with contacts $u_i$ indexed by $I$ should
+contribute the exponent
+\[
+                   U_I=\kappa+\sum_{i\in I}(u_i-\kappa).
+\]
+Indeed a binary tree with these leaves has $|I|-1$ brackets.
+Putting one factor $(H/H')^\kappa$ into the parametrization
+of the curve allows us to use $u_i-\kappa$ at the individual
+marks. The factor restores the contact $u_i$ there, and its
+poles account for the accumulated shift. Evaluating the character
+perpendicular to $u_i$ at each mark eliminates the common vanishing
+of the two coordinates. This gives the map of \S\ref{sec:res}.
+
+The proof of the degree formula has two steps. First prescribe
+the evaluations over a field of Puiseux series. Each order $h_i$
+specifies a line $\det(u_i,P)=h_i$ in a real plane. The orders
+of differences of marked points record nested clusters. Two
+clusters $I,J$ meet at the intersection of the corresponding
+lines and continue along a line of direction $U_{I\cup J}$.
+Only trees with strictly positive internal lengths contribute
+for general orders. In coordinates adapted to such a tree the
+leading equations are monomial. Their exponent matrix has
+absolute determinant
+\[
+                     \prod_{I,J}|\det(U_I,U_J)|,
+\]
+with one factor for each pair of siblings. This is the number
+of solutions lifting the tree, including the scalar choices.
+
+Second, sweep the lines in the plane in the order specified in
+the proof of Theorem~\ref{thm:reorder}. Interchanging factors on
+disjoint sets of labels creates a new factor with coefficient
+weighted by the very same determinant. Repeated labels give
+zero. Positivity of the lengths is exactly the condition that an
+intersection is encountered after its two incoming lines have
+been created. Thus the sweep computes the sum over trees without
+fixing a preferred sequence of brackets. For the two
+specified Hamiltonians the evaluations reduce to the two residue
+lists. Section~\ref{sec:graph} also expresses the answer as an
+intersection number on the normalized graph over the moduli space
+of stable marked curves.
+
+\subsection*{Transport and the open transition}
+Take as initial chamber the sector on the negative side of
+both determinant forms in Section~\ref{sec:evaluation}, called east.
+Fixing a further point at zero and weighting the differentials
+by powers of the coordinate records the action on a character.
+For inputs in the range of Theorem~\ref{thm:weighted}, transport
+to the opposite chamber counts the whole generic fiber. Intermediate
+chambers select solutions in which every finite mark tends to zero.
+The distinction can be seen in the action on $xy^{-3}$ with
+one mark of each type. The weighted residue map becomes
+\[
+              (p,q)\longmapsto
+              \big(p^{-7}(p-q)^2,q^5(p-q)^2\big).
+\]
+It has degree $49$. For target orders $R,4R$ with $R>0$,
+there are $24$ solutions for which both marks approach zero.
+On all of them $p$ and $q$ have order $R/4$ and $p-q$ has
+order $11R/8$. On the other $25$ solutions $p$ goes to infinity.
+The intermediate chamber sees only the first group. The input
+range in Theorem~\ref{thm:weighted} matters here. For general
+characters the contributions of paths carry signs.
+
+The two Hamiltonians arise from individual first descendents of
+twists $(1,0)$ and $(0,1)$ in the open FJRW theory of Gross,
+Kelly and Tessler \cite{GKT,III}. The distinction between ordering
+their product and ordering the full change of boundary condition
+is visible in degree $(1,1)$. The first mixed logarithmic
+coefficients are $-3/4$ and $1/4$, respectively. Reordering the two elementary flows measures
+the change in the mixed coefficient. To recover its final value
+one must also supply its initial value, which is one for the
+extremal transition. For the full transition Corollary~\ref{cor:open} converts either ordering
+to the other by sums over set partitions weighted by evaluation
+degrees. For the extremal potentials themselves we combine
+the tree formula of \cite[\S9]{III} with residue counts on cyclic
+covers, related to the isoresidual maps of Chen, Gendron, Prado
+and Tahar \cite{CGPT}. This gives signed counts for every
+reduced coefficient (Proposition~\ref{prop:reduced}). For positive
+descendents we use the one-zero formula of Gendron and Tahar
+\cite{GT} to express the first reduction by replacing two simple
+poles by a double pole (Corollary~\ref{cor:double}).
+
+\subsection*{A collision of two poles}
+This last reduction leads to a second residue problem. Now there
+is a single differential, with a zero at the origin, $n$ labelled
+simple poles and a pole of order $m+1$ at infinity. The question
+is which solutions of the simple-pole problem survive the
+reduction. If poles at $x_i,x_j$ coalesce away from the other
+marks, their residues diverge, whereas the sum tends to the
+residue of the double pole. We therefore keep the other residues
+fixed and prescribe
+\[
+              R_i=\eta^{-1},\qquad R_j=C_0-\eta^{-1}.
+\]
+We assume that no nonempty subsum of the remaining finite
+residues together with $C_0$ vanishes.
+
+The degrees in \cite{GT} give the ratio $1/(m+1)$ of the
+double-pole count to the simple-pole count. To interpret this
+ratio on individual sheets, one needs to show that each solution
+with a double pole has a unique lift and to account for the sheets
+that escape. In the coordinates $1/R_i,R_i+R_j$ the residue map
+extends across the diagonal with invertible normal derivative.
+For the other sheets one passes to reciprocal pole positions.
+Theorem~\ref{thm:collision} shows that for $n\ge3$ their
+monodromy modulo dilation has all cycles of length $m+2$.
+Restoring the affine coordinate can lengthen the cycles. For four quartic first descendents
+of twist $(1,0)$, $168$ out of
+$840$ affine solutions acquire a double pole. The remaining
+$672$ escape in $56$ cycles of length $12$. The cycles have
+length six modulo dilation. We also compute the number of
+simultaneous collisions for disjoint pairs.
+
+The open application uses the coefficients of the two extremal
+potentials. The geometric arguments here take place on spaces
+of differentials. A direct comparison with a homotopy of open
+sections would also have to account for the mixed term missing
+from the product of the two elementary flows.
+
+\subsection*{Theta series on the covers}
+The residue calculation is local to a single wall arrangement.
+Passing to a surface requires a separate analysis of monodromy.
+A local character transported around the core of an annulus
+returns with a new exponent. To obtain a single-valued section
+one can try to sum the characters in its orbit. For this
+construction even to admit powers, each coefficient in each power
+must receive contributions from only finitely many tuples of
+exponents. We impose this condition before choosing a cone in
+which to complete the Laurent ring.
+
+The criterion of Section~\ref{sec:invariants}, the covers of
+Section~\ref{sec:six} and the continuation obstructions of
+Section~\ref{sec:obstruction} are independent of the degree
+formulas. The two arguments meet in
+Corollary~\ref{cor:theta-residues}, where each exponent orbit selects transport coefficients
+computed by signed interpolation from residue counts. Theorem~\ref{thm:criterion}
+gives the obstruction for subgroups of $\mathrm{SL}_2(\ZZ)$
+containing a hyperbolic element. A nonconstant invariant Laurent
+series with locally finite powers exists precisely when all four
+eigenrays are preserved individually. The characteristic polynomial
+of a negative hyperbolic element supplies the obstruction to
+multiplication. Indeed, if $G$ has trace $-b<-2$, then
+$m+bGm+G^2m=0$ for every exponent $m$. Translating the relation
+by powers of $G$ gives infinitely many contributions to the
+constant term of the $(b+2)$nd power as soon as the support
+contains a nonzero orbit. The group-theoretic step is to find
+such an element when the four rays are not preserved.
+
+For the Fermat pairs $(4,4)$ and $(3,6)$ we use the quartic cover
+of \cite{III} and a six-sheeted cover of genus one with six boundary
+circles (Proposition~\ref{thm:cover}). Each contains an annulus on
+which the monodromy is cyclic. Orbit sums give a basis of flat
+sections in a cone completion. For example, three partial fibers of sizes
+$24,30,30$ give the same theta coefficient $-3/2$ on both annuli. Section~\ref{sec:obstruction}
+studies the loss of nonconstant sections when an additional cut
+is glued back.
+
+\input{residues}
+\input{boundary}
+\input{evaluation}
+\input{comparison}
+\input{reduced}
+\input{collision}
+\input{invariants}
+\input{surfaces}
+\input{theta}
+\input{obstruction}
+\input{appendices}
+
+\subsection*{Acknowledgements}
+The author used language models for mathematical exploration,
+literature searches, drafting, computation and critical reading.
+
+\begin{thebibliography}{CGPT25}
+\bibitem[ACP15]{ACP}
+D.~Abramovich, L.~Caporaso, S.~Payne,
+\emph{The tropicalization of the moduli space of curves},
+Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{48} (2015), 765--809,
+\href{https://arxiv.org/abs/1212.0373}{arXiv:1212.0373}.
+\bibitem[CGPT25]{CGPT}
+D.~Chen, Q.~Gendron, M.~Prado, G.~Tahar,
+\emph{Finite isoresidual covers in strata of $k$-differentials},
+preprint (2025),
+\href{https://arxiv.org/abs/2510.01630}{arXiv:2510.01630}.
+\bibitem[GT22]{GT} Q.~Gendron, G.~Tahar,
+\emph{Isoresidual fibration and resonance arrangements},
+Lett. Math. Phys. \textbf{112} (2022), Art.~33,
+\href{https://doi.org/10.1007/s11005-022-01528-z}{doi:10.1007/s11005-022-01528-z}.
+\bibitem[GHK15]{GHK} M.~Gross, P.~Hacking, M.~Keel,
+\emph{Mirror symmetry for log Calabi--Yau surfaces I},
+Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{122} (2015), 65--168,
+\href{https://arxiv.org/abs/1106.4977}{arXiv:1106.4977}.
+\bibitem[GHS22]{GHS} M.~Gross, P.~Hacking, B.~Siebert,
+\emph{Theta functions on varieties with effective anti-canonical class},
+Mem. Amer. Math. Soc. \textbf{278} (2022), no.~1367,
+\href{https://arxiv.org/abs/1601.07081v4}{arXiv:1601.07081v4}.
+\bibitem[GKT26]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
+\emph{Open FJRW theory and mirror symmetry}, Geom. Topol.
+\textbf{30} (2026), 2779--2960.
+Numbering follows \href{https://arxiv.org/abs/2203.02435v3}{arXiv:2203.02435v3}.
+\bibitem[GPS10]{GPS} M.~Gross, R.~Pandharipande, B.~Siebert,
+\emph{The tropical vertex}, Duke Math. J. \textbf{153} (2010), 297--362,
+\href{https://arxiv.org/abs/0902.0779}{arXiv:0902.0779}.
+\bibitem[Hir73]{Hirzebruch} F.~Hirzebruch, \emph{Hilbert modular surfaces},
+Enseign. Math. (2) \textbf{19} (1973), 183--281,
+\href{https://doi.org/10.5169/seals-46292}{doi:10.5169/seals-46292}.
+\bibitem[ST08]{ST} B.~Sturmfels, J.~Tevelev,
+\emph{Elimination theory for tropical varieties},
+Math. Res. Lett. \textbf{15} (2008), 543--562,
+\href{https://arxiv.org/abs/0704.3471}{arXiv:0704.3471}.
+\bibitem[Wue26]{III} B.~J.~Wuebben, \emph{Annular scattering in quartic
+open FJRW theory}, third edition, December 18, 2026,
+\href{https://doi.org/10.5281/zenodo.23643218}{doi:10.5281/zenodo.23643218}.
+\end{thebibliography}
+
+\bigskip
+\noindent{\sc Bernd Johannes Wuebben, New York, NY,} \texttt{wuebben@gmail.com}
+\end{document}

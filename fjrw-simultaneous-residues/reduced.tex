@@ -1,0 +1,171 @@
+\subsection{Residue counts for the reduced coefficients}\label{sec:reduced}
+
+We now use a different family of differentials to treat all
+reductions. The count will be signed, with independent residue
+conditions at the vertices of a tree. In the first range where
+reduction changes a coefficient we shall also give a formula
+using a single differential with a double pole.
+
+For integers $t,M\ge1$ choose $\ell$ labelled nonzero points
+$z_i$ with distinct $t$-th powers in a fixed affine coordinate.
+Take the residues at these representatives of the orbits of the
+$t$-th roots of unity for the differential
+\begin{equation}\label{eq:cyclic}
+ \frac{t z^{M+t\ell-1}\,dz}{\prod_j(z^t-z_j^t)} ,
+ \qquad R_i=\frac{z_i^{M+t(\ell-1)}}{\prod_{j\ne i}(z_i^t-z_j^t)} .
+\end{equation}
+Write $D(t,M,\ell)$ for the degree of this residue map, taking
+$D(t,M,0)=1$. We keep the representatives and the coordinate.
+
+\begin{lemma}\label{lem:cyclic}
+One has $D(t,M,\ell)=\prod_{j=0}^{\ell-1}(M+tj)$.
+\end{lemma}
+\begin{proof}
+Prescribe Puiseux targets of distinct orders $\eta_i$ and general
+leading coefficients. The orders $\alpha_i$ of the $z_i$ are
+distinct. Otherwise, within a class of equal orders, choose a pair
+for which the order of $z_i^t-z_j^t$ is largest. The differences
+of those two powers from any third power have equal orders by the
+ultrametric inequality and maximality. Thus the two corresponding
+residues would have equal orders. Relabel in order of increasing
+$\alpha_i$. Then
+\[
+ \eta_i=(M+t(i-1))\alpha_i-t\sum_{j<i}\alpha_j,\qquad
+ \eta_{i+1}-\eta_i=(M+ti)(\alpha_{i+1}-\alpha_i).
+\]
+The order of the labels is therefore specified by the targets,
+and the triangular system has a unique solution with this order.
+The leading monomial equations have the same triangular exponent
+matrix. All their solutions lift uniquely as in
+Lemma~\ref{lem:degree}, giving the product of the diagonal entries.
+\end{proof}
+
+For comparison with the isoresidual maps of Chen, Gendron, Prado
+and Tahar \cite[Thm.~1.2]{CGPT}, set $w=z^t$. The $t$-th power
+of \eqref{eq:cyclic} descends to
+\[
+ \frac{w^{M+t(\ell-1)}(dw)^t}{\prod_j(w-z_j^t)^t}.
+\]
+The $t$-residues are $R_i^t$. For $t\ge2$ and $(M,t)=1$
+this is the primitive stratum with two further orders
+$M+t(\ell-1),-M-t$. For $\ell\ge1$ the degree on that stratum
+is $D(t,M,\ell)/M$. Indeed taking $t$-th powers on the positions
+and on the targets introduces equal degrees $t^\ell$. Fixing
+the leading scalar to be one then counts $M$ choices of coordinate
+since its scaling weight is $-M$. The elementary argument above
+also covers the nonprimitive cases needed below.
+
+Return to the enlarged open theory of Proposition~\ref{prop:single}
+and allow $d_i\ge0$, including primary insertions. For a nonempty
+label set $B$ write $a_B,b_B$ for its twist sums and $\rho_B,\sigma_B$
+for their least nonnegative residues modulo $r,s$. Put
+\[
+ N_B=1+\lfloor a_B/r\rfloor+\lfloor b_B/s\rfloor+
+                \sum_{i\in B}(d_i-1).
+\]
+A set is admissible if $N_B\ge0$. The minimal potential retains
+the profile $(\rho_B,\sigma_B+sN_B)$ on such a set. Let $C_J$
+be its labelled coefficient with the sign of the potential in
+\cite[\S9]{III}. Write $n=|J|$, $K=\lfloor a_J/r\rfloor$ and
+define the normalized coefficient
+\begin{equation}\label{eq:normC}
+ \mathcal A_J=r^K s^{n-1-K}C_J
+        \prod_{i\in J}\frac{D(s,1+b_i,d_i)}{s^{d_i}} .
+\end{equation}
+
+\begin{proposition}\label{prop:reduced}
+For admissible $J$, $\mathcal A_J$ is the following signed integer
+count. Take rooted trees with leaves $J$, unordered children,
+no unary vertices and all descendant sets admissible.
+At a vertex with descendant set $B$ and $h\ge2$ children
+with sets $B_j$, take
+\[
+ k=\left\lfloor\frac{\sum_j\rho_{B_j}}{r}\right\rfloor
+\]
+and choose independently one point in each of the two general
+fibers defining
+\[
+           D(r,1+\rho_B,k),\qquad
+           D(s,1+\sigma_B+sN_B,h-1-k).
+\]
+The sign for a tree with $v$ internal vertices is
+$(-1)^{1+v+\sum_{i\in J}(d_i+1)}$. The maximal potential is
+treated by exchanging the two variables, exponents and twists.
+\end{proposition}
+\begin{proof}
+The chamber equations in their tree form \cite[Cor.~9.2]{III}
+give $-C_J$ as a sum of products over exactly these trees. A leaf
+has weight $(-1)^{d_i+1}/((1+b_i)/s)_{d_i}$, where
+$(x)_j=x(x+1)\cdots(x+j-1)$. The weight of an internal vertex is
+\[
+ -\left(\frac{1+\rho_B}r\right)_k
+  \left(\frac{1+\sigma_B}s+N_B\right)_{h-1-k}.
+\]
+By Lemma~\ref{lem:cyclic} its absolute value is the product of the
+two fiber sizes divided by $r^k s^{h-1-k}$. The sum of the $k$
+over the tree is $K$, by telescoping $rk=\sum_j\rho_{B_j}-\rho_B$.
+The sum of $h-1$ is $n-1$. The denominators therefore cancel
+simultaneously under \eqref{eq:normC}, as do the leaf factors.
+\end{proof}
+
+\subsection{The first reduction and a double pole}
+There is a shorter description for positive descendents through
+the first multiple of $r$. Set $B_i=b_i+s(d_i-1)$, and for a
+nonempty set $S$ put $B_S=\sum_{i\in S}B_i$ and
+$L_S=s+B_S+|S|-1$. Write $G_S$ for the number of isomorphism
+classes of rational differentials with one zero of order $L_S$,
+a pole of order $s+B_S+1$ and $|S|$ labelled simple poles,
+with general residues of total sum zero. For $|S|\ge2$ let
+$G'_S$ be the corresponding number with two specified simple
+poles replaced by one double pole. The new stratum has its own
+general residue data. By \cite[Thm.~1.2]{GT},
+\[
+          G_S=\frac{L_S!}{(s+B_S)!},\qquad
+          G'_S=\frac{L_S!}{(s+B_S+1)!}.
+\]
+
+\begin{corollary}\label{cor:double}
+Suppose $d_i\ge1$ for all $i$, and put $\epsilon=(-1)^{\sum_i d_i}$.
+If $a_J<r$ then $\epsilon\mathcal A_J=G_J$.
+For $r\le a_J<2r$ one has
+\begin{equation}\label{eq:first}
+ \begin{aligned}
+ \epsilon\mathcal A_J={}&(1+\rho_J)G'_J\\
+ &+\sum_{\substack{S\subsetneq J,\ a_S\ge r\\ T=J\setminus S}}
+ \big((1+\rho_S)(s+B_T)G'_S-a_T G_S\big) G_T .
+ \end{aligned}
+\end{equation}
+In particular if $J$ is minimal under inclusion with $a_J\ge r$,
+the count is $(1+\rho_J)G'_J$ up to sign.
+\end{corollary}
+\begin{proof}
+Let $W_S=\prod_{i\in S} D(s,1+b_i,d_i)/s^{d_i}$. The coefficients
+before reduction in the second-coordinate normalization of
+\cite[Prop.~9.3]{III} are
+\[
+ R_S=(-1)^{\sum_{i\in S}d_i}s^{1-|S|}G_S/W_S
+       \quad(S\ne\varnothing),\qquad R_\varnothing=1.
+\]
+Indeed the individual denominator there is
+$(B_i+1)\prod_{j=0}^{d_i-2}((1+b_i)/s+j)=s W_{\{i\}}$.
+The cited proposition gives $C_J=R_J$ for $a_J<r$ and otherwise,
+through the first multiple, gives
+\[
+ C_J=\frac1r\sum_{\substack{S\subseteq J,\ a_S\ge r\\ T=J\setminus S}}
+ R_S R_T\left(\frac{(1+\rho_S)(s+B_T)}{s+B_S+1}-a_T\right),
+ \qquad B_\varnothing=a_\varnothing=0 .
+\]
+Every such $S$ has at least two labels. Substitution and
+$G_S/(s+B_S+1)=G'_S$ give \eqref{eq:first}, with the first
+term coming from $T=\varnothing$.
+\end{proof}
+
+For the four quartic labels of twist $(1,0)$ and degree one,
+$L_J=7$ and $G'_J=7!/5!=42$. Here $W_J=4^{-4}$ and
+$\mathcal A_J=C_J/4$, since $r=s=4$ and $n=4$.
+Thus $C_J=4\cdot42=168$. In the fixed coordinate of
+\eqref{eq:single} the same factor four is the number of
+normalizations of a differential with a double pole. The
+unreduced answer is $4\cdot7!/4!=840$. The comparison so far counts two separate fibers.
+We now specify which simple-pole solutions give the
+double-pole ones.

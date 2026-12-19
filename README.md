@@ -7,6 +7,7 @@
 | [The central-charge threshold for wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
 | [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
+| [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | First edition |
 
 The archive links identify the preprint series. The versions of Papers 2 and
 3 here include Section 8 on compatible homotopies and Sections 8–9 on
@@ -89,12 +90,22 @@ determinant on partitions. The orders of the transported coordinates
 at the marked facet select one extremum along each rooted path.
 Theorem 5.7 specializes Paper 2's homotopy to the quartic.
 
+### Paper 4. Simultaneous residues of rational differentials and Hamiltonian wall-crossing
+
+[The simultaneous residue problem](fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf)
+asks for two differentials whose finite simple poles are each other's double
+zeros. The generic degree of the two projective residue lists determines
+the logarithms in the ordered product of two elementary Hamiltonian flows.
+The paper also computes the monodromy of a collision of poles and interprets
+chamber transport by counting solutions with prescribed limiting behavior.
+
 ## Repository layout
 
 ```text
 central-charge-threshold/      Paper 1 source and PDF
 slope-ordered-factorization/   Paper 2 source and PDF
 fjrw-annular-scattering/       Paper 3 source, PDF, and exact checks
+fjrw-simultaneous-residues/    Paper 4 source, PDF, and exact checks
 src/                            shared verification programs (Papers 1 and 2;
                                 two Paper 3 checks import src/a_invariants.py)
 ```
@@ -132,6 +143,16 @@ sage src/verify_thm05_full.sage
 
 That check reports 72/72 matching two-insertion instances and 105/105 matching
 three-insertion instances.
+
+Run the Paper 4 checks from the repository root with Python 3.11 or later,
+SymPy and SageMath.
+
+```sh
+cd fjrw-simultaneous-residues/src
+for f in check_degrees.py curves.py common.py transport.py check_monodromy.py; do python3 -B "$f"; done
+sage -python -B check_residue_fibers.py 6
+sage -python -B check_collisions.py
+```
 
 ### Code map
 

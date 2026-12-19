@@ -1,0 +1,86 @@
+\subsection{An intersection number on a compactification}\label{sec:graph}
+
+The preceding construction computes an ordinary degree over $\CC$.
+We give a boundary description which also exhibits the indeterminacy
+of the two projective residue lists. Take the normalization $G$ of
+the closure of the graph of \eqref{eq:resmap} in
+\[
+ \overline M_{0,n+1}\times\PP^{a-1}\times\PP^{b-1}.
+\]
+Let $H_X,H_Y$ denote the pullbacks of the two hyperplane classes,
+taking the class to be zero on a point. Then
+\begin{equation}\label{eq:intersection}
+             d_{a,b}=\int_G H_X^{a-1}H_Y^{b-1}.
+\end{equation}
+Indeed the boundary of this graph has smaller dimension than the
+target. The formula follows by the projection formula, also when the
+map fails to dominate. Neither a virtual class nor a choice of
+valuation orders enters the definition.
+
+For $I$ a subset of the finite labels of size between two and $n-1$,
+let $\Delta_I$ be the boundary divisor splitting off $I$ on the side
+away from $\infty$. Put $a_I=\#\{p_i\in I\}$ and $b_I=\#\{q_j\in I\}$.
+For a prime boundary divisor $E$ of $G$ write $m_I(E)$ for the
+multiplicity of $E$ in the pullback of $\Delta_I$. Define
+\[
+ L_i(E)=\sum_{I\ni p_i}(1-a_I+2b_I)m_I(E),\qquad
+ M_j(E)=\sum_{I\ni q_j}(1-b_I+2a_I)m_I(E).
+\]
+
+\begin{proposition}\label{prop:orders}
+The coordinate hyperplanes with indices $i,j$ pull back to the
+effective divisors
+\[
+ \sum_E\big(L_i(E)-\min_k L_k(E)\big)E,\qquad
+ \sum_E\big(M_j(E)-\min_k M_k(E)\big)E
+\]
+respectively. Locally over the stable boundary the two lists defining
+the graph are monomials in node parameters times units, after
+clearing common poles.
+\end{proposition}
+\begin{proof}
+The boundary of the stable marked rational curves has normal
+crossings, with a smoothing parameter for each node
+\cite[\S3.3]{ACP}. At the generic point of $\Delta_I$ we may place
+the marks in $I$ at $z_0+t z_i'$ and keep the remaining marks
+away from $z_0$. At $p_i\in I$ the numerator in \eqref{eq:resmap}
+has order $2b_I$ and the denominator has order $a_I-1$.
+The orders outside $I$ are zero. The absolute normalization of
+each list is immaterial since we use ratios. These ratios are units
+on $M_{0,n+1}$, so their divisors on the smooth compactification
+are completely determined by these calculations. Locally they are
+products of powers of node parameters times units. Pull back to
+the discrete valuation at $E$ and normalize each projective list
+by its smallest order. This proves the formulas, including for
+exceptional divisors over intersections of several $\Delta_I$.
+\end{proof}
+
+For example with $a=b=2$ normalize $p_1=0,p_2=1$, $q_1=u,q_2=v$.
+On a dense open put $r=u/(1-v)$ and $s=v/(1-u)$. The inverse is
+$u=r(1-s)/(1-rs)$, $v=s(1-r)/(1-rs)$. The two first-to-second
+ratios in \eqref{eq:resmap} are
+\[
+                     -(rs)^2,\qquad -(r/s)^2 .
+\]
+The absolute determinant of the exponent matrix is eight. This gives
+$d_{2,2}=8$ and $c_{22}=3/8$ directly.
+At the intersection of the disjoint pair divisors for
+$\{p_1,q_1\},\{p_2,q_2\}$, the first list has the form
+$[t_1^2:t_2^2]$ up to units. Different approaches produce different
+limits, so this residue map does not itself extend on the original
+stable compactification.
+
+Here are a few more values, computed by the determinant formula.
+The second row counts marked curves. The last row counts
+the choices including the torus constants in \eqref{eq:polar}.
+\[
+\begin{array}{c|rrrrrrrr}
+ (a,b)&(1,1)&(2,1)&(3,1)&(4,1)&(2,2)&(3,2)&(3,3)&(4,4)\\ \hline
+ d_{a,b}&1&2&2&0&8&48&240&16128\\
+ N(X^a,Y^b)&3&6&6&0&24&144&720&48384
+\end{array}
+\]
+For instance one can use the orders $h_i=100003^{i-1}$ with
+the $X$ labels first. An independent check for small bidegrees
+fixes two marks, equates ratios in \eqref{eq:resmap}, and saturates
+by all pairwise differences before computing the fiber length.

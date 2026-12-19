@@ -1,0 +1,116 @@
+\section{Continuation beyond the cyclic domains}\label{sec:obstruction}
+
+\subsection{The sextic monomial seams}
+
+Delete just the six seams carrying slab multipliers in the
+sextic cover, and write $U^{\rm mon}$ for the remainder.
+Its graph has six vertices and twelve edges, hence rank seven.
+The following obstruction only needs two of its seven generators.
+
+\begin{theorem}\label{thm:sextic-obstruction}
+On the sextic surface, enlarge $U$ by the single seam $C_1$.
+Suppose each coefficient of a flat section in the deformation
+parameters is a Laurent series with locally finite powers.
+Then the section is scalar. This holds on every connected finite
+cover of the larger domain. The same conclusion holds on
+$U^{\rm mon}$ and its connected finite covers.
+\end{theorem}
+\begin{proof}
+The fundamental group of the enlarged domain contains the loops
+$CA^{-2}$ and $ACA^{-3}$. At parameter order zero there are no
+wall contributions. Their pullbacks are
+\[
+ P=F^{-1}CA^{-2}F=\begin{pmatrix}-1&2\\-20&39\end{pmatrix},
+ \qquad
+ Q=F^{-1}ACA^{-3}F=\begin{pmatrix}-113&237\\-72&151\end{pmatrix}.
+\]
+Both have trace $38$ but $\det(PQ-QP)=361584$.
+In particular the commutator has trace $-361582$. For a finite
+cover use Lemma~\ref{lem:commutator}, since positive powers of
+both loops close at a chosen lift. Passing to the first nonscalar
+coefficient as in Section~\ref{sec:invariants} proves the assertion.
+\end{proof}
+
+\begin{remark}
+The finiteness hypothesis is essential. On $U$ enlarged by $C_1$,
+assign $\sum_{m\in\ZZ^2}z^m$ to every eastern chamber and transport
+it within each sheet. At any given parameter degree the wall maps
+use finitely many shifts, so each transported coefficient is defined.
+The two monomial seams preserve the sum. The western values agree
+across the identity $A$ seams because all sheets use the same wall
+maps. This gives a nonscalar flat section to all orders whose square
+has infinitely many contributions at exponent zero.
+\end{remark}
+
+This obstruction for the larger domain does not require the
+particular choice of which two $C$ seams carry the multipliers.
+Keep the five transversal $A$ seams trivial. Of $C_0,\ldots,C_3$
+at least two remain monomial. Their matrices
+$P_i=F^{-1}A^iCA^{-(i+2)}F$ all have trace $38$. The determinant
+$\det(P_iP_j-P_jP_i)$ depends only on $j-i$, by simultaneous
+conjugation. Multiplication gives
+\[
+ \begin{array}{c|rrr}
+ j-i&1&2&3\\ \hline
+ \operatorname{tr}(P_iP_j)&1118&146&-1474\\
+ \det(P_iP_j-P_jP_i)&361584&186624&-4304016
+ \end{array}
+\]
+(the last row is also $(c-2)(38^2-2-c)$ for the entry $c$
+above it). In particular the two matrices have no common eigenline,
+and Lemma~\ref{lem:commutator} applies for each separation.
+
+\subsection{The quartic fourth-root transition}
+
+In the quartic, deleting all seams with slab multipliers gives
+exactly $U$. Restoring one such seam requires specifying how to
+interpret its roots in a completion. At $B_0$ this can be done
+in the same algebra as in Theorem~\ref{thm:orbit-sums}.
+
+\begin{proposition}\label{prop:quartic}
+Put $u=y/x$. On the quartic domain obtained by adjoining the
+$B_0$ seam to $U$, any branch of the fourth root expanded at
+$u=0$ gives only scalar flat sections in the algebra of finite
+unions of translates of $S$ at each parameter order. This also
+holds on its connected finite covers.
+\end{proposition}
+\begin{proof}
+Write $a_\rho$ for the middle coefficient of the quadratic slab
+polynomial at $B_0$. At order zero a turn around $B_0$ sends $x^a y^b$ to
+\[
+      x^ay^b(u g)^{-l},\qquad l=a+b,\qquad
+      g^4=1+a_\rho u^{-2}+u^{-4},
+\]
+by the quartic shear $H_{B,0}(a,b)=(a+l,b-l)$ and conormal
+$(-1,-1)$ of \cite[\S2]{III}. Thus $ug$ is a unit in $\CC[[u]]$
+with fourth power $1+a_\rho u^2+u^4$. Since $(-1,1)$ lies
+strictly inside $\mathcal C$, the expansion defines a map on the
+translate algebra: each added exponent is a nonnegative multiple
+of $(-1,1)$, and only finitely many terms can contribute at
+bounded height on a fixed support bound. The inverse uses the
+opposite power of the same unit, since the map fixes $u$.
+The higher wall factors and their inverses act on this algebra by
+the finite shifts of Section~\ref{sec:theta}.
+
+For a fixed $l$ the slice is a Laurent series in $u$ times $x^l$,
+since $h(a,b)=3b-2l$ is bounded below. The multiplier
+$(ug)^{-l}$ has no positive power equal to one for $l\ne0$,
+as is seen by taking fourth powers, even when $a_\rho=\pm2$.
+Invariance under any positive iterate forces every such slice
+to vanish. On the remaining line $a+b=0$ no nonzero exponent
+stays on that line under a positive power of $K_{10}$, whose
+eigenlines are irrational. Hence simultaneous invariance leaves
+only scalars. The same two positive powers argument works on
+finite covers and at the first nonscalar parameter degree.
+\end{proof}
+
+In particular the obstruction holds for infinite sums of the
+orbit series. It uses the indicated branch completion at $B_0$.
+There need not be an action on this algebra of all the other
+localized chart rings. For instance the quartic $C$ radicand is
+$1+z^{(-2,-6)}$. Neither $(2,6)$ nor its negative lies in
+$\mathcal C$, so each line parallel to it meets a finite union
+of translates of $S$ in finitely many points. An inverse would,
+on the zero coset modulo $\ZZ(-2,-6)$, give a Laurent polynomial
+inverse to $1+z^{(-2,-6)}$, which is impossible. The obstruction
+does not exclude other coefficient sheaves or summation procedures.

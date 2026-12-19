@@ -1,0 +1,167 @@
+\section{Two cyclic domains and their theta series}\label{sec:theta}
+
+We use transport on functions in the fixed sheet frames. Keep
+the transversal $A$ edges and the single seam $C_0$. In the
+quartic case this retains the two edges $A_0,C_0$. In the
+sextic case it retains $A_0,\ldots,A_4,C_0$. Each resulting open
+surface $U$ has graph of rank one and is an open annulus.
+All joints and wall interiors remain. The eastern facet is
+$s_1+2s_2=1$ in the quartic triangle and $2s_1+3s_2=1$ in
+the sextic triangle.
+
+The wall normals are proportional to $(3,c)$, $2\le c\le4$ in
+the quartic, and $(1,c)$, $1/2\le c\le1$ in the sextic.
+Call the chamber where all the wall forms are positive the
+eastern chamber and the opposite one the western chamber.
+Chambers are taken at finite order throughout.
+Combine factors on a
+coincident half-chord. There are finitely many walls at each
+parameter order. A wall factor or its inverse takes $z^m$ into
+terms
+\[
+ c_{pq}(m)T_1^pT_2^q z^{m+(p,q)},\qquad p,q\ge0,\quad c_{00}(m)=1 .
+\]
+This follows from the bidegrees of the Hamiltonians and holds for
+all Laurent exponents $m$.
+
+\subsection{Completion and monodromy}
+Put $n=10$ for the quartic and $n=20$ for the sextic. The
+generator is the word $CA^{-1}$ or $CA^{-2}$ respectively.
+Its matrix is
+\[
+ K=K_n=\begin{pmatrix}-1&2\\-n&2n-1\end{pmatrix},
+ \qquad \lambda_\pm=n-1\pm\sqrt{n(n-2)} .
+\]
+Indeed $F^{-1}CA^{-1}F$ and $F^{-1}CA^{-2}F$ in the respective
+lattices have these values. Set
+\[
+ \alpha_\pm=\tfrac12(1+\lambda_\pm),\qquad
+ \mathcal C=\RR_{\ge0}(-1,-\alpha_-)+\RR_{\ge0}(1,\alpha_+).
+\]
+The two edges of $\mathcal C$ are eigenrays with eigenvalues $\lambda_-,\lambda_+$.
+They contain no nonzero lattice points. Write $S=\mathcal C\cap\ZZ^2$.
+For $m=(a,b)\in S$ the integral height $h(m)=b-2a$ is strictly
+positive off zero and $|a|\le h(m)$. Every set of bounded height
+in $S$ is finite. Let $\CC[[S]]$ be the algebra of arbitrary
+complex series on $S$ with convolution.
+Use the parameter completion in addition to this support condition.
+Wall maps act in the larger algebra allowing a finite union of
+translates of $S$ at each parameter degree. Both multiplication and
+the action of each such map are defined coefficientwise. The matrix
+$K$ preserves this larger algebra in both directions.
+We use the topology of coefficientwise convergence on a fixed
+support bound (a fixed finite union of translates at each order).
+On $S$ this is equivalently truncation in height and parameter
+order, with discrete coefficients.
+
+The chambers beside $C_0$ are eastern, and those beside the
+transversal $A$ edges are western. This follows by testing all the
+normals at $p_C,p_A$. Base the loop in the eastern chamber of
+sheet zero, cross $C_0$, travel to the west on sheet one or two,
+and return across the identity $A$ edges. In the sextic case the
+intermediate path on sheet one stays in the western chamber.
+On sheet zero follow the reverse of the polygon path used to
+travel west. The wall factors cancel since the two sheets use
+identical factors and no change intervenes at $A$. The full
+holonomy in this chamber is therefore the pure monomial $K$
+up to inversion. This step depends on using sheet factors on
+functions, not parallel transport of the Jacobi bracket
+on the tree of rooted paths of \cite[\S3]{III}.
+
+\begin{theorem}\label{thm:orbit-sums}
+In the algebra allowing finitely many translates of $S$ at each
+parameter degree, flat sections on $U$ have a topological basis
+over $\CC[[T_1,T_2]]$ consisting of $1$ and
+\[
+ \vartheta_{[m]}=\sum_{j\in\ZZ}z^{K^jm},
+ \qquad [m]\in (S\setminus\{0\})/\langle K\rangle ,
+\]
+written in the eastern chamber. For nonzero $m,n\in S$,
+\begin{equation}\label{eq:product}
+ \vartheta_{[m]}\vartheta_{[n]}
+    =\sum_{d\in\ZZ}\vartheta_{[m+K^d n]} .
+\end{equation}
+The series and the product are locally finite in height.
+\end{theorem}
+\begin{proof}
+In an invariant eastern value every exponent must lie in $S$.
+In fact both coordinates in the eigenray basis are bounded below
+on any finite union of translates. A negative coordinate would
+become arbitrarily negative along one direction of the orbit.
+Each nonzero lattice point of $S$ is strictly interior to the cone.
+In eigenvector coordinates both its coefficients are positive,
+so its height under $K^j$ tends to infinity at both ends of $\ZZ$.
+A series is invariant precisely when its coefficients are constant
+on each orbit. By the monodromy calculation, transport of such
+a value to any chamber is independent of the path. To multiply,
+write the exponent $K^i m+K^j n$ as $K^i(m+K^{j-i}n)$.
+A bound on its height bounds each summand separately, hence both
+$i$ and $j$. This justifies regrouping even with multiplicities.
+\end{proof}
+
+\begin{corollary}\label{cor:theta-residues}
+Let $d=a+b>0$ and let $w\in\ZZ^2$. In a chamber $\mathfrak c$
+of either annulus, identified in the evaluation plane by $F^t$,
+put $v=w-(a,b)$. Then
+\[
+ 2^d a!b!\,[T_1^aT_2^b z^w]\vartheta_{[m]}|_{\mathfrak c}
+ =
+ \begin{cases}
+ B_{\mathfrak c}(v),& v\in\langle K\rangle m,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+\]
+In particular the normalized coefficients are integral linear
+combinations of counts of labelled solutions of \eqref{eq:weighted}
+specializing to zero.
+\end{corollary}
+\begin{proof}
+Every sheet can be reached along the identity $A$ edges in the
+western chambers. Transport from east to west and back in two
+sheets cancels, so the eastern expansion is the same in all
+sheets. At the indicated bidegree only $z^v$ can contribute to
+$z^w$. A nonzero orbit has no repetitions. Now apply
+Theorem~\ref{thm:weighted}.
+\end{proof}
+
+The qualification about linear combinations is necessary.
+For $v\in S\setminus\{0\}$ one has $2v_1-v_2<0$, whereas the
+auxiliary inputs in Theorem~\ref{thm:weighted} have $2v_1-v_2>0$.
+For instance the orbit of $(0,1)$ gives normalized coefficient
+$-1$ in western bidegree $(0,1)$ at $z^{(0,2)}$.
+Indeed the corresponding coefficient of the inverse $Y$ factor
+is $\det((0,1),Y)=-1$.
+
+\subsection{A signed theta coefficient from three partial fibers}
+Return to the chamber containing $P_*=(-3,-2)$ in the evaluation
+plane. Consider the coefficient of $T_1T_2z^{(1,2)}$ for the orbit
+of $(0,1)$. Only the diagonal can supply both labels, since the
+crossing of the $X$ ray has yet to occur. Thus the normalized
+coefficient for a general input $v$ is affine in $v$, being
+$3\det(v,(2,2))$. The three specializing counts of
+Theorem~\ref{thm:weighted} are
+\[
+\begin{array}{c|rrr}
+v&(1,-3)&(2,-3)&(1,-4)\\ \hline
+\text{specializing solutions}&24&30&30\\
+\text{degree}&49&72&72
+\end{array}
+\]
+Indeed in this chamber the two prescribed orders are $R,4R$.
+On the branch tending to zero the orders of $p,q$ coincide
+and that of $p-q$ is strictly larger, by the first residue
+equation. The leading matrix in $p,q-p$ has rows $(-h,2)$
+and $(k,2)$, where $h=v_1-2v_2$, $k=2v_1-v_2$ as in
+Section~\ref{sec:evaluation}. Its absolute determinant
+$2(h+k)$ gives the first row. The common order $3R/(h+k)$
+and the larger order $(R+3Rh/(h+k))/2$ satisfy the required
+inequalities for all three inputs. The second row follows from
+\eqref{eq:west}. Interpolating to $(0,1)$ gives
+\[
+ 4[T_1T_2z^{(1,2)}]\vartheta_{[(0,1)]}|_{\mathfrak c}
+       =24-(30-24)-4(30-24)=-6.
+\]
+Thus the coefficient is $-3/2$ on both annuli.
+Appendix~\ref{app:facet} gives a path description of the same
+transport. Appendix~\ref{sec:cycle} identifies the invariant
+algebra with the ring of functions on a formal surface.

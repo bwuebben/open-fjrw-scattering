@@ -1,0 +1,307 @@
+\appendix
+\section{The sextic cover and its returning maps}\label{app:sextic}
+
+We give the lattice and ramification calculations for
+Proposition~\ref{thm:cover} and determine the algebraic extensions
+needed on the six excluded seams. We use the fan and the vertex
+coordinates of Section~\ref{sec:six}.
+
+\begin{proof}[Proof of Proposition~\ref{thm:cover}]
+For a vertex $p=(p_1,p_2)$ put $u_p=(-p_2,p_1)^t$. With the loop
+orientation of \cite[Appendix A]{III} the boundary shear on exponents
+is $I+w u_p p$, with $p$ a row and $w$ the length of the dual edge.
+Indeed the difference of the two adjacent fan vectors is
+$\pm w u_p$ and the two straightened boundary charts fix the radial
+direction. More explicitly the primitive boundary directions in
+cyclic order are $(0,1),(3,-2),(-1,0)$. At each vertex send the
+direction toward the preceding vertex to $(-1,0)$ and $-p^t$ to
+$(0,1)$ in the left chart. In the right chart send the direction
+toward the following vertex to $(1,0)$ and $-p^t$ to $(0,1)$.
+Transposing the right inverse times the left gives
+\[
+ A=\begin{pmatrix}0&-1\\1&2\end{pmatrix},\quad
+ B=\begin{pmatrix}4&-3\\3&-2\end{pmatrix},\quad
+ C=\begin{pmatrix}5&-2\\8&-3\end{pmatrix},\qquad
+ ABC=\begin{pmatrix}1&0\\-6&1\end{pmatrix}.
+\]
+Here the letters also denote the three monodromies, multiplied in
+the written order of loops. The lattice is determined by the line
+of $(1,0)$ modulo three and the line of $(0,1)$ modulo two, its
+two primary denominator subgroups. Modulo six,
+$B\equiv A^3$, $C\equiv A^2$, and $A^k=I+k(A-I)$ over $\ZZ$.
+On the two lines the return conditions for $A^k$ are $3\mid k$
+and $2\mid k$, respectively. Thus the stabilizer is exactly the
+kernel of the homomorphism to $\ZZ/6$ with increments $1,3,2$.
+Every cover on which the prescribed lattice transports to itself
+factors through this one.
+
+The boundary increment is zero. The defect of the three branch
+fibers is $5+3+4$, hence the Euler characteristic is $6-12=-6$.
+With six boundary circles this gives genus one. Index sheets by
+the transversal $A^i$, $0\le i<6$. Put $G_i=A^{-i}F$. The matrix
+of a returning word $V$ at $i$ is $G_i^{-1}VG_i$. The gcd of
+the entries of $G_i^{-1}(ABC-I)G_i$ gives the six stated widths.
+For points over a vertex take $i=0,\ldots,6/e_p-1$ where $e_p$
+is its ramification index. Put $U=G_i^{-1}u_p$, $P=pG_i$ and
+let $d$ be the denominator of $P$ in lowest terms. The following
+table computes $I+e_pwUP$, the shear of the returning loop,
+by its two vectors. The last column will give the root degrees.
+\[
+\begin{array}{c|r|r|r|r|r|r}
+ p&i&U&dP&d&\text{width}&d/\gcd(d,e_p)\\ \hline
+ A&0&(5,2)&(-2,5)&6&1&1\\
+ B&0&(-1,2)&(-2,-1)&6&1&3\\
+ B&1&(9,6)&(-2,3)&2&9&1\\
+ B&2&(19,10)&(-10,19)&6&1&3\\
+ C&0&(-1,-4)&(4,-1)&6&1&2\\
+ C&1&(-16,-10)&(5,-8)&3&4&1
+\end{array}
+\]
+Finally $6G_i$ is integral on every sheet, while $p_AG_0$ has
+denominator six. The bounded kinks include $p_A$ and all the
+kinks are lattice vectors before passage to these frames.
+\end{proof}
+
+\subsection{Slab factors}
+Orient each invariant character by $u_p$ as in the proof. Choose a
+monic slab polynomial $f_p$ of degree $w=1,3,2$, respectively, with
+constant term one. These are slab data. A mirror map identifying
+their free coefficients with a family of curves is a separate issue.
+Write $N=dP$, $D=d/\gcd(d,e_p)$ and $b=e_p/\gcd(d,e_p)$.
+
+\begin{proposition}\label{prop:roots}
+In the chart of the table put $x_p=z^U$. After inverting $f_p(x_p)$
+and adjoining $g_p^D=f_p(x_p)$, the transport of the returning
+loop can be taken to be
+\[
+ z^m\longmapsto g_p^{-bNm}z^{(I+e_pwUP)m},\qquad
+ g_p\longmapsto g_p .
+\]
+These degrees are minimal for simple roots of the slab polynomials.
+For separable slabs, the common fields containing all the
+transported roots on finite rooted trees have unbounded degree.
+\end{proposition}
+\begin{proof}
+Since $PU=0$, the monomial shear and the multiplier commute and
+fix the radicand. On the original disk lattice the multiplier is
+$f_p^{-e_p Pm}$, the returning product of the disk multipliers.
+The monomial shear cancels the highest power of the slab variable
+in that product. As $N$ is primitive and $\gcd(b,D)=1$, some
+character requires a power of the slab function with reduced
+denominator $D$. Its valuation at any simple component of the
+zero divisor proves minimality. The character $z^U$ has smooth
+fibers in characteristic zero, including when $U$ is imprimitive.
+
+For the last assertion take the returns at $A$ and at $B$ on
+sheet zero. The first sends $x_B$ to $h x_B$ for
+$h=(1+x_A^{-1})^{-12}$, since $p_Au_B=2$. The two characters
+are independent. In $\CC(x_A,x_B)$ the polynomials
+$f_B(h^n x_B)$, $n\ge0$, have disjoint simple prime factors as
+polynomials over $\CC(x_A)$ when $f_B$ is separable. Taking a
+valuation at such a factor proves independence modulo cubes.
+Even after passing to the fixed finite character field extension
+$\CC(\widetilde M)$ the degrees of the composita remain unbounded,
+by the tower law. Here independence of $n$ classes gives
+degree $3^n$ over $\CC(x_A,x_B)$ by elementary Kummer theory.
+The relevant finite trees contain the paths with the indicated
+numbers of returns followed by the $B$ loop. This assertion is
+about simultaneous choices of roots, not about the degree of
+a single terminal character map.
+\end{proof}
+
+On the last edge of each orbit, apply the returning multiplier
+in the target frame before the monomial pullback, as in
+Section~\ref{sec:six}. This realizes the formula on the returning
+loop. On a finite tree take the successive pullbacks of the localized
+root covers, using the same root on a retraced edge. They are finite
+\'etale over the appropriate open subsets.
+
+\subsection{A description by the suspended Fermat curves}
+The sheet increments also have a description in terms of the two
+suspended Fermat curves at the Fermat member. Cap every boundary
+circle by an unramified disk and fill the branch points. Identify
+the marked sphere with $\PP^1$ with $A,B,C$ at $\infty,1,0$.
+
+\begin{proposition}\label{prop:suspension}
+As marked topological covers, the sextic cover is the map
+$\lambda=-x^3$ on $x^3+1+z^2=0$, completed smoothly. The quartic
+cover is the intermediate double cover of $\lambda=-x^4$ on
+$x^4+1+z^2=0$ obtained by adjoining $x^2$.
+\end{proposition}
+\begin{proof}
+Write $r=3,4$ respectively. The characters $F(1,0)$ and $F(1,1)$
+form a basis of $\widetilde M$, and the original lattice has
+basis $rF(1,0),2F(1,1)$. The torus isogeny thus reads
+$(x,z)\mapsto(x^r,z^2)$. Its pullback over
+$(-\lambda,\lambda-1)$ gives the stated affine curve in
+the chart $Y=1$, away from the three marked values.
+In the sextic case $t=xz$ satisfies $t^6=\lambda^2(\lambda-1)^3$.
+The six generic values of $t$ are distinct, since the orders
+three and two are coprime. At $\infty,1,0$ the increments are
+$-5,3,2$ modulo six. In the quartic case
+$(xz)^2=(\lambda-1)x^2$ and $(x^2)^2=-\lambda$, giving increments
+$1,0,1$ modulo two. In each case the monodromy permutations agree
+with the ones computed above, so the covers of the punctured
+sphere agree and so do their branched completions.
+\end{proof}
+This description identifies the marked topological covering.
+It specifies neither an affine structure on the complex curve nor a
+mirror map for the variable slab polynomials.
+
+\section{Transport from a marked facet}\label{app:facet}
+
+The coefficient of Corollary~\ref{cor:theta-residues} also has a
+description by paths on either polygon of Section~\ref{sec:six}.
+We use $U$, $S$, $K$ and the height $h$ of Section~\ref{sec:theta}.
+In the usual broken lines of \cite[Defs.~3.1--3.3]{GHS} an
+asymptotic monomial and the tangent vectors constrain the path.
+Here the exponents live
+in the lattice dual to the polygon lattice, and a Hamiltonian with
+exponent $q$ shifts by $q-(1,1)$. We specify a velocity
+rule and an entry facet. The count will be independent of the
+particular small slopes used in this rule.
+
+\begin{definition}
+Fix an initial exponent $m=(a,b)\in S\setminus\{0\}$. A broken
+line in a sheet starts at a freely chosen point of the eastern
+facet, in the chamber east of all supports, with term $z^m$.
+A segment carrying the term
+$cT_1^pT_2^q z^{m+(p,q)}$ has velocity
+\[
+ -\big(8(h(m)+p+q),\ a+p\big).
+\]
+At a crossing retain one nonzero term of the wall map applied
+to the incoming term, with the inverse map for a negative crossing.
+Take the coefficient after collecting equal terms. Include the
+unchanged term. Lines must miss the joint and punctures and end
+at the specified point. Count geometric paths with these terms
+up to translation of the time parameter. The constant section is
+taken separately.
+\end{definition}
+
+The velocity is linear on the lattice of exponents with the two
+parameter degrees included. Multiplying all velocities by a common
+positive integer places them in the integral tangent lattice.
+The first component is negative, and the absolute slope is at most
+$1/8$. Thus each crossing is negative, regardless of any bends.
+
+\begin{proposition}\label{thm:lines}
+Fix the velocity rule above, or any assignment of a westward
+velocity of absolute slope at most $1/8$ to each decorated exponent.
+For a generic endpoint depending on this rule, with
+$|s_1|,|s_2|<1/32$, the sum of final
+terms of the broken lines with initial exponent $m$ equals the
+wall transport of $z^m$ from the east. This holds at every
+parameter order, in every chamber at the joint, in each sheet.
+Summing over $K^j m$ computes the section of
+Theorem~\ref{thm:orbit-sums} there.
+\end{proposition}
+\begin{proof}
+Trace a line backwards. Its horizontal coordinate increases, and
+each of the specified wall forms increases strictly. Thus
+even the full supporting lines are crossed at most once each.
+In the quartic case, up to $s_1=3/2$, the height satisfies
+$|s_2|\le1/32+(3/2+1/32)/8<1/4$.
+The line meets $s_1+2s_2=1$ before $s_1=3/2$, avoiding all
+three cuts and punctures. There $s_1>1/2$ and all wall forms
+are positive. In the sextic case, up to $s_1=1$, one has
+$|s_2|\le 41/256<1/6$. The line meets $2s_1+3s_2=1$ before
+$s_1=1$, at $s_1>1/4$, also east of all walls and away from
+the cuts. This proves that backward continuation reaches the
+correct entry interval. For a fixed truncation and seed there are
+only finitely many possible sequences of supports and terms.
+Crossings are transverse, so a sequence determines at most one
+path backwards. Endpoints for which a segment goes through the
+joint may be discarded. In fact a path leaving the joint on a
+segment to the west meets no later support, so these exceptional
+endpoints lie on finitely many rays at each order.
+
+For the count, extend each supporting line across the joint
+formally, using the identity on any missing half. This bookkeeping
+is confined to the strip just considered. Induct on the number
+of negative wall forms, counting distinct supporting lines once.
+With none negative the only path is straight. For a specified
+final bidegree trace the prescribed segment backwards to its first
+line. The preceding side has one fewer negative form. At the
+crossing sum over all preceding terms giving that final term.
+By induction the input coefficients there equal those of
+transport to the preceding chamber. The induction applies at an
+entry point on a face by a one-sided limit, or by stopping an
+arbitrarily short distance before the crossing. The same backward
+bounds hold on every continued segment since the horizontal
+increments telescope. The sum is precisely the required coefficient
+of the crossing map acting on that input. Consistency at the joint
+makes the resulting chamber value independent of which face the
+backward segment chose. This proves the assertion degree by degree.
+The union of exceptional endpoint rays over all seeds and degrees
+is countable. For a fixed final exponent and bidegree only one seed
+can contribute, and the support at that bidegree is in a translate
+of $S$.
+\end{proof}
+
+Every chamber in a sheet has points arbitrarily close to its joint,
+since all supports are radial and the cuts lie on outer half-edges.
+The count therefore specifies
+the values on $U$ by chamber continuation. Constant horizontal
+velocities give the same answer. This flexibility reflects the
+interpretation as transport from a chosen facet. The rule stops at the deleted cuts. Corollary~\ref{cor:theta-residues}
+interprets the resulting coefficients. An interpretation of each
+individual bend of this auxiliary path remains open.
+
+\section{A formal surface for the invariant algebra}\label{sec:cycle}
+We specialize the toric quotient construction of Hirzebruch
+\cite{Hirzebruch}, as described in \cite[\S7.1]{GHK}. We give
+the fan and the completion explicitly for $K=K_n$ and $n=10,20$ as in
+Section~\ref{sec:theta}, since different integral
+matrices with the same trace need not give the same cycle.
+In the lattice dual to the exponents take the rays
+\[
+ n_j=(j+1-n,1)^t,\qquad 0\le j\le n-2,\qquad
+ n_{j+n-2}=K^t n_j\quad (j\in\ZZ).
+\]
+The shared endpoint satisfies $K^t n_0=n_{n-2}$. Form the toric
+surface of consecutive cones and their faces, and complete along
+the reduced union of the toric divisors. This gives a formal
+surface with a locally finite chain of curves. Use the shift
+by $n-2$ as deck transformation.
+
+\begin{proposition}\label{thm:cycle}
+The quotient is a smooth formal neighborhood of a cycle of
+$n-2$ rational curves, eight for the quartic and eighteen for
+the sextic. One self-intersection is $-4$, all others are $-2$.
+Its ring of global formal functions is
+$\CC[[S]]^{\langle K\rangle}$. After adjoining the formal
+parameters it is the algebra of Theorem~\ref{thm:orbit-sums}.
+\end{proposition}
+\begin{proof}
+The slopes $n_x/n_y$ run between $-\alpha_+$ and $-\alpha_-$.
+Indeed the action on this coordinate is
+$t\mapsto(-t-n)/(2t+2n-1)$, increasing between the two fixed
+points and strictly above $t$ there. Iteration in the two directions
+exhausts the intervening sector by consecutive intervals.
+Thus nonnegativity on every ray cuts out exactly $\mathcal C$.
+Successive determinants are $-1$. Each ray has complete star
+modulo itself and therefore gives a projective line. The sums of
+the two neighbors equal twice the central vector except at
+$n_{n-2}=(-1,1)^t$ and its translates. There
+$(-2,1)^t+K^t(2-n,1)^t=4(-1,1)^t$. The toric self-intersection
+formula proves the list. The associated quadratic form on the
+cycle is $-\sum_j(c_j-c_{j+1})^2-2c_0^2$, hence negative definite.
+
+After completion, two charts of maximal cones with no common ray
+are disjoint. A chart misses its nonidentity translates and only
+finitely many translates of another chart meet it. Gluing one
+period using these intersections therefore gives the quotient.
+In a chart with parameters $u,v$ the completed ring is the
+$(uv)$-adic completion of $\CC[u,v]$. Its series have only
+finitely many terms with $\min(\deg_u,\deg_v)<d$ for every $d$.
+Restriction to the formal open on a common ray is injective:
+inverting one coordinate gives series in the other with Laurent
+polynomial coefficients. Equality on overlaps equates the
+character coefficients, so a global series upstairs must have
+nonnegative order on every ray. Conversely any series supported
+on $S$ satisfies the finiteness condition in each chart, since
+both ray functionals there are strictly positive on the two closed
+edges of $\mathcal C$ away from zero. Descent imposes exactly
+$K$-invariance. Formal parameters may be added coefficientwise.
+\end{proof}

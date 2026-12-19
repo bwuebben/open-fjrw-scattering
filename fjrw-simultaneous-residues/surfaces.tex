@@ -1,0 +1,201 @@
+\section{The two exponent lattices and their covers}\label{sec:six}
+
+We use a disk with three marked points removed. Choose the
+oriented loops $A,B,C$ about them, in the convention that the
+boundary word is $ABC$ and monomial pullbacks multiply in the
+written order. The disk is drawn as a triangle with the singular
+points at the midpoints of the three segments from the origin to
+its vertices. Cut from each singular point to the corresponding
+vertex. The preimages of the complement in a cover are its
+\emph{sheets}. A lifted cut from sheet $i$ in the direction
+of the loop $V$ is denoted $V_i$. We call this a seam when
+it is retained for gluing. Removing a seam means deleting its
+open arc, with the singular points and boundary already excluded.
+All such domains have the homotopy type of their graph of
+sheets and retained seams, by thickening the seams into disjoint
+contractible strips.
+
+The character lattice of the disk is denoted by $M$. We use $F$
+to send the two Fermat exponent vectors to the primitive rays
+of the two coordinate divisors. The extended lattice is
+$\widetilde M=F\ZZ^2$, with coordinates given by the columns of
+$F$. All matrices on the cover are in those coordinates. The
+\emph{width} of a nonidentity integral unipotent matrix $H$ of
+size two is the gcd of the entries of $H-I$.
+
+\subsection{The quartic data}
+For $X^4+Y^4+Z^2$ in $\PP(1,1,2)$ the vertices are
+$(-1,-1),(-1,1),(3,-1)$. The matrices of \cite[\S2]{III} are
+\[
+ F=\frac14\begin{pmatrix}1&-1\\0&-2\end{pmatrix},\quad
+ A=\begin{pmatrix}0&-1\\1&2\end{pmatrix},\quad
+ B=\begin{pmatrix}3&-2\\2&-1\end{pmatrix},\quad
+ C=\begin{pmatrix}4&-1\\9&-2\end{pmatrix}.
+\]
+The stabilizer of $F\ZZ^2$ has index two, with sheet increments
+$1,0,1$ modulo two. The branched cover is an annulus.
+Indeed $F^{-1}AF$ is nonintegral, and each of
+$B,CA^{-1},A^2,ABA^{-1},AC$ preserves $F\ZZ^2$ by multiplication.
+These are the generators for the index-two kernel obtained by
+returning each lifted edge along the tree $A_0$. The boundary
+has two lifts and there are two simple branch points.
+The distinguished monomial seams are $A_0,C_0$. The other four
+carry powers of roots of slab polynomials, as in \cite[\S2]{III}.
+
+\subsection{The sextic data}
+Use variables of weights $2,1,3$ on $\PP(2,1,3)$. The family
+\[
+ XYZ+\eta(X^3+Y^6+Z^2+cX^2Y^2)=0
+\]
+has the toric boundary at $\eta=0$. Completing the square for $\eta\ne0$
+replaces $c$ by $c-1/(4\eta^2)$. Near each boundary node, in the
+uniformizing chart the expression in parentheses is a unit. Thus the
+local smoothing has equation $ab=\eta$ up to a unit, with opposite
+characters of the stabilizer on $a,b$. The coarse equations have the
+form $UV=\eta^d$ for $d=1,3,2$, respectively on $Y,Z,X\ne0$ at
+the coordinate points. These follow by taking $a^d,b^d,ab$ as invariants.
+
+Choose $v_X=(1,0)$, $v_Y=(-2,-3)$, $v_Z=(0,1)$ in $M=\ZZ^2$.
+They satisfy $2v_X+v_Y+3v_Z=0$. The polar triangle has vertices
+$p_A=(-1,-1),p_B=(-1,1),p_C=(2,-1)$. Use its star subdivision and
+put the three singularities halfway up the radial segments, as in
+\cite[\S2]{III}. The rays of the fan prescribe
+\[
+ F=\begin{pmatrix}1/3&-1/3\\0&-1/2\end{pmatrix},
+ \qquad F(3,0)=v_X,\quad F(0,6)=v_Y.
+\]
+The lattice $\widetilde M$ equals
+$\tfrac13\ZZ\oplus\tfrac12\ZZ$. A \emph{singleton} denotes
+a single insertion of descendent degree one and twist $(1,0)$
+or $(0,1)$. The corresponding Hamiltonian exponents are
+$(2,1)$ and $(1,2)$. Already $F(2,1)=(1/3,-1/2)$ generates
+$\widetilde M/M$.
+
+\begin{proposition}\label{thm:cover}
+The connected cover corresponding to the stabilizer of $\widetilde M$
+is cyclic of degree six. Filling the lifted punctures gives an orientable
+surface of genus one with six boundary components. In the order
+of the sheets specified below the boundary widths are
+$4,1,36,1,4,9$. Over $A,B,C$ the ramification indices are $6,2,3$
+and the lists of lifted shear widths are $(1),(1,9,1),(1,4)$.
+The minimal integral multiple of the star polarization in the
+convention of \cite[\S2]{III} is six.
+\end{proposition}
+The proof is in Appendix~\ref{app:sextic}. For the wall calculation
+we need the following description of the sheets. Use $A^i$ as
+transversal, $0\le i<6$, and put $G_i=A^{-i}F$. The loop matrices
+on the original lattice are
+\[
+ A=\begin{pmatrix}0&-1\\1&2\end{pmatrix},\qquad
+ B=\begin{pmatrix}4&-3\\3&-2\end{pmatrix},\qquad
+ C=\begin{pmatrix}5&-2\\8&-3\end{pmatrix}.
+\]
+Their sheet increments $\Delta_V$ are $1,3,2$ modulo six.
+The monomial pullback across $V_i$ from $i$ to
+$j=i+\Delta_V\bmod 6$ is $G_i^{-1}VG_j$. In each orbit of
+$V$ put the extra factor from the slab polynomial on the edge
+returning to the least index of that orbit. These are $A_5$,
+$B_3,B_4,B_5$ and $C_4,C_5$. The multiplier acts in the target
+frame before the monomial pullback. Use the inverse in the reverse
+direction. In particular the five edges $A_0,\ldots,A_4$ have
+identity pullback. Only the monomial seams enter the sextic
+annulus and its enlargement in Section~\ref{sec:obstruction}.
+
+\section{Wall transport on the covers}\label{sec:walls}
+For $m=(i,j)$ set $z^m=x^iy^j$ in the Fermat frame. The parameters
+$T_1,T_2$ are formal, and $X_{a,b}$ denotes the Hamiltonian field
+of $x^{a+1}y^{b+1}$ for $dx\wedge dy$, thus
+$X_{a,b}=D_{(a+1,b+1)}$ in \eqref{eq:br}. At every visit to a sheet
+use the same two singleton operators
+\[
+ \mathsf A=-T_1X_{1,0}/2,\qquad \mathsf B=-T_2X_{0,1}/2 .
+\]
+These are the two first-descendent twists $(1,0),(0,1)$ of the
+extremal transition in \cite[\S5]{III}.
+For clarity we recall the wall rule of \cite[\S3]{III}.
+Sort the terms $T_1^aT_2^bX_{a,b}$ by the slope of the
+shifted exponent $(a+1,b+1)$. The negative halves of the two
+chords carry $\exp(\mathsf A),\exp(\mathsf B)$. On the positive
+side take the factorization of $\exp(\mathsf A)\exp(\mathsf B)$
+whose factors act in increasing slope order, one per ray.
+It is unique since at each successive total degree the discrepancy
+is central modulo the next degree and splits into ray components.
+Brackets of parallel shifted exponents vanish. If $q,q'$ are
+nonparallel in $1/2\le q_2/q_1\le2$, their bracket has shifted
+exponent $q+q'-(1,1)$ in that cone. Indeed the nonnegative
+integers $2q_1-q_2,2q'_1-q'_2$ cannot both vanish, and likewise
+with the roles reversed. This proves the support restriction.
+Use the positive normal with positive first coordinate for each
+wall, and the inverse for negative crossing. Only finitely many
+factors occur at each truncation.
+
+The quartic supports have directions $(-2a,a+b)$ for a shifted
+exponent $q=(a,b)$. They have normals proportional to $(3,c)$
+with $2\le c\le4$. The diagonal stops at the puncture over $B$.
+The other positive supports go to the boundary, as do the two
+negative halves. The sextic supports are as follows.
+For a shifted exponent $q=(a,b)$ put
+\[
+ Lq=-F^{-t}q=(-3a,2a+2b).
+\]
+To compare both pictures with Section~\ref{sec:evaluation}, put
+$P=F^t s$ for a point $s$ of the polygon. The positive support
+directions become $-q/2$ in the quartic and $-q$ in the sextic.
+The positive side of a wall is exactly $\det(q,P)<0$ in each
+case. Thus the chamber coefficients computed there apply with
+the same signs. Repeat the sextic supports in the
+six polygon charts and use the fixed frames for the wall factors.
+The positive $(2,1)$ direction reaches the puncture $B$ and stops
+there. The positive $(1,2)$ direction reaches the oblique facet.
+The negative halves reach the bottom at $(1,-1)$ and $(1/2,-1)$.
+Every intermediate positive ray has $1/2<b/a<2$ and reaches
+the oblique facet strictly between $p_B$ and the second exit.
+Thus no support crosses any outer radial cut. The first singleton direction stops at $B$ in the sextic
+geometry, while the diagonal reaches the boundary.
+
+\begin{proposition}\label{prop:mixed}
+The singleton completion of \cite[\S3]{III} is consistent at all six
+joints with these supports. The sextic extremal potentials have
+mixed terms $24T_1T_2xy^7$ and $\tfrac{15}{2}T_1T_2x^4y$.
+Modulo $T_1^2,T_2^2$ the extra correction after wall transport
+is $\exp(T_1T_2 X_{1,1})$ as in the quartic.
+\end{proposition}
+\begin{proof}
+The field $X_{a,b}=x^ay^b((b+1)x\partial_x-(a+1)y\partial_y)$
+and its bracket are independent of $r,s$. The degree-by-degree
+factorization of the singleton commutator in \cite[\S3]{III} therefore
+applies unchanged. The intersection of a positive ray with a horizontal
+line of height $\epsilon$ is at $-3a\epsilon/(2a+2b)$, strictly
+increasing in $b/a$. The order above the joint and the reversed
+two crossings below it give exactly the two products in that
+factorization. This proves consistency at each joint. Away from
+the punctures the supports miss the cuts and one another except
+at these joints, so the same finite path and homotopy argument
+applies. This is consistency on functions in sheet frames.
+
+For the comparison, put $W_0=x^r+y^s$ with $r,s\ge3$.
+At each nonempty support the minimum and maximum select the
+balanced profile with smallest and largest $x$-exponent, respectively.
+In the convention of \cite[Def.~4.6]{GKT} the singleton coefficients
+are the chamber indices and the mixed coefficient is the negative
+of its index. The minimal potential to mixed order is
+\[
+ W_0-sT_1xy^s-\tfrac{s}{2}T_2y^{s+1}
+       +\tfrac{s(s+2)}2T_1T_2xy^{s+1}
+\]
+by the chamber equations of \cite[Not.~3.42, Def.~3.47]{GKT}.
+Indeed the singletons have moment weights $1/s,2/s$.
+The mixed monomial has weight $2/s$, whereas the product of
+the singleton monomials has weight $(2/s)(1+2/s)$.
+These give exactly the displayed coefficients. The maximum exchanges the variables,
+parameters and degrees. Apply $\exp(-T_1X_{1,0}/2)$, then
+$\exp(cT_1T_2X_{1,1})$, then $\exp(-T_2X_{0,1}/2)$.
+After the first factor the mixed coefficient of $xy^{s+1}$ is
+$s/2$. After all three the coefficients of $xy^{s+1},x^{r+1}y$ are
+\[
+ s/2-2sc,\qquad r(r+1)/2+2rc .
+\]
+The wall value $c=-3/4$ gives $2s,r(r-2)/2$ while the extremal
+transition requires $c=1/4$. The mixed field is central in this
+truncation, giving the correction.
+\end{proof}

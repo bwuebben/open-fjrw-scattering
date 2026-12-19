@@ -1,0 +1,221 @@
+\subsection{Specialization and monodromy}\label{sec:collision}
+Take $s\ge2$ and $B_h\ge0$ integral, $1\le h\le n$. Write
+$m=s+\sum_h B_h$ and $L=m+n-1$. Retain the affine
+coordinate of \eqref{eq:single}, writing the positions as
+$x_h$ and the exponents as $B_h$. Thus
+\begin{equation}\label{eq:oneform}
+ \omega=\frac{z^L\,dz}{N\prod_h(z-x_h)},\qquad
+ N=\prod_h x_h^{B_h},\qquad
+ R_h=\frac{x_h^L}{N\prod_{l\ne h}(x_h-x_l)} .
+\end{equation}
+For a collision, keep both factors of the denominator and
+add the exponents of the coincident points in $N$.
+The residue at the double pole is the coefficient of the
+simple principal part. Call a list of finite residues nonresonant
+if every nonempty subsum is nonzero. Including the residue at
+infinity, this is the usual complement of the resonance
+arrangement.
+
+Fix $n\ge2$ and a pair $i,j$. Let $C_0$ and $R_h$, $h\ne i,j$,
+form a nonresonant list. In the simple-pole problem vary
+\begin{equation}\label{eq:arc}
+          R_i=\eta^{-1},\qquad R_j=C_0-\eta^{-1}
+\end{equation}
+with the others fixed. A branch has a \emph{simple collision}
+if $x_i,x_j$ tend to the same finite nonzero point and all
+other limits are finite, nonzero, distinct and away from that
+point. Put
+\[
+       G=\frac{(m+n-1)!}{m!},\qquad
+       G'=\frac{(m+n-1)!}{(m+1)!},\qquad
+       d=B_i+B_j+2 .
+\]
+
+\begin{theorem}\label{thm:collision}
+Among the $sG$ affine solutions for sufficiently small
+$\eta\ne0$, exactly $sG'$ have a simple collision.
+They extend unramified across $\eta=0$ and specialize
+bijectively to the double-pole solutions with residue $C_0$
+and the other prescribed residues.
+For $n\ge3$ the remaining $mG'$ sheets modulo dilation
+form monodromy cycles of length $m+2$. In the affine
+coordinate the remaining $smG'$ sheets form cycles of length
+\[
+                        \frac{(m+2)s}{\gcd(s,d)} .
+\]
+For $n=2$ the remaining sheets form $m$ cycles of length $s$.
+\end{theorem}
+
+\begin{proof}
+\emph{Finite branches.}
+For the simple and double problems there are respectively
+$n+1$ and $n$ labelled poles including infinity. The pole at
+infinity has order $m+1$, and there is one zero of order
+$L=m+n-1$. By Gendron and Tahar \cite[Thm.~1.2]{GT}
+the unframed fibers off resonance are unramified of sizes
+$G,G'$. Every sufficiently small punctured value in
+\eqref{eq:arc} is nonresonant. To restore the coordinate,
+place the zero at zero and the distinguished pole at infinity.
+If the leading scalar of the form is $c$, dilation by
+$\lambda$ changes $cN$ to $\lambda^{-s}cN$ and similarly
+for $N'=N|_{x_j=x_i}$. Thus setting the product equal to one gives $s$
+simple choices, all distinct since a labelled finite pole is
+nonzero. This accounts for the affine degrees.
+
+Write $x=x_i$, $\delta=x_i-x_j$ and
+$H(z)=z^L/\prod_{h\ne i,j}(z-x_h)$. The two target coordinates
+$1/R_i$ and $R_i+R_j$ are
+\begin{equation}\label{eq:extend}
+       \frac{\delta N}{H(x)},\qquad
+       \frac{H(x)-H(x-\delta)}{\delta N}.
+\end{equation}
+At $\delta=0$ these are regular with values $0,H'(x)/N'$.
+The other coordinates restrict to the simple residues of the
+double-pole problem. The first row of the Jacobian has just
+one nonzero entry $N'/H(x)$ in the normal direction. The
+remaining tangent block is the invertible double-pole Jacobian.
+Hence each limiting solution has exactly one local lift.
+Conversely every simple collision gives such a solution.
+This proves the first assertion and identifies the functions
+on the special fiber. In particular it is the sum of the two
+residues that extends across the collision.
+
+\emph{Escaping branches.}
+Write $w_h=1/x_h$ and $P(w)=\prod_h(w-w_h)$. By
+\eqref{eq:oneform} the simple residues are
+\begin{equation}\label{eq:inverse}
+ R_h=(-1)^{n-1}
+       \frac{\prod_l w_l^{B_l+1}}{w_h^{m+1}P'(w_h)} .
+\end{equation}
+Their ratios are equivalent, on distinct nonzero projective
+coordinates $[w_1:\cdots:w_n]$, to the moments
+\begin{equation}\label{eq:moments}
+                \sum_h R_h w_h^k=0,\qquad
+                      m+1\le k\le m+n-1 .
+\end{equation}
+Indeed the kernel of the Vandermonde matrix with rows
+$0,\ldots,n-2$ is spanned by $(1/P'(w_h))_h$ by interpolation.
+
+For $N_0$ nonresonant entries and $N_0-1$ consecutive
+positive moment degrees, every projective solution has
+distinct nonzero coordinates. Otherwise the number of distinct
+nonzero values is at most $N_0-1$, and that many consecutive
+equations force each corresponding group sum to vanish.
+In a chart fixing one coordinate to one the derivative matrix
+is an invertible Vandermonde matrix up to nonzero row and
+column scalings. Thus all solutions are simple and their
+number is the product of the degrees by B\'ezout. For one
+entry the empty system on $\PP^0$ has one solution.
+
+Suppose first $n\ge3$. Fix one of the remaining $w_h$ to one
+and write
+\[
+           \eta=t^{m+2},\qquad w_i=t u,\qquad w_j=t v .
+\]
+Multiply the first moment by $t$ and keep the other moments
+unchanged. At $t=0$ this gives
+\begin{align*}
+      u^{m+1}-v^{m+1}&=0,\\
+      u^{m+2}-v^{m+2}+\sum_{h\ne i,j}R_h w_h^{m+2}&=0,\\
+            \sum_{h\ne i,j}R_h w_h^k&=0
+                          &&(m+3\le k\le m+n-1).
+\end{align*}
+The last block has $\prod_{k=m+3}^{m+n-1} k$ solutions.
+The sum in the second equation cannot vanish, since one
+more consecutive moment would give a square invertible
+Vandermonde system. Hence $v=\zeta u$ for a nonidentity
+$(m+1)$st root of unity and
+\[
+          (1-\zeta)u^{m+2}=-\sum_{h\ne i,j}R_h w_h^{m+2}.
+\]
+There are $m(m+2)$ choices above each solution of the last
+block. All lift uniquely in $t$ by the invertible block
+Jacobian. These are $mG'$ projective solutions distinct from
+the $G'$ finite collisions, accounting for $G$ in total.
+
+A turn of $\eta$ permutes these projective solutions in
+cycles of length $m+2$ since the leading term of $w_i$ is
+nonzero of order one in $t$. For a fixed remaining label,
+the right side of \eqref{eq:inverse} on the projective
+representative has order $d$ in $t$. Multiplying all affine
+$x_h$ by $\lambda$ multiplies the residues by $\lambda^s$,
+so $\lambda^s$ has order $-d$. In particular the affine
+solutions escape to infinity. After $m+2$ turns the $s$
+scales are permuted by multiplication by
+$\exp(-2\pi\mathrm i d/s)$, as asserted.
+
+For $n=2$ set $w_j=1$. The equation is
+$w_i^{m+1}=1-C_0\eta$. The root near one gives the collision.
+At each other root the raw residue in \eqref{eq:inverse}
+is finite and nonzero, so $\lambda^s$ has a simple pole
+in $\eta$. This proves the remaining assertion.
+\end{proof}
+
+For the four quartic labels of Corollary~\ref{cor:double},
+$m=s=4$ and $d=2$. There are $G=210$ solutions up to dilation,
+of which $G'=42$ have a simple collision. The other $168$
+give $28$ cycles of length six. Each cycle lifts to two cycles
+of length twelve. Thus the affine degree decomposes as
+$840=168+56\cdot12$. The division by five in the open
+coefficient counts exactly the solutions with finite collision
+along \eqref{eq:arc}. The two individual residues diverge.
+
+\begin{corollary}\label{cor:several}
+Choose $k$ disjoint pairs with $2k\le n$. For each pair
+use \eqref{eq:arc} with its own parameter $\eta_l$ and its
+own sum. Suppose the list of all $k$ sums and the remaining
+residues is nonresonant. There are precisely
+\[
+                         s\,\frac{L!}{(m+k)!}
+\]
+holomorphic solution germs at the origin of the parameter
+space with these $k$ collisions and all limiting centers and
+remaining poles finite, nonzero and distinct. The restrictions
+of each germ to the coordinate faces commute. Along paths
+on which the unmerged list stays off resonance, these germs
+account for a fraction $m!/(m+k)!$ of the affine solutions.
+\end{corollary}
+\begin{proof}
+The final stratum has $n+1-k$ labelled poles and zero order
+$L$. Apply \cite[Thm.~1.2]{GT} and retain the $s$ coordinate
+choices as above. In each pair replace one position by the
+difference $\delta_l$ of the two. The formula
+\eqref{eq:extend} for that pair is regular jointly in all
+differences, since the other centers stay away from it.
+Each inverse residue is its own $\delta_l$ times a unit.
+Thus the normal block is diagonal and invertible. The
+remaining block is the derivative of the final residue map.
+
+Here is a direct check of that derivative, also valid for
+arbitrary positive finite pole orders $e_h$ of sum $n$.
+Let $E_h$ be the summed norm exponents, of sum $m-s$.
+Write $Q=\prod_h(z-x_h)^{e_h}$ and $N=\prod_h x_h^{E_h}$.
+For a variation preserving residues, $\dot\omega=dF$ for
+a rational function $F$, since partial fractions have no
+logarithmic terms. Normalize $F(0)=0$. It vanishes to order
+at least $L+1$ there and has poles bounded by the finite
+divisor of $Q$ and order $m$ at infinity. The total bound
+is $L+1$. Thus $F=c z^{L+1}/Q$, allowing $c=0$. Comparing
+the two expressions
+\[
+ \frac{\dot\omega}{\omega}
+ =-\sum_h E_h\frac{\dot x_h}{x_h}
+       +\sum_h\frac{e_h\dot x_h}{z-x_h}
+ =cN\left(m-\sum_h\frac{e_h x_h}{z-x_h}\right)
+\]
+gives $\dot x_h=-cN x_h$ and $cN(m-s)=cNm$. Hence $c=0$,
+as required.
+
+The inverse function theorem now gives a unique germ at
+each merged solution. Setting several $\eta_l$ equal to zero
+in any order gives the same restricted germ. Division by
+$sG$ gives the fraction. The full punctured parameter
+domain need not avoid resonance. For example,
+$\eta_1=-\eta_2$ makes two of the individual residues sum
+to zero.
+\end{proof}
+
+For two disjoint pairs among the four quartic labels,
+the number of affine germs is $4\cdot7!/6!=28$. The result
+counts only the simultaneous collisions with distinct
+limiting centers.

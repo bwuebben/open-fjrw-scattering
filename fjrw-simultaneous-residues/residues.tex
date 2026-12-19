@@ -1,0 +1,297 @@
+\section{Simultaneous residues and the ordered factors}\label{sec:res}
+
+\subsection{The two maps}
+Let $a,b\ge1$, $n=a+b$. On a smooth rational curve mark $\infty$,
+the $a$ points $p_i$ and the $b$ points $q_j$, all distinct and labelled.
+In an affine coordinate write
+\[
+ P(z)=\prod_i(z-p_i),\qquad Q(z)=\prod_j(z-q_j).
+\]
+The differentials
+\begin{equation}\label{eq:pair}
+       \omega_X=\frac{Q^2}{P}\,dz,\qquad
+       \omega_Y=\frac{P^2}{Q}\,dz
+\end{equation}
+are specified up to separate scalars by their divisors. Each has
+simple poles at the marks of its own type and double zeros at the
+other marks. Their orders at infinity are $a-2b-2$ and $b-2a-2$.
+Write $M_{0,n+1}$ for the moduli space of these marked curves.
+Taking the residues at the finite poles defines the morphism
+\begin{equation}\label{eq:resmap}
+ \begin{aligned}
+ \mathcal R_{a,b}: M_{0,n+1}&\longrightarrow
+      \PP^{a-1}\times\PP^{b-1},\\
+ (p,q)&\longmapsto
+ \left(\left[\frac{Q(p_i)^2}{P'(p_i)}\right]_i,
+       \left[\frac{P(q_j)^2}{Q'(q_j)}\right]_j\right).
+ \end{aligned}
+\end{equation}
+Indeed an affine change multiplies the entries within either
+list by a common constant. Denote its generic degree by $d_{a,b}$,
+with value zero if it is not dominant. Both varieties have dimension
+$n-2$. The general fiber in the dominant case is reduced over $\CC$.
+
+One can also read the squares in \eqref{eq:resmap} from
+local duality. Let $F=P\,dz$ and $G=Q\,dz$. The first jet
+$dF(p_i)$ at a zero belongs to the tensor square of the
+cotangent line. The residue of $\alpha\beta/F$ at $p_i$
+pairs the cotangent values of two local forms, since changing
+a lift by a multiple of $F$ leaves the residue unchanged.
+Taking both values from $G$ gives $G(p_i)^2/dF(p_i)$.
+Exchanging $F,G$ gives the other list.
+
+For example, on the double of a smooth graded spin disk for
+$x^r+y^s$, $r,s\ge3$, take interior twists $(1,0),(0,1)$
+at the two sets of points. The coarse spin maps
+$S_1^r\to K$ and $S_2^s\to K$ have precisely these respective
+zero divisors in the chosen open half of the double
+\cite[Prop.~1.6, (1.11)]{GKT}. Choose a boundary point
+as infinity. On the projective line either interior divisor
+$D$ determines a differential up to scale by the divisor
+$D-(\deg D+2)[\infty]$. These two lines give the above
+pairings after forgetting the conjugate and boundary data.
+This observation concerns only the projective residue lists.
+
+On a second torus with coordinates $x,y$ put $\kappa=(1,1)$ and
+$z^m=x^{m_1}y^{m_2}$ when writing characters. For $u\in\ZZ_{>0}^2$
+use the Hamiltonian derivation for $x^{u_1}y^{u_2}$ with area form
+$dx\wedge dy$. Thus
+\begin{equation}\label{eq:br}
+ D_u z^m=\det(m,u)z^{m+u-\kappa},\qquad
+ [D_u,D_v]=-\det(u,v)D_{u+v-\kappa}.
+\end{equation}
+Set $X=(2,1)$, $Y=(1,2)$ in this section. Factor
+\begin{equation}\label{eq:flow}
+ e^{-T_1D_X/2}e^{-T_2D_Y/2}
+ =\prod_{\lambda\ {\rm decreasing}}
+    \exp\left(-\sum_{\frac{b+1}{a+1}=\lambda}
+         c_{ab}T_1^aT_2^bD_{(a+1,b+1)}\right)
+\end{equation}
+with $a,b\ge0$, $a+b>0$. The rightmost factor acts first.
+Each truncation contains only finitely many slopes. The factors
+are unique by successive total degree, since the error at the next
+degree is central in that truncation and splits into ray components.
+Thus $c_{10}=c_{01}=1/2$, and for $a,b>0$ these are the positive-sign
+commutator coefficients of \cite[\S3, Table~1]{III}.
+
+\begin{theorem}\label{thm:residue}
+The map $\mathcal R_{a,b}$ is dominant exactly when
+$a\le 2b+1$ and $b\le 2a+1$. For all $a,b\ge1$ one has
+\begin{equation}\label{eq:degree}
+                 2^{a+b}a!b!\,c_{ab}=3d_{a,b}.
+\end{equation}
+In particular every allowed mixed term occurs and has strictly
+negative coefficient in the logarithm of its ordered factor.
+\end{theorem}
+
+The necessity of the two inequalities can already be seen in
+\eqref{eq:pair}. If $\omega_X$ is regular at infinity then the
+sum of the first list of residues vanishes. The same argument
+applies to $\omega_Y$. The converse will follow from a computation
+of the degree.
+
+\subsection{An evaluation with arbitrary positive contacts}
+Take $n\ge2$ labelled points $z_i$ in the affine line and integral
+vectors $u_i$ with both coordinates positive. For a nonempty set $I$ put
+\[
+ U_I=\kappa+\sum_{i\in I}(u_i-\kappa),\qquad U=U_{\{1,\ldots,n\}}.
+\]
+For $C=(C_1,C_2)\in(\CC^*)^2$ consider
+\begin{equation}\label{eq:eval}
+ E_i=C^{Ju_i}\prod_{j\ne i}(z_i-z_j)^{\det(u_i,u_j-\kappa)},
+ \qquad J(u_1,u_2)=(-u_2,u_1).
+\end{equation}
+Here $C^\gamma=C_1^{\gamma_1}C_2^{\gamma_2}$.
+Take the quotient by $z_i\mapsto \alpha z_i+\beta$,
+$C\mapsto\alpha^{-U}C$. This fixes all the $E_i$, as follows by
+summing the exponents of the differences. Fixing any two specified
+marks at zero and one identifies the source with
+$M_{0,n+1}\times(\CC^*)^2$. Denote the generic degree to $(\CC^*)^n$
+by $N(u_1,\ldots,u_n)$, again zero for a nondominant map.
+By convention $N(u)=1$ for one input.
+
+There is a rational curve underlying \eqref{eq:eval}. Put
+$H(z)=\prod_i(z-z_i)$ and use the parametrization
+\begin{equation}\label{eq:polar}
+ f(z)=C\left(\frac{H(z)}{H'(z)}\right)^\kappa
+            \prod_i(z-z_i)^{u_i-\kappa}.
+\end{equation}
+All vector powers are taken componentwise. The factor $H/H'$ is
+the reciprocal of the coefficient of $d\log H$ in the coordinate
+$z$. It supplies the required covariance under affine changes.
+The contact at $z_i$ is $u_i$, and $f^{Ju_i}(z_i)=E_i$ since
+$H'(z_i)=\prod_{j\ne i}(z_i-z_j)$. At infinity the contact is $-U$.
+The remaining poles are the zeros of $d\log H$ with multiplicity,
+each simple zero contributing $-\kappa$. In particular no extra
+marked positions have to be chosen. The simple-zero locus suffices
+for a generic fiber since its complement has smaller dimension.
+It is nonempty, for example for $H=z^n-z$.
+
+For $a$ inputs $X$ and $b$ inputs $Y$ we have
+\[
+ E_{p_i}=\frac{C_2^2}{C_1}\frac{Q(p_i)^2}{P'(p_i)},\qquad
+ E_{q_j}=\frac{C_2}{C_1^2}\frac{Q'(q_j)}{P(q_j)^2}.
+\]
+Invert the second list and projectivize each list separately.
+The two scalars $C_2^2/C_1,C_1^2/C_2$ give an isogeny of
+degree three. Thus
+\begin{equation}\label{eq:three}
+                  N(X^a,Y^b)=3d_{a,b},
+\end{equation}
+where the powers denote repetitions. The factor three is essential
+already at $(1,1)$, where the marked curve is unique.
+
+\subsection{Computation of the degree}
+We give a direct degeneration proof. It is a special case of the
+degree calculation for monomial projections in tropical elimination
+\cite[Thm.~1.1]{ST}, with the local multiplicities made explicit.
+
+Choose generic rational numbers $h_i$. Draw the lines
+$\det(u_i,P)=h_i$ in a real plane. For a rooted binary tree on the
+labels, intersect the two child lines at each vertex $v$, writing
+$P_v$ for their intersection. Require nonparallel directions at each sibling pair.
+The output line passes through $P_v$ in direction $U_{I_v}$, where
+$I_v$ is the set of descendant leaves. Declare the tree admissible
+if at every internal nonroot vertex
+\begin{equation}\label{eq:length}
+            P_v=P_{\rm parent}+\ell_v U_{I_v},\qquad \ell_v>0 .
+\end{equation}
+Children are unordered. Define the weight as the product of
+$|\det(U_I,U_J)|$ over sibling sets $I,J$ at all vertices.
+
+\begin{lemma}\label{lem:degree}
+For generic $h_i$ the sum of the weights of admissible trees is
+$N(u_1,\ldots,u_n)$.
+\end{lemma}
+\begin{proof}
+Work over the algebraic closure of $\CC((t))$ with its valuation
+$\operatorname{ord}(t)=1$. Take targets of orders $h_i$, with
+generic leading constants. They may be taken in any specified dense
+open of the target defined over $\CC$, since substitution of
+independent nonzero constants times $t^{h_i}$ does not annihilate
+a nonzero polynomial identically. We compute the full geometric
+fiber there. For a dominant generically finite map we take the
+open where it is finite \'etale, and otherwise an open missing
+the image.
+
+In any solution normalize the finite marks by translation and
+scaling so that their minimum pairwise difference order is zero.
+Group them by common reduction, and repeat within every nonsingleton
+group after dividing differences by their common minimum scale.
+This gives the rooted tree of clusters, with at least two children
+at each vertex. The difference in orders of the scales of an
+internal child and its parent is $\ell_v>0$. If $p=\operatorname{ord} C$
+in these normalized coordinates, \eqref{eq:eval} implies
+\begin{equation}\label{eq:treeorders}
+ h_i=\det(u_i,p)+
+       \sum_{v\ne{\rm root},\ i\in I_v}\ell_v\det(u_i,U_{I_v}).
+\end{equation}
+Indeed each pairwise difference picks up precisely the scales
+common to its two leaves. The contribution at $v$ uses
+$\sum_{j\in I_v\setminus\{i\}}(u_j-\kappa)=U_{I_v}-u_i$.
+
+There are at most $n-2$ nonroot internal vertices, with equality
+only for a binary tree. Since there are finitely many trees,
+generic $h$ excludes all nonbinary trees and all singular matrices
+in \eqref{eq:treeorders}. The matrix for a binary tree has first
+two entries $Ju_i$ in row $i$, with the remaining entries as in
+the sum. Its absolute determinant is the tree weight. Indeed
+contract a pair of sibling leaves $u,v$ below the root. Only their
+rows meet the scale column for this pair. With $w=u+v-\kappa$,
+expansion in that column replaces the two contacts by
+\[
+         \det(v,w)u-\det(u,w)v=-\det(u,v)w .
+\]
+The other columns in those two rows are evaluations of common
+linear forms. Contracting recursively leaves the determinant of
+the two root inputs. Thus singularity excludes exactly the trees
+with a parallel pair. Setting $P_{\rm root}=p$ and propagating
+\eqref{eq:length} identifies the solutions of \eqref{eq:treeorders}
+with the admissible intersections.
+
+For each remaining tree order the children by increasing slope.
+Normalize the leftmost leaves of the two root children to zero
+and one. Recursively use the leftmost leaf of a cluster as center
+and the difference of the two child centers as its scale.
+Relative to its parent scale this difference is $t^{\ell_v}s_v$
+with $s_v$ a unit. These coordinates and $C=t^p c$ are unique
+and reconstruct the configuration. Every difference of marks is
+a product of ancestral scales times a unit with leading value
+$1$ or $-1$. After removing the orders from \eqref{eq:eval}, the
+leading equations are a monomial map times constants with precisely
+the matrix of \eqref{eq:treeorders}. By Smith normal form the
+number of solutions in residue units equals its absolute determinant.
+All are simple. Clear the finitely many denominators by a ramified
+parameter change. The invertible logarithmic Jacobian lifts each
+solution uniquely by the formal implicit function theorem.
+Uniqueness persists after any further ramification, so the tree
+counts the entire corresponding part of the geometric fiber.
+\end{proof}
+
+\subsection{Ordering the factors}
+For commuting square-zero labels $s_i$ write $s_I=\prod_{i\in I}s_i$.
+Use factors $\exp(-s_I d D_{U_I})$, and start with one per label
+of weight $d=1$, ordered by increasing slope from left to right.
+
+\begin{theorem}\label{thm:reorder}
+After ordering the factors by decreasing slope from left to right,
+the term on all labels in the logarithm of the factor of slope
+$U_2/U_1$ is
+\[
+                 -s_{\{1,\ldots,n\}} N(u_1,\ldots,u_n) D_U .
+\]
+\end{theorem}
+\begin{proof}
+Two adjacent factors on $I,J$ with inputs $u,v$ and
+$\det(u,v)>0$ can be interchanged. If the labels are disjoint,
+insert between the interchanged factors a new factor on $I\cup J$
+of weight $d_I d_J\det(u,v)$. This is the exact interchange
+identity by \eqref{eq:br}, since every further commutator repeats
+a label. Overlapping factors commute. Each pair of existing
+factors interchanges at most once. Induction on the number of
+labels bounds the number of factors created, since each new one
+comes from a pair of smaller ones.
+
+To identify the full weight, sweep the plane of
+Lemma~\ref{lem:degree} from first coordinate $+\infty$ to
+$-\infty$. Read the lines from bottom to top, keeping each output
+only to the left of its creation point. Before an intersection
+the lower slope lies below the higher one. Thus each interchange
+creates exactly the indicated factor. The new slope may be
+outside the input interval, but the new factor commutes with
+both parents and can be inserted in its proper position.
+
+For precision, form the finitely many possible subtree lines
+first, ignoring length inequalities. Translating all the $h_i$
+on one subtree by $\det(u_i,\delta)$ translates that subtree
+by $\delta$. Disjoint subtrees can be translated independently.
+Thus genericity excludes coincident parallel lines on disjoint
+labels and concurrence of three lines on pairwise disjoint labels.
+At a multiple crossing, reverse the order of distinct slopes,
+preserving ties. Every new factor commutes with every factor there
+since otherwise three disjoint inputs would meet. This applies also
+to two new factors. Coincident factors on overlapping labels may
+remain side by side. Thus each disjoint crossing pair contributes
+once. Positivity of the first coordinate of every $U_I$ makes the
+condition for the child rays to be present exactly \eqref{eq:length}.
+The final product is sorted and its full weight is the sum of
+Lemma~\ref{lem:degree}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:residue}]
+Replace $T_1,T_2$ by sums of $a,b$ square-zero labels respectively.
+The factorials arise by taking the coefficient on the full label set,
+and each initial label contributes a factor $1/2$.
+Theorem~\ref{thm:reorder} and \eqref{eq:three} give \eqref{eq:degree}.
+
+For positivity it suffices to produce one full factor under any
+sorting schedule, since all weights are positive and the ordered
+logarithms are unique. Start with $(1,1)$. If $a\ge b$, reserve the
+leftmost $X$ and first sort the other labels. The pair $(a-1,b)$
+is allowed or is a singleton. Its full factor has slope
+$(b+1)/a>1/2$. Move the reserved $X$ rightwards until it crosses
+this factor. New factors are left behind it. This produces a
+full factor, which survives all further interchanges. For $b>a$
+reserve the rightmost $Y$ and use $b/(a+1)<2$. This proves the
+claim by induction. The residue theorem already gave necessity.
+\end{proof}

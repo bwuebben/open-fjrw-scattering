@@ -1,0 +1,114 @@
+\section{Invariant Laurent series}\label{sec:invariants}
+
+Let $M=\ZZ^2$ and write $z^m$ for its character of exponent $m$.
+A formal Laurent series here is a function $M\to\CC$ displayed as
+$\sum c_m z^m$. We say that its powers are \emph{locally finite}
+if for every $d\ge1$ and every $m$ only finitely many ordered
+$d$-tuples of support elements sum to $m$. Thus the usual
+convolution powers require only finite sums at each exponent.
+This support condition precedes any cancellation of coefficients.
+A matrix $P$ acts by $z^m\mapsto z^{Pm}$. A matrix in
+$\mathrm{SL}_2(\ZZ)$ is hyperbolic if its trace has absolute
+value greater than two.
+
+\begin{theorem}\label{thm:criterion}
+Suppose $\Gamma\subset\mathrm{SL}_2(\ZZ)$ contains a hyperbolic
+element $P$. A nonconstant $\Gamma$-invariant Laurent series with
+locally finite powers exists if and only if $\Gamma$ preserves
+each of the four individual eigenrays of $P$. In that case $\Gamma$
+is infinite cyclic. Such a series exists on some finite-index
+subgroup if and only if $\Gamma$ preserves the unordered pair
+of eigenlines.
+\end{theorem}
+
+The obstruction uses the sign of the trace. A positive hyperbolic
+matrix admits convergent orbit sums in a cone. For a negative
+hyperbolic matrix the characteristic polynomial itself supplies
+infinitely many contributions to the constant coefficient of a
+single power.
+
+\begin{lemma}\label{lem:negative}
+A subgroup of $\mathrm{SL}_2(\ZZ)$ containing a matrix $G$
+of trace $-b<-2$ admits no
+nonconstant invariant series with locally finite powers.
+\end{lemma}
+\begin{proof}
+For any nonzero exponent $m$ in the support,
+$m+bGm+G^2m=0$ by Cayley--Hamilton. Replacing $m$ by $G^jm$
+gives infinitely many distinct tuples in degree $b+2$, since
+the eigenvalues have absolute values different from one.
+\end{proof}
+
+\begin{lemma}\label{lem:commutator}
+Let $P,Q\in\mathrm{SL}_2(\ZZ)$ have the same trace $a>2$
+and no common eigenline. Every subgroup containing positive
+powers of both matrices contains a negative hyperbolic matrix.
+\end{lemma}
+\begin{proof}
+Put $c=\operatorname{tr}(PQ)$ and
+$\Delta=\det(PQ-QP)$. In an eigenbasis of $P$ both off-diagonal
+entries of $Q$ are nonzero, so $\Delta\ne0$.
+Writing $[P,Q]=PQP^{-1}Q^{-1}$, one has
+\[
+ 2-\operatorname{tr}[P,Q]=\Delta=(c-2)(a^2-2-c).
+\]
+The first identity follows by taking determinants in
+$[P,Q]-I=(PQ-QP)P^{-1}Q^{-1}$. For the second, expand the
+trace using $P^{-1}=aI-P$ and $Q^{-1}=aI-Q$.
+
+Write $\mu>1$ for the larger eigenvalue and
+$b_n=(\mu^n-\mu^{-n})/(\mu-\mu^{-1})$.
+Then $P^n=b_nP-b_{n-1}I$, and the same holds for $Q$.
+If $\Delta>0$, the commutator of the $n$th powers has trace
+$2-b_n^4\Delta<-2$ for large $n$. If $\Delta<0$, choose
+$R=Q$ or $Q^{-1}$ with $\operatorname{tr}(PR)<2$, using
+$\operatorname{tr}(PQ^{-1})=a^2-c$. Subtracting the trace of
+$P^nP^{-n}$ from that of $P^nR^n$ gives
+\[
+ \operatorname{tr}(P^nR^n)=2+b_n^2(\operatorname{tr}(PR)-2).
+\]
+This too is less than $-2$ for large $n$. In both cases take
+$n$ divisible by the exponents of the powers in the subgroup.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:criterion}]
+The eigenlines of $P$ are quadratic conjugates. Indeed the
+characteristic polynomial has no rational root, since a rational
+root would be $1$ or $-1$. If $\gamma\in\Gamma$ does not preserve
+the pair, $P^2$ and $\gamma P^2\gamma^{-1}$ have no common
+eigenline by conjugacy over $\QQ$. Any finite-index subgroup
+contains positive powers of both. The lemmas rule out the series
+even on that subgroup.
+
+Suppose the pair is preserved. An element exchanging the lines
+is antidiagonal in an eigenbasis and squares to $-I$. The support
+of a nonconstant invariant series would then contain all pairs
+$(P^jm,-P^jm)$, violating local finiteness of its square. A
+diagonal element with negative entries is either $-I$ or negative
+hyperbolic. Thus the full group must preserve each ray separately.
+
+The kernel of the permutation action on the four rays has finite
+index. In the eigenbasis its matrices are
+$\operatorname{diag}(t,t^{-1})$ with $t>0$. The values of $\log t$
+form a discrete additive subgroup of $\RR$ by the discreteness of
+$\mathrm{SL}_2(\ZZ)$, and the subgroup contains $P^2$. It is
+therefore infinite cyclic. Choose a lattice point strictly inside
+a cone between two successive eigenrays. Its orbit under this
+kernel stays in that cone. A linear functional positive on both
+edges bounds the norm of each summand in a decomposition of a
+fixed exponent, hence the orbit sum has locally finite powers.
+This proves both assertions.
+\end{proof}
+
+At finite deformation order we also consider series in parameters
+$T_1,T_2$ with coefficients in Laurent series. A flat section
+means a choice of chamber values related by the specified crossing
+maps. Suppose a loop acts by the above monomial action modulo
+$(T_1,T_2)$ and all transitions fix the parameters and constants.
+After subtracting the scalar terms of lower order, a first
+nonscalar homogeneous part must be invariant under the undeformed
+loop matrices. Thus a nonexistence assertion of
+Theorem~\ref{thm:criterion} applies at every order, provided
+the individual Laurent coefficients have locally finite powers.
+This last condition concerns series over the field, before
+multiplication by a nilpotent parameter.

@@ -1,0 +1,198 @@
+\section{Transport as a count of weighted residues}\label{sec:evaluation}
+
+The degree computation extends to the action of the factors on a
+Laurent monomial. We distinguish a degree over $\CC$ from a count
+of the solutions specializing to one point in a degeneration.
+
+\subsection{Chambers in the evaluation plane}
+Draw the factors of \eqref{eq:flow} on the rays in directions
+$-u$ for $u=(a+1,b+1)$, and the two initial exponentials on the
+opposite rays in directions $X,Y$. We call a factor attached
+to a single label a singleton. The same contact $u$ specifies
+the coorientation of both halves. Crossing toward
+$\det(u,P)<0$ is positive and uses the indicated exponential.
+Call the chamber where both singleton determinants are negative
+east, and its opposite west. Going from east to west one uses
+inverse factors. Crossing the negative rays in decreasing slope
+order gives the same operator as crossing the positive halves
+$X$ then $Y$, by \eqref{eq:flow}. This gives consistency around
+the origin at every finite order.
+
+Fix $m\in\ZZ^2$ and $a,b\ge0$, $n=a+b>0$. In a chamber $\mathfrak c$ of the
+truncation through degree $n$, define
+\[
+ B_{\mathfrak c}(m)=
+  2^n a!b!\,[T_1^aT_2^b z^{m+(a,b)}]\,
+            \Theta_{\mathrm{east}\to\mathfrak c}(z^m),
+\]
+where $\Theta$ denotes chamber transport. Put
+$h=m_1-2m_2$ and $k=2m_1-m_2$. Use $n$ distinct labelled finite
+nonzero points, with polynomials $P,Q$ as in \eqref{eq:pair},
+allowing an empty product. Keep the affine coordinate fixed.
+Consider the map to $(\CC^*)^n$ given by the finite marked residues
+\begin{equation}\label{eq:weighted}
+ \left(p_i^{-h}\frac{Q(p_i)^2}{P'(p_i)}\right)_i,\qquad
+ \left(q_j^k\frac{P(q_j)^2}{Q'(q_j)}\right)_j .
+\end{equation}
+These come from $z^{-h}\omega_X$ and $z^k\omega_Y$. We impose
+no residue at zero or infinity.
+
+\begin{theorem}\label{thm:weighted}
+Suppose $m_1>0$ and $m_2<-b-1$. The generic degree of
+\eqref{eq:weighted} is
+\begin{equation}\label{eq:west}
+ B_{\rm west}(m)=
+ \prod_{i=0}^{a-1}(h+i)\prod_{j=0}^{b-1}(k+2a-j).
+\end{equation}
+For any chamber $\mathfrak c$, choose a rational interior point
+$P_*$ generic relative to the finitely many relevant directions.
+For generic rational $\eta_i$ and all sufficiently large integers $R$, prescribe
+target orders
+\[
+      \eta_i-R\det(X,P_*)\quad\hbox{and}\quad
+      -\eta_j+R\det(Y,P_*),
+\]
+with one index per ordinary label. Use Puiseux series over $\CC$.
+Then $B_{\mathfrak c}(m)$ counts precisely the solutions of
+\eqref{eq:weighted} with all finite marked points tending to zero.
+For every integral $m$, $B_{\mathfrak c}(m)$ is an integral linear
+combination of these counts at a finite grid of auxiliary exponents.
+\end{theorem}
+
+\begin{proof}
+Insert an extra mark of contact $m+\kappa$ at zero, with no
+evaluation there. Use \eqref{eq:eval} at the other leaves with
+$\operatorname{ord} C=RP_*$. Inverting the second list and
+removing the constants gives exactly \eqref{eq:weighted} and the
+orders in the statement. The extra contact can have a negative
+entry. We use only the character formula at the ordinary marks.
+There is no quotient by scaling the coordinate.
+
+Cluster the $n+1$ finite marks as in Lemma~\ref{lem:degree}.
+This time use the scale of the root itself as a variable, of order
+$\ell_*$, since the mark at zero fixes translation.
+The condition that all ordinary marks tend to zero is precisely
+$\ell_*>0$. For the unrestricted map $\ell_*$ can have either
+sign. The other internal lengths are strictly positive. Equation
+\eqref{eq:treeorders} now has $p=RP_*$ fixed, the root included
+in the sum, and no row at the unevaluated leaf. There are $n$ ordinary
+rows and at most $n$ scale columns. As before, generic orders
+exclude nonbinary trees and singular matrices. All choices are
+finite before varying $R$, so generic fixed offsets $\eta_i$
+suffice for all sufficiently large $R$. Normalize each vertex
+along the path from the unevaluated leaf to have that child first.
+
+Contract all ordinary subtrees in the determinant calculation.
+Each contributes its own product of determinants, including that
+at its top vertex. When an ordinary subtree of contact $u$ joins
+the path with current contact $r+\kappa$, the new contact is
+$r+u=r'+\kappa$ with $r'=r+u-\kappa$. The remaining matrix is
+triangular in order along the path from the unevaluated leaf. Its diagonal
+entries are $\det(u,r+u)=-\det(r,u)$. Since
+$r=m+(i,j)$ with $0\le i\le a$, $0\le j\le b$, all
+$\det(r,u)>0$. Each admissible valuation solution therefore lifts
+to the product of the ordinary weights and these positive factors,
+by the same unit calculation as in Lemma~\ref{lem:degree}.
+
+We check which trees occur. Displace the ordinary lines by
+$\det(u_i,P)=\eta_i$ and perform the sweep of
+Theorem~\ref{thm:reorder}. Each labelled ordinary subtree has a
+support, namely its output ray or, for a single leaf, its entire
+line. Its weight is the product of its vertex determinants in
+absolute value. We retain distinct subtrees even on coincident
+supports. Starting at $RP_*$ trace the path
+backwards. Its current direction is $r'+\kappa$, determined by the
+exponent after the forward crossing. This follows from the scale
+equations, including the first segment from $RP_*$.
+At an ordinary line or output ray one may pass or attach the
+corresponding subtree as a child, subtracting $u-\kappa$ from the exponent
+when tracing backwards. Start with $m+(a,b)$, using each
+ordinary label exactly once. Each specified history determines
+all positive lengths by successive intersections. Conversely an
+admissible tree with $\ell_*>0$ gives these intersections, and
+each ordinary subtree is present by the sweep.
+
+Compare this path to the central arrangement, obtained by
+setting all line offsets to zero. Each direction has positive first and negative second
+coordinate. Consequently every function $\det(u,P)$ for an ordinary
+contact decreases strictly along a backward path. The first
+backward segment has fixed direction $m+(a,b)+\kappa$.
+Extend missing halves temporarily by the identity. Choose $P_*$
+so this first segment would miss the origin. If there is a crossing,
+the first central one is a nonzero point. All line offsets and all initial points of
+the ordinary rays stay bounded as $R$ grows. Consequently the
+first group of displaced crossings lies within bounded distance of
+$R$ times the first central crossing, even with bends within the
+group, by transversality for the finite list of velocities.
+
+If the first crossing is on the side of the lines with positive
+first coordinate, the first coordinate thereafter stays at least
+$\delta R$ for some $\delta>0$, since it increases. If it is on
+the side with negative first coordinate, the second coordinate
+thereafter stays at most $-\delta R$ since it decreases.
+All nonparallel intersections remain bounded. This separates
+the groups and fixes their order. Indeed on the right the crossing
+slopes decrease as the path proceeds backwards, and below on the
+left they increase. Each line form decreases to a negative value
+so the initial signs determine the groups met. Thus the result is
+the central list of crossings, with negative rays carrying the
+sorted factors and positive rays only the original singleton
+factors. In a parallel group, order is fixed by the offsets.
+Here we divide each line equation by $u_1$ before comparing
+offsets. Equal offsets in the same direction force overlapping label sets,
+so at most one such subtree can be chosen.
+
+Read this fixed list in reverse to act on the monomial. Every
+history selecting all labels exactly once corresponds to a unique
+backward construction, since the final exponent and the shifts
+determine the intermediate exponents. From east each crossing
+is negative. A chosen subtree of weight $d$ therefore contributes
+$d\det(r,u)$ after removing the powers of two. This is the
+multiplicity just obtained from the determinant. Polarizing as in
+\eqref{eq:degree} gives the factorials and proves the chamber count.
+
+If $P_*$ is western, every solution satisfies the root condition.
+Indeed $\det(u,P_*)>0$ for every ordinary subtree, since the slopes are
+between those of $X,Y$ by Theorem~\ref{thm:residue}.
+The last ordinary child has line $\det(u,P)=\eta'$ with
+$\eta'$ bounded independently of $R$. Hence
+\[
+ \ell_*=\frac{\eta'-R\det(u,P_*)}{\det(u,r+u)}>0 .
+\]
+The full generic fiber is counted there. Crossing the two original
+halves in order $X,Y$ gives \eqref{eq:west} by repeated
+differentiation.
+
+Finally the coefficient has total degree at most $n$ as a polynomial
+in $m_1,m_2$. Each derivation contributes an affine factor and
+uses at least one label. Use a rectangular grid of $n+1$ consecutive
+integers in each coordinate satisfying the inequalities. Newton
+interpolation from the lower corner uses integral finite differences
+and binomial coefficients at integers, including negative integers.
+This proves the last assertion.
+\end{proof}
+
+\subsection{A partial fiber}
+At $(a,b)=(1,1)$, $m=(1,-3)$, the map has coordinates
+$p^{-7}(p-q)^2,q^5(p-q)^2$ and degree $49$.
+Take $P_*=(-3,-2)$ and target orders $R,4R$. In this example
+no perturbation of the two orders is necessary. Write
+$\alpha,\beta,\gamma$ for the orders of $p,q,p-q$. Then
+\[
+                 2\gamma-7\alpha=R,\qquad
+                 2\gamma+5\beta=4R .
+\]
+When both marks tend to zero we have $\gamma>\alpha$, hence
+$\alpha=\beta=R/4$ and $\gamma=11R/8$. In the coordinates
+$p,q-p$ the leading matrix has determinant of absolute value
+$24$. The other possibility is $\gamma=\alpha=-R/5$,
+$\beta=22R/25$, with determinant of absolute value $25$ in
+$p,q$. The case $\gamma=\beta<\alpha$ is excluded by the equations.
+All leading solutions lift. Thus precisely $24$ of the $49$
+solutions contribute. The path has crossed the $Y$ and diagonal
+rays. The same coefficient is $3\det(m,(2,2))=24$ from the
+diagonal alone.
+
+For a general input monomial the interpolation is signed.
+The proof of the unrestricted degree formula uses the western
+chamber and the indicated range of inputs.
