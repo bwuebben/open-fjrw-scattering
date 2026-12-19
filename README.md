@@ -1,6 +1,6 @@
 # Open FJRW wall crossing and annular scattering
 
-**Bernd Johannes Wuebben** · Preprints revised 18 December 2026
+**Bernd Johannes Wuebben** · Preprints · 18 December 2026
 
 | Manuscript | Original date | All versions on Zenodo |
 | --- | --- | --- |
@@ -8,7 +8,7 @@
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
 | [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 | [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
-| [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | First edition |
+| [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | [10.5281/zenodo.25403261](https://doi.org/10.5281/zenodo.25403261) |
 
 The archive links identify the preprint series. The versions of Papers 2 and
 3 here include Section 8 on compatible homotopies and Sections 8–9 on
@@ -26,7 +26,10 @@ and a wall-crossing group describing their dependence on canonical boundary
 conditions. These papers determine where wall-crossing begins, factor the
 wall-crossing transformations along rays of boundary degrees, and, for the
 quartic theory, construct an integral-affine annulus carrying a wall
-structure and compare it with GKT wall-crossing. References to GKT use
+structure and compare it with GKT wall-crossing. The last two papers
+compute wall coefficients by prescribing residues of rational differentials
+and compare those counts with zeros of Witten multisections on graded spin
+disks. References to GKT use
 version 3 of [*Open FJRW theory and mirror
 symmetry*](https://arxiv.org/abs/2203.02435), published in *Geometry &
 Topology* 30 (2026), 2779--2960.
