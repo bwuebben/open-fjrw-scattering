@@ -10,6 +10,8 @@
 | [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
 | [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | [10.5281/zenodo.25403261](https://doi.org/10.5281/zenodo.25403261) |
 | [Signed residue correspondences and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-signed-residues/) | 19 December 2026 | [10.5281/zenodo.25418860](https://doi.org/10.5281/zenodo.25418860) |
+| [Integral periods of simultaneous residues on pointed lines and graded spin disks](https://bwuebben.github.io/papers/fjrw-residue-periods/) | 19 December 2026 | [10.5281/zenodo.25423365](https://doi.org/10.5281/zenodo.25423365) |
+| [Theta bases for hyperbolic monodromy on a sextic scattering surface](https://bwuebben.github.io/papers/fjrw-theta-bases/) | 19 December 2026 | [10.5281/zenodo.25423372](https://doi.org/10.5281/zenodo.25423372) |
 
 The archive links identify the preprint series. The versions of Papers 2 and
 3 here include Section 8 on compatible homotopies and Sections 8–9 on
