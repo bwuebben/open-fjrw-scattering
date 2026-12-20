@@ -4,7 +4,7 @@
 
 | Manuscript | Original date | All versions on Zenodo |
 | --- | --- | --- |
-| [The central-charge threshold for wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
+| [The central-charge threshold for primary wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
 | [Relative periods and annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 | [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
@@ -45,17 +45,21 @@ Topology* 30 (2026), 2779--2960.
 ### Paper 1: The central-charge threshold
 
 [`central-charge-threshold/central-charge-threshold.pdf`](central-charge-threshold/central-charge-threshold.pdf)
-proves that the genus-zero primary invariants are independent of the choice of
-symmetric canonical boundary conditions if and only if the central charge is
-less than one, that is, exactly for the Fermat simple singularities, as GKT
-predicted. It
-determines the least number of interior insertions at which dependence
-appears, shows that a single descendent insertion produces dependence in
-every case, and writes each wall generator as the Hamiltonian vector field
-of a monomial for `dx∧dy`. It also shows that the wall-crossing group acts
-simply transitively on realizable symmetric systems once all admissible
-multiples of the anti-diagonal torus field are included. Section 8 gives
-a closed formula for type A and the primary potentials for D₄, E₆ and E₈.
+proves the prediction of Gross, Kelly and Tessler for the simple
+singularities in this family. The genus-zero primary counts are independent
+of symmetric canonical boundary conditions exactly below central charge one.
+For fixed nonempty interior data, once the counts on proper subsets are
+known, one linear equation relates the counts for the admissible boundary
+profiles whenever these exist. At or above the threshold, dependence first
+occurs with two primary insertions if both exponents are at least four
+and with three otherwise. A single first descendent of any narrow twist
+suffices at every central charge.
+
+Theorem 1.2 proves simple transitivity on symmetric systems of values
+after adjoining the reciprocal rescalings from critical disks with two
+boundary marks. This is the result cited as Proposition 1.4 of the
+[previous edition](https://doi.org/10.5281/zenodo.25385811) in Paper 2.
+Section 5 gives the primary potentials for types A, D₄, E₆ and E₈.
 
 ### Paper 2: Slope-ordered factorization of wall-crossing
 

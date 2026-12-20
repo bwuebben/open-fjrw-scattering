@@ -35,1133 +35,879 @@
 
 \hyphenation{de-scen-dent de-scen-dents wall-cross-ing sin-gu-lar-i-ty}
 
-\title[The central-charge threshold for wall-crossing in open FJRW theory]{The
-central-charge threshold for wall-crossing\\ in two-variable open FJRW theory}
+\title[Primary wall-crossing in open FJRW theory]{The
+central-charge threshold for primary\\ wall-crossing in two-variable open FJRW theory}
 
 \author{Bernd Johannes Wuebben}
 \subjclass[2020]{14N35 (primary); 14J33, 53D45, 14B05 (secondary)}
 \keywords{Open FJRW theory, Landau--Ginzburg models, wall-crossing,
 central charge, simple singularities, boundary conditions}
-\date{August 24, 2026.\protect\\This version: December 18, 2026}
+\date{August 24, 2026.\protect\\This version: December 20, 2026}
 \hypersetup{
-  pdftitle={The central-charge threshold for wall-crossing in two-variable open FJRW theory},
+  pdftitle={The central-charge threshold for primary wall-crossing in two-variable open FJRW theory},
   pdfauthor={Bernd Johannes Wuebben},
-  pdfsubject={Open FJRW wall-crossing and the central-charge threshold},
+  pdfsubject={Primary open FJRW wall-crossing and the central-charge threshold},
   pdfkeywords={open FJRW theory, Landau--Ginzburg models, wall-crossing, central charge}
 }
 
 \begin{document}
 
 \begin{abstract}
-For a two-variable Fermat polynomial with maximal diagonal symmetry
-group, the genus-zero primary open FJRW invariants of Gross, Kelly and
-Tessler are independent of symmetric canonical boundary conditions if
-and only if the central charge is less than one.  Maher established the
-analogous criterion for the primary wall-crossing group of open Saito
-potentials.  Our result proves the Gross--Kelly--Tessler
-prediction for the simple singularities of types $A$, $D_4$, $E_6$ and
-$E_8$ in this family.  We prove that the wall-crossing group acts simply
-transitively on the realizable symmetric systems, including descendents,
-for each finite label set once one adjoins
-the multiples of the anti-diagonal torus field indexed by critical graphs
-with one boundary marking of each type.  Moments on the positive quadrant
-prove preservation of the relations characterizing realizable systems
-for all residues of the twist sums, including those invisible to the
-usual periods.  At or above the threshold, dependence first occurs with two
-interior markings if both exponents are at least four and with three
-otherwise.  One marking of descendent degree one suffices for every pair
-of exponents.  Below the threshold we compute the primary potentials
-in all four Fermat families.
+For a two-variable Fermat polynomial with maximal diagonal symmetry,
+the genus-zero primary open FJRW invariants are independent of
+symmetric canonical boundary conditions for every finite set of
+narrow interior markings if and only if the central charge is less
+than one. This characterizes the simple singularities in this family,
+as predicted by Gross, Kelly and Tessler. Fix nonempty interior
+data and the counts on proper subsets. If any boundary marking
+profiles are admissible, their counts satisfy one linear equation.
+All but one can be chosen freely.
+Gross, Kelly and Tessler's realization theorem gives disk counts
+for every rational choice. At or above the threshold, dependence
+first occurs with two primary insertions
+if both exponents are at least four, and three otherwise.
+A single first descendent of any narrow twist suffices at every
+central charge. For each finite label set the wall-crossing
+action on symmetric systems of values, including descendents, becomes
+simply transitive upon adjoining the reciprocal rescalings associated
+to critical disks with two boundary marks. At central charge one
+these rescalings account for all primary wall-crossing.
 \end{abstract}
 
 \maketitle
-\enlargethispage{3pt}
 
 \section{Introduction}
 \label{sec:intro}
 
-\subsection*{Background}
-FJRW theory \cite{FJR13} associates a cohomological field theory
-to a Landau--Ginzburg model $(W,G)$.  In the genus-zero narrow
-Fermat setting considered here the construction uses the Euler class
-of the Witten bundle on the moduli space of $W$-spin curves. In their monograph
-\cite{GKT} (whose numbering and page references we take from arXiv
-version~3), Gross, Kelly and Tessler construct the \emph{open} analogue for the
-two-variable Fermat model
+A signed count of zeros can change when a section varies on the
+boundary. In open Fan--Jarvis--Ruan--Witten theory, sections on
+different moduli spaces of disks must agree under gluing.
+How much freedom does this leave in the counts?
+
+Gross, Kelly and Tessler (GKT) \cite{GKT} construct the
+genus-zero open theory for
 \[
-W=x^{r}+y^{s},\qquad G=\mu_{r}\times\mu_{s},\qquad r,s\geq 2,
+             W=x^r+y^s,\qquad G=\mu_r\times\mu_s,\qquad r,s\ge2 .
 \]
-replacing closed $W$-spin curves by $W$-spin disks. The resulting open FJRW
-invariants are integrals of multisections of a descendent Witten bundle over
-moduli spaces that are real orbifolds with corners, and their central output is
-an open mirror theorem: a generating function of the open invariants is a versal
-deformation of $W$ whose oscillatory period integrals recover the closed
-extended FJRW invariants, with the deformation parameters already flat
-\cite[Theorem~0.3]{GKT}.
+The closed theory \cite{FJR13} uses $W$-spin curves. In the open
+theory the curves are disks and their moduli spaces are real
+orbifolds with corners. The two spin structures on a disk carry
+gradings along the boundary. At a boundary marking the first grading, the second, or both can alternate.
+We call a mark of the last type a \emph{root}. On a disk with one
+root the numbers $(A,B)$ of marks of the first two types give the
+monomial $x^Ay^B$ in the open potential.
 
-A structural feature distinguishes the open theory from its closed counterpart
-and from the open $r$-spin theory of Buryak--Clader--Tessler
-\cite{BCT21,BCT18}: the invariants are \emph{not} uniquely determined. Boundary conditions
-for the Witten bundle over the corners of moduli space are constrained, but not
-determined, by the positivity requirements of \cite{GKT}; the residual freedom
-makes the open invariants jump as the boundary data cross certain walls. Gross,
-Kelly and Tessler organize these jumps into a pro-nilpotent Landau--Ginzburg
-wall-crossing group $G^{r,s}$ acting on the set of possible systems of
-invariants, and state that this action is faithful and transitive
-\cite[Theorems~0.7 and~4.27]{GKT}.  The period integrals, hence the
-closed theory, are constant on the orbits.  We prove freeness and show
-that transitivity requires additional torus terms whenever a critical
-graph with one boundary marking of each type occurs.
+The counts are relative Euler numbers of Witten bundles with
+cotangent line summands. A disk contributing to the count is
+\emph{balanced}, meaning that it has one root and that the bundle
+rank equals the dimension of the moduli space. Consider a splitting
+into a balanced disk and a \emph{critical} disk. The latter has no
+root and carries marks of both remaining types. Its bundle rank
+exceeds dimension by one. A generic section on it has no zero,
+but a one-parameter family can have isolated zeros. These can change
+the count on the original disk
+\cite[Definition~2.33 and Theorem~5.9]{GKT}.
 
-The source of every wall is a \emph{critical graph}: a stable $W$-spin
-graph~$\Lambda$ whose Witten bundle has rank one above the dimension of its
-moduli space, $\rank E_{\Lambda}(\mathbf d)=\dim\Mbar^{W}_{\Lambda}+1$
-\cite[Definition~2.33]{GKT}. Such a graph indexes a one-parameter family of
-codimension-one boundary strata through which zeros of the multisection can
-escape. The wall-crossing Lie algebra $\gfrak^{r,s}$ of
-\cite[Definition~4.23]{GKT} is a direct sum of one-dimensional pieces indexed
-by critical graphs of nonzero bidegree (defined below); the excluded bidegree $(0,0)$ is
-spanned by $x\partial_x-y\partial_y$, and we return to it below.
+\subsection*{Two primary insertions}
+An interior marking carries a twist $(a,b)$ and a descendent degree
+$d$, the number of copies of its cotangent line. Throughout, the
+interior twists are narrow, so $0\le a\le r-2$ and $0\le b\le s-2$.
+An insertion is primary if $d=0$. Give two labelled primary markings
+the maximal twist $(r-2,s-2)$, and write $\nu_{A,B}$ for the count
+with boundary profile $(A,B)$.
 
-\subsection*{The prediction}
-Whether critical graphs exist depends on $(r,s)$ and on whether one allows
-descendents. In the descendent-free (\emph{primary}) theory,
-\cite[Remark~0.9]{GKT} predicts that wall-crossing is absent exactly for the
-simple singularities, and asserts this for an explicit list of pairs. As stated,
-that remark contains a discrepancy between its list and its naming, which we
-record and correct below. The prediction itself, that the primary open FJRW
-invariants are independent of the boundary conditions if and only if $W$ is a
-simple singularity, is left
-open in \cite[Remark~0.9]{GKT}.
-
-\subsection*{Results}
-We prove the prediction as a threshold on the central charge.  Recall that the
-\emph{central charge} of $W=x^{r}+y^{s}$, whose variables carry weights
-$q_{x}=1/r$ and $q_{y}=1/s$, is
-\begin{equation}
-\label{eq:centralcharge}
-\chat_{W}\;=\;(1-2q_{x})+(1-2q_{y})\;=\;2-\frac{2}{r}-\frac{2}{s}.
+For $x^3+y^4$ the only balanced profile is $(2,0)$. For $x^4+y^4$
+there are two, $(0,4)$ and $(4,0)$. The relations of GKT, evaluated
+in Section~\ref{sec:count}, give respectively
+\begin{equation}\label{eq:pair}
+        \nu_{2,0}=-\frac14,\qquad
+        \nu_{0,4}+\nu_{4,0}=-\frac14 .
 \end{equation}
+In the first case the count is determined. In the second, can the
+entire value be assigned to either profile? Every rational point on
+the line in \eqref{eq:pair} occurs. Either choice extends to a system of
+counts on all subsets of any larger finite set of markings.
 
-Fix a finite set $I$ of labeled interior markings, each label $i$ carrying a
-twist $(a_i,b_i)$ with $0\le a_i\le r-2$ and $0\le b_i\le s-2$.  A family of
-GKT canonical boundary conditions is called \emph{symmetric} if it is invariant
-under permutations of labels with the same twist.
+\subsection*{The threshold}
+The central charges of the two examples are $5/6$ and $1$.
+GKT \cite[Remark~0.9]{GKT} predicted that independence of the primary
+counts characterizes the simple singularities. We prove this in the
+two-variable Fermat family.
 
-\begin{theorem}[Central-charge criterion]
-\label{thm:main}
-Let $W=x^{r}+y^{s}$ with $r,s\geq2$ and central charge $\chat_{W}$ as
-in~\eqref{eq:centralcharge}. The following are equivalent.
-\begin{enumerate}
-\item[(i)] $\chat_{W}<1$.
-\item[(ii)] $\dfrac1r+\dfrac1s>\dfrac12$.
-\item[(iii)] $W$ is a simple singularity: up to interchange of $x$ and $y$,
-\[
-(r,s)\in\{(n,2):n\geq2\}\cup\{(3,3),(3,4),(3,5)\},
-\]
-of type $A_{n-1}$, $D_{4}$, $E_{6}$, $E_{8}$ respectively.
-\item[(iv)] For every finite labeled marking set $I$ as above, the genus-zero primary
-open FJRW invariants of $(x^{r}+y^{s},\mu_{r}\times\mu_{s})$ are independent of
-the choice of symmetric canonical boundary conditions.
-\end{enumerate}
-When these fail, that is when $\chat_{W}\geq1$, there is a finite marking set
-$I$ for which the primary invariants depend on the boundary conditions.
+Fix a finite set $I$ of interior labels with assigned twists.
+A canonical family consists of multisections for all subsets of
+$I$ and all descendent degrees, satisfying the boundary, positivity and compatibility
+conditions of \cite[Definition~3.28]{GKT}. It is \emph{symmetric}
+if it is equivariant under permutations of labels of equal twist,
+with the descendent degrees transported along with the labels
+\cite[Definition~3.43]{GKT}. We consider the systems of counts on
+one-root disks obtained from transverse symmetric canonical
+families \cite[Definition~3.32]{GKT}. Primary counts are the entries for
+which all descendent degrees vanish.
+
+\begin{theorem}[Central-charge criterion]\label{thm:main}
+For $W=x^r+y^s$ with maximal diagonal symmetry, the genus-zero
+primary open FJRW invariants are independent of the symmetric canonical
+family for every finite set of narrow interior labels if and only if
+\begin{equation}\label{eq:centralcharge}
+                       \chat_W=2-\frac2r-\frac2s<1 .
+\end{equation}
+Equivalently, $W$ is simple. Up to exchange the pairs are
+$(2,s)$, $(3,3)$, $(3,4)$ and $(3,5)$, of types
+$A_{s-1}$, $D_4$, $E_6$ and $E_8$.
+
+For $\chat_W\ge1$ the least number of primary insertions detecting
+dependence is two if $r,s\ge4$, and three otherwise.
+For every $r,s\ge2$ a single first descendent of any narrow twist
+detects dependence.
 \end{theorem}
 
-The equivalence (i)$\Leftrightarrow$(ii)$\Leftrightarrow$(iii) is elementary and
-classical \cite{Arnold72,Saito74}.  The passage to (iv) uses a
-second result, Proposition~\ref{prop:enlargedaction}.  The enlarged group
-acts simply transitively on systems of invariant values, or equivalently on
-their potentials.  Many families of multisections can represent one such
-system. The threshold
-$\chat_{W}=1$ is exactly the boundary between the simple singularities
-($\chat_{W}<1$) and the parabolic (simple elliptic, $\chat_{W}=1$) and
-hyperbolic ($\chat_{W}>1$) regimes; here \emph{hyperbolic} refers to the
-triangle group $(2,r,s)$, not to Arnold's hyperbolic singularities
-$T_{p,q,r}$, which are not quasi-homogeneous. Thus the presence of primary
-wall-crossing detects, through open enumerative geometry, the classical ADE
-threshold.
+The quantifier over marking sets matters. Even above the threshold,
+a particular finite set can admit no primary critical disk.
+Fix nonempty interior data with at least one balanced profile
+and first determine the counts on all proper subsets. The chamber
+equation of GKT then becomes linear in the remaining counts. Each has a
+nonzero coefficient. One balanced profile therefore gives a forced
+value, and a second gives a free choice. The same argument on larger
+sets extends each choice. The geometric input is GKT's realization
+of symmetric numerical solutions by symmetric canonical families.
 
-Beyond the dichotomy, the same count determines \emph{when} wall-crossing first
-appears. For an interior insertion the relevant twists lie in the range
-$0\leq a\leq r-2$, $0\leq b\leq s-2$; write $n$ for the number of interior
-insertions.
+To see where the central charge enters, divide the sums of the
+two twists by $r$ and $s$ and take the integer parts. For $n$ primary
+marks a second profile requires the integer parts to sum to at least
+$n$. Their sum is at most $n\chat_W$. At equality with $\chat_W=1$
+no fraction can have been lost in either division. This forces the
+two profiles to be $(0,s)$ and $(r,0)$, just as in the quartic.
 
-\begin{theorem}[Least number of insertions]
-\label{thm:firstwall}
-Let $n_{*}(r,s)$ be the least number of primary interior insertions admitting a
-critical graph. Then
+\subsection*{How the counts vary}
+Suppose now that two complete systems of counts are given. What
+change of variables carries one potential to the other?
+In the quartic let $t$ denote the parameter of the primary insertion
+of twist $(2,2)$. The symmetric potential records each count with
+sign $(-1)^{n-1}$ for $n$ interior marks and a factorial denominator
+for each repeated insertion. Thus the coefficient of $t^2$ is
 \[
-n_{*}(r,s)=
-\begin{cases}
-\infty, & \tfrac1r+\tfrac1s>\tfrac12\quad(\text{simple}),\\[2pt]
-2, & \min(r,s)\geq 4,\\[2pt]
-3, & \min(r,s)=3\ \text{and}\ \max(r,s)\geq 6.
-\end{cases}
+                  -\frac{\nu_{0,4}y^4+\nu_{4,0}x^4}{2!}.
 \]
-The case $n_{*}=2$ is first realized by $W=x^{4}+y^{4}$ with two interior
-insertions of twist $(2,2)$, the example of
-\cite[Examples~4.9 and~5.5]{GKTsurvey}.
+The two choices $(-1/4,0)$ and $(0,-1/4)$ in \eqref{eq:pair} change
+this coefficient from $y^4/8$ to $x^4/8$. The change is already
+visible on the undeformed polynomial.
+\begin{equation}\label{eq:quartic-motion}
+ \frac{t^2}{32}(x\partial_x-y\partial_y)(x^4+y^4)
+                   =\frac{t^2}{8}(x^4-y^4).
+\end{equation}
+The flow rescales $x$ and $y$ by reciprocal factors. Does
+this change of variables give compatible counts on larger sets of
+markings?
+
+Write $T=x\partial_x-y\partial_y$. For $\varnothing\ne J\subseteq I$ with
+twists $(a_i,b_i)$ and descendent degrees $\mathbf d=(d_i)_{i\in J}$
+put
+$u=\prod_{i\in J}t_{a_i,b_i,d_i}$, using one parameter for each
+insertion type. If these data admit a critical disk
+with just two boundary marks, one of each non-root type, its field is $uT$.
+The bidegree of a field records the two boundary counts less one
+in each coordinate. Thus $uT$ has precisely the bidegree $(0,0)$
+excluded in \cite[Definition~4.23]{GKT}.
+
+\begin{theorem}[Wall-crossing action]\label{prop:enlargedaction}
+For fixed $I$, enlarge the symmetric wall-crossing group of
+\cite[Definitions~4.23 and~4.26]{GKT} by adjoining $\exp(cuT)$, $c\in\QQ$,
+for each monomial $u$ admitting a critical disk with just two
+boundary marks, one of each non-root type. Take the closure in total bidegree as in
+\eqref{eq:enlargedgroup}.
+The resulting group acts freely and transitively on systems of
+symmetric canonical open FJRW invariants, including descendents.
+The original group fails to act transitively whenever such a
+monomial occurs.
 \end{theorem}
 
-By the \emph{first wall} of $(r,s)$ we mean the set of critical graphs over
-interior multisets of the minimal size $n_{*}(r,s)$.  By
-Proposition~\ref{prop:reduction} below, $n_*(r,s)$ is also the least size of a
-marking set over which the primary invariants depend on the boundary
-conditions.
+Thus a unique group element carries one system of values to another.
+Many families of multisections can represent the same system.
+GKT assert transitivity in \cite[Theorem~4.27]{GKT}. We compare
+the fields in their proof with their definition at the end of
+Section~\ref{sec:enlarged}.
+At central charge one the added terms account for all primary
+variation. For descendents even the insertion of twist $(0,0)$ and
+degree one requires such a term, for every $(r,s)$.
 
-Finally, descendents change the picture entirely: they generate walls in every
-case, including the simple singularities, as \cite[Remark~0.9]{GKT} anticipates.
-The first such wall is universal.
+Two facts explain the action. First, the wall fields preserve area
+and are tangent to the coordinate axes. Integrating over the positive
+quadrant recovers every chamber equation, including residue classes outside
+the range of \cite[Theorem~4.9]{GKT}. Second, each critical disk
+moves two consecutive balanced profiles. For fixed interior data the motions form a basis
+of the kernel of the linear equation used to prove Theorem~\ref{thm:main}.
+Successive changes of variables therefore match all the coefficients,
+in order of divisibility of the deformation monomials.
 
-\begin{proposition}[First descendent wall]
-\label{prop:descendent}
-For every $(r,s)$ with $r,s\geq2$, the data of a single interior insertion of
-descendent degree one admit exactly one critical graph. Hence the open FJRW invariants with descendents
-exhibit wall-crossing for every two-variable Fermat model, simple or not.
-\end{proposition}
+\subsection*{Relation to other work}
+In GKT's open mirror theorem \cite[Theorem~0.3]{GKT}, the oscillatory
+periods of the open potential recover the closed extended FJRW
+invariants. The periods stay fixed as the boundary conditions vary.
+On the B-model side Maher
+\cite[Proposition~1.0.5 and Corollary~5.2.6]{Maher} characterizes
+simplicity of invertible polynomials by the triviality of the
+primary wall-crossing group of open Saito potentials. His algebra
+\cite[(5.2.1)]{Maher} includes the torus field $T$. Our criterion
+on the A-model side concerns the values realized on disks.
+The chamber equation gives the least number of insertions for
+which two choices can yield different counts.
 
-Thus the descendent-free theory is independent of the boundary conditions
-exactly in the simple Fermat cases, while with a single descendent the invariants
-depend on them in every case.
-
-\subsection*{The torus vector field}
-The generator attached to a critical graph with $k_1+1$, respectively $k_2+1$,
-boundary markings of the two types is a multiple of
-$X_k=x^{k_1}y^{k_2}\bigl((k_2+1)x\partial_x-(k_1+1)y\partial_y\bigr)$.
-For internal labels $J$ with twists $(a_i,b_i)$ and descendent degrees
-$d_i$, its coefficient is proportional to the deformation monomial
-$u_{J,\mathbf d}=\prod_{i\in J}t_{a_i,b_i,d_i}$, with one variable
-for each insertion type.  We call $(k_1,k_2)$ its
-\emph{bidegree}.  GKT's Lie algebra $\gfrak^{r,s}$ contains the generators of
-nonzero bidegree but excludes the bidegree $(0,0)$ \cite[Def.~4.23]{GKT},
-whose generator is a multiple of the \emph{torus vector field}
-$x\partial_x-y\partial_y$, the generator of the torus action
-$(x,y)\mapsto(\lambda x,\lambda^{-1}y)$, which preserves $xy$ and
-$dx\wedge dy$.  The critical graphs of bidegree $(0,0)$, those with one
-boundary marking of each type, are exactly those of Euler weight zero
-(Section~\ref{sec:count}); we call them \emph{weight-zero critical graphs}.
-They occur for every $(r,s)$: a single interior insertion of twist $(0,0)$
-with descendent degree one carries one.  At central charge one the first wall
-consists of weight-zero critical graphs whose insertions carry the maximal
-twist $(r-2,s-2)$, and $x^{r-2}y^{s-2}$ is the marginal deformation of $W$.
-The description of the algebra in \cite[\S0.4 and Remark~4.24]{GKT} includes
-the torus vector field, the jump argument of \cite[Theorem~5.9]{GKT} uses it,
-and the realization argument of \cite[Theorem~5.13]{GKT} realizes the
-corresponding motion of coefficients; the exclusion lies only in the explicit
-definition.
-
-\begin{proposition}[Enlargement of the Gross--Kelly--Tessler action]
-\label{prop:enlargedaction}
-Let $\widetilde G^{r,s}$ be the closed group generated by the wall-crossing group of
-\cite{GKT} and the exponentials of the torus vector field multiplied by
-rational multiples of the deformation monomials $u_{J,\mathbf d}$ whose data
-$(J,\mathbf d)$ admit a weight-zero critical graph; equivalently
-$\widetilde G^{r,s}=\exp(\widetilde\gfrak^{\,r,s})$ of
-\eqref{eq:enlargedgroup}.  It preserves the set of systems of symmetric
-canonical open FJRW invariants with marking set $I$ and acts on it freely and
-transitively.
-\end{proposition}
-
-The wall-crossing group of \cite{GKT} alone does not act transitively as soon
-as $I$ carries a weight-zero critical graph; the smallest case is a single
-insertion of twist $(0,0)$ with descendent degree one
-(Example~\ref{ex:failure}).  The proof of preservation also extends the
-period argument of \cite{GKT} to all residues (Remark~\ref{rem:marginalGKT}).
-In the parabolic regime the torus vector field generates every primary wall:
-every primary critical graph has weight zero, because equality in the bound
-of the Method paragraph below forces maximal twists and vanishing residues
-(Proposition~\ref{prop:parabolic}).
-
-\subsection*{The wall generators}
-Gross, Kelly and Tessler write the wall-crossing Lie algebra in terms of the
-vector fields above \cite[eqn.~(4.19)]{GKT} and observe that they preserve
-$dx\wedge dy$ \cite[p.~89]{GKT}; conversely, every derivation preserving
-$dx\wedge dy$ and the ideal $(xy)$ is a combination of these fields
-\cite[Remark~4.24]{GKT}, and Maher's algebra \cite[(5.2.1) and
-Proposition~5.2.1]{Maher} consists of the same fields.  Each of them is the
-Hamiltonian vector field of the monomial $x^{k_1+1}y^{k_2+1}$ for
-$dx\wedge dy$, and the structure constants of the bracket are the
-determinants of the numbers of boundary markings, as in the tropical vertex
-Lie algebra of the logarithmic form $d\log x\wedge d\log y$; the two Lie
-algebras are
-nevertheless not isomorphic as graded Lie algebras (Section~\ref{sec:hamiltonian}).
-
-Together, Theorems~\ref{thm:main} and~\ref{thm:firstwall} and
-Propositions~\ref{prop:descendent} and~\ref{prop:enlargedaction} describe when
-walls exist and how the wall-crossing group acts.  The slope-ordered
-factorization of the wall-crossing group, with rays indexed by the numbers of
-boundary markings $(k_1+1,k_2+1)$ of critical graphs, is constructed in the
-companion paper \cite{companion}.
-
-\subsection*{Method}
-Nothing here rebuilds the machinery of \cite{GKT}.  GKT's count
-\cite[Notation~2.40]{GKT} says that a critical graph with interior data
-$(J,\mathbf d)$ exists if and only if
-$N(J,\mathbf d)=\ell_1+\ell_2-|J|+1+\sum_i d_i\ge1$, where $\ell_1$ and $\ell_2$
-are the carries in the twist sums $\sum a_i$ and $\sum b_i$.  Since
-Neveu--Schwarz twists are at most $(r-2,s-2)$, the single inequality of
-Lemma~\ref{lem:bound} gives $\ell_1+\ell_2\le |J|\,\chat_W$, so
-$N(J,\mathbf 0)\le 0$ when $\chat_W<1$.  When $\chat_W\ge1$, $n$ copies of the
-maximal twist give $N=1$ for suitable $n$; since $N$ is nondecreasing in each
-twist, the least such $n$ is $n_*$.  A single insertion of descendent degree
-$d$ has $N=d$, which gives Proposition~\ref{prop:descendent}.  The step from
-graphs to invariants is the reduction to critical graphs
-(Proposition~\ref{prop:reduction}): the generator of a primary critical graph
-changes a primary coefficient of the potential; if there is none, every
-generator carries a descendent variable, and transitivity forces all systems
-to agree.  For Proposition~\ref{prop:enlargedaction}, preservation holds
-because every generator is divergence-free and tangent to the axes, so it
-preserves the integral of $e^{W/\hbar}$ over the positive quadrant, whose
-coefficients are, up to fixed nonzero factors, GKT's polynomials
-$\mathcal A(J,\mathbf d,\nu)$; this replaces the period formula of
-\cite[Theorem~4.9]{GKT}, which is stated only for residues at most $r-2$ and
-$s-2$.  Freeness follows by looking at a divisibility-minimal deformation
-monomial in the support of a nonzero element $v$ of the enlarged Lie
-algebra, for $g=\exp v$.  Transitivity is proved by induction
-over divisibility: at each monomial the difference of two systems lies in the
-kernel of one nonzero linear functional on the coefficients of the balanced
-graphs, and the vectors by which the critical graphs move these coefficients
-span that kernel.  Below the threshold the same chamber equations
-determine every coefficient separately.  Section~\ref{sec:simple}
-solves them by series inversion for type $A$ and gives the complete
-primary potentials for $D_4,E_6,E_8$ in the normalization of GKT.
-Finite exact checks are described in
-\S\ref{sec:cert}.
-
-\subsection*{Relation to prior work}
-The uniqueness of the primitive form for simple singularities is classical
-\cite{Saito83,NoumiYamada98}, and is the closed-mirror shadow of the statement
-that these are the potentials without wall-crossing. On the open side,
-Basalaev--Buryak constructed open Saito potentials for the $A$- and $D$-series
-by solving the open WDVV equations \cite{BB21}, and Maher computed open
-Saito potentials for the Fermat form $x^3+y^3$ of $D_4$ and for the
-chain-type $E_7$ \cite[Examples~4.2.3 and~4.2.4]{Maher}; our criterion concerns the simple
-two-variable Fermat polynomials and does not cover the chain-type example. The wall-crossing group of \cite{GKT} is drawn, ``in spirit,'' by analogy
-with the tropical vertex group of Kontsevich--Soibelman \cite{KS06} and its role
-in Fano mirror symmetry \cite{GPS10,Gross10} (\cite[Remark~0.8]{GKT}); separately, a
-tropical version of open FJRW theory is raised as an open problem in
-\cite[\S6]{GKTsurvey}, there through tropical moduli. The classification of critical
-graphs organized here is the starting point for the slope-ordered
-factorization of the wall-crossing group in \cite{companion}.
-
-Maher proves a B-model analogue of the threshold: for invertible polynomials,
-an axiomatically defined primary wall-crossing group of open Saito potentials
-is trivial exactly for the simple singularities
-\cite[Proposition~1.0.5 and Corollary~5.2.6]{Maher}.  His wall-crossing
-algebra \cite[(5.2.1)]{Maher} includes the torus vector field, and for
-simple elliptic singularities of rank two or three he shows that the primary
-wall-crossing elements are exponentials of combinations of torus fields
-(in rank two, of $x\partial_x-y\partial_y$) with coefficients powers of the
-marginal parameter satisfying an integrality condition
-\cite[Propositions~1.0.5 and~5.2.10]{Maher}; Proposition~\ref{prop:parabolic}
-below is the corresponding statement in the open FJRW theory of \cite{GKT}.
-The A-model statement (i)$\Leftrightarrow$(iv) of Theorem~\ref{thm:main}, the
-first-wall count of Theorem~\ref{thm:firstwall} and the descendent wall are,
-to our knowledge, not in \cite{Maher}; we give an elementary proof in the
-Fermat case.
+Below the threshold the same linear equation computes the primary
+potential. Section~\ref{sec:simple} gives a formula by series inversion
+in type $A$ and the full potentials for $D_4,E_6,E_8$. For related
+open theories see the construction of open $r$-spin invariants
+\cite{BCT18,BCT21}, the open Saito potentials of Basalaev and Buryak
+\cite{BB21}, and Maher's computations for $D_4$ and the chain-type
+$E_7$ \cite[Examples~4.2.3 and~4.2.4]{Maher}. The latter singularity
+lies outside the Fermat family.
 
 \subsection*{Acknowledgements}
 I am grateful to Mark Gross for inspiring me to work on these problems.
 The author used LLMs during the development of this work for literature exploration, editorial and coding assistance and as an adversarial reader.
 
-\section{The count of critical graphs}
+\section{The chamber equation for fixed interior markings}
 \label{sec:count}
 
-We recall only what is needed and refer to \cite{GKT} for all definitions. Fix
-$W=x^{r}+y^{s}$. A genus-zero smooth $(r,s)$-disk carries interior marked points
-with twists $(a_{i},b_{i})$, $0\leq a_{i}\leq r-1$, $0\leq b_{i}\leq s-1$, and a
-descendent vector $\mathbf d=(d_{i})\in\ZZ_{\geq0}^{J}$. The interior insertions
-contributing to the primary potential lie in the Neveu--Schwarz range
-$0\leq a_{i}\leq r-2$, $0\leq b_{i}\leq s-2$ \cite[eqn.~(0.5)]{GKT}.
+We use the numbering of version 3 of \cite{GKT}. Boundary markings
+are unlabelled, and all cyclic orders of the given types enter the
+count. The three types are distinguished by the alternations
+$(1,0),(0,1),(1,1)$ of the gradings, even when one exponent is two
+\cite[Definition~1.29 and Notation~2.27]{GKT}. A balanced type has
+one root. A critical type has no root and at least one mark of each
+of the two remaining types. The last condition expresses relevance
+for these smooth connected disks
+\cite[Definitions~1.57 and~2.32--2.33]{GKT}.
 
-Given a set $J$ of interior markings with twists $(a_{i},b_{i})_{i\in J}$ and
-descendents $\mathbf d=(d_{i})_{i\in J}$, define, following
-\cite[Notation~2.30]{GKT},
-\begin{equation}
-\label{eq:ells}
-\sum_{i\in J}a_{i}=r(J)+\ell_{1}r,\qquad
-\sum_{i\in J}b_{i}=s(J)+\ell_{2}s,
+\subsection{The list of profiles}
+Let $\varnothing\ne J\subseteq I$, let $n=|J|$ and prescribe the
+descendent degrees $\mathbf d=(d_i)_{i\in J}$. Write
+\begin{equation}\label{eq:ells}
+ \sum_{i\in J}a_i=r\ell_1+\rho,\qquad
+ \sum_{i\in J}b_i=s\ell_2+\sigma,\qquad
+ 0\le\rho<r,\quad 0\le\sigma<s .
 \end{equation}
-where $r(J)\in\{0,\dots,r-1\}$ and $s(J)\in\{0,\dots,s-1\}$ are the residues, so
-that
-\begin{equation}
-\label{eq:elldef}
-\ell_{1}=\Big\lfloor\tfrac{1}{r}\textstyle\sum_{i\in J}a_{i}\Big\rfloor,\qquad
-\ell_{2}=\Big\lfloor\tfrac{1}{s}\textstyle\sum_{i\in J}b_{i}\Big\rfloor.
+The residues $\rho,\sigma$ are $r(J),s(J)$ in GKT's notation.
+The integer which determines the length of the list is
+\begin{equation}\label{eq:N}
+ N=\ell_1+\ell_2-n+1+\sum_{i\in J}d_i .
 \end{equation}
-The classification of balanced and critical graphs with interior markings
-exactly $J$ is \cite[Notation~2.40]{GKT}: setting
-\begin{equation}
-\label{eq:N}
-N(J,\mathbf d)\;=\;\ell_{1}+\ell_{2}-|J|+1+\sum_{i\in J}d_{i},
+Indeed, put
+\begin{equation}\label{eq:massweight}
+ m=rs+\sum_{i\in J}\big(sa_i+rb_i+rs(d_i-1)\big)
+   =s\rho+r\sigma+rsN .
 \end{equation}
-one has $\bigl|\Bal(J,\mathbf d)\bigr|=\max\bigl(N(J,\mathbf d)+1,\,0\bigr)$ and
-\begin{equation}
-\label{eq:critcount}
-\bigl|\Crit(J,\mathbf d)\bigr|=\max\bigl(N(J,\mathbf d),\,0\bigr).
+A profile is balanced precisely when it satisfies $A\equiv\rho\bmod r$,
+$B\equiv\sigma\bmod s$ and $sA+rB=m$
+\cite[Proposition~2.31]{GKT}. Consequently its possible values are
+\begin{equation}\label{eq:profiles}
+       (A_p,B_p)=(\rho+pr,\sigma+(N-p)s),\qquad 0\le p\le N .
 \end{equation}
-Here the balanced graphs are the disk types whose invariants occur as
-coefficients of the open potential; the critical graphs index the possible
-codimension-one jumps between those coefficients.
-In particular a critical graph with interior markings $J$ and descendent vector
-$\mathbf d$ exists if and only if $N(J,\mathbf d)\geq1$. (Throughout,
-$J\neq\emptyset$. For $J=\emptyset$, the balanced equation has precisely the
-solutions $(k_{1},k_{2})=(r,0),(0,s)$, the two boundary-only graphs appearing
-in \cite[Example~3.4]{GKT}; the critical equation forces $(0,0)$, whose two
-boundary markings are unstable. Thus \eqref{eq:critcount} is not asserted in
-the boundary-only case.)
-
-\subsection*{Weights and the enlarged algebra}
-For a nonempty subset $J\subseteq I$ and descendent degrees
-$\mathbf d=(d_i)_{i\in J}$, set
-\begin{gather}
- r(J)\equiv\sum_{i\in J}a_i\pmod r,\quad 0\le r(J)<r,
- \qquad
- s(J)\equiv\sum_{i\in J}b_i\pmod s,\quad 0\le s(J)<s,\label{eq:residues}\\
- m(J,\mathbf d)
- =rs+\sum_{i\in J}\bigl(sa_i+rb_i+rs(d_i-1)\bigr),
- \qquad w(J,\mathbf d)=m(J,\mathbf d)-rs.\label{eq:massweight}
-\end{gather}
-Here $m(J,\mathbf d)$ is the quantity of \cite[Notation~2.30]{GKT}.  The generator attached to a critical graph with
-$k_1+1$, respectively $k_2+1$, boundary markings of the two types is a
-deformation-monomial multiple of
-$x^{k_1}y^{k_2}\bigl((k_2+1)x\partial_x-(k_1+1)y\partial_y\bigr)$, whose weight
-under the Euler vector field $sx\partial_x+ry\partial_y$ of $W$ is
-$sk_1+rk_2$, and the critical condition \cite[Proposition~2.39]{GKT} reads
-\begin{equation}
- sk_1+rk_2=w(J,\mathbf d).
- \label{eq:criticalweight-intro}
+For a critical disk subtract one from each boundary count and call
+the result its \emph{bidegree} $k=(k_1,k_2)$. The critical types correspond to
+$k\ge0$ satisfying the same congruences and $sk_1+rk_2=m-rs$
+\cite[Proposition~2.39 and Notation~2.40]{GKT}. Thus the critical
+disk between profiles $p-1$ and $p$ has
+\begin{equation}\label{eq:critical}
+     k=(A_{p-1},B_p),\qquad
+     \text{boundary counts }(A_{p-1}+1,B_p+1),\qquad 1\le p\le N .
 \end{equation}
-We therefore call $w$ the \emph{Euler weight}.  Write $t_{a,b,d}$ for the
-deformation variable associated with an insertion $\tau_d^{(a,b)}$ and
-$u_{J,\mathbf d}=\prod_{i\in J}t_{a_i,b_i,d_i}$.  The coefficient ring
-$A_{I,\mathrm{sym}}$ is the symmetric GKT deformation ring in which the total
-multiplicity of each twist is bounded by the number of labels of that twist in
-$I$; in particular every positive-degree element is nilpotent.
-For a balanced graph, $k_1$ and $k_2$ denote its numbers of boundary markings
-of the two types; for a critical graph with $k_1+1$ and $k_2+1$ boundary
-markings, $(k_1,k_2)$ is its bidegree, as in the introduction.  Since
-$k_1,k_2\ge0$, \eqref{eq:criticalweight-intro} shows that a critical graph has
-Euler weight zero exactly when its bidegree is $(0,0)$, that is, when it is a
-weight-zero critical graph in the sense of the introduction.
+For $N\ge0$ there are $N+1$ balanced types and $N$ critical types.
+For $N<0$ both lists are empty. For nonempty $J$ stability is automatic. Even one interior mark
+and one root suffice. With no interior labels there are two
+balanced profiles, $(r,0)$ and $(0,s)$, and the putative critical
+disk with two boundary marks is unstable.
 
-The \emph{enlarged} algebra and group of Proposition~\ref{prop:enlargedaction} over
-$A_{I,\mathrm{sym}}$ are
-\begin{equation}
-\begin{aligned}
- \widetilde{\gfrak}^{\,r,s}_{A_{I,\mathrm{sym}}}
- &=\gfrak^{r,s}_{A_{I,\mathrm{sym}}}
- \oplus\!\!\sum_{\substack{\varnothing\ne J\subseteq I,\;\mathbf d\ge0\\
- w(J,\mathbf d)=0,\;r(J)=s(J)=0}}
- \QQ\,u_{J,\mathbf d}(x\partial_x-y\partial_y),\\
- \widetilde G^{r,s}_{A_{I,\mathrm{sym}}}
- &=\exp\bigl(\widetilde{\gfrak}^{\,r,s}_{A_{I,\mathrm{sym}}}\bigr).
-\end{aligned}
-\label{eq:enlargedgroup}
+\subsection{Separating the one-block term}
+Write $\nu_p=\nu_{A_p,B_p}$ for the counts at the fixed data
+$(J,\mathbf d)$. Suppose that the counts for proper subsets are
+known. The chamber equation of GKT for $N\ge0$ has the form
+\begin{equation}\label{eq:row}
+ \sum_{p=0}^N L_p\nu_p=C_{J,\mathbf d},\qquad
+ L_p=\left(\frac{1+\rho}{r}\right)_p
+     \left(\frac{1+\sigma}{s}\right)_{N-p},
 \end{equation}
-The exponential is finite over $A_{I,\mathrm{sym}}$.  This notation keeps
-GKT's original positive-weight group distinct from the enlargement used here.
+where $(q)_j=\prod_{i=0}^{j-1}(q+i)$ and $(q)_0=1$.
+The right side depends only on the known counts and the interior
+data. All the $L_p$ are positive rationals.
 
-
-
-
-
-
-\section{The torus vector field and the enlarged action}
-\label{sec:enlarged}
-
-We recall the objects of \cite{GKT} on which the enlarged action acts.  A
-system of open invariants bounded by $I$ is a vector
-$\nu=(\nu_{\Gamma,\mathbf d})$ indexed by the balanced graphs $\Gamma$ with
-internal labels in $I$ and their descendent vectors $\mathbf d$
-\cite[(0.3)]{GKT}.  For $J\subseteq I$ and $\mathbf d$, the chamber-index
-polynomial of \cite[Notation~3.42]{GKT} is
-\begin{equation}
-\label{eq:Apoly}
-\mathcal A(J,\mathbf d,\nu)=\sum_{h=1}^{|J|}\frac1{h!}
-\sum_{J_1\sqcup\cdots\sqcup J_h=J}\ \sum_{\Theta_1,\dots,\Theta_h}
-\frac{\Gamma\bigl(\frac{1+\sum_i k_1(\Theta_i)}{r}\bigr)
-      \Gamma\bigl(\frac{1+\sum_i k_2(\Theta_i)}{s}\bigr)}
-     {\Gamma\bigl(\frac{1+r(J)}{r}\bigr)\Gamma\bigl(\frac{1+s(J)}{s}\bigr)}
-\prod_{i=1}^h\nu_{\Theta_i,\mathbf d|_{J_i}},
+To derive \eqref{eq:row}, for each ordered partition of $J$ into
+$h$ nonempty blocks $J_i$ choose a balanced type $\Theta_i$ on each
+block with the restricted degrees. Write $(A_i',B_i')$ for its
+profile and $\nu(\Theta_i)$ for its count. The chamber polynomial
+of \cite[Notations~3.42 and~5.5]{GKT} is
+\begin{equation}\label{eq:Apoly}
+ \mathcal A(J,\mathbf d,\nu)=
+ \sum_{h=1}^n\frac1{h!}
+ \sum_{J_1\sqcup\cdots\sqcup J_h=J}\ \sum_{\Theta_1,\ldots,\Theta_h}
+ \frac{\Gamma\bigl(\frac{1+\sum_i A_i'}r\bigr)
+       \Gamma\bigl(\frac{1+\sum_i B_i'}s\bigr)}
+      {\Gamma\bigl(\frac{1+\rho}r\bigr)
+       \Gamma\bigl(\frac{1+\sigma}s\bigr)}
+ \prod_{i=1}^h\nu(\Theta_i).
 \end{equation}
-the sum over ordered decompositions of $J$ into nonempty blocks and over
-balanced graphs $\Theta_i$ with internal labels $J_i$, where $k_1(\Theta_i)$
-and $k_2(\Theta_i)$ are the numbers of boundary markings of the two types and
-$\Gamma$ is the Gamma function.  A
-\emph{chamber index} is a system with $\nu_{\Theta,\mathbf 0}=1$ when the
-balanced graph $\Theta$ has one internal marking, $\nu_{\Theta,\mathbf 0}=-1$
-when it has none,
-$\mathcal A(J,\mathbf d,\nu)=(-1)^d$ when $J=\{j\}$ and $\mathbf d=(d)$, and
-$\mathcal A(J,\mathbf d,\nu)=0$ when $|J|\ge2$ and
-$m(J,\mathbf d)\ge s\,r(J)+r\,s(J)$ \cite[Definition~3.47]{GKT}.  By
-\cite[Corollary~5.14]{GKT}, the chamber indices are exactly the systems
-realized by canonical boundary conditions; we call them \emph{realizable}.
+The sums of the exponents have residues $\rho,\sigma$. The Gamma
+recurrence therefore makes every weight rational. For $h=1$ it gives
+precisely $L_p$. Every term with $h\ge2$ uses proper subsets.
 
-\begin{remark}[The torus vector field in {\cite{GKT}}]
-\label{rem:marginalGKT}
-Besides the descendent singleton of twist $(0,0)$, examples of weight-zero
-critical graphs are \cite[Example~2.38]{GKT} and
-\cite[Example~4.9]{GKTsurvey}.  With the Lie algebra of
-\cite[Definition~4.23]{GKT}, which omits the bidegree $(0,0)$, the
-transitivity in \cite[Theorems~0.7 and~4.27]{GKT} fails as soon as $I$
-carries such a graph: by the freeness in
-Proposition~\ref{prop:enlargedaction}, the only element of
-$\widetilde G^{r,s}$ carrying a realizable system $\nu$ to
-$\exp\bigl(c\,u(x\partial_x-y\partial_y)\bigr)\nu$, with $c\ne0$ and $u$ the
-deformation monomial of the graph, is that element itself, which does not
-lie in $G^{r,s}$; Example~\ref{ex:failure} is the smallest case.  On the
-family of balanced graphs of such a $u$, the element written in
-\cite[proof of Theorem~4.27, Step~3]{GKT} is a multiple of the torus vector
-field.  The jump automorphisms in the proof of \cite[Theorem~5.9]{GKT}, over
-the labeled ring of \cite[Definition~4.6]{GKT}, lie in the analogous
-enlargement of GKT's group over that ring, because the jump sets
-$Q_0(A,\mathbf d)$ there impose only the congruences of
-\cite[Definition~4.23]{GKT} and \eqref{eq:criticalweight-intro}, which admit
-$(k_1,k_2)=(0,0)$ when $r(A)=s(A)=0$.  The equality of the chamber indices with the
-realizable systems \cite[Corollary~5.14]{GKT}, proved through
-\cite[Theorem~5.13]{GKT}, does not depend on transitivity: at
-\cite[(5.50)]{GKT} the two required values of $\mathcal A(J,\mathbf d,-)$ agree
-because both are prescribed by \cite[Definition~3.47]{GKT}.  The preservation
-step of \cite[proof of Theorem~4.27, Step~1]{GKT} uses the period formula of
-\cite[Theorem~4.9]{GKT}, which is stated for residues at most $r-2$ and
-$s-2$; the Laplace integral in the proof below covers the residues $r-1$ and
-$s-1$ as well.
-\end{remark}
+A \emph{chamber index} is a rational system with the two unmarked
+counts equal to $-1$, primary singleton counts equal to $1$, and
+\begin{equation}\label{eq:chamber}
+ \mathcal A(J,\mathbf d,\nu)=
+ \begin{cases}
+   (-1)^d & n=1,\ \mathbf d=(d),\\
+   0      & n\ge2,\ N\ge0 .
+ \end{cases}
+\end{equation}
+This is \cite[Definition~3.47]{GKT}, since the condition
+$m\ge s\rho+r\sigma$ is exactly $N\ge0$. In \eqref{eq:row} we have
+subtracted the terms with $h\ge2$ from the value in
+\eqref{eq:chamber}. For $N<0$ no chamber equation is imposed.
+For instance, two primary insertions of twist $(0,0)$ give $N=-1$
+and $\mathcal A=1$ from the product of the singleton counts.
 
-\begin{example}[Failure of transitivity without the torus vector field]
-\label{ex:failure}
-Let $I=\{1\}$ consist of one label of twist $(0,0)$ and consider descendent
-degree one, so $u=t_{0,0,1}$, $J=\{1\}$, $r(J)=s(J)=0$ and $N(J,(1))=1$.  The
-balanced graphs have boundary markings $(0,s)$ and $(r,0)$, and the unique
-critical graph has bidegree $(0,0)$.  By \eqref{eq:Apoly}, the chamber-index
-condition $\mathcal A(J,(1),\nu)=-1$ reads
+\subsection{The two examples}
+For $x^3+y^4$ the two twists $(1,2)$ have sums $(2,4)$, so $N=0$
+and $(\rho,\sigma)=(2,0)$. The one-block weight is one.
+The product of the two singleton counts contributes
+$\Gamma(5/4)/\Gamma(1/4)=1/4$, proving the first equation
+of \eqref{eq:pair}. For $x^4+y^4$ the sums are $(4,4)$, so $N=1$
+and both residues vanish. The equation becomes
 \[
- \frac{\Gamma(\frac1r)\Gamma(\frac{1+s}s)}{\Gamma(\frac1r)\Gamma(\frac1s)}\,
- \nu_{(0,s)}
- +\frac{\Gamma(\frac{1+r}r)\Gamma(\frac1s)}{\Gamma(\frac1r)\Gamma(\frac1s)}\,
- \nu_{(r,0)}
- =\frac{\nu_{(0,s)}}{s}+\frac{\nu_{(r,0)}}{r}=-1 ,
+ 0=\frac{\nu_{0,4}}4+\frac{\nu_{4,0}}4+
+                  \frac{1}{2!}\left(\frac1{16}+\frac1{16}\right).
 \]
-a single linear condition on two coefficients.  Every solution extends to a
-chamber index, since for $|I|=1$ the conditions for different descendent
-degrees involve disjoint coordinates, and is therefore realizable
-\cite[Corollary~5.14]{GKT}.  A generator of $\gfrak^{r,s}$ changes
-the $u$-coefficients of a potential only if its coefficient divides $u$, that
-is, equals $u$; the generators with coefficient $u$ are attached to the
-critical graphs of $(J,(1))$, and the only one has bidegree $(0,0)$, which
-\cite[Definition~4.23]{GKT} excludes.  Hence no element of $G^{r,s}$ relates
-two realizable systems with different values of $\nu_{(r,0)}$.  The element
-$\exp\bigl(c\,u(x\partial_x-y\partial_y)\bigr)$ of the enlarged group moves the
-pair $(\nu_{(0,s)},\nu_{(r,0)})$ along the solution line, by a multiple of
-$(-s,r)$.
+Here the two partitions into singleton blocks are
+$(\{1\},\{2\})$ and $(\{2\},\{1\})$. Even for equal twists the
+labels are distinct. This accounts for the difference from the
+value $-1/8$ for the sum of the counts in \cite[Example~5.5]{GKTsurvey},
+where the singleton product occurs once with the factor $1/2!$.
+Our convention follows the expansion in \cite[(4.6)--(4.7)]{GKT}.
+For the geometry of the splitting see \cite[Example~4.9]{GKTsurvey}.
+
+\subsection{From a numerical choice to a disk count}
+The geometric result we need is the following equality of sets.
+
+\begin{lemma}[{\cite[Corollary~5.14]{GKT}}]\label{lem:equivariant}
+For finite $I$ the systems of values of symmetric canonical families
+are precisely the symmetric chamber indices bounded by $I$.
+\end{lemma}
+
+Here a system bounded by $I$ includes all subsets and all
+descendent vectors. The normalizations follow from
+\cite[Theorem~5.1]{GKT}, and \eqref{eq:chamber} follows from
+\cite[Corollary~5.11(1),(3)]{GKT} since the integer of
+\cite[Definition~4.8]{GKT} is $-N-1$.
+For the converse we use the realization statement of the cited
+corollary, which invokes Theorem~5.13 and Proposition~3.46 there.
+
+We explain why the group assertion in the same corollary can be
+separated from this input. In the proof of Theorem~5.13, GKT cite
+their Corollary~4.28 at (5.50) when comparing provisional and
+prescribed counts. The two chamber polynomials already have the same
+value by \eqref{eq:chamber} whenever $N\ge0$. The proper-subset
+terms agree by induction, so subtraction gives (5.50) directly.
+For $N<0$ there is no count to adjust. This argument uses no
+transitivity.
+
+Symmetry must also hold on the boundary. Averaging an assembled
+product over relabellings can correlate the choices of branches
+on its two components. For example, averaging $a\boxplus d$ and
+$b\boxplus c$ leaves out the two combinations $a\boxplus c$ and
+$b\boxplus d$ present in the external sum of the separate averages.
+Appendix~\ref{sec:geometry} discusses the order of extension and
+averaging and the extra compatibility for cotangent lines.
+
+\begin{proposition}\label{prop:reduction}
+For each orbit of nonempty data $(J,\mathbf d)$ with $N\ge0$
+under twist-preserving permutations of $I$, choose arbitrary
+rational values of $\nu_1,\ldots,\nu_N$. These choices extend to
+a unique symmetric system of invariant values. In particular, the
+counts for fixed data can be varied while holding the counts on
+proper subsets fixed if and only if there is a critical type for
+those data.
+\end{proposition}
+
+\begin{proof}
+Start with the two unmarked values. Proceed in increasing order
+of $|J|$. For each orbit at the current size solve \eqref{eq:row}
+for $\nu_0$, using $L_0\ne0$. At a primary singleton this gives
+the required value one. Transport the result over the orbit.
+Relabelling takes each partition to a partition with the same
+weights and transports the degrees with the labels. Hence
+$C_{J,\mathbf d}$ is constant on the orbit by induction. A
+stabilizer fixes each profile, since it preserves both boundary
+counts.
+
+At any one size the equations for distinct orbits involve disjoint
+sets of new unknowns. Thus the construction works simultaneously
+for all descendent vectors, each equation using only finitely many
+previous entries. It produces a unique symmetric chamber index.
+Lemma~\ref{lem:equivariant} gives a realizing family. If $N\ge1$
+we may vary $\nu_1$ on the specified orbit and continue the
+construction in both cases. If $N=0$ the value is forced by the
+proper subsets, and if $N<0$ there is no value.
+\end{proof}
+
+\begin{example}\label{ex:third}
+A forced value can still record a choice made on a smaller set.
+To the two quartic markings of \eqref{eq:pair} add a third of
+twist $(1,0)$. The triple has $N=0$ and profile $(1,0)$.
+Each pair involving the third label has $N=-1$. Thus the only
+two-block partition up to order consists of the original pair
+and the new singleton. Write $z$ for the triple count and $u,v$
+for $\nu_{0,4},\nu_{4,0}$ on the pair. Equation~\eqref{eq:Apoly} gives
+\[
+              z+\frac{u}{4}+\frac{v}{2}+\frac18=0 .
+\]
+Indeed the two-block exponent sums are $(1,4)$ and $(5,0)$, and
+the three singletons give $(5,4)$. The two choices in the
+introduction give $z=-1/16$ and $z=0$, respectively.
 \end{example}
 
-\begin{proof}[Proof of Proposition~\ref{prop:enlargedaction}]
-\emph{Closure and finiteness.}  The enlarged algebra is closed under the
-bracket: for a weight-zero coefficient $u$ and a generator $u'X_{k_1,k_2}$,
-$[u(x\partial_x-y\partial_y),u'X_{k_1,k_2}]=(k_1-k_2)uu'X_{k_1,k_2}$, and
-$uu'$ satisfies the residue and weight conditions of $u'$ because those of
-$u$ vanish; brackets of positive-weight generators are as in
-\cite[Prop.~4.25]{GKT}.  Every generator has a coefficient in the ideal
-generated by the deformation variables, which is nilpotent in
-$A_{I,\mathrm{sym}}$, so the exponential is finite.  The argument of Step~1
-in the proof of \cite[Thm.~4.27]{GKT} applies verbatim to the weight-zero
-generators and shows that $e^vW^\nu$ is again the potential of a symmetric
-system of balanced coefficients.
-
-\emph{Preservation.}  Write $W=x^r+y^s$ and $W^\nu=W+V$ for the
-labelled deformation.  Here we use a variable $u_{i,d}$ for each
-label and degree, with products on a repeated label zero.  In this
-calculation $u_{J,\mathbf d}=\prod_{i\in J}u_{i,d_i}$ has coefficient
-$(-1)^{|J|-1}\nu_{\Gamma,\mathbf d}$ at the boundary monomial of
-$\Gamma$.  The symmetric potential divides this by the order of the
-group permuting identical insertions.  Substituting the sum of all
-label variables of each type recovers the labelled coefficient.
-
-Take $\hbar<0$ and expand, coefficientwise, the
-positive-quadrant Laplace integral
-\[
- \mathcal L_\hbar(W^\nu)=\int_0^\infty\!\int_0^\infty e^{W^\nu/\hbar}\,dx\,dy.
-\]
-Its monomial moments are
-\[
- \int_0^\infty\!\!\int_0^\infty x^{\alpha}y^{\beta}
- e^{(x^r+y^s)/\hbar}\,dx\,dy
- =\frac1{rs}(-\hbar)^{\frac{\alpha+1}r+\frac{\beta+1}s}
- \Gamma\Bigl(\frac{\alpha+1}r\Bigr)\Gamma\Bigl(\frac{\beta+1}s\Bigr).
-\]
-Expand $e^{V/\hbar}=\sum_h V^h/(h!\,\hbar^h)$.  The
-$u_{J,\mathbf d}$-coefficient of $V^h$ is a sum over ordered decompositions
-$J=J_1\sqcup\cdots\sqcup J_h$ of products of coefficients of $V$, each
-attached to a balanced graph with internal labels $J_i$.  Since
-$\sum_i\bigl(s\,k_1(\Theta_i)+r\,k_2(\Theta_i)\bigr)=m(J,\mathbf d)+(h-1)rs$, all
-these terms carry the same power of $-\hbar$; the sign $(-1)^h$ from
-$\hbar^{-h}$ and the signs $(-1)^{|J_i|-1}$ of the coefficients of the
-potential combine to $(-1)^{|J|}$, and the moment of the product monomial is
-the Gamma product in \eqref{eq:Apoly}.  Hence the $u_{J,\mathbf d}$-coefficient
-of $\mathcal L_\hbar(W^\nu)$ is a nonzero multiple, depending only on
-$(J,\mathbf d)$, of $\mathcal A(J,\mathbf d,\nu)$, for every pair of residues
-$r(J),s(J)$.  This is the termwise calculation in the proof of
-\cite[Theorem~4.9]{GKT}, with the positive quadrant in place of the
-good-basis cycles, carried out over the labeled ring of
-\cite[Definition~4.6]{GKT}; the injective map $\psi_I$ of
-\cite[Lemma~4.14]{GKT} sends $W^{\nu,\mathrm{sym}}$ to $W^\nu$
-\cite[Corollary~4.15]{GKT} and is compatible with the action, so over
-$A_{I,\mathrm{sym}}$ the coefficient acquires the factor $1/|\Aut(J,\mathbf d)|$ of
-\cite[(4.11)]{GKT}.  Every enlarged generator
-is divergence-free (Lemma~\ref{lem:hamvf}) and tangent to both coordinate
-axes, since in \eqref{eq:Xab} the coefficient of $\partial_x$ vanishes on
-$x=0$ and that of $\partial_y$ on $y=0$.  Integration by parts therefore gives
-$\mathcal L_\hbar(e^v W^\nu)=\mathcal L_\hbar(W^\nu)$.  Thus all the
-$\mathcal A$-conditions are preserved, including the residue classes $r-1$
-and $s-1$, which the good-basis periods of \cite[\S4.1]{GKT} do not detect.
-The normalizations of Definition~3.47 are also preserved: they prescribe the
-coefficients of balanced graphs with at most one internal marking and no
-descendents, and a generator changes the coefficient of a deformation
-monomial only if the deformation monomial of some critical graph divides
-it; a
-primary critical graph has at least two interior markings, and a critical
-graph with one interior marking carries a descendent.  Since the chamber indices are exactly the realizable
-systems, this proves preservation.
-
-\emph{The wall vectors.}  Fix a deformation monomial $u=u_{J,\mathbf d}$ and
-write $N=N(J,\mathbf d)$.  The balanced disk types over $(J,\mathbf d)$ are
-indexed by $0\le p\le N$ and have boundary degrees
-\[
- (r(J)+pr,\ s(J)+(N-p)s).
-\]
-Let $V_u=\bigoplus_{p=0}^{N}\QQ e_p$ be their coefficient space, where $e_p$
-changes only the coefficient of the $p$th balanced type.  For $1\le p\le N$,
-the critical graph between the $(p-1)$st and $p$th balanced types acts on
-$V_u$, through $x^r+y^s$, by
-\[
- v_p=\alpha_pe_p-\beta_pe_{p-1},\qquad
- \alpha_p=r\bigl(s(J)+(N-p)s+1\bigr),\qquad
- \beta_p=s\bigl(r(J)+(p-1)r+1\bigr).
-\]
-Both coefficients are positive, and reading successively the
-$e_N,e_{N-1},\ldots,e_1$ coordinates shows that the $v_p$ are independent.  If
-$u$ carries a weight-zero critical graph, the weight equation forces $N=1$ and
-$r(J)=s(J)=0$; its only wall vector is $v_1=re_1-se_0$, the vector of the
-torus vector field adjoined in \eqref{eq:enlargedgroup}.
-
-\emph{Freeness.}  Let $g=\exp(v)$ with $v\ne0$, and let $u$ be minimal for
-divisibility among the deformation monomials in the support of $v$.  The
-change of the $u$-coefficients of any potential under $g$ is $v_u(x^r+y^s)$,
-where $v_u$ is the $u$-component of $v$: every other contribution carries a
-product of a support monomial with a further deformation monomial, which by
-minimality is not $u$.  The summands of $v_u$ act by the independent vectors
-$v_p$, so $v_u(x^r+y^s)\ne0$ and $g$ moves every potential.  The same
-argument applies modulo the monomials outside any finite divisor-closed set
-of deformation monomials.
-
-\emph{Transitivity.}  Let $S$ be a finite set of deformation monomials that
-contains every divisor of each of its elements, and pass to the quotient that
-retains exactly the coefficients indexed by $S$.  Order $S$ by a linear
-extension of proper divisibility.  Skip the unit, whose coefficients
-are fixed, and any monomial admitting no balanced graph.  At each
-remaining step suppose two realizable systems agree on
-every proper divisor of $u\in S$.  They satisfy the same prescribed value of
-$\mathcal A(J,\mathbf d,-)$: by Definition~3.47(2) of \cite{GKT} if $|J|=1$,
-and by its condition~(3) if $|J|\ge2$, which applies because the existence of
-a balanced type forces $m(J,\mathbf d)\ge s\,r(J)+r\,s(J)$.  Every term of
-\eqref{eq:Apoly} with two or more blocks already agrees, so their difference
-in $V_u$ lies in the kernel of the remaining one-block term, a nonzero linear
-functional $L_u:V_u\to\QQ$ whose coefficients are the Gamma factors computed
-above; thus $\dim\ker L_u=N$.  The Laplace invariance gives $L_u(v_p)=0$, so
-the $v_p$ form a basis of $\ker L_u$, and a unique combination of the
-critical-graph generators with coefficient $u$ removes the difference in
-$V_u$.  Besides the coefficient at $u$ itself this action can alter
-only coefficients at strict multiples of $u$, so it does not disturb earlier steps.  Induction
-proves transitivity in the quotient defined by $S$.  By freeness, the element
-so constructed is the unique one in the quotient group carrying the first
-system to the second, so the elements obtained for $S\subset S'$ are
-compatible.  For each bound on the degree $k_1+k_2$ of the generators $X_{k_1,k_2}$
-only finitely many deformation monomials occur, because the weight equation
-\eqref{eq:criticalweight-intro} bounds the descendent degrees.  The compatible
-elements therefore define an element of the group \eqref{eq:enlargedgroup},
-which, as in \cite[Def.~4.19]{GKT}, is the inverse limit of its truncations by
-the degree $k_1+k_2$; it carries one system to the other, which proves
-transitivity over $A_{I,\mathrm{sym}}$.
-\end{proof}
-
-
-
-\section{Proof of the central-charge criterion}
+\section{The threshold and the first primary wall}
 \label{sec:proof}
 
-Both directions of Theorem~\ref{thm:main} rest on the following reduction from
-invariants to graph counts.
+For fixed $I$ the primary counts are independent precisely when
+\begin{equation}\label{eq:test}
+       \ell_1+\ell_2<n\qquad
+       \text{for every nonempty } J\subseteq I,\quad n=|J| .
+\end{equation}
+Indeed, the equations for primary counts involve only primary
+counts. If \eqref{eq:test} holds, $N\le0$ on every such $J$, so
+induction in \eqref{eq:row} determines every value. If the test
+fails, Proposition~\ref{prop:reduction} gives a choice on the
+offending subset and extends both answers to the entire system.
+The test on subsets accounts for the phenomenon in
+Example~\ref{ex:third}.
 
-\begin{proposition}[Reduction to critical graphs]
-\label{prop:reduction}
-Fix a finite marking set $I$ and work over the coefficient ring
-$A_{I,\mathrm{sym}}$ of \S\ref{sec:count}.
-\begin{enumerate}
-\item[(a)] If no critical graph with descendent vector $\mathbf0$ has interior
-markings contained in $I$, then
-$\widetilde G^{r,s}_{A_{I,\mathrm{sym}}}$ fixes every primary open FJRW
-invariant; the primary invariants are independent of the boundary
-conditions.
-\item[(b)] If some critical graph with descendent vector $\mathbf d$ has
-interior markings $J\subseteq I$, then there are two systems of symmetric
-canonical open FJRW invariants over $I$ that differ in an invariant with interior markings $J$ and
-descendent vector $\mathbf d$; if $\mathbf d=\mathbf 0$, this is a primary
-invariant.
-\end{enumerate}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The twist bounds give
+\begin{equation}\label{eq:bound}
+ \ell_1+\ell_2
+ \le \frac{\sum a_i}{r}+\frac{\sum b_i}{s}
+ \le n\left(\frac{r-2}{r}+\frac{s-2}{s}\right)=n\chat_W .
+\end{equation}
+Thus $\chat_W<1$ implies \eqref{eq:test} for every $I$.
+
+Conversely, the largest primary $N$ for $n$ labels is attained
+when every twist equals $(r-2,s-2)$. In that case
+$\ell_1=n-\lceil 2n/r\rceil$ and likewise for $\ell_2$, so
+\begin{equation}\label{eq:maxN}
+ N_{\max}(n)=n+1-\lceil 2n/r\rceil-\lceil 2n/s\rceil .
+\end{equation}
+This vanishes for $n=1$. If $r,s\ge4$, then $N_{\max}(2)=1$.
+The remaining pairs with $\chat_W\ge1$ have $r=3$ and $s\ge6$
+up to exchange. Here $N_{\max}(2)=0$ and $N_{\max}(3)=1$.
+This proves dependence and the asserted minimality.
+
+For $r\le s$, the inequality $1/r+1/s>1/2$ leaves $r=2$ with
+arbitrary $s$, or $r=3$ with $s=3,4,5$. These are precisely the
+simple Fermat singularities by the ADE classification \cite{Arnold72}.
+In matching the names and pairs in \cite[Remark~0.9]{GKT}, one
+should include the name $D_4$ for $(3,3)$ and the pair $(3,5)$
+and its transpose for $E_8$.
+
+Finally a singleton of twist $(a,b)$ and degree $d$ has $N=d$.
+At $d=1$ its equation is
+\begin{equation}\label{eq:desc}
+              \frac{1+b}{s}\nu_0+\frac{1+a}{r}\nu_1=-1 .
+\end{equation}
+By Proposition~\ref{prop:reduction} every rational solution occurs.
+\end{proof}
+
+\subsection{Equality in the twist bound}
+Call the variation associated to a critical type a \emph{wall}.
+When primary walls exist, let $n_*$ be the least number of primary
+marks supporting one. We count walls at $n_*$ up to relabelling,
+so that we count each multiset of twists once for each critical
+bidegree it admits. Define the Euler weight of the interior data by
+\begin{equation}\label{eq:weight}
+ w=m-rs=\sum_{i\in J}\big(sa_i+rb_i+rs(d_i-1)\big).
+\end{equation}
+On a critical type it equals $sk_1+rk_2$. At $N=1$ the only
+critical bidegree is $(\rho,\sigma)$.
+
+\begin{proposition}\label{prop:parabolic}
+At $\chat_W=1$ a primary wall occurs exactly for a nonempty multiset of
+maximal twists whose size is divisible by two for $(4,4)$ or
+by three for $(3,6)$ and $(6,3)$. For each such multiset there
+is one wall. It has bidegree $(0,0)$ and joins the profiles
+$(0,s)$ and $(r,0)$. A primary wall of positive weight exists
+if and only if $\chat_W>1$.
 \end{proposition}
 
 \begin{proof}
-By \cite[Definition~4.23]{GKT}, the original wall-crossing Lie algebra
-$\gfrak^{r,s}_{A_{I,\mathrm{sym}}}$ is the closed span of the summands
-corresponding to critical graphs with $(k_{1},k_{2})\ne(0,0)$.
-Equation~\eqref{eq:enlargedgroup} adds the omitted $(0,0)$ summands. After passage
-to symmetric coefficients, critical graphs with the same twist--descendent
-multiset and the same bidegree determine the same summand. For a critical graph with interior
-markings $J$, descendents $\mathbf d$, and bidegree
-$(k_{1},k_{2})$, its generator is
-\begin{equation}
-\label{eq:generator}
-v_{\Lambda}=u_{J,\mathbf d}\,x^{k_{1}}y^{k_{2}}
-\bigl((k_{2}+1)x\partial_{x}-(k_{1}+1)y\partial_{y}\bigr),\qquad
-u_{J,\mathbf d}=\prod_{i\in J}t_{a_{i},b_{i},d_{i}} .
-\end{equation}
-Here $(k_{1},k_{2})$ is the bidegree used in
-\cite[Definition~4.23]{GKT}: the critical graph has $k_{1}{+}1$ and
-$k_{2}{+}1$ boundary marked points of the two types
-\cite[eqn.~(2.31), Proposition~2.39]{GKT}, and
-the bidegree satisfies the critical condition
-$sk_{1}+rk_{2}=w(J,\mathbf d)$ of \eqref{eq:criticalweight-intro}. Positive
-weight gives a summand of $\gfrak^{r,s}$, while $(k_{1},k_{2})=(0,0)$ gives the
-adjoined torus vector field. GKT's group
-$G^{r,s}_{A_{I,\mathrm{sym}}}=\exp(\gfrak^{r,s}_{A_{I,\mathrm{sym}}})$ acts on
-the symmetric chamber indices of \cite[Definition~3.47]{GKT} by
-$g(W^{\nu})=W^{g(\nu)}$ \cite[Theorem~4.27]{GKT} (the action itself is
-reproved in Proposition~\ref{prop:enlargedaction});
-Proposition~\ref{prop:enlargedaction} extends the action transitively to
-$\widetilde G^{r,s}_{A_{I,\mathrm{sym}}}$.
-
-For (a): if there is no $\mathbf0$-critical graph, every generator
-\eqref{eq:generator} has some $d_{i}>0$, hence $u_{J,\mathbf d}$ is divisible by
-a variable $t_{a,b,d}$ with $d>0$. Acting on a potential
-$W^{\nu}=x^{r}+y^{s}+\sum_{0\le a\le r-2,\ 0\le b\le s-2}t_{a,b,0}\,x^{a}y^{b}+\cdots$
-\cite[eqn.~(0.5)]{GKT}, such a generator raises the total degree in the
-positive-descendent variables and therefore leaves unchanged the coefficients of
-the purely primary monomials $u_{J',\mathbf 0}\,x^{\alpha}y^{\beta}$. Since
-each primary open invariant $\nu_{\Gamma,\mathbf 0}$, the coefficient attached
-to a graph $\Gamma$ in \cite[eqns.~(0.4)--(0.5)]{GKT}, is, up to the fixed
-nonzero sign and automorphism factor in the symmetric potential, such a
-coefficient, it is fixed by every generator, hence by
-$\widetilde G^{r,s}_{A_{I,\mathrm{sym}}}$. Transitivity of the enlarged action
-then makes these primary invariants equal in every system.
-
-For (b): a critical graph $\Lambda$ with data $(J,\mathbf d)$ furnishes a
-nonzero generator $v_{\Lambda}$ with coefficient $u_{J,\mathbf d}$, a monomial
-in primary variables only when $\mathbf d=\mathbf 0$. Fix any system
-$\nu$ of symmetric canonical invariants, which exists by
-\cite[Theorem~0.1]{GKT}. The coefficient of the deformation monomial
-$u_{J,\mathbf d}$ in
-$\exp(v_{\Lambda})(W^{\nu})-W^{\nu}$ is exactly
-$v_{\Lambda}(x^{r}+y^{s})$, namely
-\[
-u_{J,\mathbf d}\,\bigl(r(k_{2}+1)\,x^{k_{1}+r}y^{k_{2}}
--s(k_{1}+1)\,x^{k_{1}}y^{k_{2}+s}\bigr),
-\]
-which is nonzero. Proposition~\ref{prop:enlargedaction} ensures that
-$\exp(v_{\Lambda})\cdot\nu$ is another system of symmetric canonical invariants
-over $I$. The two systems therefore differ in an invariant with interior
-markings $J$ and descendent vector $\mathbf d$.
+A primary wall requires $\ell_1+\ell_2\ge n$. At charge one both
+inequalities in \eqref{eq:bound} must be equalities. The second
+forces every twist to be maximal, the first forces both residues to
+vanish, and $N=1$. For maximal twists the residue conditions are
+$r\mid 2n$ and $s\mid 2n$, giving precisely the stated sizes.
+Conversely these conditions give equality, hence a wall.
+Above charge one the maximal twists at $n_*$ give a wall of
+weight $n_*(rs-2r-2s)>0$ by \eqref{eq:weight}.
 \end{proof}
 
+The charge-one pairs are the simple elliptic cases $\widetilde E_7$
+and $\widetilde E_8$ \cite{Saito74}. The maximal twist corresponds
+to the marginal parameter, whose monomial has the same weighted
+degree as $W$. The divisibilities above agree with those in Maher's
+description of the primary group for open Saito potentials
+\cite[Proposition~5.2.10 and Example~5.2.13]{Maher}.
+Along the marginal deformation the primitive form is $dx\wedge dy$
+divided by an elliptic period \cite{Saito83,NoumiYamada98}. In
+the normalization of \cite[Theorem~0.3]{GKT} the form is
+$dx\wedge dy$ and the period enters through the flat coordinates.
 
-The equivalences (i)$\Leftrightarrow$(ii)$\Leftrightarrow$(iii) are immediate:
-\eqref{eq:centralcharge} gives $\chat_{W}<1\Leftrightarrow\frac2r+\frac2s>1$, and
-$\frac1r+\frac1s>\frac12$ characterizes the two-variable Fermat simple
-singularities, whose only types are $A_{n-1}=(n,2)$, $D_{4}=(3,3)$,
-$E_{6}=(3,4)$ and $E_{8}=(3,5)$ (there is no Fermat $E_{7}$, as $E_{7}=x^{3}+xy^{3}$
-is not of the form $x^{r}+y^{s}$; likewise $D_{n}=x^{n-1}+xy^{2}$ is Fermat only
-for $n=4$, where $x^{3}+y^{3}\cong D_{4}$). It remains to prove
-(i)$\Leftrightarrow$(iv), for which, by Proposition~\ref{prop:reduction}, it
-suffices to decide the existence of a primary ($\mathbf d=\mathbf0$) critical
-graph. The whole matter rests on one inequality.
-
-\begin{lemma}
-\label{lem:bound}
-Let $J$ be a set of $n=|J|$ interior markings with Neveu--Schwarz twists,
-$0\leq a_{i}\leq r-2$ and $0\leq b_{i}\leq s-2$. Then, with $\ell_{1},\ell_{2}$
-as in \eqref{eq:elldef},
-\[
-\ell_{1}+\ell_{2}\;\leq\;n\,\chat_{W}.
-\]
-Consequently the primary count \eqref{eq:N} obeys
-$N(J,\mathbf 0)\leq 1-n(1-\chat_{W})$.
-\end{lemma}
-
-\begin{proof}
-Dropping the floor functions and using the twist bounds,
-\[
-\ell_{1}+\ell_{2}
-=\Big\lfloor\tfrac1r\textstyle\sum a_{i}\Big\rfloor
-+\Big\lfloor\tfrac1s\textstyle\sum b_{i}\Big\rfloor
-\leq\frac{\sum a_{i}}{r}+\frac{\sum b_{i}}{s}
-\leq\frac{n(r-2)}{r}+\frac{n(s-2)}{s}
-=n\Big(2-\tfrac2r-\tfrac2s\Big)=n\,\chat_{W}.
-\]
-The second claim is $N(J,\mathbf 0)=\ell_{1}+\ell_{2}-n+1\leq n\chat_{W}-n+1$.
-\end{proof}
-
-\begin{proof}[Proof of (i)$\Rightarrow$(iv)]
-Assume $\chat_{W}<1$. For any $J$ with $n=|J|\geq1$ interior markings,
-Lemma~\ref{lem:bound} gives $\ell_{1}+\ell_{2}\leq n\chat_{W}<n$; as
-$\ell_{1}+\ell_{2}$ is an integer strictly below the integer $n$, we get
-$\ell_{1}+\ell_{2}\leq n-1$, i.e.\ $N(J,\mathbf 0)\leq0$. By
-\eqref{eq:critcount} there is no primary critical graph, for any $J$ and any
-finite $I$. Proposition~\ref{prop:reduction}(a) then says the primary invariants
-are independent of the boundary conditions for every $I$. (The case $n=0$ is vacuous: there is no interior
-marking to twist, and $N=1$ corresponds to the two boundary-only balanced graphs
-of \cite[Example~3.4]{GKT}, which are not critical.)
-\end{proof}
-
-\begin{proof}[Proof of $\neg$(i)$\Rightarrow\neg$(iv)]
-Assume $\chat_{W}\geq1$, i.e.\ $\frac2r+\frac2s\leq1$; in particular
-$r,s\geq3$ and not both equal to $3$, so $r,s\geq3$ with $\max(r,s)\geq4$, and
-we may take all interior twists maximal, $(a_{i},b_{i})=(r-2,s-2)$. With $n$ such
-markings,
-\begin{equation}
-\label{eq:maxN}
-N=\Big\lfloor\tfrac{n(r-2)}{r}\Big\rfloor+\Big\lfloor\tfrac{n(s-2)}{s}\Big\rfloor-n+1
-=\Big(n-\big\lceil\tfrac{2n}{r}\big\rceil\Big)
-+\Big(n-\big\lceil\tfrac{2n}{s}\big\rceil\Big)-n+1
-=n-\big\lceil\tfrac{2n}{r}\big\rceil-\big\lceil\tfrac{2n}{s}\big\rceil+1,
-\end{equation}
-using $\lfloor n(r-2)/r\rfloor=\lfloor n-2n/r\rfloor=n-\lceil2n/r\rceil$. We
-exhibit $n$ with $N\geq1$, i.e.\ $\lceil2n/r\rceil+\lceil2n/s\rceil\leq n$.
-
-If $\frac2r+\frac2s<1$ (the hyperbolic regime $\chat_{W}>1$), then
-$\lceil2n/r\rceil+\lceil2n/s\rceil\leq\frac{2n}{r}+\frac{2n}{s}+2
-=n\bigl(\frac2r+\frac2s\bigr)+2$, which is $\leq n$ once
-$n\bigl(1-\frac2r-\frac2s\bigr)\geq2$; such $n$ exists since
-$1-\frac2r-\frac2s>0$.
-
-If $\frac2r+\frac2s=1$ (the parabolic regime $\chat_{W}=1$: the pairs $(4,4)$,
-$(3,6)$, $(6,3)$), choose $n$ with $r\mid2n$ and $s\mid2n$, e.g.\
-$n=\operatorname{lcm}(r,s)/2$, an integer for all three parabolic pairs; then
-$\lceil2n/r\rceil+\lceil2n/s\rceil=\frac{2n}{r}+\frac{2n}{s}=n$,
-so $N=1$.
-
-In either case a primary critical graph exists once $I$ contains $n$ interior
-labels of maximal twist, which is possible because each twist is realized
-infinitely often in the marking data \cite[\S2.4]{GKT}. By
-Proposition~\ref{prop:reduction}(b) the primary invariants over such an $I$
-depend on the boundary conditions. This proves $\neg$(iv), and with it
-Theorem~\ref{thm:main}.
-\end{proof}
-
-\begin{remark}[On Remark~0.9 of \cite{GKT}]
-\label{rem:erratum}
-\cite[Remark~0.9]{GKT} (arXiv versions~2 and~3) states that the pairs
-$(r,s)\in\{(n,2),(2,n),(3,3),(3,4),(4,3)\}$ give simple singularities
-``$A_{n-1}$, $E_{6}$, and $E_{8}$''. Two adjustments reconcile the list with the
-naming. First, $(3,3)$ appears in the list but $D_{4}$ is not named; $x^{3}+y^{3}$
-is the $D_{4}$ singularity (three distinct lines, Milnor number $4$). Second,
-$E_{8}$ is named but its pairs $(3,5),(5,3)$ are absent from the list; these are
-$x^{3}+y^{5}$, Milnor number $8$. The list, completed and matched to its
-names, is
-\[
-\{(n,2),(2,n):n\geq2\}\cup\{(3,3),(3,4),(4,3),(3,5),(5,3)\},
-\]
-of types $A_{n-1},D_{4},E_{6},E_{8}$, exactly as in Theorem~\ref{thm:main}(iii).
-The theorem shows this list is not merely a set of examples but the complete
-answer to the prediction.
-\end{remark}
-
-\section{The first wall and the descendent wall}
-\label{sec:firstwall}
-
-\begin{proof}[Proof of Theorem~\ref{thm:firstwall}]
-The simple case $n_{*}=\infty$ is Theorem~\ref{thm:main}. Assume $\chat_{W}\geq1$
-and use \eqref{eq:maxN}, which gives the maximal $N$ over size-$n$ primary
-multisets, since $N$ is nondecreasing in the twists and maximal at
-$(r-2,s-2)$. Thus $n_{*}(r,s)$ is the least $n$ with
-$\lceil2n/r\rceil+\lceil2n/s\rceil\leq n$.
-
-\emph{$\min(r,s)\geq4$.} For $n=1$, $\lceil2/r\rceil+\lceil2/s\rceil=1+1=2>1$
-(each $2/r,2/s\leq\frac12$). For $n=2$ and $r,s\geq4$,
-$\lceil4/r\rceil+\lceil4/s\rceil=1+1=2=n$, so $N=1$ and $n_{*}=2$.
-
-\emph{$\min(r,s)=3$, say $r=3$, with $\max=s\geq6$.} Here $a_{i}\leq1$, so
-$\ell_{1}=\lfloor n/3\rfloor$. For $n=2$,
-$\lceil4/3\rceil+\lceil4/s\rceil=2+1=3>2$. For $n=3$,
-$\lceil6/3\rceil+\lceil6/s\rceil=2+1=3=n$ (using $s\geq6$), so $N=1$ and
-$n_{*}=3$. For $3\le s\le5$ the pair is simple and $n_{*}=\infty$, already
-covered.
-
-Finally $\min(r,s)=2$ forces the $A$-type simple case, $n_{*}=\infty$. This
-exhausts all $(r,s)$. For $x^{4}+y^{4}$, the witnessing multiset is two
-insertions of twist $(r-2,s-2)=(2,2)$, giving $N=1$: the example of
-\cite[Examples~4.9 and~5.5]{GKTsurvey}.
-\end{proof}
-
-\begin{proof}[Proof of Proposition~\ref{prop:descendent}]
-Take $|J|=1$ with any twist $(a,b)$ in the Neveu--Schwarz range. Then
-$\ell_{1}=\ell_{2}=0$ and, by \eqref{eq:N},
-$N(J,\mathbf d)=0+0-1+1+d=d$, where $d$ is the descendent degree of the single
-insertion. Hence $d=1$ gives $N=1$: exactly one critical graph, for every
-$(r,s)$. Proposition~\ref{prop:reduction}(b) then gives two systems of invariants
-that differ in a descendent invariant. Hence the descendent theory
-wall-crosses in every case.  When $(a,b)=(0,0)$, and in particular for
-$(r,s)=(2,2)$, where this is the only twist, the critical graph has weight zero
-and its generator is a multiple of the torus vector field, so the conclusion
-rests on Proposition~\ref{prop:enlargedaction}.
-\end{proof}
-
-\begin{remark}
-The trichotomy of Theorem~\ref{thm:firstwall} shows the $x^{4}+y^{4}$ example of
-\cite{GKTsurvey} is not isolated: two interior insertions already force a wall
-for every $(r,s)$ with $r,s\geq4$, and three suffice whenever
-$\min(r,s)=3\leq\frac12\max(r,s)$. Combined with
-Proposition~\ref{prop:descendent}, the qualitative picture is complete.
-\end{remark}
-
-\section{The wall generators are Hamiltonian}
-\label{sec:hamiltonian}
-
-Throughout this section $\omega=dx\wedge dy$, and for a polynomial $H$ the
-Hamiltonian vector field is
-$X_{H}:=(\partial_{y}H)\,\partial_{x}-(\partial_{x}H)\,\partial_{y}$, so that
-$\iota_{X_{H}}\omega=dH$.  For $k=(k_1,k_2)\in\ZZ^2_{\ge0}$ put
-\begin{equation}
-\label{eq:Xab}
-X_{k}=X_{k_1,k_2}=x^{k_1}y^{k_2}\bigl((k_2+1)x\partial_{x}-(k_1+1)y\partial_{y}\bigr)
-=(k_2+1)x^{k_1+1}y^{k_2}\,\partial_{x}-(k_1+1)x^{k_1}y^{k_2+1}\,\partial_{y},
-\end{equation}
-and $H_k=x^{k_1+1}y^{k_2+1}$; for a critical graph $\Lambda$ of bidegree $k$ write
-$H_\Lambda=H_k$.  The generator of a critical graph of bidegree
-$k$ is a multiple of $X_k$, and the exponent $k+(1,1)$ of $H_k$ records the
-numbers of its boundary markings.
-
-\begin{lemma}
-\label{lem:hamvf}
-For every $k$, $X_{k}=X_{H_{k}}$.  In particular $\operatorname{div}X_{k}=0$,
-so $X_{k}$ preserves $\omega$, and $X_k$ is tangent to both coordinate axes.
-\end{lemma}
-
-\begin{proof}
-$\partial_{y}H_{k}=(k_2+1)x^{k_1+1}y^{k_2}$ and
-$\partial_{x}H_{k}=(k_1+1)x^{k_1}y^{k_2+1}$, which gives \eqref{eq:Xab}.  A
-Hamiltonian vector field is divergence-free, which recovers the
-volume-preservation of \cite[p.~89]{GKT}.  The coefficient of $\partial_x$
-vanishes on $x=0$ and that of $\partial_y$ on $y=0$.
-\end{proof}
-
-\begin{proposition}[Hamiltonian wall generators]
-\label{prop:ham}
-For $k,l\in\ZZ^2_{\ge0}$,
-\begin{equation}
-\label{eq:bracketid}
-[X_{k},X_{l}]=\bigl((k_2+1)(l_1+1)-(k_1+1)(l_2+1)\bigr)\,X_{k+l},
-\end{equation}
-equivalently $\{H_k,H_l\}=\bigl((k_2+1)(l_1+1)-(k_1+1)(l_2+1)\bigr)H_{k+l}$
-for the Poisson bracket $\{H,K\}:=X_H(K)$ of $\omega$.  Thus $H_k\mapsto X_k$
-is an isomorphism of graded Lie algebras from the Poisson algebra of $\omega$
-on the span of the monomials $x^py^q$, $p,q\ge1$, onto its image.  After
-extension of scalars to $A_{I,\mathrm{sym}}$ and completion in
-bidegree $k_1+k_2$, it maps the closed rational span of the products
-$u_{J,\mathbf d}H_\Lambda$, over critical graphs $\Lambda$ of positive weight
-with data $(J,\mathbf d)$, onto $\gfrak^{r,s}_{A_{I,\mathrm{sym}}}$, and, with
-the products $u_{J,\mathbf d}\,xy$ of the weight-zero critical graphs
-adjoined and the span closed, onto $\widetilde{\gfrak}^{\,r,s}_{A_{I,\mathrm{sym}}}$.  The
-$(s,r)$-weighted degree of $H_\Lambda$ is $w(J,\mathbf d)+r+s$.
-\end{proposition}
-
-\begin{proof}
-Write $X_{k}=f\partial_{x}+g\partial_{y}$ and $X_{l}=F\partial_{x}+G\partial_{y}$
-as in \eqref{eq:Xab}.  The $\partial_x$-coefficient of $[X_k,X_l]$ is
-\[
-X_{k}F-X_{l}f
-=(k_2+l_2+1)\bigl((k_2+1)(l_1+1)-(k_1+1)(l_2+1)\bigr)\,x^{k_1+l_1+1}y^{k_2+l_2},
-\]
-the stated multiple of the $\partial_x$-coefficient of $X_{k+l}$, and the
-$\partial_y$-coefficients match in the same way.  The Poisson form follows
-from Lemma~\ref{lem:hamvf}, since $X_{k}(H_l)$ is the stated multiple of
-$H_{k+l}$.  The generators of $\gfrak^{r,s}$ and of its enlargement are the
-products $u_{J,\mathbf d}X_{k}$ over the critical graphs of bidegree $k$
-\cite[Definition~4.23]{GKT}, \eqref{eq:enlargedgroup}.  The
-map is injective in each bidegree and the bracket adds bidegrees.
-For fixed $I$, a degree bound permits only finitely many monomials by
-\eqref{eq:criticalweight-intro}, and each monomial supports finitely many
-bidegrees.  The inverse limit is thus also the limit over finite
-divisor-closed sets of deformation monomials.  For the weight, the
-critical condition \eqref{eq:criticalweight-intro} gives
-$sk_1+rk_2=w(J,\mathbf d)$; add $r+s$.
-\end{proof}
-
-The coefficient in~\eqref{eq:bracketid} is, up to sign, the determinant of
-the boundary exponents $k+(1,1)$ and $l+(1,1)$, as in the tropical vertex Lie
-algebra of Kontsevich--Soibelman \cite{KS06,Gross10}.
-
-\begin{remark}[Relation to the tropical vertex algebra]
-\label{rem:tropical}
-The tropical vertex Lie algebra is the Hamiltonian algebra of the
-\emph{logarithmic} form $d\log x\wedge d\log y$, for which
-$\{x^{u},x^{v}\}=\langle u,v\rangle\,x^{u+v}$ with $\langle u,v\rangle$ the
-determinant, so that Hamiltonians add exponents. Proposition~\ref{prop:ham} uses
-instead the \emph{affine-plane} form $dx\wedge dy=xy\,(d\log x\wedge d\log y)$,
-under which $\{x^{u},x^{v}\}=\langle u,v\rangle\,x^{u+v-(1,1)}$, and the
-Hamiltonian vector fields of the two forms are related by
-$X^{\mathrm{aff}}_H=(xy)^{-1}X^{\mathrm{tor}}_H$.  The structure constants
-agree, but the exponent of a bracket differs by $(1,1)$, and the two Lie
-algebras are not isomorphic as graded Lie algebras.  For instance, in
-$\gfrak^{4,6}$ the generators $t_{2,3,0}t_{2,4,0}X_{0,1}$ and
-$t_{2,4,0}^2X_{0,2}$ of Table~\ref{tab:census} have nonzero bracket once $I$ carries one label of
-twist $(2,3)$ and three of twist $(2,4)$, whereas a graded map sends
-$X_{0,1}$ and $X_{0,2}$ to tropical vertex elements with parallel exponents,
-which commute.  The analogy that \cite[Remarks~0.8 and~4.20]{GKT} draw
-``in spirit'' with the Kontsevich--Soibelman group is therefore an analogy of
-structure constants.  The companion paper \cite{companion}
-groups the corresponding automorphisms by the rays spanned by
-$(k_1+1,k_2+1)$, orders those ray factors by slope, and uses their products to
-transport the open potentials.  No result of this paper depends on that
-construction.
-The tropical open FJRW theory called for in \cite[\S6]{GKTsurvey} is posed
-there through tropical moduli, a different route.
-\end{remark}
-
-\section{The first wall at the parabolic boundary}
-\label{sec:parabolic}
-
-The threshold $\chat_{W}=1$ is not only where wall-crossing begins across the
-family; the walls it produces have a uniform shape. Recall that the first
-wall of $(r,s)$ is the set of critical graphs over interior multisets of the
-minimal size $n_{*}(r,s)$. Combining the count
-\eqref{eq:critcount} with the Hamiltonian dictionary of \S\ref{sec:hamiltonian}
-determines the first wall of any given $(r,s)$ by a finite enumeration,
-recorded in Table~\ref{tab:census} for the parabolic and the smallest
-hyperbolic pairs; at the parabolic boundary it collapses to a single wall.
-
-\begin{proposition}[Parabolic first wall]
-\label{prop:parabolic}
-For any interior multiset $J$ with $N(J,\mathbf 0)=1$, the bidegree of its unique
-critical graph is $(k_{1},k_{2})=(r(J),s(J))$, of Euler weight
-$s\,r(J)+r\,s(J)$. For the
-three parabolic pairs, $(r,s)\in\{(4,4),(3,6),(6,3)\}$ with $\chat_{W}=1$, the
-first wall consists of exactly one critical graph, its multiset forced to be
-the maximal-twist one: two copies of $(2,2)$ for $(4,4)$, three copies of
-$(1,4)$ for $(3,6)$, three copies of $(4,1)$ for $(6,3)$. Its residues vanish,
-so its bidegree is $(0,0)$, its weight is zero, and its generator is a multiple
-of the torus vector field $x\partial_{x}-y\partial_{y}$ of
-\eqref{eq:enlargedgroup}, with Hamiltonian $xy$.  More generally, for the
-parabolic pairs every primary critical graph has weight zero, so positive-weight
-primary walls occur exactly in the hyperbolic regime.
-\end{proposition}
-
-\begin{proof}
-If $N(J,\mathbf 0)=1$ there is a unique critical graph and, by
-\cite[Notation~2.40, eqn.~(2.31)]{GKT} read in the indexing of
-\eqref{eq:generator}, its bidegree is $(k_{1},k_{2})=(r(J),s(J))$; the weight
-statement is the critical condition \eqref{eq:criticalweight-intro}. For each parabolic pair
-the minimal critical multiset is uniquely the maximal-twist one: at $n=n_{*}$
-the inequality $\ell_{1}+\ell_{2}\geq n$ is attained only with equality and
-only at $(a_{i},b_{i})=(r-2,s-2)$ (for $(4,4)$, $\ell_{1},\ell_{2}\leq1$ force
-$a_{i}=b_{i}=2$; for $(3,6)$, $\ell_{1}\leq1,\ell_{2}\leq2$ force
-$a_{i}=1,b_{i}=4$). There the residues vanish, so $(k_{1},k_{2})=(0,0)$: the
-torus vector field, with Hamiltonian $H_{0,0}=xy$ (Lemma~\ref{lem:hamvf}).
-For the last statement, Lemma~\ref{lem:bound} gives $N(J,\mathbf 0)\le1$ in
-the parabolic regime, and $N(J,\mathbf 0)=1$ forces equality there, hence no
-loss in the floors and maximal twists $(r-2,s-2)$; then $r\mid\sum a_i$ and
-$s\mid\sum b_i$, so $r(J)=s(J)=0$ and the bidegree is $(0,0)$.  In the hyperbolic
-regime, $n$ copies of the maximal twist with $N\ge1$ exist by the proof of
-Theorem~\ref{thm:main}, and by \eqref{eq:massweight} every critical graph over
-them has Euler weight $n(rs-2r-2s)>0$.
-\end{proof}
-
-For the hyperbolic pairs of Table~\ref{tab:census}, the enumeration of the
-interior multisets of size $n_*$ with $N\ge1$ shows that the first wall
-comprises several critical graphs, some of positive weight and some of
-weight zero.
-
-For $(4,4)$ and $(3,6)$ the minimal multisets match the integrality condition
-on the exponent of the marginal parameter in Maher's description of the
-elliptic primary wall-crossing group \cite[Proposition~5.2.10 and
-Example~5.2.13]{Maher}, obtained there for open Saito potentials.
+To compare the first walls, record the actual boundary counts
+as exponents of the monomial $H_k=x^{k_1+1}y^{k_2+1}$. At charge
+one this gives only $xy$. Already for $(4,5)$ the two maximal
+twists have sums $(4,6)$ and residues $(0,1)$, giving $xy^2$.
+The twists $(2,2),(2,3)$ instead give $xy$
+\cite[Example~2.38]{GKT}. Table~\ref{tab:census}
+lists the results of the same calculation for several pairs.
+The next section explains how $H_k$ determines the motion of the
+potential.
 
 \begin{table}[ht]
 \centering
-\begin{tabular}{ccccccl}
+\begin{tabular}{cccccl}
 \toprule
-$(r,s)$ & $\chat_{W}$ & regime & $n_{*}$ & graphs & weight zero & wall Hamiltonians\\
+$(r,s)$ & $\chat_W$ & $n_*$ & walls & weight zero & $H_k$ for $w>0$\\
 \midrule
-$(4,4)$ & $1$ & parabolic & $2$ & $1$ & $1$ & --- ($xy$ only)\\
-$(3,6)$ & $1$ & parabolic & $3$ & $1$ & $1$ & --- ($xy$ only)\\
-$(6,3)$ & $1$ & parabolic & $3$ & $1$ & $1$ & --- ($xy$ only)\\
-$(4,5)$ & $11/10$ & hyperbolic & $2$ & $2$ & $1$ & $xy^{2}$\\
-$(3,7)$ & $22/21$ & hyperbolic & $3$ & $2$ & $1$ & $xy^{2}$\\
-$(4,6)$ & $7/6$ & hyperbolic & $2$ & $4$ & $2$ & $xy^{2},\,xy^{3}$\\
-$(5,5)$ & $6/5$ & hyperbolic & $2$ & $5$ & $2$ & $xy^{2},\,x^{2}y,\,x^{2}y^{2}$\\
+$(4,4)$ & $1$ & $2$ & $1$ & $1$ & ---\\
+$(3,6)$ & $1$ & $3$ & $1$ & $1$ & ---\\
+$(6,3)$ & $1$ & $3$ & $1$ & $1$ & ---\\
+$(4,5)$ & $11/10$ & $2$ & $2$ & $1$ & $xy^{2}$\\
+$(3,7)$ & $22/21$ & $3$ & $2$ & $1$ & $xy^{2}$\\
+$(4,6)$ & $7/6$ & $2$ & $4$ & $2$ & $xy^{2},\,xy^{3}$\\
+$(5,5)$ & $6/5$ & $2$ & $5$ & $2$ & $xy^{2},\,x^{2}y,\,x^{2}y^{2}$\\
 \bottomrule
 \end{tabular}
-\caption{The first wall of $x^{r}+y^{s}$: the number of critical graphs at
-$n=n_{*}(r,s)$, how many have weight zero (bidegree $(0,0)$, the torus vector
-field with Hamiltonian $xy$), and the Hamiltonians $x^{k_{1}+1}y^{k_{2}+1}$ of
-the positive-weight wall generators. At the parabolic boundary the first wall
-has weight zero; positive-weight primary walls appear only in the hyperbolic regime.
-Computed exactly; see \S\ref{sec:cert}.}
+\caption{Primary walls at the least possible size, counted by
+multiset of twists and critical bidegree. The fifth column counts
+those with $H_k=xy$. The last gives the other boundary monomials.}
 \label{tab:census}
 \end{table}
 
-The parabolic pairs are the two-variable Fermat \emph{simple elliptic}
-singularities ($x^{4}+y^{4}=\widetilde E_{7}$, $x^{3}+y^{6}=\widetilde E_{8}$).
-Along their marginal deformation Saito's primitive form is $dx\wedge dy$
-divided by a period of an elliptic curve; in the normalization of
-\cite[Theorem~0.3]{GKT} the form $dx\wedge dy$ is kept and the period enters
-through the flat coordinates.  The elliptic wall-crossing group of
-\cite[\S5.2.2]{Maher} is generated by the torus vector field, and the
-explicit jumping of the
-$x^{4}+y^{4}$ invariants in \cite[Example~4.9]{GKTsurvey} is its action.
+\section{Moving between systems of counts}\label{sec:enlarged}
 
-The first hyperbolic Fermat pair with $r=s$ is $x^{5}+y^{5}$, with boundary
-monomials $xy^{2},x^{2}y,x^{2}y^{2}$ in Table~\ref{tab:census}; its wall
-functions and slope-ordered boundary-ray factorization are computed in
-\cite{companion}.
+How does changing the counts on one set of markings affect
+the counts on larger sets? We will realize each motion between
+adjacent profiles by a change of variables and use an integral to
+show that it preserves all chamber equations.
+
+\subsection{The potential and its coefficients}
+For a twist $(a,b)$ let $m_{ab}$ be the number of labels of that
+twist in $I$. Following \cite[Definition~4.10]{GKT}, let
+$A_{I,\mathrm{sym}}$ be the polynomial ring over $\QQ$ in
+$t_{a,b,d}$, $d\ge0$, modulo the monomials whose multiplicity
+at some twist $(a,b)$, summed over all $d$, exceeds $m_{ab}$.
+In particular the ideal of polynomials with zero constant term
+has $(|I|+1)$st power zero.
+
+Each nonconstant surviving monomial $u=\prod_{i\in J}t_{a_i,b_i,d_i}$
+determines exactly one orbit of data $(J,\mathbf d)$. Indeed a
+matching of the identical insertion types extends to a permutation
+of $I$ preserving twists. Write $D(u)$ for the product of the
+factorials of the multiplicities of the triples $(a,b,d)$ in $u$.
+With the normalization of \cite[Definitions~4.11--4.12]{GKT}, the
+symmetric potential is
+\begin{equation}\label{eq:potential}
+ W^{\nu,\mathrm{sym}}=x^r+y^s+
+ \sum_{u\ne1}\frac{(-1)^{n-1}u}{D(u)}
+                    \sum_{p=0}^N \nu_p x^{A_p}y^{B_p}.
+\end{equation}
+Here $n,N,A_p,B_p,\nu_p$ refer to the orbit of $u$. The inner sum
+is empty for $N<0$. For fixed exponents of $x,y$ the weight
+identity \eqref{eq:massweight} bounds $\sum d_i$, so each
+coefficient in $x,y$ is a polynomial in the deformation variables.
+
+The labelled ring of \cite[Definition~4.6]{GKT} is the polynomial
+ring in $u_{i,d}$ modulo products with a repeated label. Substituting
+\[
+        t_{a,b,d}\longmapsto \sum_{i:\,(a_i,b_i)=(a,b)}u_{i,d}
+\]
+sends $u$ to $D(u)$ times the sum of
+$U_{J,\mathbf d}=\prod_{i\in J}u_{i,d_i}$ over its orbit. The
+orbits are disjoint, so the map is injective. It sends
+\eqref{eq:potential} to the labelled potential $W^\nu$, with
+coefficients $(-1)^{n-1}\nu_p$ at
+$U_{J,\mathbf d}x^{A_p}y^{B_p}$
+\cite[Lemma~4.14 and Corollary~4.15]{GKT}.
+
+\subsection{One critical disk moves two profiles}
+The Hamiltonian vector field of the boundary monomial $H_k$ for
+$dx\wedge dy$ is
+\begin{equation}\label{eq:Xab}
+ X_k=(\partial_y H_k)\partial_x-(\partial_x H_k)\partial_y
+ =x^{k_1}y^{k_2}\big((k_2+1)x\partial_x-(k_1+1)y\partial_y\big).
+\end{equation}
+In particular $X_0=T$. For a critical type between $p-1$ and $p$,
+the change at $u$ produced by $\exp(uX_k)$ comes entirely from
+the undeformed polynomial. By \eqref{eq:critical},
+\[
+ X_k(W)=r(B_p+1)x^{A_p}y^{B_p}
+                  -s(A_{p-1}+1)x^{A_{p-1}}y^{B_{p-1}} .
+\]
+Write $e_j$ for the unit vector at $x^{A_j}y^{B_j}$ in the
+coefficient of $u$. Thus the motion there is
+\begin{equation}\label{eq:vector}
+             v_p=r(B_p+1)e_p-s(A_{p-1}+1)e_{p-1}.
+\end{equation}
+Passing from counts to coefficients multiplies every entry by
+the same nonzero scalar in \eqref{eq:potential}. The kernel of
+the linear form $L=(L_0,\ldots,L_N)$ is unchanged. Since
+\[
+                 \frac{L_p}{L_{p-1}}
+                  =\frac{s(A_{p-1}+1)}{r(B_p+1)},
+\]
+we have $L(v_p)=0$. Reading coordinates from $e_N$ down to $e_1$
+proves independence. Thus $v_1,\ldots,v_N$ form a basis of
+$\ker L$. This proves that every desired change at $u$ can be made
+by a unique linear combination of these fields.
+
+For example, the quartic motion \eqref{eq:quartic-motion} is given
+by $\exp(t^2T/32)$. Let $q=t_{1,0,0}$ for the additional mark in
+Example~\ref{ex:third}. Acting on $qx$ adds $t^2qx/32$ at degree
+three. The coefficient of $t^2qx$ is $z/2!$, so this increases
+$z$ by $1/16$, exactly the change from $-1/16$ to zero computed
+from the chamber equation.
+
+\subsection{Which fields occur?}
+For each $u\ne1$ retain precisely the nonnegative bidegrees with
+\begin{equation}\label{eq:admissible}
+       k_1\equiv\rho\pmod r,\qquad k_2\equiv\sigma\pmod s,\qquad
+       sk_1+rk_2=w .
+\end{equation}
+These are the critical bidegrees by \eqref{eq:critical}. Write
+\begin{equation}\label{eq:enlargedgroup}
+ \widetilde{\gfrak}^{\,r,s}=
+ \overline{\operatorname{span}_{\QQ}\{uX_k:
+              u\ne1,\ k\text{ satisfies }\eqref{eq:admissible}\}},
+ \qquad \widetilde G^{r,s}=\exp(\widetilde{\gfrak}^{\,r,s}).
+\end{equation}
+The closure allows sums in increasing degree $k_1+k_2$.
+For a fixed degree bound only finitely many pairs $(u,k)$ occur.
+Indeed $I$ is finite and \eqref{eq:weight} bounds the sum of the
+descendent degrees. For each $u$ there are only finitely many $k$.
+
+The bracket of $X_k$ and $X_l$ is a multiple of $X_{k+l}$
+(Appendix~\ref{sec:bracket}). When the product of the coefficients
+survives, residues add modulo $r,s$ and weights add, so
+\eqref{eq:enlargedgroup} is a Lie algebra with its exponential
+group. All fields differentiate only $x,y$. Nilpotence of the
+deformation ideal makes the exponential, logarithm and
+Baker--Campbell--Hausdorff series finite.
+
+Omitting $k=0$ gives the algebra of \cite[Definition~4.23]{GKT}.
+This omission excludes $uT$ exactly when $w=\rho=\sigma=0$.
+Weight alone would give the wrong test. A single maximal primary
+quartic insertion has weight zero but residues $(2,2)$.
+For an admissible $uT$ the exponential $\exp(cuT)$ acts by
+\[
+            (x,y)\longmapsto(\exp(cu)x,\exp(-cu)y) .
+\]
+The fields with $k\ne0$ form an ideal, since bidegrees add
+under brackets. The fields $uT$ commute with one another.
+Consequently adjoining exactly these exponentials and taking
+the closure gives \eqref{eq:enlargedgroup}.
+
+\begin{example}\label{ex:failure}
+Take $I$ to consist of a single label with twist $(0,0)$ and
+consider $u=t_{0,0,1}$. Equation~\eqref{eq:desc} reads
+$\nu_{0,s}/s+\nu_{r,0}/r=-1$. The sole field with coefficient
+$u$ is $uT$, moving the two counts by $(-s,r)$. A field can
+affect $u$ only if its coefficient divides $u$. Thus the group
+of Definition~4.23 fixes every point of this line, although
+every rational point occurs.
+\end{example}
+
+\subsection{Preservation of all chamber equations}
+To pass from a single change to an action on systems of counts we
+must check two things. The new terms must still be balanced and
+the terms at strict multiples of $u$ must give the required chamber
+values. For the second check the residues matter. In the $E_6$
+example of \eqref{eq:pair}, $\rho=2=r-1$. The period formula in
+\cite[Theorem~4.9]{GKT} is stated for $\rho\le r-2,\sigma\le s-2$.
+A positive-quadrant integral gives the same Gamma factors also
+at the two excluded endpoints.
+
+\begin{lemma}\label{lem:preserve}
+For $v\in\widetilde{\gfrak}^{\,r,s}$, applying $\exp(v)$ to
+\eqref{eq:potential} gives the symmetric potential of another
+system of counts. Every chamber polynomial \eqref{eq:Apoly} is
+unchanged.
+\end{lemma}
+
+\begin{proof}
+Work after the injective substitution into the labelled ring.
+Consider a term $U_{J,\mathbf d}X_k$ acting on a monomial with
+labels $J'$ and exponents $(A',B')$. A nonzero product requires
+disjoint labels and has exponents $(A'+k_1,B'+k_2)$. These have
+the required residues on $J\cup J'$ and weighted degree
+$m(J',\mathbf d')+w(J,\mathbf d)=m(J\cup J',\mathbf d\sqcup\mathbf d')$.
+This also holds on either term of $W$, with $m(\varnothing)=rs$.
+Thus iteration preserves balanced support. Symmetry holds by
+construction. The unmarked and primary singleton terms stay fixed
+since there is no critical type with these data.
+
+For $\hbar<0$ put
+\[
+          \mathcal L_\hbar(F)=
+       \int_{(0,\infty)^2} e^{F/\hbar}\,dx\,dy .
+\]
+We integrate separately at each labelled monomial, expanding
+about $W$. No summation of the resulting numbers over the
+infinitely many descendent degrees is needed. The moment of $x^\alpha y^\beta$ against $e^{W/\hbar}$ is
+\[
+ \frac{(-\hbar)^{(\alpha+1)/r+(\beta+1)/s}}{rs}
+ \Gamma\left(\frac{\alpha+1}{r}\right)
+ \Gamma\left(\frac{\beta+1}{s}\right).
+\]
+Write $W^\nu=W+V$. In $V^h/(h!\hbar^h)$ each ordered partition
+of $J$ contributes the product of the corresponding terms on its
+blocks. The total weighted degree of the boundary monomial is
+$m+(h-1)rs$. The signs $(-1)^{n-h}$ from the potential and
+$(-1)^h$ from $\hbar^{-h}$ combine to $(-1)^n$. Hence
+\begin{align*}
+ [U_{J,\mathbf d}]\mathcal L_\hbar(W^\nu)
+  &=\frac{(-1)^n}{rs}(-\hbar)^{(m+r+s)/(rs)-1}
+      \Gamma\left(\frac{\rho+1}r\right)
+      \Gamma\left(\frac{\sigma+1}s\right)
+       \mathcal A(J,\mathbf d,\nu).
+\end{align*}
+The prefactor never vanishes.
+
+Finally set $F_\tau=\exp(\tau v)W^\nu$. By \eqref{eq:Xab} the
+field $v$ has divergence zero and is tangent to both axes. Thus
+\[
+ \frac{d}{d\tau}\mathcal L_\hbar(F_\tau)
+   =\int_{(0,\infty)^2}\operatorname{div}
+                         \big(e^{F_\tau/\hbar}v\big)\,dx\,dy=0 .
+\]
+The boundary terms vanish on the axes by tangency and at infinity
+by exponential decay. Indeed each coefficient is a polynomial
+times $e^{W/\hbar}$. This proves the assertion for every pair of
+residues. Lemma~\ref{lem:equivariant} realizes the transformed
+symmetric chamber index.
+\end{proof}
+
+\subsection{Matching two potentials}
+\begin{proof}[Proof of Theorem~\ref{prop:enlargedaction}]
+Lemma~\ref{lem:preserve} gives the action. First retain a finite
+set $S$ of deformation monomials containing every divisor of each
+of its elements. In the coefficient ring take the quotient by the ideal of omitted
+monomials, retaining just the coefficients indexed by $S$.
+
+For freeness take a group element with nonzero logarithm $v$
+in this quotient. Choose
+$u$ minimal for divisibility in its support. Then
+\[
+          [u]\big(\exp(v)W^{\nu,\mathrm{sym}}-W^{\nu,\mathrm{sym}}\big)
+                   =([u]v)(W).
+\]
+Every other contribution would require a proper divisor of $u$
+in the support. The right side is nonzero by the independence of
+\eqref{eq:vector}.
+
+For transitivity order $S$ with proper divisors first. Start with
+one potential and successively match the target. Skip the unit
+and monomials without balanced profiles. At $u$ all proper-divisor
+coefficients agree, so the terms with at least two blocks in
+\eqref{eq:Apoly} agree. By \eqref{eq:row} the difference of the
+two coefficient vectors lies in $\ker L$. Expand the difference
+in the basis \eqref{eq:vector} and exponentiate the corresponding
+linear combination of $uX_k$. This matches the target at $u$
+and can change only strict multiples thereafter. By the lemma
+the new potential still satisfies all equations.
+
+Freeness makes the resulting group elements compatible as $S$
+increases. Their logarithms determine precisely an element of
+the completed algebra in \eqref{eq:enlargedgroup}, since bounded
+bidegree involves finitely many monomials and each monomial
+involves finitely many bidegrees. Exponentiation gives the unique
+element carrying the first system to the second.
+
+If $uT$ occurs, only $\exp(uT)$ carries a system to its image
+under that element. Its logarithm lies outside the algebra of
+Definition~4.23, proving the last assertion.
+\end{proof}
+
+Setting every positive-descendent variable to zero kills all
+fields except those attached to primary critical types. Thus
+the action fixes the entire primary part when \eqref{eq:test}
+holds. At charge one Proposition~\ref{prop:parabolic} leaves only
+reciprocal rescalings on this part.
+
+\subsection*{Comparison with the group in GKT}
+Theorems~0.7 and~4.27 of \cite{GKT} assert transitivity. The field
+of bidegree zero already occurs in the construction in
+Step~3 of the proof of \cite[Theorem~4.27]{GKT} when the two profiles
+are $(0,s),(r,0)$. In the labelled jump formula in the proof of
+\cite[Theorem~5.9]{GKT}, the sets $Q_0(A,\mathbf d)$ impose the
+congruences and weight equation of \eqref{eq:admissible}, which
+also allow the origin. Here we read the partition of
+\cite[Notation~5.7]{GKT} as a partition of the internal set, as in
+that proof. Thus the jump exponentials belong to the corresponding
+enlargement over the labelled ring.
+
+The Euler condition printed in
+\cite[\S0.4 and Remark~4.24]{GKT} would require $[E,v]=rs\,v$.
+For $v=t_{0,0,1}T$ the Euler field of \cite[(0.6)]{GKT} gives
+$[E,v]=0$. We have used the explicit conditions in Definition~4.23
+with the origin included.
 
 \section{The primary potentials below the threshold}
 \label{sec:simple}
 
-We give the coefficients in the symmetric potential, so identical
-insertions carry factorial denominators.  Put $t_{ab}=t_{a,b,0}$,
+Below the threshold, solving the single equation
+\eqref{eq:row} at each step gives the entire primary potential.
+For $r=2$ an inverse series solves all the equations at once.
+In the other three cases there are at most sixty coefficients
+to determine, including the linear terms.
+
+We use the symmetric normalization \eqref{eq:potential} with
+all positive-descendent variables set to zero. We allow arbitrary
+multiplicities of the primary labels. Each coefficient is computed
+on a set containing those labels and is independent of any extra
+labels by \eqref{eq:row} and induction. Put $t_{ab}=t_{a,b,0}$,
 with the pair of indices separated by a comma when needed, and write
 \[
- W^\nu=x^r+y^s+\sum_{a=0}^{r-2}\sum_{b=0}^{s-2}t_{ab}x^ay^b+P.
+ W^{\nu,\mathrm{sym}}=x^r+y^s+\sum_{a=0}^{r-2}\sum_{b=0}^{s-2}t_{ab}x^ay^b+P.
 \]
 Here $P$ starts in deformation degree two.  For a deformation
-monomial $T$ of degree $n$ write $A_T,B_T$ for its twist sums and
-$a_T,b_T$ for their least nonnegative residues.  By the threshold
-theorem and \eqref{eq:N} there is at most one balanced graph.  It
+monomial $u$ of degree $n\ge1$ write $A_u,B_u$ for its twist sums and
+$a_u,b_u$ for their least nonnegative residues.  By the threshold
+theorem and \eqref{eq:N} there is at most one balanced profile.  It
 exists precisely when
 \begin{equation}\label{eq:simple-admissible}
- \lfloor A_T/r\rfloor+\lfloor B_T/s\rfloor=n-1,
+ \lfloor A_u/r\rfloor+\lfloor B_u/s\rfloor=n-1,
 \end{equation}
-and its boundary monomial is $x^{a_T}y^{b_T}$.
-Write $p_T$ for the coefficient multiplying $Tx^{a_T}y^{b_T}$.
-Only monomials of weight at most $rs$, assigning weight $rs-sa-rb$
-to $t_{ab}$, can occur.  These weights are strictly positive.
+and its boundary monomial is $x^{a_u}y^{b_u}$.
+Write $p_u$ for the coefficient multiplying $ux^{a_u}y^{b_u}$.
+Give $t_{ab}$ weight $rs-sa-rb$, the negative of its contribution
+to \eqref{eq:weight}. This is positive since $a/r+b/s\le\chat_W<1$. By \eqref{eq:massweight} each admissible
+$u$ has weight $rs-sa_u-rb_u$, giving a finite list.
 
 \begin{proposition}[Type $A_{s-1}$]\label{prop:type-A}
-For $r=2$ write $T=\prod_{m=2}^s t_{0,s-m}^{\,h_m}$,
+For $r=2$ write $u=\prod_{m=2}^s t_{0,s-m}^{\,h_m}$,
 $n=\sum h_m>0$ and $M=\sum mh_m$.  Precisely the terms with $M\le s$
 occur, with boundary monomial $y^{s-M}$ and
 \[
- p_T=\frac{\prod_{i=1}^{n-1}(s-M+i)}{s^{n-1}\prod_m h_m!}.
+ p_u=\frac{\prod_{i=1}^{n-1}(s-M+i)}{s^{n-1}\prod_m h_m!}.
 \]
 \end{proposition}
 
 \begin{proof}
 The bound and boundary exponent follow from
 \eqref{eq:simple-admissible}.  At infinity set
-$Z(y)=(W^\nu-x^2)^{1/s}=y+O(y^{-1})$ and let $Y$ be its inverse
-under composition.  For $M\le s$ put $b=s-M$.  Formal change of
+$Z(y)=(W^{\nu,\mathrm{sym}}-x^2)^{1/s}=y+O(y^{-1})$ and let $Y$ be its inverse
+under composition. The chamber equations become linear in the
+coefficients of $Y$. Through the order needed to recover the
+polynomial, only the single insertions survive.
+
+For $M\le s$ put $b=s-M$.  Formal change of
 residue and integration by parts give
 \[
  [z^{1-M}]Y(z)=\frac{1}{1-M}[y^{-M}]
@@ -1177,8 +923,9 @@ of an ordered product of $h$ deformation terms is
 \]
 The product is the Gamma ratio in \eqref{eq:Apoly}, since the
 boundary exponents in the product sum to $hs-M$.  The signs of
-the potential terms supply $(-1)^{n-h}$.  Thus the chamber relation
-makes the coefficient of $T$ zero for $n>1$ and $-1/s$ for $n=1$.
+the potential terms supply $(-1)^{n-h}$.  By \eqref{eq:potential} the resulting coefficient of $u$ is
+$(-1)^n\mathcal A(J,\mathbf0,\nu)/(sD(u))$. Thus it vanishes
+for $n>1$ and equals $-1/s$ for $n=1$.
 Consequently
 \[
  Y(z)=z\left(1-\frac1s\sum_{m=2}^s t_{0,s-m}z^{-m}\right)+O(z^{-s}).
@@ -1187,14 +934,26 @@ For $M<s$, substitution $y=Y(z)$ in the coefficient of $y^{s-M}$
 in $Z^s$ gives $\frac{s}{s-M}[z^{-M}](Y/z)^{M-s}$.
 For $M=s$ the constant coefficient is
 $-s[z^{-s}]\log(Y/z)$, by taking the residue of $z^sY'/Y$.
-The multinomial expansion gives the stated formula in both cases.
+To see the common coefficient put $R(z)=\sum_m t_{0,s-m}z^{-m}/s$.
+For $b=s-M>0$ the coefficient of $R^n$ in
+$(s/b)(1-R)^{-b}$ is
+\[
+                 \frac{s}{n!}\prod_{i=1}^{n-1}(b+i).
+\]
+For $b=0$ the coefficient in $-s\log(1-R)$ is $s/n$, the same
+expression at zero. Multiplying by the coefficient
+$n!/(s^n\prod_m h_m!)$ of $uz^{-M}$ in $R^n$ proves the formula.
 \end{proof}
 
-\begin{proposition}[The three exceptional Fermat potentials]
+For example, take $s=4$ and retain only $t=t_{02}$. Then
+$Y(z)=z-t/(4z)+O(z^{-4})$. The constant coefficient in $Z^4$
+is $-4[z^{-4}]\log(1-t/(4z^2))=t^2/8$.
+
+\begin{proposition}[Types $D_4,E_6,E_8$]
 \label{prop:exceptional}
-For $r=3$ denote the variables $t_{ab}$ in lexicographic order,
-starting with $t_{00}$, by $A,B,C,\ldots$.
-For $D_4$ and $E_6$ the nonlinear parts are
+For $r=3$ name the variables in lexicographic order, separately
+for each $s$. In type $D_4$ let $D=t_{11}$. In type $E_6$ let
+$C=t_{02}, D=t_{10}, E=t_{11}, F=t_{12}$. The nonlinear parts are
 \[
 \begin{aligned}
  P_{3,3}&=-D^3/54,\\
@@ -1202,13 +961,20 @@ For $D_4$ and $E_6$ the nonlinear parts are
                    +(2CF^3+F^4x)/288 .
 \end{aligned}
 \]
-For $E_8$ the nonzero nonlinear terms are given below, with each
-entry $p_T$ multiplying $Tx^{a_T}y^{b_T}$.  In particular the last
+
+\begin{samepage}
+For $E_8$ use
+\[
+       (A,B,C,D,E,F,G,H)=(t_{00},t_{01},t_{02},t_{03},
+                          t_{10},t_{11},t_{12},t_{13}).
+\]
+The nonzero nonlinear terms for $E_8$ are given below, with each
+entry $p_u$ multiplying $ux^{a_u}y^{b_u}$.  In particular the last
 nonzero deformation degrees for $D_4,E_6,E_8$ are $3,4,15$.
 \[
 \begin{array}{cr@{\qquad}cr@{\qquad}cr}
 \toprule
-T&p_T&T&p_T&T&p_T\\ \midrule
+u&p_u&u&p_u&u&p_u\\ \midrule
 % E8 entries begin
 H^2 & 1/5 & FH^3 & -1/225 & EH^5 & 1/22500\\
 GH & 1/5 & DH^3 & 1/150 & H^7 & 1/112500\\
@@ -1231,17 +997,18 @@ G^2H^2 & 1/150 & FGH^4 & -1/3375 &  & \\
 \bottomrule
 \end{array}
 \]
+\end{samepage}
 \end{proposition}
 
 \begin{proof}
-Here is a finite recurrence to verify the table.  Process the monomials
+Process the monomials
 of \eqref{eq:simple-admissible} by increasing degree, starting with
-$p_T=1$ in degree one.  For $n>1$ use
+$p_u=1$ in degree one.  For $n>1$ use
 \[
- p_T=\sum_{\prod U^{h_U}=T}
+ p_u=\sum_{\prod U^{h_U}=u}
  (-1)^h
- \prod_{j=0}^{\lfloor a/r\rfloor-1}\left(\frac{a_T+1}{r}+j\right)
- \prod_{j=0}^{\lfloor b/s\rfloor-1}\left(\frac{b_T+1}{s}+j\right)
+ \prod_{j=0}^{\lfloor a/r\rfloor-1}\left(\frac{a_u+1}{r}+j\right)
+ \prod_{j=0}^{\lfloor b/s\rfloor-1}\left(\frac{b_u+1}{s}+j\right)
  \prod_U\frac{p_U^{h_U}}{h_U!},
 \]
 where only nonconstant proper admissible divisors $U$ are used,
@@ -1250,10 +1017,13 @@ Indeed the single-block weight is one.  Grouping the other partitions
 in \eqref{eq:Apoly} by their block types gives the two rising factorials
 and the displayed symmetry divisors.  Moving them to the other side
 and converting from invariants to coefficients gives $(-1)^h$.
-For example, at $H^3$ in type $E_8$ the two block types give
-$(1/3)(1/5)-(1/3)(1/6)=1/90$.
+For example, in type $E_8$ the terms for $H$ and $H^2$ are
+$Hxy^3$ and $H^2x^2y/5$. At $H^3$ the exponent sums are
+$(3,4)$ from $H\cdot H^2$ and $(3,9)$ from three copies of $H$.
+Both Gamma ratios are $1/3$. Thus the coefficient of $H^3y^4$
+is $(1/3)(1/5)-(1/3)(1/3!)=1/90$.
 
-For clarity, one enumerates the multiplicities in lexicographic order,
+To reproduce the enumeration, vary the multiplicities in lexicographic order,
 each from zero to the remaining weight divided by the weight of its
 variable, rounded down.  Retaining \eqref{eq:simple-admissible} gives
 $5,16,60$ monomials including the linear terms.  Substitution in the
@@ -1262,48 +1032,273 @@ $E_6$, and precisely $GH^2,EH^2,EGH$ for $E_8$, with the remaining
 coefficients as displayed.
 \end{proof}
 
-\section{Finite exact checks}
-\label{sec:cert}
+The $E_6$ term $F^2x^2/8$ recovers the first count of
+\eqref{eq:pair} after multiplication by $-2!$. The same
+chamber equation that left a choice for the quartic here
+determines each coefficient, even in degree fifteen for $E_8$.
 
-The proofs above are uniform in $r$ and $s$; the following finite calculations
-serve only as independent reproducibility checks.  Substitution in
-\eqref{eq:N} for every $2\le r,s\le40$ reproduces the ADE list and the
-trichotomy of Theorem~\ref{thm:firstwall}.  The absence assertion outside this
-finite range is supplied by Lemma~\ref{lem:bound}, not by enumeration.  The
-same calculation reproduces the first-wall data printed in
-Table~\ref{tab:census}, including the weight-zero/positive-weight distinction,
-and the bidegrees of the single-descendent critical graphs of
-Proposition~\ref{prop:descendent}.
-Finally, direct polynomial differentiation verifies Lemma~\ref{lem:hamvf}
-for $0\le k_1,k_2\le4$ and identity~\eqref{eq:bracketid}, componentwise, for
-symbolic $k$ and $l$.  For Section~\ref{sec:simple}, grouping labelled
-partitions by the block containing the first label reproduces all
-exceptional coefficients and the type $A$ formula for $2\le s\le18$.
+\subsection*{Checks on the formulas}\label{sec:cert}
+An independent summation of labelled partitions by the block
+containing the first label gives all the coefficients above for
+$D_4,E_6,E_8$ and the type $A$ formula for $2\le s\le18$.
+Enumeration using \eqref{eq:N} recovers Table~\ref{tab:census},
+the first primary sizes and the single-descendent bidegrees
+for $2\le r,s\le40$. The uniform conclusions follow from
+\eqref{eq:bound}--\eqref{eq:maxN} and \eqref{eq:desc}.
 
-\section*{Concluding remarks and open directions}
-\addcontentsline{toc}{section}{Concluding remarks and open directions}
+\subsection*{Two questions}
+The primary potentials in this section are unfoldings in flat
+coordinates by \cite[Theorem~0.3]{GKT}. Can one explain the three
+vanishing coefficients in each of types $E_6$ and $E_8$ directly
+from the root system and its flat structure
+\cite{Saito83,NoumiYamada98}?
 
-The companion paper \cite{companion} factors the wall-crossing
-automorphisms in slope order.  Two questions remain.
-\begin{enumerate}
-\item \emph{Coxeter data.}  The primary potentials in
-Section~\ref{sec:simple} are unfoldings in flat coordinates by
-\cite[Theorem~0.3]{GKT}.  The $D_4$ case is also computed in
-\cite[Example~4.2.3]{Maher}.  It would be interesting to interpret
-the vanishing coefficients for $E_6,E_8$ directly in terms of the
-root systems and the classical flat structures
-\cite{Saito83,NoumiYamada98}.
-\item \emph{The parabolic boundary.} Proposition~\ref{prop:parabolic} pins the
-first wall of the parabolic pairs to the torus vector field. What remains is
-the analytic side: these are the simple elliptic singularities
-$\widetilde E_{7},\widetilde E_{8}$, whose flat structure along the marginal
-deformation is governed by modular forms rather than polynomials
-\cite[\S4.2.2]{Maher}.  Maher studies the action of the torus vector field on
-the modular potential on the B-model side \cite[Example~5.2.12]{Maher};
-identifying the corresponding action on the open FJRW invariants, beyond the
-$x^{4}+y^{4}$ jumping of \cite[Example~4.9]{GKTsurvey}, is the first
-transcendental case of the theory.
-\end{enumerate}
+At charge one we know exactly which powers of the marginal
+parameter can act. How does their action on the disk counts
+compare with the action on the modular functions in the elliptic
+potentials studied by Maher \cite[\S4.2.2 and Example~5.2.12]{Maher}?
+The quartic jump of \cite[Example~4.9]{GKTsurvey} gives a first
+example of the change on disks.
+
+\appendix
+\section{Symmetry in the geometric realization}\label{sec:geometry}
+
+The numerical induction in Proposition~\ref{prop:reduction} needs
+the symmetric realization assertion of \cite[Corollary~5.14]{GKT}.
+Here we explain how to impose equivariance in the primary
+construction of \cite[Theorem~5.13]{GKT}, using its geometric
+extension, positivity and top boundary calculations. We then
+describe the additional compatibility in the descendent case.
+
+Let $\Pi$ be the group of twist-preserving permutations of $I$.
+We use weighted unions of branches \cite[Definition~2.19]{GKT}.
+As the two-component example in Section~\ref{sec:count} shows,
+averaging a family after assembly need not commute with the
+external sum. We use the averaging in
+\cite[Observation~3.44]{GKT} on connected extensions whose
+prescribed face values are already equivariant.
+
+\subsection{Assembling the primary face values} Start with the unmarked family of
+\cite[Theorems~3.29 and~5.1]{GKT}. Proceed in the order of the proof of
+\cite[Theorem~5.13]{GKT}. For primary data the order of smooth connected types is
+lexicographic in
+\[
+ \bigl(|J|,\ s c_1+r c_2+(r+s)c_{12},\ -c_{12}\bigr),
+\]
+where $c_1,c_2,c_{12}$ count the three types of boundary tails
+with alternations $(1,0),(0,1),(1,1)$. In particular the last
+entry puts the type with more fully twisted tails first in an
+exchange. On a face obtained by detaching a
+boundary edge, the constituents prescribing the section precede
+the type under construction by \cite[(5.48)--(5.49)]{GKT}.
+On disconnected types take the external sum, and on the prescribed
+strata take its pullback from the detached base. These operations
+commute with relabelling and agree under further detachment
+\cite[Observations~3.8, 3.9 and~3.11]{GKT}.
+
+Contracted boundaries require a separate prescription
+\cite[Definition~1.56 and proof of Lemma~3.40]{GKT}. The graph records a contracted boundary by a distinguished
+internal tail, called an anchor. By
+\cite[Definition~1.37(3)]{GKT} a connected component with an open
+vertex has no anchor. Thus on a connected disk this face has no
+corner with a boundary-edge face.
+On all contracted faces of an orbit representative use the restrictions
+of a single special canonical family from \cite[Theorem~3.29]{GKT},
+taking the equal-weight union over the stabilizer of the parent.
+These restrictions are positive at the contraction and hence have
+no zeros. Use their restrictions also on deeper internal strata.
+Likewise on an edge face with additional internal nodes restrict the
+assembled face values, compatibly by \cite[Observation~3.8]{GKT}.
+Here the positivity test on a boundary interval in
+\cite[Definitions~1.57(3) and~3.18(3)]{GKT} concerns open vertices.
+Contracted nodes have the separate positivity condition of
+Definition~3.18(1) there.
+
+For primary data the resulting face sections are the data of
+\cite[Lemma~5.15 and Remark~5.16]{GKT}. On a pure boundary-edge face
+with smooth factors, transversality follows from independence of
+the factors and the submersion to the base on that stratum.
+For strata with additional internal nodes we use the geometric
+extension input of the cited induction. Transversality on a
+further stratum does not follow from restriction alone.
+The positivity conditions on these data are those of the induction
+following (5.49) there.
+
+\subsection{Averaging a connected extension}
+For a representative of a connected orbit let
+$H\subseteq\Pi$ stabilize the type. Given a
+transverse canonical extension of the prescribed data, take the
+equal-weight union of its $H$-translates. As the boundary data are
+$H$-invariant, all prescribed restrictions are unchanged
+by \cite[(2.17)]{GKT}. No averaging of products on a new
+boundary is involved. Transversality holds branchwise. For the interval
+condition of \cite[Definition~3.18(2)]{GKT} one must choose
+common intervals as well as a common neighborhood. At the point
+of the deleted stratum choose shorter intervals through the
+specified half-nodes inside all the finitely many translated
+intervals. Extend their endpoints locally in smooth arcs away
+from the nodes. Shrinking the neighborhood preserves containment
+in every translated interval family
+\cite[Definitions~3.15--3.17]{GKT}. The branchwise positivity
+conditions therefore persist. The resulting section transports unambiguously to the orbit. Internal relabelling
+preserves the relative orientation by
+\cite[Lemmas~2.46(2), 2.48(2), Definition~2.52 and
+Proposition~2.53(1),(3)]{GKT}, using unlabelled boundary markings.
+Thus the provisional
+counts are symmetric.
+
+\subsection{Prescribing the primary counts}
+Suppose the counts on proper subsets of $J$ are correct. Complete
+a provisional primary family on $J$ before adjusting its counts.
+It satisfies the primary chamber equations. Indeed for a family
+of Witten multisections alone \cite[Definition~3.22]{GKT}, compare
+it to the primary part of a full special family from
+\cite[Theorem~3.29]{GKT}. The fixed-degree comparison in the proof
+of \cite[Theorem~5.4]{GKT}, including Lemma~3.40 there, uses only
+the restrictions of that degree vector to subsets. At degree zero
+these are all primary. Thus the chamber values are those of the
+special family, given by \cite[Corollary~5.11]{GKT}.
+
+For $N<0$ there is nothing to prescribe. Otherwise subtract
+\eqref{eq:row} for the provisional and desired systems. Since
+the proper subsets agree, their difference lies in $\ker L$.
+For $N=0$ the count already agrees.
+
+For $1\le p\le N$ the critical type has boundary counts
+$(u,v)=(A_{p-1}+1,B_p+1)$. By the top boundary calculation
+\cite[(5.52)--(5.54)]{GKT}, an interior change on this type of
+signed homotopy count $h$ changes the two adjacent invariant values
+by
+\[
+             \pm h(su,-rv)
+\]
+in positions $p-1,p$, with an overall sign fixed by orientation.
+These are precisely the directions in \eqref{eq:vector}, up to
+sign and the common normalization from \eqref{eq:potential}.
+In particular $L_p/L_{p-1}=su/(rv)$, and the $N$ vectors span the
+kernel by the same independence argument.
+Their entries are rational, so the required counts $h$ are rational.
+They agree under relabelling by uniqueness and orientation invariance.
+
+To realize $h$, the critical section has no zero by transversality.
+Use the local construction of \cite[Lemma~5.17]{GKT} on a ball in
+the smooth interior. Such a ball can be chosen with trivial isotropy.
+Here $J$ is nonempty, $u,v\ge1$ and the dimension is $u+v+2|J|-3>0$.
+A generic disk with a fixed interior marking admits no rotation
+preserving the boundary markings and their types. With just two tails
+the types are distinguished by their alternations, even when
+an exponent is two \cite[\S2.4 and Notation~2.27]{GKT}. The graded lift
+has trivial automorphism group by \cite[Proposition~1.26]{GKT}.
+Orient the ball and the bundle there compatibly with the relative
+orientation. In a smaller ball split a local branch of weight
+$\lambda$ into $M$ equal copies. In a frame straightening the
+branch change one copy by a map to the unit sphere constant near
+the boundary. Choose $M$ so that $Mh/\lambda$ is integral and
+use this signed degree. By the local degree calculation in the
+proof of the cited lemma, with time first as in
+\cite[Remark~2.23]{GKT}, this gives weighted count $h$.
+
+Take the equal-weight union of the stabilizer translates of this
+homotopy. Its start is the given invariant multisection, its end is
+nonvanishing, and it is constant off a compact interior set.
+Transversality holds branchwise. Every translate has count $h$, so
+the weighted count is still $h$ by \cite[(2.18)--(2.19)]{GKT}. Transport
+to the orbit and reassemble and reextend the affected types as above.
+By the ordering argument following \cite[(5.51)]{GKT} the only
+affected balanced counts at this stage are the two adjacent ones.
+The proper subsets stay fixed, and at the current
+size the corrections for different label sets are independent.
+Induction gives the prescribed primary counts.
+
+\subsection{The cotangent lines}
+With descendents the stabilizer must also preserve the degree
+vector. The complex cotangent factors carry their natural
+orientations \cite[Observation~2.15(iii)]{GKT}. The extra issue
+is the simultaneous pullback requirement in
+\cite[Definition~3.24, (3.6)]{GKT}. For a fixed marking $i$,
+one section on the stable open vertex must serve on every
+boundary stratum using that vertex, including those arising in
+later assemblies. For example,
+suppose a sphere bubbles off one of the disks on a boundary-edge
+face and $i$ remains on a stable open vertex. The projection to
+$L_i$ there must be pulled back from that vertex, independently
+of the sphere modulus. Before gluing, this bubbling can be an
+interior stratum of the disk \cite[Definition~3.3]{GKT}. Transversality and strong positivity
+in Lemma~5.15 alone would not impose this condition.
+
+The map $\Phi_{\Lambda,i}$ detaches all edges, forgets
+nonalternating boundary tails and projects to the vertex carrying
+$i$ \cite[Definition~3.10]{GKT}. Given compatible vertex sections,
+both pullback by this map and projection to $L_i$ commute with
+weighted union.
+Relabelling carries each vertex section to one on the relabelled
+vertex. Averaging these sections with the same weights therefore
+preserves (3.6) simultaneously on all strata with that vertex.
+This preserves supplied compatible sections. It does not
+construct simultaneous extensions for all future types. For existence of a realizing family we invoke the
+finite-label equality in Lemma~\ref{lem:equivariant} directly.
+
+\section{The Hamiltonian bracket}\label{sec:bracket}
+
+For two critical disks take the exponent vectors of $H_k$ and
+$H_l$, each recording the boundary counts on one disk. The negative
+of their determinant is the structure constant of the bracket.
+The choice of area form determines the bidegree in
+which the result lies.
+
+\begin{proposition}\label{prop:ham}
+For the form $\omega=dx\wedge dy$ use $\iota_{X_H}\omega=dH$
+and $\{H,K\}=X_H(K)$. Then for $k,l\in\ZZ_{\ge0}^2$,
+\begin{equation}\label{eq:bracketid}
+ [X_k,X_l]=
+ \big((k_2+1)(l_1+1)-(k_1+1)(l_2+1)\big)X_{k+l}.
+\end{equation}
+Grading $H_k$ by $k$, the map $H_k\mapsto X_k$ identifies the
+Lie algebra spanned by the monomials divisible by $xy$ with its
+image. Over $A_{I,\mathrm{sym}}$ it identifies the closed rational
+span of the admissible $uH_k$ with $\widetilde{\gfrak}^{\,r,s}$.
+The positive-weight walls alone give the original algebra.
+The $(s,r)$-weighted degree of $H_k$ is $w+r+s$.
+\end{proposition}
+
+\begin{proof}
+Since $\mathcal L_{X_H}\omega=0$, Cartan's formula gives
+$\iota_{[X_H,X_K]}\omega=d(X_H K)$. Applying \eqref{eq:Xab} to
+$H_l$ gives the coefficient in \eqref{eq:bracketid} times
+$H_{k+l}$. In particular $[T,X_l]=(l_1-l_2)X_l$. The kernel of
+$H\mapsto X_H$ consists of constants in $x,y$, so it meets the
+stated span trivially. Each bidegree has only finitely many
+admissible coefficients. Thus the identification extends to the
+completion of \eqref{eq:enlargedgroup}. The degree formula follows
+from \eqref{eq:admissible}.
+\end{proof}
+
+For comparison, the tropical vertex algebra uses the logarithmic
+form $d\log x\wedge d\log y$ \cite{KS06,Gross10,GPS10}. Write
+$z^a=x^{a_1}y^{a_2}$. With our sign convention the two brackets are
+\[
+ \{z^a,z^b\}_{\log}=-\det(a,b)z^{a+b},\qquad
+ \{z^a,z^b\}_{\omega}=-\det(a,b)z^{a+b-(1,1)} .
+\]
+Thus the analogy in \cite[Remarks~0.8 and~4.20]{GKT} concerns
+the structure constants. The shift obstructs a graded
+identification with the logarithmic algebra graded by exponents.
+For $(r,s)=(4,6)$ take one label of twist $(2,3)$ and three of
+twist $(2,4)$. The first walls of Table~\ref{tab:census} give
+\[
+        t_{2,3,0}t_{2,4,0}X_{(0,1)},\qquad
+        t_{2,4,0}^2X_{(0,2)} .
+\]
+Their bracket is nonzero since the product of coefficients survives
+and the determinant of $(1,2),(1,3)$ is one. In the logarithmic
+algebra the degrees $(0,1),(0,2)$ are parallel and commute.
+
+The companion paper \cite{companion} groups the automorphisms by
+the rays through $k+(1,1)$ and factors their products in slope
+order. Its examples include the first positive-weight primary
+walls of $x^5+y^5$. That construction is independent of the
+proofs here. For a question about tropical moduli of disks see
+\cite[\S6]{GKTsurvey}.
 
 \begin{thebibliography}{GKT26}
 
@@ -1328,10 +1323,15 @@ disks}, J.\ Differential Geom.\ \textbf{128} (2024), no.~1, 1--75. arXiv:1809.02
 \emph{The Witten equation, mirror symmetry, and quantum singularity theory},
 Ann.\ of Math.\ \textbf{178} (2013), no.~1, 1--106. arXiv:0712.4021.
 
+\bibitem[Gro10]{Gross10} M.~Gross,
+\emph{Mirror symmetry for $\mathbb{P}^{2}$ and tropical geometry},
+Adv.\ Math.\ \textbf{224} (2010), no.~1, 169--245. arXiv:0903.1378.
+
 \bibitem[GKT22]{GKT} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
 \emph{Open FJRW theory and mirror symmetry},
-Geom.~Topol.~\textbf{30} (2026), no.~8, 2779--2960; doi:10.2140/gt.2026.30.2779;
-arXiv:2203.02435v3 (2022; revised 2026).
+Geom.~Topol.~\textbf{30} (2026), no.~8, 2779--2960.
+\href{https://doi.org/10.2140/gt.2026.30.2779}{doi:10.2140/gt.2026.30.2779}.
+We cite \href{https://arxiv.org/abs/2203.02435v3}{arXiv:2203.02435v3}.
 
 \bibitem[GKT26]{GKTsurvey} M.~Gross, T.~L.~Kelly, R.~J.~Tessler,
 \emph{Open enumerative geometries for Landau--Ginzburg models},
@@ -1340,10 +1340,6 @@ arXiv:2602.12707v1 (2026).
 \bibitem[GPS10]{GPS10} M.~Gross, R.~Pandharipande, B.~Siebert,
 \emph{The tropical vertex}, Duke Math.\ J.\ \textbf{153} (2010), no.~2, 297--362.
 arXiv:0902.0779.
-
-\bibitem[Gro10]{Gross10} M.~Gross,
-\emph{Mirror symmetry for $\mathbb{P}^{2}$ and tropical geometry},
-Adv.\ Math.\ \textbf{224} (2010), no.~1, 169--245. arXiv:0903.1378.
 
 \bibitem[KS06]{KS06} M.~Kontsevich, Y.~Soibelman,
 \emph{Affine structures and non-Archimedean analytic spaces},
@@ -1371,11 +1367,8 @@ Publ.\ Res.\ Inst.\ Math.\ Sci.\ \textbf{19} (1983), no.~3, 1231--1264.
 \bibitem[Wue26]{companion} B.~J.~Wuebben,
 \emph{Slope-ordered factorization of wall-crossing in two-variable open FJRW
 theory},
-preprint (2026), \href{https://doi.org/10.5281/zenodo.23643214}{doi:10.5281/zenodo.23643214}.
+preprint, version 3 (2026), \href{https://doi.org/10.5281/zenodo.23643214}{doi:10.5281/zenodo.23643214}.
 
 \end{thebibliography}
-
-\bigskip
-\noindent{\sc Bernd Johannes Wuebben, New York, NY,} \texttt{wuebben@gmail.com}
 
 \end{document}
