@@ -1,4 +1,4 @@
-"""Exact checks for the cubic labelled truncations of Proposition 5.5.
+"""Exact checks for the cubic labelled truncations of Proposition 8.4.
 
 The four cases distribute three distinct descendent-one labels over the two
 standard singleton twists alpha=(1,0) and beta=(0,1).  For each case the
@@ -332,7 +332,7 @@ def run_case(name, labels):
     scattering_full = scattering[full_mask]
     residual_full = scattering_full - gkt_full[k]
 
-    # Singleton and pair supports recover Proposition 5.3 inside every
+    # Singleton and pair supports recover Proposition 2.1 inside every
     # three-label truncation: the chords agree with the GKT singleton factors,
     # a mixed pair has scattering -3/4 and GKT transition factor 1/4 (residual -1), and
     # a same-twist pair has no wall.
@@ -416,7 +416,7 @@ for case in cases:
 
 # Polarizing the unlabelled cubic coefficients a_(2,1)=a_(1,2)=-3/8 of the
 # increasing-slope factorization (the negatives of the coefficients 3/8 of
-# Proposition 3.5) into two distinct labels of the repeated type multiplies
+# Proposition 5.5) into two distinct labels of the repeated type multiplies
 # them by 2!*1! = 2.  The mixed residuals are symmetric under alpha<->beta.
 assert expected["alpha^2 beta"]["scattering"] == 2 * (-QQ(3) / 8)
 assert expected["alpha beta^2"]["scattering"] == 2 * (-QQ(3) / 8)

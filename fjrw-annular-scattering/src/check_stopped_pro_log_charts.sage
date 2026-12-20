@@ -1,11 +1,11 @@
-"""Exact checks of root data used in Sections 2 to 4.
+"""Exact checks of root data used in Sections 4, 5 and 7.
 
 Checks the factorization of the fourth-root equation at the nodal values of the B-slab, the
-line weights <N_V, kappa> of the lifted slab maps (Section 3), the root-free
-form of the transported slab radicands used in Section 4 (the exponent of
+line weights <N_V, kappa> of the lifted slab maps (Section 5), the root-free
+form of the transported slab radicands used in Section 7 (the exponent of
 g_V met by a character z^(2m), m in the parity sublattice, is divisible by
 four), and the trivial action of the two boundary holonomies on the residue
-lattice (Z/4)^2 (Section 3).
+lattice (Z/4)^2 (Section 5).
 
 Usage: sage check_stopped_pro_log_charts.sage
 """

@@ -1,14 +1,54 @@
-\section{The annular affine manifold and its coefficient system}
+\section{From the two Hamiltonians to the affine annulus}
 \label{sec:affine-kummer}
 
-\subsection{The quartic degeneration}
+In Figure~\ref{fig:two-paths} the first chord carries the flow
+of $-t_1x^2y/2$. To place this flow on an affine disk we must
+specify both a character for $x^2y$ and a direction for the
+chord. The distinction is visible already in the coordinates
+of the figure. The chord has direction $(-4,3)$, whereas the
+monomial has exponent $(2,1)$.
+
+Assign $x^4$ and $y^4$ to the primitive rays $v_X,v_Y$ of
+the two coordinate divisors. Then $x^2y$ must have exponent
+$(2v_X+v_Y)/4$. What does it take to carry its Hamiltonian
+field around the disk? Each step requires more information
+than the preceding one.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X
+ >{\raggedright\arraybackslash}X@{}}
+\toprule
+What happens to $x^2y$ & Construction \\
+\midrule
+Its exponent is fractional. &
+Enlarge the character lattice (Section~\ref{subsec:exponent-lattices}).\\[2pt]
+Two local monodromies move this lattice. &
+Pass to the branched double cover (Section~\ref{subsec:parity-cover}).\\[2pt]
+The changes of chart also multiply characters by roots of functions. &
+Adjoin the roots along each path (Sections~\ref{subsec:kummer-charts}
+and~\ref{subsec:root-orbit}).\\[2pt]
+The chosen core loop changes the area form $dx\wedge dy$. &
+Record its multiplier in a line bundle and transport the Jacobi
+bracket (Section~\ref{subsec:volume-line}).\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The first two steps explain the annulus. The last two
+distinguish transport of the field from a calculation with
+exponents alone.
+
+\subsection{The quartic degeneration}\label{subsec:intro-notation}
+We use the affine disk of Carl--Pumperla--Siebert (CPS).
+Its polygon and the fan that supplies the exponents lie in
+dual planes. Our notation for exponents follows
+\cite{grosspandharipandesiebert2010}.
 
 Let $M=\ZZ^2$ be the lattice of the fan of $\PP(1,1,2)$, with primitive
 ray generators
 \[
  v_X=(1,0),\qquad v_Y=(-1,-2),\qquad v_Z=(0,1).
 \]
-This is the lattice called $N$ in toric geometry;
+Thus $(2v_X+v_Y)/4=(1/4,-1/2)$ lies outside $M$.
+The fan lattice $M$ is called $N$ in toric geometry.
 Appendix~\ref{app:notation} compares the two conventions.  The torus of
 $\PP(1,1,2)$ has character lattice
 $M^\vee=\operatorname{Hom}(M,\ZZ)$, and we write $(s_1,s_2)$ for the
@@ -24,7 +64,10 @@ $\Delta^\vee\subset M\otimes\RR$ are
 The edge $[v_Y,v_X]$ has lattice length two and midpoint
 $m_*=(0,-1)\in M$.  This is the unique non-basic edge of $\Delta^\vee$.
 
-Consider the marginal quartic pencil
+The bounded cell of the dual intersection complex is
+$\Delta^\vee$. Its long edge will carry the parameter of the
+marginal deformation. To see the relation with the quartic,
+consider the pencil
 \begin{equation}\label{eq:quartic-pencil}
  E_s=\{X^4+Y^4+Z^2+sX^2Y^2=0\}\subset\PP(1,1,2)
 \end{equation}
@@ -39,9 +82,9 @@ $s-1/(4\eta^2)$.  At $\eta=0$ the fiber is the toric boundary.
 \begin{proposition}\label{prop:coherent-degeneration}
 The family \eqref{eq:toric-degeneration} is a relative anticanonical section
 of the coherent Mumford degeneration associated with the star subdivision of
-$\Delta$ at the origin.  Its logarithmic smoothing charts are semistable on
-the canonical stack.  At the coarse $A_1$ point the smoothing is Kummer of
-index two.
+$\Delta$ at the origin.  Near the special fiber its logarithmic smoothing charts are
+semistable on the canonical stack. At the coarse $A_1$ point
+the smoothing has thickness two.
 \end{proposition}
 
 \begin{proof}
@@ -55,7 +98,27 @@ The lattice points of $\Delta$ index the anticanonical Cox monomials by
 The five terms in \eqref{eq:toric-degeneration} correspond to the origin and
 the four boundary points indexing $X^4,Y^4,Z^2,X^2Y^2$.  Assigning height
 zero to the origin and height one to the boundary gives the star
-subdivision, hence the stated coherent degeneration.
+subdivision. To identify the family also at $\eta=0$, write
+$s_0=XYZ$, write $s_m$ for the boundary monomials and put
+$H=X^4+Y^4+Z^2+sX^2Y^2$. In the projective model of the coherent
+degeneration the general fiber has coordinates $[s_0:(\eta s_m)_m]$.
+On $s_0+\eta H=0$ the map extends as $[-H:(s_m)_m]$ since
+$X^4,Y^4,Z^2$ have no common zero. Conversely, on the hyperplane
+given by the first coordinate plus the linear form for $H$, multiply
+the first coordinate by $\eta$. This is defined everywhere on the
+section and gives the inverse, using the anticanonical embedding
+of $\PP(1,1,2)$. Indeed the section contains no component of the
+reduced special fiber since the coefficient at the origin is
+nonzero on every cell. Thus the Cartier section is flat at zero
+and is the closure of its general fiber.
+
+In the epigraph the side facets have primitive normals $(v,0)$
+and constant $-1$, while the lower facets have primitive normals
+$(v,1)$ and constant zero, for the primitive inward normals $v$
+of $\Delta$. The polarization therefore differs from the toric
+anticanonical divisor by the vertical sum, which is principal,
+cut out by $\eta$. The base is the affine line, so this gives
+the relative anticanonical class.
 
 On $Y\ne0$, with $x=X/Y$ and $z=Z/Y^2$, the point $x=z=0$ is a node of
 the toric boundary at a smooth point of $\PP(1,1,2)$, and near it the family
@@ -71,46 +134,58 @@ $\xi_0=x^2$, $\xi_1=xy$, $\xi_2=y^2$; since $\xi_0\xi_2=\xi_1^2$,
 eliminating $\xi_1$ gives $\xi_0\xi_2=\eta^2$ up to a unit.
 \end{proof}
 
-Let $\rho$ be the edge $[v_Y,v_X]$ of $\Delta^\vee$, the slab of lattice
-length two.  It is an edge of the dual intersection complex, the
-discrete Legendre transform of the CPS complex
-(Section~\ref{subsec:intro-notation}), in $M\otimes\RR$; the transform matches it with the edge of the star
-subdivision of $\Delta$ from the origin to the vertex $(-1,1)$
-(Section~\ref{subsec:exponent-lattices}), which carries the singular point
-$B$ of Section~\ref{subsec:parity-cover}.  Let $u$ denote the primitive
-character along $\rho$.  The slab function of $\rho$ may be written $f_\rho=1+a_\rho z^u+z^{2u}$, with a
-free coefficient $a_\rho$, the \emph{slab parameter}.  The associated curve is
-compared with
-\eqref{eq:quartic-pencil} by
+At the last node the index-two Kummer inclusion is
+$\{(i,j)\in\NN^2:i\equiv j\bmod 2\}\subset\NN^2$ on passing to
+the stack chart. The map from the base monoid has rank-one
+cokernel on groups. We use the affine disk of
+\cite[Construction~7.2]{carletal2024} separately on the same
+polygon. The calculation of the anticanonical section does not
+identify all the logarithmic data of a degeneration of pairs.
+
+The edge $\rho=[v_Y,v_X]$ of $\Delta^\vee$ is the slab of
+lattice length two. Under the discrete Legendre transform it
+corresponds to the segment in $\Delta$ from the origin to
+$(-1,1)$. The midpoint of that segment is the singular point
+$B$ of Section~\ref{subsec:parity-cover}. With $u$ a primitive
+character along $\rho$, the slab function may be written
+$f_\rho=1+a_\rho z^u+z^{2u}$. We call its free coefficient
+$a_\rho$ the \emph{slab parameter} \cite[\S8.1]{carletal2024}.
+It is related to the parameter of \eqref{eq:quartic-pencil} by
 \begin{equation}\label{eq:curve-mirror-map}
  s^2=\frac{4a_\rho^2}{a_\rho^2-4},
  \qquad a_\rho^2=\frac{4s^2}{s^2-4}.
 \end{equation}
-Indeed, write $U=z^{v_X}$ and $V=z^{v_Z}$ for the coordinates of the torus
-$\Spec\Bbbk[M]$, in which the Landau--Ginzburg Laurent polynomial on the
-side of the CPS complex is $U+V+a_\rho V^{-1}+U^{-1}V^{-2}$
-(Section~\ref{subsec:exponent-lattices}).  Eliminating $U$ from
-$U+V+a_\rho V^{-1}+U^{-1}V^{-2}=0$ gives
-$Y^2=(V^2+a_\rho)^2-4$, and rescaling by a square root of $a_\rho^2-4$ gives the
-quartic.  Equation~\eqref{eq:curve-mirror-map} is a comparison of the
-anticanonical curves.  At the two values $a_\rho=\pm2$ the slab function
-$f_\rho=(1\pm z^u)^2$ is a square, the curve $Y^2=(V^2+a_\rho)^2-4$ acquires a
-node, and \eqref{eq:curve-mirror-map} gives $s=\infty$.  We call these
+Indeed, write $U=z^{v_X}$ and $V=z^{v_Z}$ on the dual torus
+$\Spec\Bbbk[M]$. The exponents $v_X,v_Z,m_*,v_Y$ give the curve
+\[
+             U+V+a_\rho V^{-1}+U^{-1}V^{-2}=0 .
+\]
+This is a quadratic in $UV$. Completing the square gives
+$R^2=(V^2+a_\rho)^2-4$ with $R=2UV+V^2+a_\rho$.
+For $D=a_\rho^2-4\ne0$ take $V=D^{1/4}X$ and $R=\sqrt{-D}\,Z$.
+This gives $X^4+2a_\rho X^2/\sqrt D+1+Z^2=0$.
+The square-root choices explain \eqref{eq:curve-mirror-map}.
+For $a_\rho=\pm2$ the slab function is a square. The completed
+double cover has a node at $V=R=0$, outside the initial torus.
+Here $s=\infty$ refers only to a parameter limit. We call these
 values the \emph{nodal values} of the slab parameter.
 
 \subsection{Exponent lattices and the placement of walls}
 \label{subsec:exponent-lattices}
 
-Let $\ZZ^2_{x,y}=\ZZ e_1\oplus\ZZ e_2$ be the lattice of bidegrees of Laurent
-monomials in the variables of $W=x^4+y^4$.  We write its elements as pairs
-$(a,b)$ and read $(a,b)$ as the exponent of $x^ay^b$.  Bidegrees count
-boundary markings: for the GKT potentials and generators recalled in
-Section~\ref{subsec:gkt-recollections}, the bidegree of the monomial attached
-to a disk graph, a monomial $x^{k_1}y^{k_2}$ of a potential or the
-Hamiltonian function $x^{k_1+1}y^{k_2+1}$ of a critical generator $X_k$, is
-the pair
-of numbers of boundary tails of twists $(2,0)$ and $(0,2)$ on the graph.  The
-coordinate divisors give
+To recover the two chords of Figure~\ref{fig:two-paths},
+start with a monomial $x^ay^b$ and its bidegree
+$q=(a,b)\in\ZZ^2_{x,y}=\ZZ e_1\oplus\ZZ e_2$.
+In the disk interpretation the entries count boundary tails of
+twists $(2,0)$ and $(0,2)$, respectively. For a term of the
+potential we use the exponent of $x^{k_1}y^{k_2}$. For a
+critical generator $X_k$ we use the exponent of its
+Hamiltonian $x^{k_1+1}y^{k_2+1}$
+(Section~\ref{subsec:gkt-recollections}).
+
+\emph{Drawing the chord.}
+Send $e_1,e_2$ to the rays $v_X,v_Y$ of the coordinate divisors.
+The resulting map is
 \begin{equation}\label{eq:iota}
  \iota:\ZZ^2_{x,y}\longrightarrow M,
  \qquad
@@ -142,68 +217,69 @@ The Landau--Ginzburg variables enter through the linear map
  \qquad \widetilde M=F(\ZZ^2_{x,y})\supset M,
  \qquad [\widetilde M:M]=8,
 \end{equation}
-and the dictionary $x^ay^b\mapsto z^{F(a,b)}$.  The map $F$ is the unique
-linear map sending the exponents $(4,0)$ and $(0,4)$ of the two monomials of
-$W$ to the primitive ray generators $v_X$ and $v_Y$ of the coordinate divisors $\{X=0\}$ and
-$\{Y=0\}$; the factor $\frac14$ is the reciprocal of the degree of $W$, that
-is, the common weight of $x$ and $y$.  The dictionary sends
-$x^4$, $y^4$, $x^2y^2$ and $xy$ to $z^{v_X}$, $z^{v_Y}$, $z^{m_*}$ and
-$z^{F(1,1)}$.  Thus $\widetilde M$ is, under the dictionary, the lattice of
-exponents of Laurent monomials in $x$ and $y$, while the fan lattice $M$ is the character lattice
-of the dual torus $\Spec\Bbbk[M]$, on which the Laurent polynomial
-$U+V+a_\rho V^{-1}+U^{-1}V^{-2}$ above and the slab functions live.  As for the
-Landau--Ginzburg mirror of a toric variety, whose monomials have the rays of
-the fan as exponents, the exponents of slab functions, wall functions and
-derivations are tangent vectors of the dual intersection complex, in $M$
-and $\widetilde M$, while
-\eqref{eq:toric-degeneration} is written on the torus of $\PP(1,1,2)$, with
-character lattice $M^\vee$.  The character
-of $x^ay^b$ lies in $M$ exactly when $b$ is even and $a\equiv b\pmod4$.  In
-particular $4\widetilde M=\iota(\ZZ^2_{x,y})$ has index two in $M$.
+with $x^ay^b\mapsto z^{F(a,b)}$. Indeed, $F(4,0)=v_X$ and
+$F(0,4)=v_Y$ uniquely determine the linear map $F$. The same
+two rays that give the chord through the cofactor of $\iota$
+therefore give its Hamiltonian character through $\iota/4$.
 
-\emph{The dictionary.}  The assignment of exponents is motivated by
-substituting the weight-one Cox coordinates $X,Y$ for $x,y$ in
-the Fermat polynomial. Adding $Z^2$ then gives the pencil
-\eqref{eq:quartic-pencil} at $s=0$, and $x^2y^2$ gives its
-deformation direction $X^2Y^2$. In the character ring $x,y$
-denote $z^{F(1,0)},z^{F(0,1)}$, respectively. The third ray $v_Z$ corresponds to the
-suspension variable. Multiplicativity forces the extension from
-$x^4,y^4$ to all Laurent monomials since their two exponents span
-$\ZZ^2_{x,y}\otimes\QQ$. On the side of the CPS complex, the characters of
-$M$ are the exponents of the slab functions and of the Laurent polynomial
-$U+V+a_\rho V^{-1}+U^{-1}V^{-2}$ above.  In the coordinates $U=z^{v_X}$ and
-$V=z^{v_Z}$ of the torus $\Spec\Bbbk[M]$, its monomials $U$,
-$U^{-1}V^{-2}$ and $V$ have the three rays $v_X$, $v_Y$ and $v_Z$ of the fan
-as exponents, and $V^{-1}$ has the midpoint $m_*$ of the non-basic edge.  The
-dictionary sends $x^4$, $y^4$ and $x^2y^2$ to $U$, $U^{-1}V^{-2}$ and
-$V^{-1}$.  The coefficient of $V^{-1}$ is the slab parameter $a_\rho$, which is
-related to the marginal parameter $s$ by \eqref{eq:curve-mirror-map}, and the
-remaining monomial $V$ has as exponent the ray $v_Z$ of the divisor of the
-suspension variable.
+Here are the three Hamiltonian monomials of
+Figure~\ref{fig:two-paths}. In the last column
+we use the positive horizontal crossing convention.
+\[
+\begin{array}{c|c|c|c|c}
+  &q & F(q)\ \text{in }M\otimes\QQ
+     & Lq\ \text{in the disk} & (Lq)^\perp\\ \hline
+ x^2y   &(2,1)&(1/4,-1/2)&(-4,3)&(3,4)\\
+ xy^2   &(1,2)&(-1/4,-1)&(-2,3)&(3,2)\\
+ x^2y^2 &(2,2)&(0,-1)&(-4,4)&(4,4)
+\end{array}
+\]
+The last row gives the diagonal ray, with normal proportional
+to $(1,1)$. The two chord normals thus recover the linear
+forms $3s_1+4s_2$ and $3s_1+2s_2$ of the original example.
+The diagonal character already belongs to $M$. Both incoming
+characters lie outside it.
 
-\emph{Coordinates.}  The map $F$ is an isomorphism of
-$\ZZ^2_{x,y}$ onto $\widetilde M$, and we give $\widetilde M$ the coordinates
-it transports.  The \emph{$F$-coordinates} of $m\in\widetilde M$ are the
-coordinates of $F^{-1}(m)\in \ZZ^2_{x,y}$, that is, the coordinates of $m$ in
-the basis $F(1,0),F(0,1)$; the character of $x^ay^b$ has $F$-coordinates
-$(a,b)$, and we write $z^{(a,b)}$ for $z^{F(a,b)}$.  Dually, the
-$F$-coordinates of $n\in M^\vee\otimes\QQ$, in particular of
-$n\in\widetilde M^\vee$, are the coordinates of $F^Tn$, that is, the
-coordinates of $n$ in the dual basis; the element with $F$-coordinates
-$(c,d)$ is $F^{-T}(c,d)$.  Throughout the paper, exponents of characters of
-$\widetilde M$, matrices acting on $\widetilde M$, and determinants of pairs
-of elements of $\widetilde M$ are written in $F$-coordinates.  In particular
-$\kappa=(1,1)$ is the exponent of $xy$, and with $z_1=z^{(1,0)}$ and
-$z_2=z^{(0,1)}$, the characters of $x$ and $y$, the form
-$z^\kappa\,d\log z_1\wedge d\log z_2$ of Section~\ref{sec:jacobi-theta}
-corresponds to $dx\wedge dy$.  Standard coordinates of
-$M\otimes\QQ$ are used only for elements of $M$
-and for values such as $F(2,1)=(\frac14,-\frac12)$.  In passages that use
-them, an element of $\widetilde M$ with $F$-coordinates $(a,b)$ is written
-$F(a,b)$, never as a bare pair.  Pairs describing points and directions in
-the plane $M^\vee\otimes\RR$ of $\Delta$ are in the coordinates $(s_1,s_2)$
-of \eqref{eq:polygons} and are marked as such, as are $F$-coordinates of
-elements of $M^\vee\otimes\QQ$.
+\emph{Reading the exponents.}
+The toric degeneration \eqref{eq:toric-degeneration} is written
+on the torus of $\PP(1,1,2)$ with character lattice $M^\vee$.
+On the dual torus the character lattice is $M$. In the
+coordinates $U,V$ of Section~\ref{subsec:intro-notation},
+\[
+ x^4\longmapsto U,\qquad y^4\longmapsto U^{-1}V^{-2},
+ \qquad x^2y^2\longmapsto V^{-1}.
+\]
+The last exponent is $m_*$, the midpoint of the long edge,
+and the coefficient of $V^{-1}$ is $a_\rho$ in the curve
+above. This explains the appearance of the marginal direction
+$X^2Y^2$ of the quartic pencil. The remaining ray $v_Z$,
+with character $V$, corresponds to the suspension variable $Z$
+of weight two. The relation between the two parameters is
+\eqref{eq:curve-mirror-map}.
+
+Passing to $\widetilde M$ allows all Laurent monomials in $x,y$.
+By the matrix in \eqref{eq:iota}, $F(a,b)$ belongs to $M$
+exactly when $b$ is even and $a\equiv b\pmod4$. In particular
+$4\widetilde M=\iota(\ZZ^2_{x,y})$ has index two in $M$.
+
+\emph{Coordinates.}
+Use $F(1,0),F(0,1)$ as a basis of $\widetilde M$.
+Thus the \emph{$F$-coordinates} of $m$ are $F^{-1}m$, and
+those of a covector $n$ are $F^Tn$. For example, the first
+character in the table has standard coordinates
+$F(2,1)=(1/4,-1/2)$ and $F$-coordinates $(2,1)$.
+We write $z^{(a,b)}$ for $z^{F(a,b)}$ and use $F$-coordinates
+for matrices on $\widetilde M$ and for determinants of pairs
+of exponents. In standard coordinates we always display the
+map $F$ when converting a bidegree. Points and directions in
+the polygon retain their coordinates $(s_1,s_2)$.
+
+\emph{The exponent of the vector field.}
+There is one further distinction in the first row. The
+Hamiltonian $x^2y$ has bidegree $(2,1)$, but its vector field
+$x^2\partial_x-2xy\partial_y$ increases bidegrees by $(1,0)$.
+The difference $\kappa=(1,1)$ comes from writing
+$dx\wedge dy=xy\,d\log x\wedge d\log y$.
 
 Let $q=(q_1,q_2)\in\ZZ^2_{x,y}$, so that $q^\perp=(q_2,-q_1)$, and denote by
 $\partial_v$ the invariant logarithmic derivation in direction $v\in\ZZ^2$,
@@ -225,8 +301,7 @@ Consequently, in $F$-coordinates, where $\partial_v$ denotes the derivation
 of $\Bbbk[\widetilde M]$ in the direction $F^{-T}v$, the transported
 derivation \eqref{eq:transported-derivation} below is
 $z^{q-\kappa}\partial_{q^\perp}$.  This is the field $X^\kappa_q$ of
-\eqref{eq:shifted-Hamiltonian} and of the introduction, and we use the same
-notation for both.
+\eqref{eq:shifted-Hamiltonian}.
 
 \begin{proposition}\label{prop:integral-cofactor}
 Under the dictionary $x^ay^b\mapsto z^{F(a,b)}$, every logarithmic
@@ -251,42 +326,43 @@ $\langle\widetilde n_q,F(q)\rangle=\langle q^\perp,q\rangle=0$, the
 derivation annihilates $z^{F(q)}$.
 \end{proof}
 
-\emph{Wall directions.}  In the scattering diagrams of
-\cite{grosspandharipandesiebert2010,grossetal2016theta} exponents and wall
-supports lie in one real plane, and a wall is tangent to the exponent of its
-function.  Here the two lie on opposite sides of the discrete Legendre
-transform (Section~\ref{subsec:parity-cover}): the character $F(q)$ of the
-Hamiltonian function $x^{q_1}y^{q_2}$ of $X^\kappa_q$ lies in
-$\widetilde M\subset M\otimes\QQ$, the tangent space of the dual
-intersection complex, whereas cuts
-and wall supports are drawn in the plane $M^\vee\otimes\RR$ of $\Delta$,
-through its central vertex $O$, the origin.  A support rule must therefore
-carry exponents across the transform.  The transform matches each cell with a
-dual cell whose tangent space is the annihilator of its own: the segment from
-$O$ to a vertex $p$ of $\Delta$ (a \emph{star edge}) is matched with the edge
-$\Delta^\vee\cap\{\langle p,\cdot\rangle=-1\}$ of the polar polygon, which
-is parallel to the annihilator of $p$.  The singular points $A,B,C$ of
-Section~\ref{subsec:parity-cover} are the midpoints of the star edges, $B$ on
-the edge to $(-1,1)$, and each star edge is annihilated by the invariant
-character $\bar u_V$ of the monodromy about its singular point $V$
-(Appendix~\ref{app:calculations}).  If a support through $O$ is regarded as
-an edge of a refinement of the star subdivision, the same rule matches a wall
-tangent to $F(q)$ on the dual intersection complex with a support along the
-annihilator of $F(q)$, that is, along $\widetilde n_q=F^{-T}q^\perp$, the
-direction of the derivation $X^\kappa_q$.  We do not use this rule, because it does not
-respect the exchange of $x$ and $y$.  The exchange $\sigma(a,b)=(b,a)$ acts
-on $M$ by $S=F\sigma F^{-1}$, which fixes $v_Z$ and exchanges $v_X$ and $v_Y$,
-and on the plane of $\Delta$ by $S^T$, an involution of $\Delta$ that fixes
-the star edge through $B$ pointwise and exchanges $A$ and $C$.  Since
-$(\sigma q)^\perp=-\sigma(q^\perp)$, the rule above satisfies
-$\widetilde n_{\sigma q}=-S^T\widetilde n_q$: the involution carries the
-support of $X^\kappa_q$ to the opposite of the support of $X^\kappa_{\sigma q}$.
-No choice of orientations repairs this: $\sigma$ fixes $(1,1)$, while $S^T$
-reverses both rays of the annihilator of $F(1,1)$, the line $s_2=0$, which
-moreover misses $A$, $B$ and $C$.
+\emph{Why the cofactor?}
+For a full chord either direction gives the same support.
+For the diagonal ray the choice matters. Exchanging $x$ and $y$
+fixes $x^2y^2$, so the selected ray should be fixed by the exchange.
 
-We place the wall of $X^\kappa_q$ along the cofactor direction
-$Lq\in M^\vee\otimes\RR$ instead.  By \eqref{eq:cofactor},
+In the scattering diagrams of
+\cite{grosspandharipandesiebert2010,grossetal2016theta} the
+support lies in the same plane as the exponent and is tangent
+to it. Here the exponent $F(q)$ belongs to the tangent space
+$M\otimes\QQ$ of the dual intersection complex. The supports
+pass through the origin $O$ in the plane $M^\vee\otimes\RR$
+of $\Delta$. How should we pass between the two planes?
+
+One candidate comes from the discrete Legendre transform.
+It pairs the segment from $O$ to a vertex $p$ of $\Delta$
+(a \emph{star edge}) with the edge
+$\Delta^\vee\cap\{\langle p,\cdot\rangle=-1\}$ parallel to
+the annihilator of $p$. The three star edges have singular
+midpoints $A,B,C$, with $B$ on the edge to $(-1,1)$.
+The invariant character $\bar u_V$ at each singularity $V$
+annihilates its star edge (Appendix~\ref{app:calculations}).
+Applying this orthogonality rule to a new edge through $O$
+would put the support along the annihilator of $F(q)$,
+in the direction $\widetilde n_q=F^{-T}q^\perp$.
+
+Consider the exchange $\sigma(a,b)=(b,a)$. On $M$ it acts by
+$S=F\sigma F^{-1}$, fixing $v_Z$ and exchanging $v_X,v_Y$.
+On $\Delta$ the involution $S^T$ exchanges $A,C$ and fixes
+the star edge through $B$ pointwise. Since
+$(\sigma q)^\perp=-\sigma(q^\perp)$, we have
+$\widetilde n_{\sigma q}=-S^T\widetilde n_q$. In particular
+the annihilator of $F(1,1)$ is the line $s_2=0$. Its two rays
+are exchanged, and neither reaches a singular point.
+
+The cofactor sends $(1,1)$ to $(-2,2)$, pointing directly at
+$B$. More generally it places the wall of $X^\kappa_q$ along
+$Lq$. By \eqref{eq:cofactor},
 $L=-\frac12F^{-T}$, so that
 \begin{equation}\label{eq:cofactor-pairing}
  \langle Lq,F(q')\rangle=-\tfrac12\,q\cdot q',
@@ -299,42 +375,46 @@ Equivalently,
  \qquad
  \psi\bigl(F(a,b)\bigr)=-\tfrac14\bigl(a^2+b^2\bigr),
 \]
-where $d\psi:M\otimes\RR\to M^\vee\otimes\RR$ is the gradient map, or
-Legendre transform, of the quadratic function $\psi$ on $M\otimes\RR$.  Thus
-$d\psi$ carries the ray of each exponent to the support of its wall.  Here
-$\psi$ is an auxiliary quadratic function, unrelated to the polarization
-$\varphi$; in $F$-coordinates on $\widetilde M$ and the dual $F$-coordinates
-on $\widetilde M^\vee$ the rule is $q\mapsto-\frac12q$.  What singles out
-rules of this kind is the exchange: a linear map
-$P:\ZZ^2_{x,y}\otimes\RR\to M^\vee\otimes\RR$ satisfies $P\sigma=S^TP$
-exactly when $P=F^{-T}Q$ for a matrix $Q$ commuting with $\sigma$.  Such a $Q$
-is symmetric, so $P$ is the composite of $F$ with the gradient map of the
-$\sigma$-invariant quadratic function $F(v)\mapsto\frac12v^TQv$, and $P$
-sends $(1,1)$ into the line through $O$ and $B$.  The cofactor is the case
-$Q=-\frac12\mathrm{Id}$.  Every negative definite $Q$ gives supports in the
-cyclic order of the characters $F(q)$, with the diagonal support running from $O$
-along the star edge to $B$, and for all $Q$ except the multiples of
-$-\bigl(\begin{smallmatrix}7&-5\\-5&7\end{smallmatrix}\bigr)$, whose chords pass
-through $A$ and $C$, the other supports avoid the singular points; among these the
-choice is a convention.  The map $d\psi$ is symmetric and negative definite,
-of determinant $16$ for the standard orientation of $M$ and the dual
-orientation of $M^\vee$, so the supports occur about $O$ in the same cyclic
-order as the characters $F(q)$ about the origin.  Since $F$ reverses
-orientation ($\det F=-\frac18$), this is the reverse of the cyclic order of
-the exponents $q$ in $F$-coordinates, the form in which it is stated after
-Theorem~\ref{thm:intro-reconstruction}; equivalently, $L$
-reverses orientation.  This cyclic order is the only property of the
-placement used in the proof of consistency at the joints
-(Theorem~\ref{thm:annular-consistency}): a path passing above $O$ from left
-to right meets the supports in order of increasing slope of $q$, and its
-path-ordered product is the ordered factorization
-\eqref{eq:singleton-increasing-slope}.
+where $d\psi:M\otimes\RR\to M^\vee\otimes\RR$ is the gradient
+of an auxiliary quadratic function, independent of the
+polarization $\varphi$. In dual $F$-coordinates the rule
+is simply $q\mapsto-\frac12 q$.
 
-The pairs $(2,1)$ and $(1,2)$ are the exponents of $x^2y$ and $xy^2$ in
-$\ZZ^2_{x,y}$.  Their characters $F(2,1)=(\frac14,-\frac12)$ and
-$F(1,2)=(-\frac14,-1)$ do not lie in $M$, and the corresponding wall supports
-have the cofactor directions $L(2,1)=(-4,3)$ and $L(1,2)=(-2,3)$ in the
-coordinates $(s_1,s_2)$.
+The exchange leaves some freedom. A linear map
+$P:\ZZ^2_{x,y}\otimes\RR\to M^\vee\otimes\RR$ satisfies
+$P\sigma=S^TP$ exactly when $P=F^{-T}Q$ for a matrix $Q$
+commuting with $\sigma$. Such a matrix is symmetric.
+Thus $P$ is the composite of $F$ with the gradient of the
+$\sigma$-invariant quadratic $F(v)\mapsto\frac12v^TQv$
+and sends $(1,1)$ into the line through $O,B$. For negative
+definite $Q$ the diagonal points towards $B$ and the cyclic
+order agrees with that of the characters $F(q)$. Write
+$Q=\bigl(\begin{smallmatrix}a&b\\b&a\end{smallmatrix}\bigr)$
+with $a<-|b|$. The second coordinate of $Pq$ is
+$-2(a+b)(q_1+q_2)>0$ for $q$ in the positive quadrant.
+Only the negative half-chords can therefore meet $A$ or $C$.
+For the first chord, $P(2,1)=(8a+4b,-6(a+b))$ is parallel
+to $OC$ exactly when $5a+7b=0$. Parallelism to $OA$ would
+require $7a+5b=0$, which is impossible. By exchange, the
+only exceptional matrices are positive multiples of
+$-\bigl(\begin{smallmatrix}7&-5\\-5&7\end{smallmatrix}\bigr)$,
+for which the two chords pass through $C$ and $A$, respectively.
+
+Our choice $Q=-\frac12\mathrm{Id}$ is a convention.
+The gradient $d\psi$ has determinant $16$ in the standard
+and dual bases, whereas $\det F=-1/8$. Thus $L$ reverses
+the cyclic order of the bidegrees. The upper horizontal
+segment in Figure~\ref{fig:two-paths}, traversed from left to
+right, meets the supports in order of increasing slope of $q$. This
+order is all the placement information needed to identify
+the product with \eqref{eq:singleton-increasing-slope} in
+the proof of Theorem~\ref{thm:annular-consistency}.
+
+\emph{Which exponents must travel together?}
+The shifts of the two singleton fields are $(1,0)$ and $(0,1)$.
+Together they generate the whole lattice in $F$-coordinates.
+To see how much larger this is than $M$, return to the two
+torus coordinates $U,V$.
 
 The lattice $M$ is generated by $F(4,0)=v_X$ and $F(-2,-2)=v_Z$.  The
 matrix of their $F$-coordinates $(4,0)$ and $(-2,-2)$ has determinant $-8$
@@ -356,58 +436,18 @@ is a homomorphism with kernel generated by $\alpha-\beta$.
 \subsection{The annular double cover}
 \label{subsec:parity-cover}
 
-We keep the two sides of the discrete Legendre transform apart.  The polygon
-$\Delta$ lies in $M^\vee\otimes\RR$.  With its star subdivision at
-the origin $O$, the \emph{central vertex}, and the singular points $A,B,C$ at
-the midpoints of the three
-star edges, it carries the integral-affine structure with straight boundary
-of Appendix~\ref{app:calculations}, whose tangent lattice is
-$M^\vee$.  Cuts, wall supports, flares and developed pictures are
-drawn in $\Delta$.  The dual lattice $M$ is the tangent lattice of the
-dual intersection complex.  Exponents of slab
-functions, wall functions and derivations lie in $\widetilde M\subset
-M\otimes\QQ$, and the polarization $\varphi$ is a piecewise-linear function
-on the dual intersection complex whose kinks are integral vectors of
-$M^\vee$.  As topological manifolds we identify the dual intersection
-complex with the interior of $\Delta$ by the correspondence between cells and
-dual cells of the discrete Legendre transform
-\cite[\S1.4]{grosssiebert2006} (for a polygon with boundary,
-\cite[\S7.1]{carletal2024}), under which the singular points correspond
-to $A,B,C$; in particular $\varphi$ is a function on the interior of
-$\Delta$, and it pulls back along the covers of $\Delta$ constructed below.
-Along a loop, the monodromy of $M$ is the inverse
-transpose of the monodromy of $M^\vee$.  The \emph{width} of a
-unipotent monodromy $H\neq\mathrm{Id}$ is the positive integer $w$ with
-$H-\mathrm{Id}=\pm w\,u\,n^T$ for primitive vectors $u$ and $n$, so that $H$
-is conjugate in $\mathrm{GL}_2(\ZZ)$ to
-$\left(\begin{smallmatrix}1&-w\\0&1\end{smallmatrix}\right)$; $H$ is
-\emph{primitive} when $w=1$.  Widths, traces and
-primitivity of a monodromy do not change under inverse transposition, so
-statements about them refer to either lattice.  For the monodromy about a
-singular point with width $w>1$, \cite[\S8.1]{carletal2024} call $w$ the
-order of the singular point.  The monodromies about $A$, $B$
-and $C$ have widths $1$, $2$ and $1$ (Appendix~\ref{app:calculations});
-$B$ is the singular point on the star edge matched with the slab $\rho$.
-On the double cover
-constructed below, $\widetilde M$ and its dual
-$\widetilde M^\vee=F^{-T}(\ZZ^2)\subset M^\vee\otimes\QQ$ take the
-places of $M$ and $M^\vee$; we call the pulled-back structure with
-these lattices the \emph{$\widetilde M$-affine structure}.  Over a simply
-connected region of the double cover, away from its singular points, a
-\emph{frame} is a trivialization of the local system $\widetilde M$, that
-is, an identification of it with the fixed lattice
-$\widetilde M=F(\ZZ^2_{x,y})$, equivalently of the algebra of characters
-over the region with $\Bbbk[\widetilde M]$; exponents, monodromy matrices
-and $F$-coordinates are read in a frame.  A chart pulled back from $\Delta$
-identifies $\widetilde M\otimes\QQ$ over the region with $M\otimes\QQ$.  On
-the sheet $S_0$ this identification carries $\widetilde M$ onto
-$F(\ZZ^2_{x,y})$, and it is the frame we fix there; the frames used below
-are transported from $S_0$ across the cuts
-(Section~\ref{subsec:kummer-charts}).  On the sheet $S_1$ the pulled-back
-chart carries $\widetilde M$ onto $T_AF(\ZZ^2_{x,y})\neq F(\ZZ^2_{x,y})$, with
-the monodromy $T_A$ of \eqref{eq:disk-monodromies} below, and induces no
-frame.
+Which loops in the disk carry $\widetilde M$ back to itself?
+Figure~\ref{fig:annular-cover}(a) marks $O$ and the three
+singular points $A,B,C$. Panel (b) shows the four points
+above $A,B,C$ on the annulus.
+We use the integral-affine structure with straight boundary
+of Appendix~\ref{app:calculations}.
 
+We record monodromy of characters by \emph{pullback}.
+If the forward tangent map is $D$, the pullback is $D^t$
+and the forward character map is $D^{-t}$. In a product
+$gh$ of paths we traverse $g$ first. Thus character pullbacks
+multiply in written order, and forward maps in reverse order.
 For the loops $\gamma_A,\gamma_B,\gamma_C$ oriented as in
 Appendix~\ref{app:calculations}, the monodromies of $M$ about the three
 singular points are, in standard coordinates,
@@ -416,8 +456,22 @@ singular points are, in standard coordinates,
  T_B=\begin{pmatrix}3&-2\\2&-1\end{pmatrix},\qquad
  T_C=\begin{pmatrix}4&-1\\9&-2\end{pmatrix}.
 \end{equation}
-Only $T_B$ preserves $\widetilde M$.  Indeed, conjugating the other two by
-$F$ gives half-integral matrices; see Appendix~\ref{app:calculations}.  Let
+At the level of the lattice, follow $x^2y$ once around
+each singularity. The three
+pullbacks of its exponent, read back in $F$-coordinates, are
+\[
+\begin{array}{c|ccc}
+ V & A & B & C\\ \hline
+ F^{-1}T_VF(2,1)^t &
+  (7/2,3/2)^t & (5,-2)^t & (-1/2,-13/2)^t
+\end{array}
+\]
+At $B$ the new exponent represents the Laurent monomial $x^5y^{-2}$.
+At $A$ and $C$ even this one exponent leaves the lattice.
+The full matrices \eqref{eq:unbranched-conjugates} show that
+$T_B$ preserves $\widetilde M$. We keep track of the two
+lattices by changing sheets on a turn about $A$ or $C$.
+Let
 $\Delta_{\mathrm{aff}}^\circ$ be the affine base disk with the three
 singular points $A,B,C$ removed, and define
 \begin{equation}\label{eq:parity-character}
@@ -428,6 +482,50 @@ singular points $A,B,C$ removed, and define
 We call $\chi(\gamma)$ the \emph{parity} of a loop $\gamma$, $\ker\chi$ the
 \emph{parity subgroup}, and the double cover classified by $\chi$ the
 \emph{parity cover}.
+
+\emph{The lattices on the cover.}
+The polygon $\Delta$, the cuts and the wall supports are
+drawn in the plane with tangent lattice $M^\vee$. The dual
+intersection complex has tangent lattice $M$. Its
+piecewise-linear polarization $\varphi$ has kinks in $M^\vee$.
+The discrete Legendre transform pairs cells with dual cells
+\cite[\S1.4]{grosssiebert2006}, including the boundary
+convention of \cite[\S7.1]{carletal2024}. This gives the
+topological identification of the dual intersection complex
+with the interior of $\Delta$, matching the three singular
+points. We pull $\varphi$ back using this identification.
+
+On the parity cover replace $M$ by $\widetilde M$ and $M^\vee$
+by $\widetilde M^\vee=F^{-T}(\ZZ^2)\subset M^\vee\otimes\QQ$.
+We call this the \emph{$\widetilde M$-affine structure}.
+A \emph{frame} on a simply connected region away from the
+singularities identifies the local system of exponents with
+the fixed lattice $F(\ZZ^2_{x,y})$, or equivalently the character
+algebra with $\Bbbk[\widetilde M]$.
+
+There is a reason to specify the frame even when coordinates
+in the disk are given. In the two sheets $S_0,S_1$ of
+Section~\ref{subsec:kummer-charts}, the charts pulled back
+from $\Delta$ display the respective lattices as
+\[
+ F(\ZZ^2_{x,y}),\qquad
+ T_A^{-1}F(\ZZ^2_{x,y})=T_AF(\ZZ^2_{x,y}).
+\]
+These differ, as the first column of the example shows.
+The chart itself gives our frame on $S_0$. On $S_1$ we must
+transport it across a cut.
+
+The \emph{width} of a unipotent monodromy $H\neq\mathrm{Id}$ is the positive integer $w$ with
+$H-\mathrm{Id}=\pm w\,u\,n^T$ for primitive vectors $u$ and $n$, so that $H$
+is conjugate in $\mathrm{GL}_2(\ZZ)$ to
+$\left(\begin{smallmatrix}1&-w\\0&1\end{smallmatrix}\right)$; $H$ is
+\emph{primitive} when $w=1$.  Widths, traces and
+primitivity of a monodromy do not change under inverse transposition, so
+statements about them refer to either lattice.  For the monodromy about a
+singular point with width $w>1$, \cite[\S8.1]{carletal2024} call $w$ the
+order of the singular point.  The monodromies about $A$, $B$
+and $C$ have widths $1$, $2$ and $1$ (Appendix~\ref{app:calculations});
+$B$ is the singular point on the star edge matched with the slab $\rho$.
 
 \begin{theorem}[Annular parity cover]\label{thm:parity-cover}
 The connected double cover of $\Delta_{\mathrm{aff}}^\circ$ classified by
@@ -502,6 +600,10 @@ decomposition is not of that kind at $\widetilde A$ and $\widetilde C$; the
 last assertion of the theorem concerns only the integrality of
 $4p^*\varphi$.
 
+Locally at a star triangle with outer vertices $p_i,p_j$ the
+dual support function, up to an affine summand, is
+$-\min(0,\langle n,p_i\rangle,\langle n,p_j\rangle)$.
+In particular the outer slope difference is $p_i-p_j$ up to sign.
 The polarization $\varphi$ is that of the discrete Legendre transform
 \cite[\S1.4]{grosssiebert2006}: its kink across an edge of the
 decomposition of the dual intersection complex is the lattice vector of the dual edge of the
@@ -555,7 +657,10 @@ points.  In the fundamental group the two boundary loops factor as
  \gamma_A^2\gamma_B\gamma_C\gamma_A^{-1}
  =\gamma_{\widetilde A}\gamma_{B_0}\gamma_{\mathrm{core}},
 \]
-so $\gamma_{\mathrm{core}}$ is the core loop separating
+where the core word has an embedded representative. Indeed join
+the banks of the outgoing $C$ cut and the reversed $A$ cut by
+one simple arc inside each slit sheet. The displayed identities
+in homology then show that this representative separates
 $\{\widetilde A,B_0\}$ from $\{B_1,\widetilde C\}$.  Its linear holonomy is
 the hyperbolic matrix $K$ of \eqref{eq:intro-K}, of trace $18$, and
 $U_0=H_{B,1}K^{-1}H_C$, $U_1=H_AH_{B,0}K$.  Other loops of this kind
@@ -571,8 +676,10 @@ $K^{-1}H_C$, of trace $-14$, which exchanges $\alpha$ and $\beta$.
 \caption{The quartic polygon and its annular parity cover.  (a) The polygon
 $\Delta$ with vertices $p_A,p_B,p_C$, in the coordinates $(s_1,s_2)$; the
 highlighted star edge from $O$ to $p_B$ contains the singular point $B$,
-whose monodromy has width two.  The first two singleton supports are the
-cofactor directions $L(2,1)$ and $L(1,2)$.  (b) Two copies of the disk, cut
+whose monodromy has width two. The dashed segment joins the branch
+points $A,C$. Here and in Figure~\ref{fig:cofactor-supports},
+the solid blue and dashed red lines give the singleton directions
+$L(2,1)$ and $L(1,2)$, respectively.  (b) Two copies of the disk, cut
 along the branch segment from $A$ to $C$, are glued crosswise; the dashed
 arc is one of the two lifts of this segment.  The boundary circles have
 widths $4$ and $16$.  The cover is branched over $A$ and $C$, whose
@@ -590,17 +697,26 @@ distinguished toric degenerations in the sense of \cite{carletal2024}.
 \subsection{Local Kummer charts}
 \label{subsec:kummer-charts}
 
-In outline, the coefficient system constructed in this subsection and the
-next is one inverse system of Kummer covers of the character torus
-$\Spec\Bbbk[\widetilde M]$, indexed by the finite rooted subtrees $T$ of the
-path tree, the universal covering tree of the graph whose vertices are the
-two sheets and whose edges are the cuts: the cover of $T$ adjoins roots of
-the slab functions transported along the paths of $T$, it is finite \'etale
-away from the zeros and poles of these functions, and
-$\pi_1(\Acal^\circ)$ acts on the colimit of their Kummer rings through
-transport.  The chart algebras, Kummer rings, finite root stacks and the
+The parity cover of the disk lets us transport exponents.
+To transport the characters themselves we must also account
+for the functions multiplying them at the cuts. For instance the slab map at $B_0$ multiplies
+$x$ by an inverse fourth root while it multiplies $x^4$ by
+the inverse of the slab function, as
+\eqref{eq:root-data}--\eqref{eq:local-root-ring} will show.
+We adjoin such roots on the character torus.
+
+The path tree is the universal covering tree of the graph with
+the two sheets as vertices and the cuts as edges. Its finite
+rooted subtrees $T$ index an inverse system of Kummer covers
+of the character torus $\Spec\Bbbk[\widetilde M]$.
+The cover for $T$ adjoins roots of the slab functions transported
+along the paths of $T$. It is finite \'etale away from the zeros
+and poles of these functions. Transport gives an action of
+$\pi_1(\Acal^\circ)$ on the colimit of the Kummer rings.
+The chart algebras, Kummer rings, finite root stacks and the
 annular coefficient system defined below are parts of this one system.
 
+\emph{The fractional exponents.}
 Each matrix in \eqref{eq:lifted-monodromies} exchanges $\alpha$ and $\beta$
 in $\widetilde M/M$, while the core matrix $K$ acts trivially.  The
 monodromy of the local system with fiber $\widetilde M/M$ therefore acts
@@ -628,32 +744,49 @@ homeomorphically onto it; we write $O_0\in S_0$ and $O_1\in S_1$ for the two
 lifts of the central vertex $O$.  The preimage of $c_B$ consists of one arc
 from each $B_i$ to the boundary, and the preimages of $c_A$ and $c_C$
 consist of two arcs from $\widetilde A$ and two from $\widetilde C$, one to
-each boundary circle.  We call these six arcs the \emph{cuts}.  All
-transitions at the singular points, namely the affine transitions, the
-lifted slab maps below and the line transitions of
-Section~\ref{sec:jacobi-theta}, are carried by the cuts, which run from the
-singular points outward to the boundary.  The sheets carry no transition;
-in particular none is carried by the inner half-edges, by the preimage of
-the branch segment, or near $O_0$ and $O_1$.  By
-Proposition~\ref{prop:proper-supports}, no wall support of
-Section~\ref{sec:jacobi-theta} meets an arc carrying a transition.
+each boundary circle. We call these six arcs the \emph{cuts}.
 
-We give $S_0$ the frame of its chart pulled back from $\Delta$
-(Section~\ref{subsec:parity-cover}), and $S_1$ the continuation of that
-frame across the arc over $c_A$ that $\gamma_A$ crosses from $S_0$, so that
-this arc carries no transition.  We place the lifted slab map at each singular
-point on a single arc from that point to the boundary: at $B_0$ and $B_1$ on
-the arcs over $c_B$, at $\widetilde A$ on the arc over $c_A$ that $\gamma_A$
-crosses from $S_1$, and at $\widetilde C$ on the arc over $c_C$ that
-$\gamma_C$ crosses from $S_1$.  The arc over $c_C$ that $\gamma_C$ crosses
-from $S_0$ carries only the change of affine chart along
-$\gamma_{\mathrm{core}}$.  As in Appendix~\ref{app:calculations}, a product
-$gh$ of loops traverses $g$ first.  Thus $\gamma_{\mathrm{core}}=\gamma_C\gamma_A^{-1}$
-crosses only the arc carrying the change of chart and the arc carrying no
-transition, and the transport along it has linear part $K$ and no slab
-factor.  The dual graph of this decomposition is the Schreier graph of the
-parity subgroup for the transversal $\{1,\gamma_A\}$, and its five edges
-other than the transversal edge correspond to the generators
+Name a cut by the singular point below it and the sheet
+from which we cross it in the direction of the disk loop.
+Thus $\mathsf A_0$ takes us from $S_0$ to $S_1$.
+The two cuts $\mathsf B_i$ each lead back to the departing
+sheet. They are the two loops in Figure~\ref{fig:six-cuts}.
+
+\emph{The two cuts on the core.}
+Give $S_0$ the frame of its chart pulled back from $\Delta$
+(Section~\ref{subsec:parity-cover}). Continue it to $S_1$
+across $\mathsf A_0$. In these frames $\mathsf A_0$ carries
+the identity. Put only the affine change of chart on
+$\mathsf C_0$. Following the convention of
+Appendix~\ref{app:calculations}, a product $gh$ traverses $g$
+first. The chosen core loop $\gamma_C\gamma_A^{-1}$ therefore
+runs along the two solid edges of Figure~\ref{fig:six-cuts},
+\[
+  S_0 \xrightarrow{\ \mathsf C_0\ } S_1
+      \xrightarrow{\ \mathsf A_0^{-1}\ } S_0 .
+\]
+Its character pullback has linear part $K$ and no slab factor.
+
+\emph{The four cuts carrying slab maps.}
+Place each lifted slab map on a single cut from its singular
+point to the boundary. The maps at $B_0$ and $B_1$ go on
+$\mathsf B_0$ and $\mathsf B_1$. Those at $\widetilde A$
+and $\widetilde C$ go on $\mathsf A_1$ and $\mathsf C_1$,
+the two cuts from $S_1$ to $S_0$. The table in the proof
+of Theorem~\ref{thm:normal-action} gives the full pullback
+in both directions on each cut.
+
+These six outer arcs carry all the affine transitions,
+the lifted slab maps below and the line transitions of
+Section~\ref{sec:jacobi-theta}. There is no transition inside
+a sheet, in particular along the inner half-edges or the
+preimage of the branch segment, or near either $O_i$.
+In the punctured annulus no wall support meets a cut
+(Proposition~\ref{prop:proper-supports}).
+
+The dual graph is the Schreier graph of the parity subgroup
+for the transversal $\{1,\gamma_A\}$. Its five edges other
+than the transversal edge correspond to the generators
 \eqref{eq:parity-matrices}.
 
 \emph{Slabs and cuts.}  This placement is a convention on where transitions
@@ -672,25 +805,37 @@ $S_i$.  A small loop about $B_i$ therefore crosses the arc of the slab map
 at $B_i$ and the diagonal wall once each
 (Section~\ref{subsec:cofactor-supports}).
 
-\emph{Chart algebras.}  Every vertex of the path tree $\Tcal$ of
-Section~\ref{subsec:root-orbit}, a reduced edge path from $S_0$ to a sheet,
-carries the frame obtained from that of $S_0$ by transport along the path;
-the frames of $S_0$ and $S_1$ fixed above are those at the empty path and at
-the path that crosses the arc over $c_A$ carrying no transition.  The
-\emph{chart algebra} of a sheet, or of a point or a region of $\Acal^\circ$
-read in the frame at a vertex, is $\Bbbk[\widetilde M]$ in that frame over
-the Kummer ring of a finite level.  A \emph{finite level} is given by a
-finite rooted subtree $T\subset\Tcal$ and a truncated coefficient ring, such
-as $R/\mathfrak m^N$ in \eqref{eq:annular-root-object} or the ring
-$R_{\Wcal,N}$ of a labelled truncation
-(Definition~\ref{def:coefficient-window}); geometrically it is the finite
-root stack of $T$ (Section~\ref{subsec:root-orbit}) base-changed to that
-ring, written $\Xfrak_{T,\Wcal,N}$ in Section~\ref{sec:compactification}.
-Its Kummer ring is the Kummer ring $R_T^{\mathrm{root}}$ of
-\eqref{eq:finite-kummer-ring} tensored with the coefficient ring; when $T$
-contains the vertex, $\Bbbk[\widetilde M]$ in the frame of the vertex maps
-into $R_T^{\mathrm{root}}$ by pull-back along the path of the vertex
-(Section~\ref{subsec:root-stage-regularity}).
+\emph{Chart algebras.}
+A vertex of the path tree $\Tcal$ is a reduced path of cuts
+from $S_0$ to a sheet. Transport the frame of $S_0$ along
+this path. The empty path gives the fixed frame of $S_0$.
+Crossing just the identity cut over $c_A$ gives the fixed
+frame of $S_1$. In the transported frame the characters
+generate the Laurent algebra $\Bbbk[\widetilde M]$.
+
+To evaluate these characters, choose a \emph{finite level}.
+This consists of a finite rooted subtree $T\subset\Tcal$
+containing the vertex and a truncated coefficient ring.
+Examples of the latter are $R/\mathfrak m^N$ in
+\eqref{eq:annular-root-object} and the labelled ring
+$R_{\Wcal,N}$ of Definition~\ref{def:coefficient-window}.
+The Kummer ring at this level is $R_T^{\mathrm{root}}$
+of \eqref{eq:finite-kummer-ring} tensored with the
+coefficient ring. Pullback along the path maps the Laurent
+algebra into $R_T^{\mathrm{root}}$
+(Section~\ref{subsec:root-stage-regularity}). We call
+$\Bbbk[\widetilde M]$ in this frame over the Kummer ring
+the \emph{chart algebra} of the sheet, or of a point or
+region of $\Acal^\circ$ read in the same frame.
+
+Geometrically the finite level is the finite root stack
+of $T$ (Section~\ref{subsec:root-orbit}) after base change
+to the coefficient ring. For the labelled ring we denote it
+by $\Xfrak_{T,\Wcal,N}$ in Section~\ref{sec:compactification}.
+The roots used for transport are regular on the open subset
+$P_T^\circ=\Spec R_T^{\mathrm{root}}$ of the Kummer cover
+$P_T$ in Section~\ref{subsec:root-stage-regularity}.
+They need not descend to the stack.
 
 For $V\in\{\widetilde A,B_0,B_1,\widetilde C\}$ let $u_V\in\widetilde M$ be
 the primitive vector spanning the invariant line of $H_V$, and let
@@ -741,16 +886,17 @@ $R_V^{\mathrm{root}}$.  It commutes with $\mu_{d_V}$ on $z^m$ exactly when
 $d_V$ divides $\langle N_V,m\rangle$.  This holds for $m\in M$, where
 $\langle N_V,m\rangle\in4\ZZ$ and $\widetilde\theta_V$ multiplies $z^m$ by an
 integral power of $f_V$, and it fails for some $m\in\widetilde M$ because
-$N_V$ is primitive.  The lifted slab maps, the line transitions of
-Section~\ref{sec:jacobi-theta} and every transport built from them therefore
-act on Kummer rings and Kummer covers, and not on root stacks.
+$N_V$ is primitive.  Thus the full system of lifted slab actions on all characters
+requires the covers. Individual composites, for example the pure
+monomial return, may descend. The same distinction applies when
+one includes the line transitions of Section~\ref{sec:jacobi-theta}.
 
 The lifted slab map at $V$ is placed on its arc so that the transport along
 the loop $\gamma_V$ of Section~\ref{subsec:parity-cover}, based in $S_0$, is
 $z^m\mapsto g_V^{\langle N_V,m\rangle}z^{H_Vm}$.  By
 \eqref{eq:monodromy-sign}, $z^{H_Vm}=z^{m-\epsilon_V\langle N_V,m\rangle u_V}$,
 and $g_V^{d_V}x_V^{-e_V}=f_Vx_V^{-e_V}$ tends to one where $x_V$ is large;
-in this sense the transport is trivial to leading order there, which fixes
+the normalized leading root there is one up to a root of unity, which fixes
 the sign of $N_V$.
 
 \begin{proposition}\label{prop:minimal-roots}
@@ -814,8 +960,9 @@ stack rather than replacing it by one connected square-root cover.
 \subsection{An infinite Kummer extension}
 \label{subsec:root-orbit}
 
-The failure of finite Kummer closure already occurs on the overlap of the
-$\widetilde A$ and $B_0$ charts.  Write
+Now take the same crossing at $B_0$ after winding $n$ times
+about $\widetilde A$. Which fourth root is needed then?
+It suffices to work on the overlap of these two charts.  Write
 \[
  x_A=x_{\widetilde A}=z^{2u_{\widetilde A}},\qquad
  x_B=x_{B_0}=z^{2u_{B_0}},\qquad f_A=1+x_A,\qquad
@@ -939,7 +1086,46 @@ on which $\zeta\in G_T$ acts by $r_e\mapsto\zeta_er_e$.  It is finite étale
 over $\mathcal O(U_T)$, and $\Spec R_T^{\mathrm{root}}$ is a $G_T$-torsor
 over $U_T$.  The lifted slab map at the Kummer edge $e$ uses the root $r_e$,
 the transport of $g_{V_e}$.  Thus pullbacks of local characters along
-paths in $T$ take values in $R_T^{\mathrm{root}}$.  Let $D_e$ be the divisor of zeros of
+paths in $T$ take values in $R_T^{\mathrm{root}}$.
+
+\begin{lemma}[Changing the root vertex]\label{lem:reroot}
+On the indicated open sets the finite ring has isomorphic
+presentations based at any vertex of $T$. The character field
+of each vertex embeds in each generic field component.
+\end{lemma}
+\begin{proof}
+Use character generators at both ends of each edge, identify
+them by the edge formula, and keep one root per unoriented
+Kummer edge. Invert the incident radicands. Across one edge
+elimination in either direction is legitimate by the inverse
+formula with the same root. In the compound case first undo
+the monomial map, including its action on the radicand.
+Successively eliminating the characters outward from any chosen
+vertex gives \eqref{eq:finite-kummer-ring} in that presentation.
+Localizing at each step removes exactly the zeros and poles
+of the radicands encountered so far. Over the resulting open
+torus subset each step is finite étale and surjective. Each
+connected component of the composite dominates the open subset,
+which gives the assertion about fields.
+\end{proof}
+
+Thus, after parallel identification of these presentations,
+one may treat maps along the tree as linear over a common ring.
+An inverse $i_v^{-1}$ of the chart identification below means
+the inverse on the re-based presentation. For a deck translation
+take a refinement containing the translated tree and the joining
+path before applying this argument. Finitely many arrows require
+only finitely many such paths.
+
+This ring need not be a domain. For two successive turns about
+$\widetilde A$ the two edges have roots $r_1^2=r_2^2=f_A$.
+The conormal pairs to one with $(1,0)$ in $F$-coordinates and
+is fixed under the shear. The transported character thus acquires
+the factor $r_1r_2$, which is $f_A$ on one component and $-f_A$
+on another. Choosing a field factor of the generic fiber loses
+this simultaneous description of the two branches.
+
+Let $D_e$ be the divisor of zeros of
 $\varrho_e$ on $\mathbb T$.  The \emph{finite root stack} of $T$ is
 \[
  \Xfrak_T=\sqrt[d_1]{(\mathbb T,D_1)}\times_{\mathbb T}\cdots\times_{\mathbb T}\sqrt[d_\ell]{(\mathbb T,D_\ell)},
@@ -1075,7 +1261,18 @@ diagonal, and an algebraic stack with diagonal locally of finite type cannot
 have such a geometric stabilizer.
 \end{proof}
 
-Theorem~\ref{thm:forced-category} is the only property of the inverse
-system used later: every product, period and logarithmic chart below is
-constructed over the Kummer ring of a finite level, and the pro-object
-records the compatibility of these constructions.
+For a fixed path and a fixed order, the finite refinement
+in Theorem~\ref{thm:forced-category} suffices for the products,
+periods and logarithmic charts below. The inverse system
+records their compatibility.
+
+We can now follow $x^2y$ around the core. For the moment
+consider only the coefficient pullback, omitting wall factors.
+Our loop crosses the cut with matrix $K$ and returns through
+the identity cut. Neither cut contributes a slab factor. Thus
+\[
+                 K\binom21=\binom{0}{-1},
+                 \qquad x^2y\longmapsto y^{-1}.
+\]
+The monomial returns to the same Laurent ring. In what sense
+does its Hamiltonian vector field return?

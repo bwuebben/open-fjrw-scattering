@@ -16,14 +16,17 @@
     \fill (pA) circle (1.2pt) node[below left=1pt] {$p_A$};
     \fill (pB) circle (1.2pt) node[below left=1pt] {$p_B$};
     \fill (pC) circle (1.2pt) node[below right=1pt] {$p_C$};
-    \fill (O) circle (1.2pt) node[below right=1pt] {$O$};
+    \fill (O) circle (1.2pt) node[right=1pt] {$O$};
+    \draw[gray!80,dashed,line width=.65pt] (-.5,-.5)--(1.5,-.5);
+    \fill (-.5,-.5) circle (1.4pt) node[below,inner sep=1.2pt] {$A$};
+    \fill (1.5,-.5) circle (1.4pt) node[below,inner sep=1.2pt] {$C$};
     \draw[orange!85!black,line width=1.15pt] (O) -- (pB);
     \fill[orange!85!black] (-.5,.5) circle (1.4pt);
     \draw[orange!70!black,thin] (-.5,.5) -- (-1.45,0.05)
       node[left,inner sep=2pt,text=orange!65!black] {$B$ (width $2$)};
     \draw[charge,blue!75!black] (O) -- ++(-1.72,1.29)
       node[above left=0pt] {$L(2,1)=(-4,3)$};
-    \draw[charge,teal!70!black] (O) -- ++(-1.08,1.62)
+    \draw[charge,red!70!black,densely dashed] (O) -- ++(-1.08,1.62)
       node[above right=0pt] {$L(1,2)=(-2,3)$};
     \node[align=center,text width=3.4cm] at (1.98,1.00)
       {$\Delta=\operatorname{conv}\{p_A,p_B,p_C\}$\\[-1pt]

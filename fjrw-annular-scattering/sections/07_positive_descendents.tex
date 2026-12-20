@@ -1,43 +1,55 @@
-\section{Two labels: path-ordered products and the maximal normal form}
+\section{Two markings and two path products}
 \label{sec:positive-descendents}
+\subsection{The chamber equation for two markings}
+\label{subsec:first-mixed-ray}
+Use $R_2=\QQ[t_1,t_2]/(t_1^2,t_2^2)$ and write $W_0=x^4+y^4$.
+For a polynomial $P$ let
+\[
+ I(P)=\int_{\RR_{\ge0}^2}P e^{-W_0}\,dx\,dy,\qquad
+ I(x^a y^b)=\tfrac1{16}\Gamma((a+1)/4)\Gamma((b+1)/4).
+\]
+For $W=W_0+t_1P+t_2Q+t_1t_2R$ the chamber equations read
+\[
+ -I(P)=I(x),\qquad -I(Q)=I(y),\qquad I(R)=I(PQ).
+\]
+These are the three nonconstant coefficients of $I(e^{W_0-W})$.
+We derive the general formula in Section~\ref{sec:pole-selection}
+from \cite[Notation~3.42, Def.~3.47]{grossetal2022open}.
 
-Proposition~\ref{prop:first-decoration} compares the GKT transition with the
-wall structure $\mathfrak D$ one ray at a time.  This section compares
-the two along a path, first for two labels of twists $(1,0)$ and $(0,1)$,
-where $\mathfrak D$ has a diagonal wall, and then for two labels of the same
-twist $(1,0)$, where it has none.  We keep the two labels $i,j$, the
-parameters $t_1=u_{i,1}$ and $t_2=u_{j,1}$, and the operators $\Sigma_1$,
-$\Sigma_2$ and $Z_c$ of Section~\ref{subsec:first-mixed-ray}, and work over
-$R_2=\QQ[t_1,t_2]/(t_1^2,t_2^2)$.  Operators act on polynomials in $x,y$
-over $R_2$ through the vector fields \eqref{eq:GKT-generator}, and the
-rightmost factor of a product acts first.  The proof of
-Proposition~\ref{prop:first-decoration} gives the commutation relation
+The allowed pairs of exponents are $(1,4),(5,0)$ for $P$,
+$(0,5),(4,1)$ for $Q$ and $(1,5),(5,1)$ for $R$.
+Keeping just the first in each pair gives $P=-4xy^4$ and
+$Q=-2y^5$. The mixed coefficient is
+$8I(xy^9)/I(xy^5)=8\cdot 3/2=12$.
+The two mixed monomials have the same moment. Exchanging
+the axes and labels gives the other extremum. Thus
+\begin{equation}\label{eq:mixed-potentials}
+\begin{aligned}
+ W^{\min}
+ &=x^4+y^4-4t_1xy^4-2t_2y^5+12t_1t_2xy^5,\\
+ W^{\max}
+ &=x^4+y^4-2t_1x^5-4t_2x^4y+12t_1t_2x^5y.
+\end{aligned}
+\end{equation}
+
+\subsection{Crossing the two chords}\label{subsec:two-crossings}
+Let $X_{a,b}$ be the Hamiltonian field of $x^{a+1}y^{b+1}$,
+so $X_{a,b}=x^ay^b((b+1)x\partial_x-(a+1)y\partial_y)$.
+Put
+\begin{equation}\label{eq:mixed-total-factor}
+ \Sigma_1=e^{-t_1X_{1,0}/2},\qquad
+ \Sigma_2=e^{-t_2X_{0,1}/2},\qquad Z_c=e^{ct_1t_2X_{1,1}} .
+\end{equation}
+The singleton factors take each singleton minimum to its maximum.
+Since $[X_{0,1},X_{1,0}]=3X_{1,1}$ and the $Z_c$ are central,
 \begin{equation}\label{eq:two-label-flows}
- \Sigma_2\Sigma_1=Z_{3/4}\,\Sigma_1\Sigma_2 .
+ \Sigma_2\Sigma_1=Z_{3/4}\Sigma_1\Sigma_2 .
 \end{equation}
-Of the two balanced monomials $t_1t_2xy^5$ and
-$t_1t_2x^5y$ of the support $J=\{i,j\}$, the extremal GKT potentials
-$W^{\min}$ and $W^{\max}$ of \eqref{eq:mixed-potentials} keep only the one of
-least, respectively greatest, $x$-degree; its coefficient
-$12=(-1)^{|J|-1}\nu$ is determined by the GKT invariant $\nu=-12$ of $J$.
-Direct differentiation gives
-\begin{equation}\label{eq:two-label-derivatives}
-\begin{gathered}
- X_{1,0}(x^4+y^4)=4x^5-8xy^4,\qquad X_{1,0}(y^5)=-10xy^5,\\
- X_{0,1}(x^4+y^4)=8x^4y-4y^5,\qquad X_{0,1}(x^5)=10x^5y,\\
- X_{1,1}(x^4+y^4)=8x^5y-8xy^5.
-\end{gathered}
-\end{equation}
-
-\subsection{Path-ordered products near the joint}
-
-Let $(s_1,s_2)$ be affine coordinates on the chart of $\Delta$ drawn in
-Figure~\ref{fig:cofactor-supports}(a), with the joint $O$ at the origin.  By \eqref{eq:cofactor-singletons} the two singleton
-chords are the lines $3s_1+4s_2=0$ and $3s_1+2s_2=0$.  By
-\eqref{eq:outgoing-cofactor} with $c_1=c_2$, the diagonal wall is the
-segment from $O$ to $B$ on the line $s_1+s_2=0$, $s_2\geq0$.  Modulo $(t_1^2,t_2^2)$ these are the only walls
-through $O$ with a nontrivial factor.  With the coorientations of
-Section~\ref{sec:jacobi-theta}, the three walls carry the following factors:
+In a small disk about the origin $O$ in the $(s_1,s_2)$-plane,
+place the two chords and the ray in the following table.
+The third factor is to be determined. A positive crossing
+increases the indicated linear form through zero.
+A negative crossing uses the inverse.
 \begin{center}
 \begin{tabular}{lll}
 \toprule
@@ -45,27 +57,63 @@ Support & Positive normal & Attached factor\\
 \midrule
 $3s_1+4s_2=0$ & $(3,4)$ & $\Sigma_1$\\
 $3s_1+2s_2=0$ & $(3,2)$ & $\Sigma_2$\\
-$s_1+s_2=0$, from $O$ to $B$ & $(1,1)$ & $Z_{-3/4}$\\
+$s_1+s_2=0$, $s_2>0$ & $(1,1)$ & $Z_c$\\
 \bottomrule
 \end{tabular}
 \end{center}
-A path crossing a wall in the direction of its positive normal applies the
-attached factor, and otherwise its inverse
-(Definition~\ref{def:Jacobi-wall}).  Choose $\varepsilon>0$ so small that
-the disk of radius $2\varepsilon$ about $O$ meets no wall whose factor is
-nontrivial modulo $(t_1^2,t_2^2)$ other than these three and contains no
-singular point; this is possible by Proposition~\ref{prop:proper-supports}.  The
-transitions at the singular points are carried by cuts running from the
-singular points outward (Section~\ref{sec:jacobi-theta}), so they do not meet
-this disk, and the regions of $\mathfrak D$ adjacent to $O$ share one frame.  Let $\gamma_+$
+Let $\gamma_+$
 and $\gamma_-$ run from $o_-=(-\varepsilon,0)$ to $o_+=(\varepsilon,0)$ along
 the horizontal segments $s_2=\varepsilon/10$ and $s_2=-\varepsilon/10$,
 respectively, joined to $o_-$ and $o_+$ by vertical segments, and write
-$\Theta_{\gamma_\pm}$ for the path-ordered products.  Along $\gamma_+$ the
-walls are met in the order of increasing slope of their boundary rays, so
-$o_-$ lies in the region preceding all three walls in that order, and we
-place $W^{\min}$ there.
+$\Theta_{\gamma_\pm}$ for the path-ordered products.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.92,>=Stealth]
+\draw[thick] (-2.4,1.8)--(2.4,-1.8) node[right] {$\Sigma_1$};
+\draw[thick] (-1.2,1.8)--(1.2,-1.8) node[right] {$\Sigma_2$};
+\draw[dashed,thick] (0,0)--(-1.8,1.8) node[above] {$Z_c$};
+\fill (0,0) circle(1.6pt) node[right] {$O$};
+\draw[->] (-3.6,0) node[left] {$o_-$} --(-3.6,.85)--(3.6,.85) node[right] {$\gamma_+$} -- (3.6,0);
+\draw[->] (-3.6,0)--(-3.6,-.85)--(3.6,-.85) node[right] {$\gamma_-$}--(3.6,0);
+\node[right] at (3.6,0) {$o_+$};
+\foreach \y in {-.85,.85}{\draw[->] (-.2,\y)--(.5,\y);}
+\end{tikzpicture}
+\caption{The local comparison, with vertical separation exaggerated.
+All crossings are positive. Above the joint the diagonal separates
+the two chords. Below it their order reverses.}
+\label{fig:two-paths}
+\end{figure}
 
+\begin{proposition}[Consistency and the extremal transition]\label{prop:first-decoration}
+Equality of the two path products forces $c=-3/4$.
+The unique transition taking the minimum to the maximum with the
+same singleton factors in upper path order is
+\begin{equation}\label{eq:mixed-GKT-transition}
+                 \Sigma_2 Z_{1/4}\Sigma_1 .
+\end{equation}
+In particular, writing $G_{\mathrm{mix}}$ for its diagonal factor,
+\begin{equation}\label{eq:mixed-decoration}
+ G_{\mathrm{mix}}=Z_{1/4},\qquad
+ R^{\mathrm{res}}_{\mathrm{mix}}=Z_{-3/4}G_{\mathrm{mix}}^{-1}=Z_{-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The upper crossings have $s_1/\varepsilon=-2/15,-1/10,-1/15$.
+The lower crossings have $1/15,2/15$. Thus consistency requires
+\begin{equation}\label{eq:three-quarter-split}
+ \Sigma_2 Z_c\Sigma_1=\Sigma_1\Sigma_2,\qquad c+3/4=0 .
+\end{equation}
+On the other hand, $\Sigma_1W^{\min}$ has mixed term
+$2t_1t_2xy^5$, since $X_{1,0}(y^5)=-10xy^5$.
+The second singleton cannot remove this term. Since
+$X_{1,1}W_0=8(x^5y-xy^5)$, we need $2-8c=0$.
+Applying $\Sigma_2$ then adds $10$ to the coefficient of $x^5y$,
+as required.
+\end{proof}
+
+For the remainder of the example take the consistent wall
+diagram $\mathfrak D$, with $c=-3/4$. Section~\ref{sec:jacobi-theta}
+will realize this disk at both joints of an annulus.
 \begin{proposition}[Two-label comparison]
 \label{prop:two-label-transport}
 \begin{enumerate}
@@ -87,55 +135,37 @@ are equal.
  \qquad
  Z_1W^{\mathrm{tr}}=W^{\max}.
 \]
-Thus the GKT transition and the path-ordered product of $\mathfrak D$ differ by $Z_1=\exp(t_1t_2X_{1,1})$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-At $s_2=\varepsilon/10$ the crossings occur at
-$s_1/\varepsilon=-2/15,-1/10,-1/15$, in the order
-$\Sigma_1$, diagonal, $\Sigma_2$. At $s_2=-\varepsilon/10$ they
-occur at $1/15,2/15$ in the reverse chord order. All crossings
-are positive and the vertical segments meet no supports. Thus
-centrality of $Z_{-3/4}$ and \eqref{eq:two-label-flows} give
-\[
- \Theta_{\gamma_+}=\Sigma_2Z_{-3/4}\Sigma_1
- =\Sigma_1\Sigma_2=\Theta_{\gamma_-}.
-\]
-
-For (2), use \eqref{eq:two-label-derivatives} and $t_1^2=t_2^2=0$.  First,
-\[
- \Sigma_1W^{\min}=x^4+y^4-2t_1x^5-2t_2y^5+2t_1t_2xy^5.
-\]
-The flow $Z_c$ changes only mixed terms, and
-$Z_cV=V+8c\,t_1t_2(x^5y-xy^5)$ for every potential $V$ of the form
-$x^4+y^4+O(t_1,t_2)$.  Hence
-\[
- Z_{-3/4}\Sigma_1W^{\min}
- =x^4+y^4-2t_1x^5-2t_2y^5+t_1t_2\bigl(8xy^5-6x^5y\bigr).
-\]
-Applying $\Sigma_2$ adds $-4t_2x^4y+2t_2y^5$ from $x^4+y^4$ and $10t_1t_2x^5y$
-from $-2t_1x^5$, which gives \eqref{eq:two-label-transported}.  Part~(1)
-gives the same result along $\gamma_-$.
-
-For (3), since $Z_c$ is central,
-$\Sigma_2Z_{1/4}\Sigma_1=Z_{1/4+3/4}\Sigma_2Z_{-3/4}\Sigma_1=Z_1\Theta_{\gamma_+}$.  Finally
-$Z_1W^{\mathrm{tr}}$ has mixed terms $t_1t_2\bigl((8-8)xy^5+(4+8)x^5y\bigr)$,
-which is $W^{\max}$ by \eqref{eq:mixed-potentials}.
+The crossing orders give (1). For (2), compare the two
+upper products using (1) and Proposition~\ref{prop:first-decoration}.
+The consistent product gives $Z_{-1}W^{\max}$, as in
+\eqref{eq:two-label-transported}, and centrality gives (3).
 \end{proof}
 
-\begin{remark}[Relation with the factorization ray by ray]
-\label{rem:residual-not-correction}
-Proposition~\ref{prop:first-decoration} splits the factor of the diagonal
-wall into the factor of the GKT transition on the first mixed ray and a
-residual factor, and
-Proposition~\ref{prop:two-label-transport}(3) is the corresponding statement
-for the whole path: removing the residual turns the path-ordered product of
-$\mathfrak D$ into the GKT transition.  By
-Proposition~\ref{prop:two-label-transport}(2), $\mathfrak D$ itself does not
-carry $W^{\min}$ to $W^{\max}$.
-\end{remark}
+The
+factor of the GKT transition is not the image of the wall factor under any
+homomorphism fixing the singleton factors, since such a homomorphism fixes their commutator
+$Z_{-3/4}=\Sigma_2^{-1}\Sigma_1\Sigma_2\Sigma_1^{-1}$.  In the full rational
+two-label group the mixed GKT factor is itself a commutator.
+Indeed, by centrality,
+\[
+ G_{\mathrm{mix}}=Z_{1/4}
+ =\Sigma_2^{-1}\Sigma_1^{-1/3}\Sigma_2\Sigma_1^{1/3}.
+\]
+Thus both factors map to the identity in every abelian quotient
+of this group. The availability of the cube root matters here.
 
+
+In the discrete subgroup generated by $\Sigma_1,\Sigma_2,G_{\rm mix}$,
+each element has a unique ordered expression in integer powers
+of these generators. Commute the singleton powers into order and
+compare first the linear terms and then the mixed term.
+The commutator subgroup is generated by $G_{\rm mix}^3$, so the
+abelianization is $\ZZ^2\oplus\ZZ/3$. The subgroup on the two
+singletons alone misses $G_{\rm mix}$.
 \subsection{The maximal normal form}
 \label{subsec:maximal-normal-form}
 
@@ -180,6 +210,9 @@ therefore gives $V(m-4,4)$, and \eqref{eq:endpoint-normal-form} gives
 $V(0,m)$.
 \end{proof}
 
+By contrast, the fixed correction $Z_1$ gives $V(m-12,12)$.
+It agrees with reduction precisely at $m=12$.
+
 The normal form transfers the mixed coefficient of $W^{\min}$ to $W^{\max}$;
 it does not compute it.  The coefficient is fixed by periods,
 which in turn do not select a representative in an orbit of the flows
@@ -194,8 +227,11 @@ $\beta$.
 \begin{proposition}[Periods of the two-label family]
 \label{prop:relative-exact}
 \begin{enumerate}
-\item The $t_1t_2$-part of $e^{(V(a,b)-W_0)/\hbar}\,\Omega$ is
-$\nabla_0$-cohomologous to $\bigl(6-\tfrac{a+b}2\bigr)\,xy\,\Omega$.
+\item In the cohomology of $\nabla_0$ we have
+\[
+ [t_1t_2]\bigl(e^{(V(a,b)-W_0)/\hbar}\,\Omega\bigr)
+ \sim \bigl(6-\tfrac{a+b}2\bigr)\,xy\,\Omega .
+\]
 \item The one-form $\beta=t_1t_2\,d(x^2y^2)$ is relative, and
 $\nabla_0\beta=\bigl(W^{\max}-W^{\mathrm{tr}}\bigr)\Omega$; in particular
 $\bigl(W^{\max}-W^{\mathrm{tr}}\bigr)\Omega$ is relatively exact.
@@ -219,7 +255,7 @@ $\nabla_0(f\,dx)=-(4y^3f+\hbar\,\partial_yf)\,\Omega$.  Taking $f=x^2y$, $xy^2$
 and $x^6y$ gives the relations
 $x^5y\,\Omega\sim-\tfrac\hbar2\,xy\,\Omega\sim xy^5\,\Omega$ and
 $x^9y\,\Omega\sim\tfrac34\hbar^2\,xy\,\Omega$.  Modulo $(t_1^2,t_2^2)$ the
-$t_1t_2$-part of $e^{(V(a,b)-W_0)/\hbar}$ is
+$t_1t_2$-coefficient of $e^{(V(a,b)-W_0)/\hbar}$ is
 $\hbar^{-1}(a\,xy^5+b\,x^5y)+\hbar^{-2}\,8x^9y$, which proves~(1).
 
 The function $x^2y^2$ vanishes on both axes, so its differential pulls back
@@ -255,6 +291,15 @@ grow.
 The class in Proposition~\ref{prop:relative-exact}(1) vanishes exactly when
 $a+b=12$.  This is the GKT chamber condition for the support $\{i,j\}$,
 which is a period condition \cite[Def.~3.47(3) and Thm.~4.9]{grossetal2022open}.
+The classes of $xy\,\Omega$ and $x^2\,\Omega$ used here and below
+are nonzero even in ordinary twisted cohomology. At $\hbar=-1$
+integrate with weight $e^{-W_0}$ over the product of two copies
+of $\gamma_0-\gamma_{\pi/2}$, where $\gamma_\theta(r)=re^{i\theta}$
+for $r\ge0$. The finite boundaries cancel and
+the weight decays at infinity, so every twisted exact form
+integrates to zero. For $x^u\,dx$ the one-variable moment is
+$(1-i^{u+1})\Gamma((u+1)/4)/4$, nonzero for $0\le u\le2$.
+The positive quadrant alone tests only relative exactness.
 The periods of $V(a,b)$ depend only on $a+b$, and potentials in one orbit of
 the flows $Z_c$ have the same periods.  Selecting the extremal representative within an
 orbit therefore requires a normal-form rule; for these two labels, the rule
@@ -266,15 +311,17 @@ The same phenomenon occurs without a diagonal wall.  Take two labels with
 parameters $t,t'$, both of twist $(1,0)$ and descendent degree one, and work
 modulo $(t^2,t'^2)$.  Their singleton walls lie on the same chord and
 commute, so modulo $(t^2,t'^2)$ the wall structure $\mathfrak D$ has no further
-wall, and every path crossing the chord in the direction of increasing slope
+wall, and every path in this disk with net positive crossing number one
 has path-ordered product
 \[
  \Theta'=\exp\!\bigl(-\tfrac12(t+t')X_{1,0}\bigr).
 \]
-The support of the two labels has balanced profiles $(2,4)$ and $(6,0)$ and
-critical exponent $(2,0)$.  Each label has the twist and descendent degree of
-the label $i$, so the singleton terms are those of $t_1$ in
-\eqref{eq:mixed-potentials}, and the extremal GKT potentials are
+On the two-label support the balanced profiles are $(2,4)$
+and $(6,0)$. The critical exponent $(2,0)$ is the shift in
+bidegree of the field $X_{2,0}=x^2(x\partial_x-3y\partial_y)$.
+Its Hamiltonian $x^3y$ has exponent $(3,1)$, which determines
+the ray. Both singleton terms are those of $t_1$ in
+\eqref{eq:mixed-potentials}, so the extremal GKT potentials are
 \[
  x^4+y^4-4(t+t')xy^4+p\,tt'x^2y^4
  \qquad\text{and}\qquad
@@ -282,7 +329,7 @@ the label $i$, so the singleton terms are those of $t_1$ in
 \]
 for some $p,q\in\QQ$.  As in Proposition~\ref{prop:relative-exact}(1), the
 GKT chamber condition for the support of the two labels is the vanishing of
-the class of the $tt'$-part of $e^{(W-W_0)/\hbar}\,\Omega$ for each extremal
+the class of the $tt'$-coefficient of $e^{(W-W_0)/\hbar}\,\Omega$ for each extremal
 potential $W$.  Write $\sim$ for
 $\nabla_0$-cohomology.  The formulas for $\nabla_0(f\,dx)$ with $f=x^2y$,
 $x^2y^5$ and for $\nabla_0(f\,dy)$ with $f=x^3$, $x^7$ in the proof of
@@ -293,7 +340,7 @@ Proposition~\ref{prop:relative-exact} give
  x^6\,\Omega\sim-\tfrac{3\hbar}4\,x^2\,\Omega,\qquad
  x^{10}\,\Omega\sim\tfrac{21\hbar^2}{16}\,x^2\,\Omega.
 \]
-Since $(t+t')^2=2tt'$ modulo $(t^2,t'^2)$, the $tt'$-parts for the two
+Since $(t+t')^2=2tt'$ modulo $(t^2,t'^2)$, the $tt'$-coefficients for the two
 potentials are $(\hbar^{-1}p\,x^2y^4+16\hbar^{-2}x^2y^8)\,\Omega$ and
 $(\hbar^{-1}q\,x^6+4\hbar^{-2}x^{10})\,\Omega$, which are $\nabla_0$-cohomologous
 to $(5-\frac p4)\,x^2\,\Omega$ and $(\frac{21}4-\frac{3q}4)\,x^2\,\Omega$.  The
@@ -337,202 +384,15 @@ $(t^2,t'^2)$.  The shifted exponent $(3,1)=c_1(2,1)+c_2(1,2)$ has
 $c_2=-\tfrac13<0$.
 \end{proof}
 
-The path $\gamma_+$ meets the ray $L(3,1)$ before the $(2,1)$-chord.  In the
-comparison of Section~\ref{sec:gkt-decoration} this ray has wall factor
-$1$ and residual equal to the inverse of the factor of the GKT transition.
+In the placement of Section~\ref{subsec:cofactor-supports},
+the ray for $(3,1)$ comes before the first chord along $\gamma_+$.
+Its wall factor is $1$, so the residual in
+Section~\ref{sec:gkt-decoration} is the inverse of the GKT factor.
 
-\subsection{Finitely many labels}
-
-\begin{proposition}[Maximal normal form]
-\label{rem:normal-form-general}
-Let $\Wcal$ be a labelled truncation (Definition~\ref{def:coefficient-window})
-whose monomial set consists of square-free monomials, so that $R_{\Wcal,N}$ is
-a quotient of $A_{\mathcal I}\otimes_\QQ\Bbbk$, with $A_{\mathcal I}$ the
-labelled ring \eqref{eq:labelled-ring}, under $u_{i,1}\mapsto t_i$ and
-$u_{i,d}\mapsto0$ for $d\neq1$.  For a nonempty support $J$, the \emph{balanced
-string} of $J$ consists of the coefficients of the monomials
-$t_Jx^{k_1}y^{k_2}$ with $(k_1,k_2)$ one of the balanced profiles $b_{J,h}$
-of \eqref{eq:balanced-profiles}, which form an arithmetic progression with
-step $(4,-4)$.  Let $W^{\min}$ and $W^{\max}$ denote the images
-over $R_{\Wcal,N}$ of the extremal GKT potentials of the labels of $\Wcal$.
-\begin{enumerate}
-\item Let $V=x^4+y^4+\cdots$ be a potential over $R_{\Wcal,N}$ supported on
-balanced monomials.  The orbit of $V$ under the group of the GKT critical
-Lie algebra of $\Wcal$ contains exactly one potential whose coefficients on the
-balanced string of each nonempty support $J$ vanish except at $b_J^{\max}$.  We call it the
-\emph{maximal normal form} $\mathcal N^{\max}V$ of $V$.
-\item On the family $V(a,b)$, $\mathcal N^{\max}$ is the operation
-\eqref{eq:endpoint-normal-form}; for the two labels of twist $(1,0)$ of
-Proposition~\ref{prop:same-twist} it is the normal form used there.
-\item The path-ordered product of $\mathfrak D$ along a path in a disk about
-the joint $O_0$ contained in the sheet $S_0$, such as $\gamma_+$, carries
-$W^{\min}$ to the
-potential of a chamber index, and $\mathcal N^{\max}$ carries this potential
-to $W^{\max}$.
-\end{enumerate}
-\end{proposition}
-
-\begin{proof}
-(1) By \eqref{eq:critical-incidence}, the generator $X_{k_{J,h}}$ carries
-$x^4+y^4$ to a combination of the monomials of the adjacent profiles
-$b_{J,h+1}$ and $b_{J,h}$ with nonzero coefficients.  Modulo the
-contributions of proper divisors of $t_J$, the generators of support $J$
-therefore act on the balanced string of $J$ through a bidiagonal incidence
-matrix with nonzero entries; its image has codimension one and meets the
-line of $b_J^{\max}$ only in zero, so it is a complement of that line.
-Hence the normal form exists and is unique; it is constructed support by
-support, by induction on $|J|$, as in \cite[Thm.~1.1]{wuebben2026boundary}.
-
-(2) The balanced profiles $b_J^{\max}$ of the supports $\{i\}$, $\{j\}$ and
-$\{i,j\}$ are $(5,0)$, $(4,1)$ and $(5,1)$.  The potential
-$V(0,a+b)=Z_{a/8}V(a,b)$ lies in the orbit of $V(a,b)$, and its
-coefficients on the balanced strings vanish except at these profiles, so it is
-$\mathcal N^{\max}V(a,b)$ by (1).  For the two labels of
-Proposition~\ref{prop:same-twist} the profiles $b_J^{\max}$ of the singletons
-and of the pair are $(5,0)$ and $(6,0)$.  The normal form used there is
-obtained by a flow $\exp(c\,tt'X_{2,0})$ of a critical generator, keeps the
-singleton terms $-2(t+t')x^5$ and has no $tt'x^2y^4$ term, so it is
-$\mathcal N^{\max}$ as well.
-
-(3) Such a disk meets only supports through $O_0$, since the supports
-through $O_1$ lie in $S_1$ (Proposition~\ref{prop:proper-supports}).  The
-factors on the supports through $O_0$ are exponentials of elements of the
-GKT critical Lie algebra of $\Wcal$, so the path-ordered product along such a path
-lies in its group and carries $W^{\min}$ to the potential of a chamber index
-\cite[Thm.~4.27]{grossetal2022open}.  The maximal normal form of this
-potential lies in the same orbit, so it is again the potential of a chamber
-index, and its only nonzero balanced coefficients of nonempty support are
-those at the profiles $b_J^{\max}$.  The only such chamber index is
-$\nu^{\max}$ \cite[Thm.~1.1]{wuebben2026boundary},
-\cite[Cor.~5.14]{grossetal2022open}, so $\mathcal N^{\max}$ carries the
-transported $W^{\min}$ to $W^{\max}$.
-\end{proof}
-
-Propositions~\ref{prop:two-label-transport}, \ref{prop:normal-form}
-and~\ref{prop:same-twist} make this correction explicit for two labels of
-twists $(1,0)$ and $(0,1)$ and for two labels of twist $(1,0)$.
-
-\subsection{Evaluation at a marked boundary facet}
-\label{subsec:marked-facet}
-
-There is a geometric way to select a representative at one end.
-Mark the facet $s_1=-1$ in the sheet $S_0$ near $(-1,0)$, with
-tangent pointing from $p_A$ towards $p_B$.  Its primitive tangent
-in $\widetilde M^\vee$ is $(0,2)$ in standard coordinates.  It is
-the corresponding kink in Appendix~\ref{app:calculations} and
-pairs with $F(a,b)$ to give $-b$.  The toric partial compactification
-for this ray is
-\[
- \Spec\Bbbk[x^{\pm1},w],\qquad w=y^{-1},\qquad D=(w=0).
-\]
-We use orders at the generic point of $D$, coefficient by coefficient
-over the Artinian base.  The choice of this oriented ray is part of
-the construction.
-
-Start at $o_-$ in the root lift.  For $j\in\ZZ$ make $j$ turns about
-$\widetilde A$ in the sense of $\gamma_A^2$, then approach $(-1,0)$
-horizontally from $o_-$.  Denote this path, stopped in a collar of
-the facet, by $\lambda_j$.  For one positive turn go into the lower
-left quadrant and circle $A$ twice in the polygon, returning along
-the same approach.  The successive crossings over $c_A$ carry the
-identity and the $\widetilde A$ transition.  There is no other cut
-or wall crossing.  Indeed both chord equations have negative left
-side in this quadrant, and the outgoing rays lie above it.  The
-final horizontal segment is free of walls and cuts as well.
-
-In the terminal polynomial chart write the ordered Fermat coordinates
-as $U,V$, with undeformed potential $U^4+V^4$.  For a balanced
-deformation $P$ in that chart allow changes of coordinates tangent
-to the identity modulo the deformation ideal, preserving both axes,
-$dU\wedge dV$, and the grading.  More explicitly, the logarithmic
-coefficients of an infinitesimal change on support $J$ are polynomials
-in $U,V$ homogeneous of degree $p_J+q_J$ and of residues
-$(p_J,q_J)$ modulo four.  Here $p_J,q_J$ count the two twists as in
-\eqref{eq:balanced-profiles}.  Use their exponentials.  Define
-$\mathcal E_D(P)$ by requiring in this orbit that
-\begin{equation}\label{eq:facet-pole}
- \operatorname{ord}_D\bigl([t_J](\mathcal E_D(P)-U^4-V^4)\bigr)>-4
- \qquad(J\ne\varnothing).
-\end{equation}
-Thus the deformation must have strictly smaller pole than the
-undeformed function.  This prescription uses the marked polynomial
-chart and the actual toric divisor in the terminal sheet.
-
-\begin{theorem}[Boundary evaluation after winding about $\widetilde A$]
-\label{thm:facet-evaluation}
-On every truncation of Proposition~\ref{rem:normal-form-general}
-there is exactly one such representative.  For all $j\in\ZZ$,
-with $U=P_{\lambda_j}x$, $V=P_{\lambda_j}y$,
-\[
- P_{\lambda_j}^{-1}\mathcal E_D P_{\lambda_j}=\mathcal N^{\max}.
-\]
-The operation agrees on overlaps of this facet collar and commutes
-with restriction of labels, refinement of the Kummer cover and
-further turns about $\widetilde A$.
-\end{theorem}
-
-\begin{proof}
-Write $u=(3,1)$ and $N=(1,-3)$.  The cut pullback of a character is
-$g_A^{\langle N,m\rangle}z^{(1-uN^T)m}$ with
-$g_A^2=1+x^6y^2$ by \eqref{eq:root-data}.  In the forward direction
-it is therefore
-\[
- z^m\longmapsto h^{\langle N,m\rangle}z^m,\qquad
- h=\frac{x^3y}{g_A},\qquad h^2=(1+x^{-6}w^2)^{-1}.
-\]
-In particular the two changes of pole order cancel.  The variable
-$h$ is an \'etale unit near $D$ on either branch.  For successive
-crossings use the root of each edge, with inverse powers for reversed
-crossings.  Since $\langle N,u\rangle=0$, $x^6y^2$ stays fixed.
-The resulting formula is $U=Hx$, $V=H^{-3}y$ for a product $H$
-of such units.  Thus $U$ is a unit and $V^{-1}$ a uniformizer at
-the generic points above $D$.  On further finite normalizations
-orders and the reference pole order are multiplied by the same
-ramification index, or equivalently we normalize by $\operatorname{ord}(w)$.
-The strict inequality therefore uses the same valuation on overlaps
-and for all these choices of lifts and roots.
-
-For a monomial $U^aV^b$ in the two logarithmic coefficients of
-a vector field, preservation of volume says
-$(a+1)A+(b+1)B=0$ for their scalar coefficients.  Hence the allowed
-infinitesimal changes are exactly the multiples of $X_{a,b}$ in
-these coordinates, with the stated grading.  Work in increasing
-support size.  On one support each balanced term has the same
-total degree and a distinct pole order $b$.  To cancel a term
-of greatest pole order $b\ge4$, use
-\[
- X_{a,b-4}(U^4+V^4)
- =-4(a+1)U^aV^b+4(b-3)U^{a+4}V^{b-4}.
-\]
-The field has the required grading.  The second pole order is
-strictly smaller, and all effects on nonconstant deformation terms
-have larger support or vanish.  This eliminates every pole of
-order at least four.  Conversely the largest such pole of any
-nonzero change on its first support cannot cancel.  This proves
-existence and uniqueness, also after restriction.  The sole allowed
-profile has $b=s_J$, hence is $b_J^{\max}$.  Reading back in the
-source coordinates proves the formula.  The unit calculation proves
-compatibility under further turns.
-\end{proof}
-
-For example, take the two outputs of the local joint calculations
-as inputs at $o_-$ in the same sheet frame.  For $(8,4)$ the
-order-five pole is removed by $Z_1$, giving $(0,12)$.  For $(6,5)$
-the order-four pole requires $\exp(\tfrac12tt'X_{2,0})$, giving
-$(0,7)$ even though the shifted ray $(3,1)$ is outside the
-singleton cone.  For arbitrary incoming coefficients the surviving
-values are respectively $m$ and $(n+1)/3$.  This comparison uses
-the common polynomial chart.  It does not identify the joint paths
-$\gamma_\pm$ with paths to the boundary.
-
-The mark matters.  No nonzero toric divisorial valuation on the
-character lattice is fixed by a positive power of the core, by
-\eqref{eq:K-spectrum}.  Even on $z^\kappa$ the pole order changes
-from $1$ to $9$ under the core pullback.  Thus this particular
-valuation cannot be used unchanged in every lift.
-
-We next determine the orbit by an additional pole condition at
-the root and extend the terminal comparison across all cuts and
-walls. For the latter extension we compare the orders of terms
-in the same string. The absolute bound in \eqref{eq:facet-pole}
-is specific to the marked chart used here.
+For the distinct twists, reduction towards the maximum retains
+$a+b$ from the mixed pair $(a,b)$. For the repeated twist it
+retains $q+p/3$ from $(p,q)$. These are the two moment
+functionals, each normalized to take the value one on the last
+monomial of the string. With more markings, products from
+proper subsets contribute to the same moment. Can we still
+recognize the chamber orbit by one number on each support?

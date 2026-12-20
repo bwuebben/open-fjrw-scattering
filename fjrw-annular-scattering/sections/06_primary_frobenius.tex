@@ -151,17 +151,24 @@ $\mathcal R_0$ a Frobenius algebra.  Under the Kodaira--Spencer map
 $\partial/\partial t_{a,b}\mapsto\Phi^0_{a,b}$, the multiplication of
 $\mathcal R_0$ and $\eta$ are the product and the flat metric of the primary
 Saito--Givental Frobenius manifold of $W^{\GKT}_{\mathrm{prim}}$; in
-particular $\eta$ is constant in the flat coordinates $t_{a,b}$.  By
-\cite[Thm.~0.3 and Rem.~0.4(2)]{grossetal2022open}, this Frobenius manifold
-is the genus-zero primary closed FJRW Frobenius manifold of
-$(x^4+y^4,\mu_4^2)$.
+particular $\eta$ is constant in the flat coordinates $t_{a,b}$.  After the mirror normalization
+over $\CC$, this Frobenius manifold is isomorphic to the
+genus-zero primary closed FJRW Frobenius manifold of $(x^4+y^4,\mu_4^2)$.
 \end{lemma}
 
 \begin{proof}
 Modulo quadratic terms in the $t_{a,b}$,
 $W^{\GKT}_{\mathrm{prim}}\equiv x^4+y^4+\sum t_{a,b}x^ay^b$
 \cite[Def.~3.47(1) and (4.11)]{grossetal2022open}, which gives the
-congruence for $\Phi^0_{a,b}$.  Over each quotient $A^{\mathrm{prim}}_I$ of
+congruence for $\Phi^0_{a,b}$.  First, the polynomial quotient over the complete base is finite.
+By Lemma~\ref{lem:reflection-fixed} the two partial derivatives
+have degree at most three. Their cubic parts times homogeneous
+polynomials of degree $d-3$ span degree $d$ for $d\ge5$.
+Indeed this holds modulo the maximal ideal by divisibility
+by $x^3$ or $y^3$, so Nakayama applies in each degree.
+Reduction of highest terms leaves degree at most four.
+The finite module is therefore complete.
+Over each quotient $A^{\mathrm{prim}}_I$ of
 $A_{\mathrm{prim}}$ (Appendix~\ref{subsec:reflection-fixed}), where $\mathfrak m_{\mathrm{prim}}$ is nilpotent, the nine monomials $x^ay^b$
 span $\mathcal R_0$ by Nakayama's lemma, since they span
 $\mathcal R_0/\mathfrak m_{\mathrm{prim}}\mathcal R_0=H_{4,4}$.  The
@@ -178,9 +185,88 @@ in the good-basis description of \cite[\S2.2]{heetal2022}
 \cite[Rems.~0.4(2) and~4.5]{grossetal2022open}, so the Kodaira--Spencer map
 identifies the product and flat metric of Saito's Frobenius manifold
 \cite{saito1983period} with the multiplication of $\mathcal R_0$ and $\eta$.
-Every symmetric chamber index is enumerative
-\cite[Prop.~3.46 and Cor.~5.14]{grossetal2022open}, so
-\cite[Thm.~0.3 and Rem.~0.4(2)]{grossetal2022open} applies.
+Here symmetry means symmetry of the index. Its finite
+labelled realizations use \cite[Thm.~5.13]{grossetal2022open}.
+No equivariant choice of multisections enters the period identity.
+
+
+\emph{Normalization of the closed comparison.}
+For clarity we verify the identification with our fixed trace.
+Theorem~3.3 of \cite{heetal2022} gives opposite signs
+$1/4,-1/4$ on the two sides for each basic four-point value.
+Equation (23) there rescales generators and primitive form.
+An equal phase $(-1)^{-1/4}$ on the two generators alone
+would reverse the sign of our top monomial. We give the
+isometry in the convention of \cite[(3.9)]{grossetal2022open}
+(dual bundles and prefactor $16$), with complementary
+narrow states paired to one.
+
+Abbreviate the primary potential by $W$ and put
+$\Phi_i=\partial_i W$ for a primary index $i$.
+Write $S_c=\int_{\Xi_c}e^{W/\hbar}\,dx\wedge dy$.
+Over each Artin truncation use the top cohomology of
+$\hbar d+dW\wedge$ with polynomial $\hbar$. It is free on
+$\Phi_i\,dx\wedge dy$. Indeed, in one variable at the Fermat
+point the differential is injective by highest degree and the
+relation $4x^{u+3}\sim-\hbar u x^{u-1}$ leaves the free basis
+$1,x,x^2$. Tensor the two complexes and filter by powers of
+the parameter ideal. The associated graded cohomology is
+concentrated in top degree, so the lifted basis works.
+Perform derivatives before truncation. Expand
+$\Phi_i\Phi_j+\hbar\partial_i\Phi_j$ in this basis, suppressing
+the volume form. Its periods are $\hbar^2\partial_i\partial_jS_c=O(1)$
+and the period matrix of the basis is
+$\hbar\partial_i S_c=\delta_{ic}+O(\hbar^{-1})$ by
+\cite[Cor.~4.17]{grossetal2022open}. Comparing highest powers
+forces the expansion coefficients to be constant in $\hbar$.
+At $\hbar=0$ they give Jacobian multiplication. At order
+$\hbar^0$ in the periods we thus obtain
+\[
+ C_{ij}^{c}(t)=\partial_i\partial_j[\hbar^{-2}]S_c
+              =(C^{\rm closed})_{ij}^{c}(-t).
+\]
+Indeed the term of length $n+2$ in the period formula of
+\cite[Cor.~5.12]{grossetal2022open} has sign $(-1)^n$,
+complementary insertion $(2,2)-c$ and the divided-power
+factorial. Only $d(A)=0$ contributes here. To apply the
+formula one can follow its proof directly, using Corollary~4.16
+for the symmetric index and Corollary~5.11 on its labelled
+realization before collecting equal twists.
+
+At parameter order $n$, a nonzero coefficient on additional
+insertions $\ell_1,\ldots,\ell_n$ satisfies
+\[
+ i+j+\sum_k\ell_k-c=(4p,4q),\qquad p+q=n
+\]
+by the residue constraint and $d(A)=0$ in Definition~4.8
+of \cite{grossetal2022open}. Put $\zeta=e^{\pi i/4}$. On both
+tangent vectors and parameters use the diagonal map to the
+closed side with entries $\zeta^{a-b}$ for index $(a,b)$.
+The product of input phases divided by the output phase is
+$\zeta^{4(p-q)}=(-1)^n$. This proves multiplicativity, and
+complementary phases multiply to one.
+
+Finally homogeneity gives $\epsilon(\Phi_{a,b})=0$ for
+$a+b<4$ and permits only marginal dependence for $(2,2)$.
+Indeed the trace lowers degree by four and all parameter
+weights are nonnegative. On the marginal line put
+$s=\mathfrak b/\mathfrak a$ as in Appendix~\ref{app:primary-calibration}.
+The relations $x^4=y^4=-(s/2)x^2y^2$ and expansion of the
+two reciprocal partial derivatives give
+\[
+ \epsilon(x^2y^2)=\frac{1}{\mathfrak a^2(1-s^2/4)},\qquad
+ \epsilon(\Phi_{2,2})=\frac{ds/dt}{\mathfrak a(1-s^2/4)} .
+\]
+In the first formula equal powers from the two geometric
+series give the residue. The series $f=\varpi_0(1,s)$ and
+$g=\varpi_2(1,s)$ of Appendix~\ref{subsec:marginal-calibration}
+satisfy $(1-s^2/4)y''-(s/2)y'-y/16=0$ by their coefficient
+recurrences. Their Wronskian is $(1-s^2/4)^{-1}$ by their
+initial values. Since $t=g/f$ and $\mathfrak a=f^2$ by
+\eqref{eq:period-inverse}, this gives $\epsilon(\Phi_{2,2})=1$.
+Thus $\eta_{ij}=C_{ij}^{(2,2)}$ is the constant complementary
+pairing by the closed unit axiom. All transport matrices below
+use the displayed Saito basis.
 \end{proof}
 
 \subsection{Transport through the annular charts}
@@ -277,9 +363,8 @@ $\mathcal R_{\mathfrak p}$ with
 and their multiplication, the unit $\Phi_{0,0}^{\mathfrak p}=[1]$ and the
 residue pairing $\eta_{\mathfrak p}$ have coefficient matrices independent of
 $\mathfrak p$, namely the structure constants of the primary Saito--Givental
-Frobenius manifold of $W^{\GKT}_{\mathrm{prim}}$, which
-\cite[Thm.~0.3 and Rem.~0.4(2)]{grossetal2022open} identifies with the
-genus-zero primary closed FJRW Frobenius manifold of $(x^4+y^4,\mu_4^2)$.
+Frobenius manifold of $W^{\GKT}_{\mathrm{prim}}$ in
+Lemma~\ref{lem:source-Frobenius}.
 \end{enumerate}
 These maps compose under concatenation of paths and are compatible with
 reduction of $R$, in particular to the quotients $A^{\mathrm{prim}}_I$, and

@@ -1,4 +1,111 @@
 \section{Coefficients of the reduced potentials}\label{sec:coefficients}
+\subsection{Positive descendents for general exponents}
+Once the end is chosen, the chamber equations alone suffice.
+For the two markings, putting all the mixed weight on $xy^5$
+reduced the calculation to one ratio of moments. With more
+markings the same calculation involves all partitions of the
+labels. We first compute the coefficients before elimination
+for positive descendents, then solve for a prescribed profile
+on each support directly from the chamber equations.
+
+Let
+$W_0=X^r+Y^s$, $r,s\ge2$, and use labels with internal
+twists $0\le a_i\le r-2$, $0\le b_i\le s-2$ and descendent degrees
+$d_i\ge1$. Here we take rational coefficients and the enlarged
+action including $X_{0,0}$ \cite[Lem.~2.5]{wuebben2026boundary}.
+In particular the twist $(0,0)$ at degree one is allowed. Write $t_i$ for the
+variable of a label with its degree fixed and set
+\[
+ A_i=a_i+r(d_i-1),\qquad
+ \lambda_i=\prod_{j=0}^{d_i-2}\left(\frac{a_i+1}{r}+j\right),
+ \qquad
+ D=1+\sum_i\frac{(-1)^{d_i+1}}{\lambda_i}\,t_i X^{A_i}Y^{b_i}.
+\]
+An empty product equals one. Define
+\[
+ \phi(X,Y)=\left(X,\int_0^Y D(X,z)\,dz\right).
+\]
+\begin{corollary}\label{cor:positive}
+On the positive-descendent sector the chamber potentials are
+exactly the balanced potentials admitting a graded axis-preserving
+trivialization with determinant $D$. In particular both extremal
+potentials are obtained from $W_0\circ\phi^{-1}$ by the two
+triangular eliminations. For first descendents the input coefficient
+of each density monomial is one for all exponent pairs.
+\end{corollary}
+\begin{proof}
+Use weights $1/r,1/s$ on the coordinates. A logarithmic
+coefficient on a support $J$ has weight
+$\sum_{i\in J}(a_i/r+b_i/s+d_i-1)$ and residues of the two twist
+sums. The inverse of $\phi$ respects this grading. By \cite[Not.~2.40]{grossetal2022open}, on nonempty $J$ the profiles
+are $(\rho+rp,\sigma+s(N-p))$, $0\le p\le N$, where
+$\rho,\sigma$ are the least residues of the two twist sums and
+\[
+ N=1+\left\lfloor\frac{\sum_{i\in J}a_i}{r}\right\rfloor
+     +\left\lfloor\frac{\sum_{i\in J}b_i}{s}\right\rfloor
+     +\sum_{i\in J}(d_i-1)\ge1.
+\]
+Thus for each profile either $u\ge r$ or $v\ge s$, and the
+same trivialization induction applies with derivatives
+$rX^{r-1},sY^{s-1}$. The moment of $X^{A_i}Y^{b_i}$ relative to
+its least residues is $\lambda_i$ by the gamma recurrence. The
+change of variables gives the singleton chamber value $(-1)^{d_i}$
+and zero on larger supports. The adjacent vectors
+\[
+ X_{u,v}W_0=r(v+1)x^{u+r}y^v-s(u+1)x^uy^{v+s}
+\]
+are independent and span the kernel of the one-block moment:
+consecutive moment weights have ratio $s(u+1)/(r(v+1))$.
+Thus a chamber potential and the constructed one can be matched
+on each support after matching on its proper subsets. Indeed
+the higher partition terms then agree, so their remaining
+difference has zero one-block moment. An eliminating flow with
+that support corrects it without affecting smaller supports.
+This gives a volume-preserving change between the two potentials.
+Composing the triangular map with this change gives the required
+trivialization with determinant $D$. In the other direction the
+same integral identity applies to any trivialization with that
+determinant.
+The quadrant moments used here remain nonzero when the sums
+have residue $r-1$ or $s-1$.
+The choice of the first axis for the extra powers of degree
+$d_i-1$ can be reversed with the corresponding change of moment.
+This formula uses the general singleton normalization, with no
+assertion that the quartic annulus supplies other descendent data.
+Primary insertions would allow $N=0$, where the trivialization
+argument can fail.
+\end{proof}
+
+
+\begin{corollary}[A closed expression before reduction]\label{cor:raw}
+Let $n=|J|>0$, $A=\sum_{i\in J}A_i$ and $B=\sum_{i\in J}b_i$.
+In the potential of Corollary~\ref{cor:positive} before elimination,
+the coefficient of $\prod_{i\in J}t_i$ is
+\[
+ (-1)^{\sum_{i\in J}d_i}\,
+ \frac{s\,\prod_{j=1}^{n-1}(s+B+j)}
+ {\prod_{i\in J}\big((b_i+1)\lambda_i\big)}\,x^A y^{s+B}.
+\]
+It is already the minimal coefficient whenever $A<r$. In
+particular this holds if all $d_i=1$ and $\sum a_i<r$,
+without a bound on the number of insertions.
+\end{corollary}
+\begin{proof}
+Write $h_i=(-1)^{d_i+1}/((b_i+1)\lambda_i)$.
+Since $y=Y(1+\sum h_it_ix^{A_i}Y^{b_i})$, Lagrange inversion
+for $Y^s$ calls for the coefficient of $z^B\prod t_i$ in
+\[
+ \frac{s}{s+B}
+ \left(1+\sum h_it_ix^{A_i}z^{b_i}\right)^{-s-B}.
+\]
+Only the term of order $n$ contributes and the $n!$ orderings
+cancel its factorial denominator. This gives the formula.
+If $A<r$ then every subcollection has first exponent less than
+$r$, so reduction on proper subsets never changes the coefficient.
+\end{proof}
+
+
+\subsection{After reduction}
 
 The formula of Corollary~\ref{cor:raw} precedes the Hamiltonian
 eliminations. We give a formula for the final coefficients that
@@ -116,6 +223,7 @@ The product of their singleton terms still occurs in the
 exponential. Dropping such products in intermediate computations
 would change the equations on larger admissible sets.
 
+\newpage
 \subsection{A shorter formula through the first carry}
 
 Suppose $d_i\ge1$. Move the extra degree into the second variable
@@ -171,3 +279,64 @@ $T_1^4y^8$ is $7$. Adding one label of twist $(0,1)$ and degree one
 gives $-119/2$ at $T_1^4T_2y^9$ after division by $4!$.
 The maximal ordinary coefficient at $T_1^4T_2x^8y$ is $-495/4$
 by exchange of the two axes and the formula without a carry.
+
+\clearpage
+\section*{The two markings revisited}\label{passage:two-markings}
+
+Return to the upper path of Figure~\ref{fig:two-paths}.
+By the time it reaches the diagonal, the first crossing has
+left $2xy^5$ at mixed order. What should the diagonal
+crossing $Z_c$ do? We found two answers,
+\[
+\begin{array}{lll}
+ \text{remove the term in }xy^5 & 2-8c=0 & c=1/4,\\
+ \text{make the two paths agree} & c+3/4=0 & c=-3/4 .
+\end{array}
+\]
+The first choice gives $12x^5y$ at the end of the path.
+The second gives $8xy^5+4x^5y$. Reducing this last expression
+to the maximum puts the sum $12$ on $x^5y$. But had we started
+with $mxy^5$, consistent transport would have given
+$(m-4)xy^5+4x^5y$, and reduction would have returned $mx^5y$.
+
+Where, then, does the diagram contain the information that
+gives $12$? Start in the sector opposite the diagonal and
+cross both chords towards it. This reverses the second of the
+two horizontal crossing directions. In the coordinates
+recovered from the bracket, the linear terms of the normal
+multipliers are $T_1X$ and $T_2Y$. Matching the crossing fields
+makes their sum independent of the route between the joints.
+With the axes ordered, we obtain on the prescribed quartic
+\[
+                 (1+T_1X+T_2Y)\,\frac{dX}{4Y^3}.
+\]
+The relative period criterion now gives the chamber orbit.
+For the minimum the two singleton terms are $-4xy^4$ and
+$-2y^5$. Their product contributes $8xy^9$ to the exponential
+in \eqref{eq:intro-moment}. The recovered density has no mixed
+term. Thus, with the moment $I$ of
+Section~\ref{sec:positive-descendents},
+\[
+        m I(xy^5)=8 I(xy^9),\qquad
+        m=8\,\frac{\Gamma(10/4)}{\Gamma(6/4)}=12 .
+\]
+
+Why match the fields? Under the coefficient pullback around
+the chosen core, $x^2y$ returns as $y^{-1}$.
+Theorem~\ref{thm:pencil} rules out any nonconstant invariant
+algebraic pencil for this return, even on a finite cover.
+We can recover the same differential at both joints because
+we can recognize the fields anew at each one.
+
+The comparison with spin disks so far passes through their
+moments. Problem~\ref{prob:endpoint} asks for the normal action
+directly from gluing. Consider the mixed stratum of
+Appendix~\ref{app:gkt-completion}. Two markings of twist
+$(1,0)$ and one of twist $(0,1)$ bubble off on a sphere.
+The disk with the remaining $(1,0)$ marking can stay fixed
+while the cross-ratio on the sphere varies. Canonicity requires
+the cotangent projection at that marking to be independent of
+this variation. Can one construct the normal action by gluing
+spin disks while preserving this independence?
+
+\clearpage

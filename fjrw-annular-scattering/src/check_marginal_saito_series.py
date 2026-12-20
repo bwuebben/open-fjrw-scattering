@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact checks for Theorem E.3 (Marginal period calibration) of Appendix E.
+"""Exact checks for Theorem F.3 (Marginal period calibration) of Appendix F.
 
 For n labelled primary markings of twist (2,2), the balanced graphs have
 boundary degrees (4,0),(0,4) when n is even and (2,2) when n is odd.  The

@@ -13,9 +13,10 @@ functional $A(J,\mathbf d,\nu)$, the ring $A$ of the root-stack convention
 of Appendix~\ref{app:calculations}, the label subsets $A$ and graph bases
 $B\Lambda$ of Appendix~\ref{app:gkt-completion}, the base $B$ of
 \cite{grosssiebert2011,carletal2024}, the cut transports $C_\gamma$ of
-Section~\ref{sec:pole-selection}, the logarithms $C_{\mathfrak r}$ of ray
-factors (Section~\ref{sec:jacobi-theta}) and the corrections $C_i$ of
-Appendix~\ref{app:residual-coherence}.
+Section~\ref{sec:evaluation}, the logarithms $C_{\mathfrak r}$ of ray
+factors (Section~\ref{sec:jacobi-theta}) and the inward crossing
+fields $C_i$ of Section~\ref{sec:recovery}. In
+Appendix~\ref{app:residual-coherence} the symbol $C_i$ denotes a correction.
 
 \emph{Lattice conventions.}  The fan lattice is called $M$ here because it
 carries the exponents.  The following dictionary compares the conventions
@@ -69,14 +70,14 @@ $x^{q_1}y^{q_2}$ & Section~\ref{subsec:exponent-lattices}\\
 $\widetilde n_q$ & $F^{-T}q^\perp$, the direction of $X^\kappa_q$ &
 \eqref{eq:normal-q}\\
 $X_{a,b}$, $E_{a,b}$ & $X^\kappa_{\kappa+(a,b)}$ and $T_1^aT_2^bX_{a,b}$ &
-Section~\ref{subsec:intro-notation}\\
+Section~\ref{subsec:singleton-scattering}\\
 \midrule
 \multicolumn{3}{@{}l}{\emph{The base}}\\
 $\Delta$, $\Delta^\vee$, $O$ & anticanonical polygon, its polar, central
 vertex & \eqref{eq:polygons}; Section~\ref{subsec:parity-cover}\\
 $\varphi$ & polarization & Section~\ref{subsec:parity-cover}\\
 dual intersection complex & discrete Legendre transform of the CPS
-complex, with tangent lattice $M$ & Section~\ref{subsec:intro-notation}\\
+complex, with tangent lattice $M$ & Section~\ref{subsec:parity-cover}\\
 $A,B,C$, $p_V$ & singular points; vertex of $\Delta$ on the star edge
 through $V$ & Section~\ref{subsec:parity-cover}\\
 width & the integer $w$ with a unipotent monodromy conjugate to
@@ -89,8 +90,8 @@ $T_A,T_B,T_C$ & monodromies of $M$ about the singular points &
 \eqref{eq:disk-monodromies}\\
 $a_\rho$ & slab parameter; nodal values $a_\rho=\pm2$ &
 Section~\ref{sec:affine-kummer}\\
-$\overline\Acal$, $\Acal^\circ$ & the annulus; complement of its four
-singular points & Theorem~\ref{thm:parity-cover}\\
+$\overline\Acal$, $\Acal^\circ$ & the annulus; its interior minus
+the four singular points & Theorem~\ref{thm:parity-cover}\\
 $B_0,B_1$, $\widetilde A,\widetilde C$ & focus--focus points; ramification
 points & Theorem~\ref{thm:parity-cover}\\
 $\gamma_{\mathrm{core}}$, $K$ & core loop; holonomy along it &
@@ -142,7 +143,7 @@ $\mathfrak g_\kappa$ & Hamiltonian wall algebra &
 Section~\ref{subsec:volume-line}\\
 $\mathsf A$, $\mathsf B$; $T_1,T_2$; $\mathfrak m$ & singleton
 Hamiltonian vector fields; singleton parameters; singleton ideal &
-Section~\ref{subsec:intro-notation};
+Section~\ref{subsec:singleton-scattering};
 Definition~\ref{def:pathwise-root-object}\\
 $C_{\mathfrak r}$, $c_{p,q}$ & logarithms of the ray factors of the
 singleton commutator; their coefficients &
@@ -182,9 +183,9 @@ $\nu^{\min},\nu^{\max}$, $W^{\min},W^{\max}$ & extremal chamber indices;
 extremal GKT potentials & Section~\ref{subsec:labelled-critical},
 \eqref{eq:mixed-potentials}\\
 $\Sigma_1,\Sigma_2$, $Z_c$ & singleton factors; flows
-$\exp(c\,t_1t_2X_{1,1})$ & Section~\ref{subsec:first-mixed-ray}\\
+$\exp(c\,t_1t_2X_{1,1})$ & Section~\ref{subsec:two-crossings}\\
 $G_{\mathrm{mix}},R^{\mathrm{res}}_{\mathrm{mix}}$ & mixed factor of the GKT
-transition; mixed residual factor & Section~\ref{subsec:first-mixed-ray}\\
+transition; mixed residual factor & Section~\ref{subsec:two-crossings}\\
 $G_{\mathfrak r},S_{\mathfrak r},R^{\mathrm{res}}_{\mathfrak r}$ & transition, wall and
 residual logarithms & Definition~\ref{def:raywise-logarithms}\\
 $\Wcal$, $I_\Wcal$, $\mathscr P$, $R_{\Wcal,N}$, $\upsilon_\Wcal$ &
@@ -194,9 +195,17 @@ $\mathbb D=(I,\mathscr P,\mathcal E)$ & finite assembling-closed system:
 labels, monomial set, graph data & Definition~\ref{def:finite-partial-system}\\
 $\mathfrak t$, $\mathfrak t(J)$ & time of a homotopy; time assigned to a set
 $J$ of labels & Section~\ref{subsec:gkt-recollections}\\
-$t_{a,b}$ & primary variables & Section~\ref{sec:primary-frobenius}\\
+$t_{a,b}$ & primary variables & Appendix~\ref{sec:primary-frobenius}\\
 $V(a,b)$, $\mathcal N^{\max}$ & two-label family; maximal normal form &
 Section~\ref{subsec:maximal-normal-form}\\
+$F_z,C_z,A_z$ & affine fiber, completion, axis markings & Section~\ref{subsec:fiber-period}\\
+$\mathcal H_z$ & de Rham group of $F_z$ relative to $A_z$ &
+Section~\ref{subsec:fiber-period}\\
+$\Gamma$ & positive real arc on $F_1$ from $(0,1)$ to $(1,0)$ &
+\eqref{eq:fiber-arc}\\
+$\omega_z,\eta_z(V)$ & fiber differential and relative class of the potential & Theorem~\ref{thm:relative-normal}\\
+$C_i,X_i,h_i$ & directed fields, recovered coordinates and side indicators & Section~\ref{sec:recovery}\\
+$n_X,n_Y,J$ & normal multipliers and first jet of their increment & Theorem~\ref{thm:normal-action}\\
 $v_B$, $\mathcal K$, $\phi_\pm$ & radial valuation, mixed generating
 function and triangular maps & Theorem~\ref{thm:density}\\
 $D$, $\operatorname{ord}_D$, $C_\gamma$ & marked terminal divisor,

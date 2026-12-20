@@ -40,8 +40,9 @@ Suppose the singleton density is $1+T_1X+T_2Y$ to first order,
 with the labelled convention of Theorem~\ref{thm:density}.
 The following are equivalent.
 \begin{enumerate}
-\item $V$ is the restriction of a potential of a canonical family
-of open FJRW multisections.
+\item $V$ satisfies the chamber equations, or equivalently on
+each finite label set is the restriction of a potential of a
+transverse canonical family of open FJRW multisections.
 \item The class $\eta_z(V)$ extends.
 \item For every $z\ne0$ the class has the following representative holomorphic on $C_z$
 \[
@@ -90,8 +91,7 @@ The same calculation applies to differences of densities.
 The quadrant integral of $e^{-W_0}D$ equals that of $e^{-V}$ by
 the formal change of variables used in \eqref{eq:integral}. Hence
 the period of each coefficient is independent of $\phi$, and the
-kernel computation proves independence of the class. For a canonical
-family the open topological recursion relations of Gross, Kelly
+kernel computation proves independence of the class. For a transverse canonical family the open topological recursion relations of Gross, Kelly
 and Tessler give singleton chamber value $-1$ and zero on all
 larger supports in this sector \cite[Thm.~5.10, Cor.~5.11(1),(3)]{grossetal2022open}.
 Indeed the integer of \cite[Def.~4.8]{grossetal2022open} is
@@ -101,7 +101,14 @@ moments of $D_*=1+T_1X+T_2Y$. This proves (1) implies (3).
 Conversely (3) gives the same moments by integrating on $\Gamma$.
 They are the chamber equations. Extend the sector as in
 Theorem~\ref{thm:orbit} and apply
-\cite[Cor.~5.14]{grossetal2022open} to get (1).
+\cite[Thm.~5.13]{grossetal2022open} on the finite label set
+to get a realizing family. Here and below we import labelled
+realization. In the induction in that proof, (5.50) on a
+balanced support follows directly by substituting equality on
+proper subsets into the two chamber equations. This use requires
+neither transitivity for a smaller group nor simultaneous
+realizations on an exhaustion. The implication from the
+equations alone to (3) used only the same moment computation.
 
 At infinity on $C_1$ take $\xi=1/t$, $\upsilon=\lambda/t$,
 where $1+\lambda^4=t^4$. Thus $\omega_1=-t\,dt/(4\lambda^3)$
@@ -150,39 +157,47 @@ $D_*$ integrates to $XY+(T_1X^2Y+T_2XY^2)/2$, of pole at most
 three at $v_B$.
 \end{proof}
 
+
 \begin{example}[Why a choice of representative matters]\label{ex:pole-gauge}
-Let $\phi$ be the normalized trivialization. The map
-$\phi\circ\exp(T_1^4XYL/4)$, with the exponential interpreted as
-a flow on points, still trivializes the same potential and has
-the same first jet. Its determinant acquires the coefficient
-$Y^4-X^4$ at $T_1^4$, since this is the divergence of $XYL/4$.
-The differential changes in this degree by $d(XY/4)$ on the fiber.
-The twice integrated density acquires $(XY^5-X^5Y)/5$ of pole
-six. This example also works after polarization on four labels.
-Thus canonical open invariants do not force the strict bound for
-every trivialization.
+Start with the normalized $\phi$. Put
+$D'=D_*+T_1^4(Y^4-X^4)$. The two densities differ on a fiber,
+after multiplication by $\omega_z$, by $T_1^4 d(XY/4)$.
+Apply the preceding flow with
+$D_\tau=D'+\tau(D_*-D')$ and $Z_\tau=T_1^4XYL/(4D_\tau)$.
+Then $\phi\circ\psi_1$ still trivializes the same potential and
+has determinant exactly $D'$. Double integration adds
+$T_1^4(XY^5-X^5Y)/5$ to the cubic, raising its pole order to six.
+The example survives polarization on four labels.
 \end{example}
 
-There is a local description of the coordinates used in this
-normalization. Take the derivatives of the two incoming logarithms
-in their respective parameters. With the positive crossing convention
-they are
-\[
- A=-\tfrac12 X^2\partial_X+XY\partial_Y,\qquad
- B=-XY\partial_X+\tfrac12Y^2\partial_Y.
-\]
-Their wedge $E=A\wedge B$ is generically nonzero. Direct computation
-gives
-\[
- [A,B]=YA+XB,\qquad
-             D_*=1+\frac{\mathcal L_{T_1 A-T_2 B} E}{E}.
-\]
-Indeed $\mathcal L_AE=XE$ and $\mathcal L_BE=-YE$. The two
-coefficients of the bracket recover the coordinates in the
-function field. They transform by the same function map under
-simultaneous conjugation of the fields. The signed exchange
-$(A,B,T_1,T_2)\mapsto(-B,-A,T_2,T_1)$ interchanges the recovered
-coordinates and preserves $D_*$, as well as $W_0$. This is an
-identification at a joint. The core has no finite nonzero exponent
-orbit by Theorem~\ref{thm:theta-local-system}, so even the support
-of $W_0$ cannot be that of an invariant Laurent polynomial.
+The two extension requirements are independent. Any density
+below is realized by $(X,\int_0^Y D(X,u)\,du)$ for the potential
+obtained by composing $W_0$ with its inverse. Adding
+$T_1T_2XY$ to $D_*$ respects regularity over base infinity
+on the affine curve but introduces residues on the completed
+fiber. Adding $T_1^4(X^4+Y^4)$ gives holomorphic forms on every
+completed fiber but adds $T_1^4 w^2\omega_1$ after scaling.
+Its arc integral has a pole at base infinity.
+
+\subsection*{From one joint to two}
+Theorem~\ref{thm:relative-normal} gives a way to recognize the
+chamber orbit once we have the plane with its two axes and the
+first-order density $1+T_1X+T_2Y$. How much of this input can
+we recover from crossings alone?
+
+At the joint of Figure~\ref{fig:two-paths} the two incoming
+Hamiltonians contain $x^2y$ and $xy^2$. In this chart it is easy
+to recognize the axes. To compare two copies of the joint
+one might carry these monomials from one to the other. There
+is a test for this proposal. Follow one path out and another
+back, and ask what becomes of $x^2y$.
+
+The quartic supplies just such a pair of paths. Placing the
+two Hamiltonians on its affine disk requires fractional
+exponents. Keeping track of their lattice leads to a double
+cover with two lifts of the joint. The cover is an annulus.
+A small loop around either joint tests consistency of the
+wall crossings, the condition that gave $-3/4$. A loop around
+the core tests something else. Even before we include any
+wall factors, do the changes of chart bring the two
+Hamiltonians back to themselves?

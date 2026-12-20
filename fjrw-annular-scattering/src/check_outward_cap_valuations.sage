@@ -6,7 +6,7 @@ direction L*q.  For the two chords, and for every descendant exponent
 q(a,b) = a(2,1) + b(1,2) with a, b >= 0, this checks through which facet of
 conv{(-1,-1),(-1,1),(3,-1)} the positive and negative halves leave, and that
 they leave transversely (nonzero pairing with the outward conormal).  This
-is the transversality used in Section 4 for the supports meeting the two
+is the transversality used in Section 7 for the supports meeting the two
 boundary circles; the flare action preserves the outward coordinate.
 
 Usage: sage check_outward_cap_valuations.sage

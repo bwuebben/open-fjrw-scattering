@@ -1,22 +1,22 @@
 # Open FJRW wall crossing and annular scattering
 
-**Bernd Johannes Wuebben** · Preprints · 19 December 2026
+**Bernd Johannes Wuebben** · Preprints · 20 December 2026
 
 | Manuscript | Original date | All versions on Zenodo |
 | --- | --- | --- |
 | [The central-charge threshold for wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-central-charge-threshold/) | 24 August 2026 | [10.5281/zenodo.23643210](https://doi.org/10.5281/zenodo.23643210) |
 | [Slope-ordered factorization of wall-crossing in two-variable open FJRW theory](https://bwuebben.github.io/papers/fjrw-slope-ordered-factorization/) | 24 August 2026 | [10.5281/zenodo.23643214](https://doi.org/10.5281/zenodo.23643214) |
-| [Annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
+| [Relative periods and annular scattering in quartic open FJRW theory](https://bwuebben.github.io/papers/fjrw-annular-scattering/) | 29 September 2026 | [10.5281/zenodo.23643218](https://doi.org/10.5281/zenodo.23643218) |
 | [Simultaneous residues of rational differentials and Hamiltonian wall-crossing](https://bwuebben.github.io/papers/fjrw-simultaneous-residues/) | 18 December 2026 | [10.5281/zenodo.25403221](https://doi.org/10.5281/zenodo.25403221) |
 | [Witten bundles, residue equations and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-graded-spin-disks/) | 18 December 2026 | [10.5281/zenodo.25403261](https://doi.org/10.5281/zenodo.25403261) |
 | [Signed residue correspondences and wall-crossing on graded spin disks](https://bwuebben.github.io/papers/fjrw-signed-residues/) | 19 December 2026 | [10.5281/zenodo.25418860](https://doi.org/10.5281/zenodo.25418860) |
 | [Integral periods of simultaneous residues on pointed lines and graded spin disks](https://bwuebben.github.io/papers/fjrw-residue-periods/) | 19 December 2026 | [10.5281/zenodo.25423365](https://doi.org/10.5281/zenodo.25423365) |
 | [Theta bases for hyperbolic monodromy on a sextic scattering surface](https://bwuebben.github.io/papers/fjrw-theta-bases/) | 19 December 2026 | [10.5281/zenodo.25423372](https://doi.org/10.5281/zenodo.25423372) |
 
-The archive links identify the preprint series. The versions of Papers 2 and
-3 here include Section 8 on compatible homotopies and Sections 8–9 on
-relative periods and reduced coefficients, respectively. Those sections
-postdate the second editions.
+The archive links identify all versions of each preprint. Earlier versions
+of Paper 3 circulated as *Annular scattering in quartic open FJRW theory*.
+[The third edition](https://doi.org/10.5281/zenodo.25398559) retains the
+numbering cited by Papers 4 and 5.
 
 Gross, Kelly and Tessler constructed genus-zero open FJRW invariants for the
 Landau--Ginzburg model
@@ -77,28 +77,30 @@ degree (Theorem 7.1). For the quintic, the labelled invariant 1/5 gives the symm
 1/30 after division by 3!. The closed correlators are checked against the
 open topological recursion with Sage and admcycles.
 
-### Paper 3: Annular scattering in quartic open FJRW theory
+### Paper 3: Relative periods and annular scattering in quartic open FJRW theory
 
-[The quartic manuscript](fjrw-annular-scattering/fjrw-annular-scattering.pdf)
-constructs the smallest cover of the Carl–Pumperla–Siebert disk preserving
-the enlarged exponent lattice. It is an integral-affine annulus. A finite
-family of paths needs only finitely many slab roots. The full set of
-paths generates an infinite Kummer extension.
+[Paper III](fjrw-annular-scattering/fjrw-annular-scattering.pdf)
+asks why consistency gives $-3/4$ on the first mixed ray while the
+transition between extremal potentials gives $1/4$. Both operations
+preserve the same relative periods. What determines the mixed coefficient $12$?
 
-Wall transport on functions is consistent at both joints. The Jacobi
-bracket transported from a fixed root fails to descend even after passage
-to a finite cover. In increasing slope order, joint consistency gives
-−3/4 on the first mixed ray, while the GKT transition gives 1/4.
-The two choices have the same relative periods. A pole condition at a
-marked facet selects the maximal normal form along the paths of Theorem 7.7.
-For the first-descendent twists (1,0) and (0,1), the open recursion
-determines a relative class on the marked Fermat fibers. Its unique
-holomorphic representative gives the cubic generating function of
-Theorem C. The pole bound can fail in other coordinates. Section 9
-computes the reduced coefficients for general Fermat pairs by a
-determinant on partitions. The orders of the transported coordinates
-at the marked facet select one extremum along each rooted path.
-Theorem 5.7 specializes Paper 2's homotopy to the quartic.
+For the first descendents of twists $(1,0)$ and $(0,1)$, Theorem A
+characterizes the chamber orbit on finite labelled truncations with
+the prescribed first-order determinant. One real arc detects the relative
+class on each graded component. Holomorphic extension on the completed
+quartic and over infinity in the rescaled family selects the form
+$(1+T_1X+T_2Y)\,dX/(4Y^3)$.
+
+Theorem B recovers this form on the prescribed quartic by matching the
+infinitesimal actions at the two joints. The actual character return
+around the chosen core preserves no nonconstant algebraic pencil at
+parameter order zero, even on finite covers. Section 9 explains how two
+paths to the same marked divisor can select opposite extrema. Section 10
+computes reduced coefficients for general Fermat pairs.
+
+For a shorter reading route, follow Sections 2 and 3, the crossing
+factors on page 41, the action on functions in Theorem 5.7, Section 6
+and the concluding calculation on page 75.
 
 ### Paper 4. Simultaneous residues of rational differentials and Hamiltonian wall-crossing
 

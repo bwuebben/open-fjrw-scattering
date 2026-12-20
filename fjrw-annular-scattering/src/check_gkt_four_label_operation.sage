@@ -1,4 +1,4 @@
-"""Exact checks for the quartic labelled truncations of Proposition 5.5.
+"""Exact checks for the quartic labelled truncations of Proposition 8.4.
 
 This script reuses (and therefore reruns) the recursive extremal-invariant
 and factorization functions in check_gkt_three_label_operation.sage.  It treats the
@@ -135,7 +135,7 @@ for case in quartic_cases:
 
 # Polarization of the unlabelled degree-four coefficients of the
 # increasing-slope factorization, a_(3,1)=a_(1,3)=-1/16 and a_(2,2)=-3/8
-# (the negatives of the coefficients of Proposition 3.5, computed
+# (the negatives of the coefficients of Proposition 5.5, computed
 # independently): a term t_alpha^p*t_beta^q acquires p!*q! after its repeated
 # variables are replaced by distinct square-zero labels.
 assert quartic_expected["alpha^3 beta"]["scattering"][(3, 1)] == (
@@ -156,7 +156,7 @@ assert quartic_expected["alpha^3 beta"]["residual"][(3, 1)] == (
 # carry.  Its summed shifted ray (5,2) lies outside the cone spanned by (2,1)
 # and (1,2), so its full-support scattering coefficient vanishes even though
 # both critical factors of the GKT transition are nonzero.  This case checks the arbitrary-truncation
-# statement of Proposition 5.5 beyond four labels.
+# statement of Proposition 8.4 beyond four labels.
 quintic_labels = (alpha, alpha, alpha, alpha, beta)
 quintic_minimum = endpoint_system(quintic_labels, "minimum")
 quintic_maximum = endpoint_system(quintic_labels, "maximum")

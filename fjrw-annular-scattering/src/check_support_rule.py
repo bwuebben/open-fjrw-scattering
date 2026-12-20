@@ -1,4 +1,4 @@
-"""Exact checks for the wall-direction paragraph of Section 2.2.
+"""Exact checks for the wall-direction paragraph of Section 4.2.
 
 Standard coordinates: the exponent lattice M (the fan lattice of P(1,1,2))
 and its dual M^vee (the plane of the polygon Delta, coordinates (s1, s2)),

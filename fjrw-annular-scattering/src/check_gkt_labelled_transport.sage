@@ -1,6 +1,6 @@
 """
-Exact checks for the labelled critical-algebra embedding (Theorem 5.1) and
-the statement after Theorem 5.1 that transport along the ordered-residue
+Exact checks for the labelled critical-algebra embedding (Theorem 8.1) and
+the statement after Theorem 8.1 that transport along the ordered-residue
 cover is not induced by a change of twists.
 
 Run from the paper directory with:

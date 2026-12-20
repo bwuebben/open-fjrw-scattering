@@ -1,39 +1,29 @@
 \section{Introduction}\label{sec:introduction}
 
-\subsection{The question}
+\subsection{Two ways to compare open potentials}
 
-The Gross--Siebert program constructs mirrors by placing wall-crossing
-automorphisms on an integral-affine base with singularities and reading off
-broken lines and theta functions
-\cite{grosshackingkeel2015,grossetal2018canonical,grosssiebert2022}.  Its
-input is geometric: a base, its singular locus, a polyhedral decomposition,
-and a polarization.  This paper asks whether the wall-crossing of an open
-Landau--Ginzburg theory supplies such a base, and answers the question for
-one model.
+For $x^4+y^4$, consider a disk with two interior markings of twists
+$(1,0)$ and $(0,1)$, both carrying a first descendent. The
+transition between the two extremal open potentials for
+either marking alone determines an incoming Hamiltonian. Does scattering these two Hamiltonians recover the
+change of open potential when both markings are present?
 
-For $x^4+y^4$ the answer is partial.  Under the matching of $x^4$ and $y^4$
-with the rays of the coordinate divisors $\{X=0\}$ and $\{Y=0\}$ of
-$\PP(1,1,2)$, the exponents of the wall-crossing generators attached to one
-internal marking, together with the integral exponents of the base of Carl,
-Pumperla and Siebert, determine an integral-affine
-annulus, a double cover of that base branched at two of its three singular
-points.  It carries consistent wall transport on functions.
-For the Jacobi bracket, consistency at the two joints holds on the
-tree of lifted paths.  Core holonomy obstructs descent.  The
-wall-crossing of this structure agrees with the transition of Gross, Kelly
-and Tessler between their two extremal boundary conditions (defined below)
-for one internal marking of twist $(1,0)$ or $(0,1)$ and descendent degree
-one, and differs from it for one such internal marking of each of these
-twists, by a factor that does not change periods
-(Theorems~\ref{thm:intro-reconstruction} and~\ref{thm:intro-comparison} and
-Proposition~\ref{prop:relative-exact}). There is nevertheless a
-construction of the two extremal potentials from these two
-Hamiltonians. In a root chart the open recursion relations
-select a differential on the Fermat fibers whose holomorphic
-representative gives a pole bound at the radial divisor of the
-length-two slab.
-A different divisor at the end of a path decides which of the
-two extremal representatives survives (Theorem~\ref{thm:selection}).
+The first mixed term already separates the two operations. In the
+logarithm of the diagonal factor its coefficient is $-3/4$ if we
+require consistency around the intersection of the walls. It is
+$1/4$ if we require the ordered factors to take the first extremal
+potential to the second. The difference changes the coefficients
+of $xy^5$ and $x^5y$ in opposite directions. The periods see only
+their sum.
+
+
+We call the two extremal potentials the minimum and maximum according
+to the exponent of $x$ retained on each set of labels.
+For the minimum the mixed term is $12xy^5$. Consistent transport
+takes it, together with the lower terms, to $8xy^5+4x^5y$.
+The maximum has $12x^5y$. Reduction to the maximum transfers the
+sum. If we begin with an arbitrary coefficient $m$, reduction
+transfers $m$ just as well. Where does the value $12$ come from?
 
 Gross, Kelly, and Tessler (GKT) define genus-zero open FJRW invariants for
 $(W,G)=(x^r+y^s,\mu_r\times\mu_s)$ as relative Euler numbers on moduli spaces
@@ -49,537 +39,247 @@ how to incorporate Landau--Ginzburg mirror symmetry into the Gross--Siebert
 program, since a Landau--Ginzburg model has no target space and hence no SYZ
 fibration \cite[Rem.~5.1.1]{maher2024predictions}.
 
-In algebraic terms, the theory for $W=x^4+y^4$ reads as follows
-(Section~\ref{subsec:gkt-recollections} recalls the definitions).  The
-internal markings of a disk carry distinct \emph{labels}, each with a twist,
-and we refer to an internal marking by its label.  Each internal marking
-also carries a descendent degree $d\geq0$, and a label $i$ contributes the
-nilpotent deformation variables $u_{i,d}$, $d\geq0$, any two of which have
-product zero; we write $t_i=u_{i,1}$, so that $t_i^2=0$, and say that a
-label has descendent degree one when only its variable $t_i$ is used.
-Boundary markings are of three kinds, of twists $(2,0)$, $(0,2)$ and
-$(2,2)$.  A choice of canonical boundary conditions chooses the
-multisections of the descendent Witten bundles whose weighted zero counts
-are the open invariants.  The invariants appear, with signs, as the
-coefficients of the \emph{potential}
-$\sum_\Gamma\pm\nu_\Gamma\,x^{k_1}y^{k_2}u_\Gamma$, a deformation of
-$x^4+y^4$.  Its monomials correspond to the \emph{balanced} disk graphs
-$\Gamma$, those with one boundary marking of the third kind on whose moduli
-space the rank of the descendent Witten bundle equals the dimension;
-$\nu_\Gamma$ is the invariant of $\Gamma$, $k_1$ and $k_2$ are its numbers of
-boundary markings of the first two kinds, and $u_\Gamma$ is the product of
-the variables $u_{i,d}$ of its labels $i$ and their descendent degrees $d$;
-the two balanced graphs without labels give $x^4+y^4$.  The wall-crossing
-group is generated, with coefficients in these variables, by the
-Hamiltonian vector fields $X_k$ of the monomials $x^{k_1+1}y^{k_2+1}$ for
-$dx\wedge dy$, one for each \emph{critical} graph, which has $k_1+1$ and
-$k_2+1$ boundary markings of the first two kinds, none of the third, and a
-descendent Witten bundle of rank one more than the dimension.  These fields are $(xy)^{-1}$ times the generators
-$x^{m_1}y^{m_2}\partial_n$, $\langle m,n\rangle=0$, with
-$\partial_n=n_1x\partial_x+n_2y\partial_y$, of the Lie algebra of the
-tropical vertex group of \cite{grosspandharipandesiebert2010}
-(Section~\ref{subsec:volume-line}).
+\subsection{The orbit selected by the chamber equations}
+For the remainder of the introduction use the two first
+descendents above. Give each interior marking a distinct
+label $i$ and a variable $t_i$ with $t_i^2=0$. Write $T_1,T_2$
+for the sums in the two twist classes. A potential is a
+deformation of $W_0=x^4+y^4$. On a product of $p$ labels of
+the first twist and $q$ of the second, its allowed monomials
+$x^ay^b$ satisfy
+\[
+ a+b=p+q+4,\qquad (a,b)\equiv(p,q)\pmod4 .
+\]
+Call such a potential \emph{balanced}. In order of increasing
+$a$ the allowed monomials form a \emph{balanced string}, with
+successive exponents differing by $(4,-4)$. For the two
+markings above the string is $xy^5,x^5y$. In an open potential,
+$a,b$ count the two types of partially twisted boundary
+markings, in addition to one fully twisted marking. For
+$p+q>0$ the coefficient of $x^ay^b$ on this product of labels
+is the corresponding open invariant times $(-1)^{p+q-1}$. The
+\emph{minimum} and \emph{maximum} keep only the least and
+greatest allowed $a$, respectively, on each support of labels.
 
-The companion paper \cite{wuebben2026boundary} factors the GKT
-wall-crossing into factors ordered by slope.
-The \emph{boundary ray} of the generator $X_k$ is the ray spanned by the
-numbers $k+(1,1)$ of boundary markings of the first two kinds on its
-critical graph.  This is a ray in the plane of marking counts, not in any affine
-base.  GKT characterize the vectors of invariants that boundary conditions
-can produce by explicit equations, the chamber conditions; their solutions,
-the \emph{chamber indices}, are exactly the vectors of open invariants of
-transverse canonical boundary conditions
-(Section~\ref{subsec:gkt-recollections}).  For a nonempty set of labels and
-a descendent vector on it, the coefficients of the potential at the balanced
-graphs of these data form their \emph{balanced string}, indexed by the
-exponents of the corresponding monomials; these exponents form an arithmetic
-progression with step $(4,-4)$.  The two \emph{extremal} chamber indices are those for
-which, on every balanced string, only the coefficient with the least,
-respectively greatest, first exponent survives; we call their potentials
-the \emph{extremal GKT potentials} $W^{\min}$ and $W^{\max}$, and canonical
-boundary conditions realizing them \emph{extremal boundary conditions}.
-The \emph{GKT transition} between the two extremal chamber indices is the
-element of the wall-crossing group that carries $W^{\min}$ to $W^{\max}$
-(Section~\ref{subsec:labelled-critical}).  Modulo any finite set of
-deformation monomials closed under taking divisors, it factors uniquely into
-factors ordered by the slope of their boundary rays
-\cite[Thm.~1.1 and Prop.~3.1]{wuebben2026boundary}.  The factorization supplies
-an ordered family of wall-crossing operations, but no surface on which their
-rays lie and no affine monodromy.
-
-We construct the surface and compare the two wall structures for the
-parabolic quartic $W=x^4+y^4$, the singularity $X_9$ (also denoted
-$\widetilde E_7$).  Its central charge
-$\widehat c=2-\frac2r-\frac2s$ equals one; by \cite{wuebben2026threshold} the
-primary invariants are independent of the boundary conditions exactly when
-$\widehat c<1$.  The suspension of the marginal pencil of $X_9$ is an
-anticanonical elliptic curve in $\PP(1,1,2)$, and the toric-boundary
-degeneration of that pair gives the disk-shaped intersection complex of the
-Landau--Ginzburg construction of Carl--Pumperla--Siebert \cite{carletal2024},
-the \emph{CPS complex}.  It is the natural candidate base: the
-anticanonical polygon of $\PP(1,1,2)$, subdivided by the three segments from
-its interior lattice point, the \emph{central vertex}, to its vertices, each
-segment carrying one singular point of the affine structure
-(Section~\ref{subsec:parity-cover}).
-
-\subsection{Notation}\label{subsec:intro-notation}
-
-Appendix~\ref{app:notation} lists the principal symbols of the paper and
-compares the lattice conventions with those of toric geometry and of
-\cite{grosssiebert2011,carletal2024}.
-Let $M\simeq\ZZ^2$ be the lattice of the fan of $\PP(1,1,2)$.  In toric
-geometry this lattice is called $N$; we write $M$ for it because it carries
-the exponents of all Laurent monomials, slab functions and wall functions
-below, as $M$ does in \cite{grosspandharipandesiebert2010}.  The polygon of
-the CPS complex lies in $M^\vee\otimes\RR$, with
-$M^\vee=\operatorname{Hom}(M,\ZZ)$.  The discrete Legendre transform of
-the CPS complex is its \emph{dual intersection complex} in the sense of
-\cite[\S7.1]{carletal2024}; its bounded cell is the polar polygon in
-$M\otimes\RR$, and its tangent lattice is $M$
-(Section~\ref{subsec:parity-cover}).  Let
-$\ZZ^2_{x,y}$ be the lattice of bidegrees $(a,b)$ of monomials $x^ay^b$, and
-put
-\begin{equation}\label{eq:intro-F}
- F=\frac14\begin{pmatrix}1&-1\\0&-2\end{pmatrix},
- \qquad \widetilde M=F(\ZZ^2_{x,y}),
- \qquad \widetilde M/M\simeq\ZZ/2\oplus\ZZ/4.
+For open potentials the chamber equations of Gross, Kelly and
+Tessler prescribe a single moment on each support. In our
+convention they say
+\begin{equation}\label{eq:intro-moment}
+ \int_{\RR_{\ge0}^2}e^{-V(x,y)}\,dx\,dy
+ =\int_{\RR_{\ge0}^2}e^{-X^4-Y^4}(1+T_1X+T_2Y)\,dX\,dY .
 \end{equation}
-The \emph{exponent map} $F$ sends $x^ay^b$ to the character $z^{F(a,b)}$,
-whose exponent has coordinates $(a,b)$ in the basis $F(1,0),F(0,1)$ of
-$\widetilde M$, its \emph{$F$-coordinates}.  It
-is the unique linear map matching the exponents of $x^4$ and $y^4$ with the primitive ray generators of the
-coordinate divisors $\{X=0\}$ and $\{Y=0\}$ of $\PP(1,1,2)$
-(Section~\ref{subsec:exponent-lattices}).  The CPS complex has three
-singular points $A,B,C$ (Section~\ref{subsec:parity-cover}).  The slab
-function attached to $B$ is $1+a_\rho z^u+z^{2u}$, with $z^u$ a primitive
-character and a free coefficient $a_\rho$, the \emph{slab parameter}; at the
-\emph{nodal values} $a_\rho=\pm2$ it is a square, and the associated
-anticanonical curve acquires a node (Section~\ref{sec:affine-kummer}).
+All integrals are coefficientwise. At mixed order the product
+of the two singleton terms on the left supplies the number $12$
+in Section~\ref{sec:positive-descendents}. We first ask for an
+intrinsic test on the relative periods of $V$.
 
-For $q=(q_1,q_2)\in\ZZ^2_{x,y}$, the derivation
+A trivialization is an axis-preserving substitution $\phi$ with
+identity constant term and $V\circ\phi=W_0$. The grading requires
+the coefficients of $\phi_1/X,\phi_2/Y$ to have spatial degree
+$p+q$ and residues $(p,q)$ modulo four. Use the same grading on
+changes of coordinates. For $z\ne0$ mark the eight axis points
+of $F_z=\{X^4+Y^4=z\}$. Take regular differentials modulo $dP$
+for regular functions $P$ vanishing at the marks. This keeps
+track of integrals between the marks. Set
 \[
- X^\kappa_q=x^{q_1-1}y^{q_2-1}\bigl(q_2\,x\partial_x-q_1\,y\partial_y\bigr)
+ \omega_z=dX/(4Y^3),\qquad \eta_z(V)=[(\det d\phi)\omega_z].
 \]
-is the Hamiltonian vector field of the function $x^{q_1}y^{q_2}$ for
-$dx\wedge dy$; the
-superscript records the shift of the exponent by $\kappa=(1,1)$, the exponent
-of $xy$, and $F$ carries $X^\kappa_q$ to a monomial derivation of the
-character ring of $\widetilde M$ (Proposition~\ref{prop:integral-cofactor}).
-The \emph{cofactor} $L=-\frac12F^{-T}$ of \eqref{eq:cofactor}, a linear map
-from bidegrees to $M^\vee\otimes\RR$ that intertwines the exchange of $x$
-and $y$ on bidegrees with its action on the plane of the polygon, gives the
-direction $Lq$ in that plane along which the wall of $X^\kappa_q$ is placed
-(Section~\ref{subsec:exponent-lattices}).  We write $X_{a,b}=X^\kappa_{\kappa+(a,b)}$ and
-$E_{a,b}=T_1^aT_2^bX_{a,b}$, so that $\mathsf A=-\frac12E_{1,0}$ and
-$\mathsf B=-\frac12E_{0,1}$. We distinguish the fields $\mathsf A,\mathsf B$
-from the singular points $A,B$ (Appendix~\ref{app:notation}). The
-\emph{singleton parameters} $T_1,T_2$ are independent formal
-variables for twists $(1,0),(0,1)$ and descendent degree one in
-the scattering construction.  In a GKT comparison each is
-specialized to the sum of the corresponding square-zero label
-variables, in particular to one square-zero variable when there is
-one such label.  The \emph{cuts} are
-six arcs, from the four singular points of the annulus of
-Theorem~\ref{thm:intro-reconstruction} to its boundary, that carry the
-transitions between charts (Section~\ref{subsec:kummer-charts}).  Their
-complement in the interior of the annulus consists of two simply connected
-\emph{sheets} $S_0$ and $S_1$, which contain the two lifts $O_0$ and $O_1$
-of the central vertex, respectively.  Over a simply connected region of the
-annulus away from its singular points, a \emph{frame} is a trivialization of the local
-system $\widetilde M$, that is, an identification of the algebra of
-characters over the region with $\Bbbk[\widetilde M]$; the frame of $S_0$ is
-the one induced by the chart pulled back from the CPS complex, and the
-other frames are transported from it across the cuts
-(Section~\ref{subsec:parity-cover}).  The monodromy of a local system of
-lattices along a loop is also called its holonomy, and we use the two words
-interchangeably; the \emph{affine holonomy} of a loop is the affine map by
-which the developing map changes along it.  A
-\emph{Jacobi bracket} on a line bundle is a Lie bracket on its local
-sections that is a first-order bidifferential operator, a local Lie algebra
-with one-dimensional fibers in the sense of Kirillov
-\cite{kirillov1976,lichnerowicz1978}; the notion is unrelated to the
-Jacobian algebra $\Jac(W)$ of a potential.
 
-\subsection{Main results}
-
-The generators of the GKT critical Lie algebra of $x^4+y^4$ attached to a
-single label of twist $(1,0)$, respectively $(0,1)$, and descendent degree
-one are, in the notation of Section~\ref{subsec:intro-notation},
+\begin{maintheorem}[Relative periods and reconstruction]\label{thm:selection}
+Every rational balanced potential admits a graded trivialization
+and $\eta_z(V)$ is independent of it. Suppose
+$\det d\phi=1+T_1X+T_2Y$ through first order. On any finite
+square-free labelled truncation closed under divisors, the
+chamber equations hold if and only if the class has a representative
+holomorphic on the completed fiber which, after $z=w^4$ and
+$(X,Y)=w(\xi,\upsilon)$, varies holomorphically through $w=\infty$.
+The unique holomorphic representative is
 \[
- \mathsf A=-\tfrac12T_1X^\kappa_{(2,1)},
- \qquad
- \mathsf B=-\tfrac12T_2X^\kappa_{(1,2)},
+                 (1+T_1X+T_2Y)\omega_z .
 \]
-the logarithms of the two singleton factors of the GKT transition between
-the extremal chamber indices (Section~\ref{subsec:first-mixed-ray}).  Their
-exponents, with standard coordinates
-$F(2,1)=(\frac14,-\frac12)$ and $F(1,2)=(-\frac14,-1)$ in $M\otimes\QQ$,
-are fractional: they do not lie in $M$, and together with $M$ they span the
-overlattice $\widetilde M$ of index eight.
-
-Write $\Acal^\circ$ for the interior of the annulus with its four
-singular points removed.
-A \emph{rooted} path starts at a chosen lift in the universal
-cover. The root chart is the initial sheet chart at this lift.
-On the tree of paths we use parallel identification from that chart.
-A deck transformation changes the lift, and its action need not
-preserve a structure fixed in the initial chart. The finite
-Kummer covers used to take roots of slab functions are separate
-from this choice of starting lift.
-
-Theorem~\ref{thm:intro-reconstruction} uses the terms \emph{wall structure}
-and \emph{consistency} in a weaker sense than in the Gross--Siebert
-program.  The walls of $\mathfrak D$, the wall structure of
-Theorem~\ref{thm:intro-reconstruction}(4), are not tangent to the exponents
-of their functions, as they are in
-\cite{grosspandharipandesiebert2010,grossetal2016theta}: the exponents are tangent
-vectors of the dual intersection complex, and the supports lie in the plane
-of the polygon.
-Tangency transported by the discrete Legendre transform would place each wall
-along the annihilator of its exponent, a rule incompatible with the exchange
-of $x$ and $y$; the compatible linear rules are the gradient maps of
-exchange-invariant quadratic functions, and the supports are placed by one
-of them, the cofactor $L$, chosen by convention
-(Section~\ref{subsec:exponent-lattices}).  Consistency is the local
-condition around the two joints $O_0$ and $O_1$, the lifts of the central
-vertex.  It is weaker than the consistency of a wall structure in the sense
-of Gross and Siebert \cite{grosssiebert2011}, which is required at every
-joint, every codimension-two cell of the decomposition cut out by the walls
-and slabs that does not lie in the boundary of the base, including the
-interior endpoints of walls
-\cite[Defs.~2.27--2.28]{grosssiebert2011}: here the diagonal walls end at
-the singular points $B_0$ and $B_1$ with no condition there, and, as in
-\cite{grosssiebert2011}, nothing is imposed along the core loop.
-
-\begin{maintheorem}[Annular base and wall structure]
-\label{thm:intro-reconstruction}
-\begin{enumerate}
-\item The smallest cover of the CPS complex on which the affine monodromy
-preserves $\widetilde M$ is the double cover branched at two of its three
-singular points.
-It is an integral-affine annulus $\overline\Acal$ with integral
-tangent lattice $\widetilde M^\vee$, so that exponents lie in the dual
-lattice $\widetilde M$, with two focus--focus points $B_0,B_1$, and two
-ramification points $\widetilde A,\widetilde C$ of the cover at which the
-structure is the pullback of a focus--focus germ under $z\mapsto z^2$; the
-pullback of the polarization of the discrete Legendre transform of the CPS
-complex becomes integral on it after multiplication by four
-(Theorem~\ref{thm:parity-cover}).  Its holonomy $K$ along the core loop
-$\gamma_{\mathrm{core}}=\gamma_C\gamma_A^{-1}$ of Appendix~\ref{app:calculations}, which separates $\{\widetilde A,B_0\}$ from
-$\{B_1,\widetilde C\}$, is hyperbolic of trace $18$, and its monodromies around the two boundary circles are conjugate to
-$\bigl(\begin{smallmatrix}1&-4\\0&1\end{smallmatrix}\bigr)$ and
-$\bigl(\begin{smallmatrix}1&-16\\0&1\end{smallmatrix}\bigr)$.
-\item Lifting the slab transitions requires roots of the slab functions, of
-degrees $2,4,4,2$ at $\widetilde A,B_0,B_1,\widetilde C$ (the degree at
-$B_0,B_1$ drops to two at the nodal values).  The roots of the slab
-functions transported along all paths generate an infinite Kummer extension:
-no finite Kummer extension containing the initial roots is stable under
-transport, and the system of all transported roots is not represented by a
-finite root stack.  The functions transported along any finite set of paths
-lie in a single finite Kummer extension (Theorems~\ref{thm:infinite-root-orbit}
-and~\ref{thm:forced-category}).
-\item The \emph{lifted slab maps}, which multiply each character $z^m$,
-$m\in\widetilde M$, by an integral power of a root of the slab function as
-in part~(2) and do not change its exponent, rescale the volume form
-$dx\wedge dy$ by the
-inverse of the slab function at $\widetilde A$ and $\widetilde C$, by the
-inverse of a square root of it at $B_0$, and by a square root of it at
-$B_1$, and the transitions carried by the cuts do not preserve
-$dx\wedge dy$, so its Poisson bivector cannot serve in every chart
-(Proposition~\ref{prop:no-scalar-frame}).  The volume form glues as a form
-with values in a line bundle $\Lcal_\kappa$ over the covers obtained by
-adjoining the roots of part~(2).  On the tree of reduced cut paths
-from $S_0$ the bracket of $dx\wedge dy$ transports to a Jacobi
-bracket.  It does not descend to the annulus or to any finite cover.
-No choice of first-order term with this principal bivector preserves
-both singleton flows fixing the local line generator and the specified core action
-(Proposition~\ref{prop:Jacobi-transport}).
-\item Place $e^{\mathsf A}$ and $e^{\mathsf B}$ on the two lines through a lift $O_0$
-of the central vertex in the directions $L(2,1)$ and $L(1,2)$.  On the ray
-from $O_0$ in direction $Lq$, place the inverse of the factor on the ray of
-$q$ in the ordered factorization of the group commutator
-$e^{\mathsf A}e^{-\mathsf B}e^{-\mathsf A}e^{\mathsf B}$, with slopes
-increasing from left to right in this commutator product.  Transport the
-result to the other lift $O_1$.  The resulting rooted Jacobi wall
-structure $\mathfrak D$ is locally finite at every order, has properly
-embedded supports, and is consistent at every lift of both joints.
-Transport is homotopy invariant for fixed starting lift.  Repeating
-the factors in two fixed sheet charts gives a separate, lift-independent
-transport on functions over $\Acal^\circ$
-(Proposition~\ref{prop:proper-supports} and
-Theorem~\ref{thm:annular-consistency}).
-\item The holonomy $K$ acts hyperbolically on $\widetilde M$, with no
-nonzero finite orbit.  Consequently the local system $\widetilde M$ on
-$\Acal^\circ$ has no nonzero global section, and neither does its pullback
-to any connected finite cover of $\Acal^\circ$
-(Theorem~\ref{thm:theta-local-system}).
-\end{enumerate}
+Exactly one graded trivialization realizes this density for a
+given such $V$. The solutions form one orbit under graded
+axis- and volume-preserving substitutions reducing to the identity.
+Each extremum is unique.
 \end{maintheorem}
 
-In part~(4), consistency at the joints depends on the placement only through
-the cyclic order of the supports about $O_0$, which is the reverse of the
-cyclic order of their exponents in $F$-coordinates ($L$ reverses
-orientation), an exponent $q$ being replaced by $-q$ on the negative halves
-of the two lines; since $F$ also reverses orientation, this is the same
-cyclic order as that of the characters $F(q)$ in the standard coordinates of
-$M\otimes\RR$ (Section~\ref{subsec:exponent-lattices}).
+Theorems~\ref{thm:orbit} and~\ref{thm:relative-normal} prove
+the criterion. A single positive real arc detects the quotient
+on each homogeneous string because adjacent monomials have a
+linear combination with a primitive divisible by $XY$. After
+scaling, a term of degree $j$ carries $w^{j-2}$. Extension over
+base infinity kills the periods for $j>2$. At $j=2$ we need
+the residues at the four points at infinity of the curve.
+Once the class is fixed, the relative primitives give a flow
+tangent to the fibers that corrects the density order by order.
+The distinction between a class and its representative is
+essential. Another trivialization can raise a generating
+function's pole order from three to six for the same potential
+(Example~\ref{ex:pole-gauge}).
 
-Part~(1) rests on the monodromies of the CPS complex about its three
-singular points.  In the basis $F(1,0),F(0,1)$ of $\widetilde M$, the
-monodromy about $B$ is an integral matrix, whereas those about $A$ and $C$
-have half-integral entries and therefore do not preserve $\widetilde M$
-\eqref{eq:unbranched-conjugates}.  Let $\chi$ be the character of the
-fundamental group of the disk punctured at $A,B,C$ with values in $\ZZ/2$
-that sends the loops about $A$ and $C$ to $1$ and the loop about $B$ to $0$.
-The monodromies of a basis of its kernel are integral in this basis
-(Appendix~\ref{app:calculations}), so the loops whose monodromy preserves
-$\widetilde M$ form a proper subgroup containing the kernel, which has index
-two; the two subgroups therefore coincide, and the smallest cover is the
-double cover classified by $\chi$, the \emph{parity cover}.  It is branched
-at $A$ and $C$, the point $B$ has two unramified lifts $B_0,B_1$, and the
-boundary loop, on which $\chi$ takes the value $1+0+1=0$, has two lifts.  By Riemann--Hurwitz the
-cover has Euler characteristic $2\cdot1-2=0$, so it is an annulus with two
-boundary circles.  With respect to $\widetilde M$ the monodromies about
-$B_0$ and $B_1$ are primitive unipotent, and these points are primitive
-focus--focus singularities, whereas a small loop about $\widetilde A$ or
-$\widetilde C$ develops onto a curve winding twice around the developed
-singular point (Theorem~\ref{thm:parity-cover}).
+Integrate the density twice with zero values on the axes.
+Theorem~\ref{thm:density} recovers both extrema from
+\[
+ \mathcal K=XY+\tfrac12 T_1X^2Y+\tfrac12T_2XY^2,\qquad
+ \phi_-=(X,\mathcal K_X),\quad \phi_+=(\mathcal K_Y,Y).
+\]
+Compose $W_0$ with either inverse and eliminate adjacent
+monomials towards the desired end of each string. The
+admissible generating function is also characterized by
+having pole order strictly below four at the line at infinity.
+This radial condition selects the orbit. A different valuation
+will choose between its extrema.
 
-Part~(2) rests on one computation.  Transport about $\widetilde A$ fixes the
-invariant character $x_A$ of $\widetilde A$ and multiplies the invariant
-character $x_B$ of $B_0$ by the nonconstant function $(1+x_A^{-1})^4$, so
-the transported slab functions $f_B\bigl((1+x_A^{-1})^{4n}x_B\bigr)$,
-$n\in\ZZ$, with $f_B(x)=1+a_\rho x+x^2$, are pairwise coprime, each with a
-simple prime factor that divides no other (after extracting the square at
-the nodal values), and their fourth roots generate an infinite Kummer
-extension (Section~\ref{subsec:root-orbit}).
+The interpretation as open potentials uses the moment theorem
+and labelled realization of \cite[Cor.~5.11, Thm.~5.13]{grossetal2022open}.
+All-orders assertions mean compatible algebraic answers on
+finite truncations. We make no compatible choice of geometric
+realizations in Theorem~\ref{thm:selection}.
 
-In part~(3), a divergence computation shows that conjugation by a lifted
-slab map gives each singleton field a nonzero divergence for $dx\wedge dy$,
-so that it is no longer Hamiltonian
-(Proposition~\ref{prop:no-scalar-frame}); the bracket is instead
-transported along the path tree of Section~\ref{subsec:root-orbit}, the tree of reduced sequences of crossings
-of the cuts that start in the sheet $S_0$.  The rescaling compensates the change of
-principal bivector.  But the core multiplier $y^{-8}$ introduces
-a first-order term in the bracket with the unit section.  The two
-singleton fields have zero common centralizer among vector fields,
-so an invariant correction is impossible
-(Proposition~\ref{prop:Jacobi-transport}).  In part~(4), beyond the
-Kontsevich--Soibelman factorization at a point, the content of $\mathfrak D$
-lies in the annular cover that carries it, the cyclic order of the cofactor
-directions, and the fact that the walls avoid the cuts
-(Proposition~\ref{prop:proper-supports}); consistency at $O_1$ follows from consistency at $O_0$: the deck involution of the cover carries the supports through $O_0$, with their crossing order and coorientations, onto those through $O_1$, and the factors there are the images of the factors at $O_0$ under one Jacobi isomorphism (Theorem~\ref{thm:annular-consistency}).
+\subsection{What the wall diagram determines}
 
-Part~(5) rests on the trace.  In the basis $F(1,0),F(0,1)$ of
-$\widetilde M$, the holonomy along the core loop $\gamma_{\mathrm{core}}$ of
-Section~\ref{subsec:parity-cover} is
+We use Hamiltonians $X_H=H_y\partial_x-H_x\partial_y$.
+Operators act on functions, the rightmost first. Start with
+two chords and independent parameters $T_1,T_2$, which we
+specialize to the label sums in the chamber comparison.
+For horizontal crossings from left to right the initial
+factors are the time-one flows of $-T_1X_{x^2y}/2$ and
+$-T_2X_{xy^2}/2$. Their commutator forces a diagonal ray.
+Completing the diagram also corrects the upper halves of
+the chords, first in degree four
+(Table~\ref{tab:singleton-coefficients}). At a single
+joint we can already read off the two incoming
+Hamiltonians in the chosen coordinates. What identifies these
+coordinates at different joints?
+
+The quartic gives a test of this question. On the affine disk
+associated with the anticanonical polygon of $\PP(1,1,2)$,
+the exponents of $x^2y$ and $xy^2$ require a larger character
+lattice. Wall directions lie in the dual plane, where we
+place them by the cofactor rule of
+Section~\ref{subsec:exponent-lattices}. Two of the three local
+monodromies fail to preserve the enlarged character lattice.
+Branching a double cover at these two points gives an
+annulus on which the lattice can be transported. Slitting
+the annulus along six cuts gives two sheets, each with a
+copy of the crossing in Figure~\ref{fig:two-paths}. We keep
+track of which two sides, or \emph{banks}, of each cut are
+to be joined.
+
+How shall we compare the two copies? Starting at one joint,
+we can transport the characters along a path and conjugate
+the wall maps by this transport. This construction uses a starting lift and transports
+a Jacobi bracket on a line. Alternatively, we can write the same wall formulas on
+functions in each fixed sheet. Both actions are consistent
+at the two smooth joints (Theorem~\ref{thm:annular-consistency}).
+We impose no such relation at the singular endpoints of the
+diagonals.
+
+For reconstruction, cross each chord \emph{toward} the diagonal
+ray. Relative to a positive horizontal crossing this preserves the
+first direction and reverses the second. Differentiating at zero
+in the respective parameters gives vector fields $C_1,C_2$.
+Read the coefficients of their bracket in this basis as
+\[
+                  [C_1,C_2]=-Y C_1+X C_2 .
+\]
+The two functions $X,Y$ will supply polynomial coordinates
+on each sheet. For a crossing $g$ in these coordinates, the
+multiplier normal to $Y=0$ is $(g(Y)/Y)|_{Y=0}$, and similarly
+on the other axis.
+
+Index the fields on both sheets by the common parameters.
+Matching the fields with the same index then forces the
+coordinates to match, by the bracket formula. To see
+how this differs from character transport, follow the same
+monomial around the chosen core loop. For the character
+pullback take parameter order zero as in \eqref{eq:intro-K}.
+\[
+\begin{array}{lll}
+ \text{Character pullback} & \text{Apply the cut maps}
+    & x^2y\longmapsto y^{-1} \\
+ \text{Identification of planes} & \text{Match each }C_i\text{ by its index}
+    & X^2Y\longmapsto X^2Y
+\end{array}
+\]
+Here $x,y$ are the original characters and $X,Y$ the
+coordinates recovered in the fixed sheets. In the original
+ordering they agree at the starting joint.
+
+\begin{maintheorem}[The diagram and the marked quartic]\label{thm:intro-reconstruction}
+Keep the directed wall maps and embedded supports with paired
+cut banks in the fixed sheets, the common unordered pair of
+normalized parameters and the quartic Fermat type.
+The bracket recovers a polynomial plane in each function
+field, equivariantly under parameter-independent changes of
+field coordinates. There is a unique identification of these
+planes intertwining the indexed fields. Under this identification
+the first spatial jets of the normal multipliers recover the
+differential of Theorem~\ref{thm:selection}, with values in the
+determinant line of the parameter set, independently of the
+starting lift and of winding.
+
+If we retain the torus group structures and allow changes of
+torus group coordinates, we can also recover the unordered
+parameters under independent formal reparametrizations.
+Under the actual character transport no nonconstant algebraic pencil returns
+to itself even up to algebraic dependence after any nonzero
+number of turns along the chosen core loop
+$\gamma_C\gamma_A^{-1}$ at parameter order zero.
+Here $\gamma_V$ crosses the cut of $V$ clockwise on the disk
+as in Appendix~\ref{app:calculations}.
+\end{maintheorem}
+
+Section~\ref{subsec:plane-from-fields} recovers the coordinate
+functions from the coefficients of the bracket in the basis of
+the two fields. Theorem~\ref{thm:normal-action} adds the linear
+terms of the normal multipliers along a path from the sector
+opposite the ray into the sector containing it. The sides of
+the two chords agree across all
+six cuts. Their indicators give the two coefficients of the
+density by telescoping. Exchanging the parameters reverses
+the adjunction form, which explains the determinant line.
+Corollary~\ref{cor:forget} evaluates at the identity point of each torus
+to normalize the fields, then reads the formal parameters
+from the first spatial jets of the normal multipliers.
+Consistency alone does not require the fields to match.
+Theorem~\ref{thm:pencil} explains why one cannot simply transport
+the quartic in the character charts. Comparison
+with disks passes through \eqref{eq:intro-moment}. A direct
+construction on their moduli remains open.
+
+\subsection{Transport and selection}
+The character pullback about the core in the exponent basis
+of $x,y$ is
 \begin{equation}\label{eq:intro-K}
  K=\begin{pmatrix}-1&2\\-10&19\end{pmatrix},
  \qquad \operatorname{tr}K=18.
 \end{equation}
-Its eigenvalues $9\pm4\sqrt5$ are not roots of unity, so no power $K^r$
-with $r\neq0$ fixes a nonzero element of $\widetilde M$, whereas a global
-section of $\widetilde M$ over a connected finite cover of $\Acal^\circ$
-would be fixed by such a power (Section~\ref{subsec:core-holonomy}).
 
-As recalled above, each GKT generator $X_k$ is the Hamiltonian field of
-$x^{k_1+1}y^{k_2+1}$ for $dx\wedge dy$; in the notation of
-Section~\ref{subsec:intro-notation} it is $X^\kappa_{k+\kappa}$, indexed by
-the shift $k+\kappa$ of $k$, so the critical Lie algebra embeds
-coefficientwise in the Hamiltonian wall algebra over each finite
-divisor-closed monomial quotient and hence in their inverse limit
-(Theorem~\ref{thm:critical-embedding} and
-Proposition~\ref{prop:endpoint-operations}).  The comparison of $\mathfrak D$
-with GKT wall-crossing is then as follows.
+Its powers obstruct descent of the transported Jacobi bracket
+to every finite cover (Proposition~\ref{prop:Jacobi-transport}).
+Rooted transport nevertheless retains a polynomial algebra
+with its two ordered generators $U,V$. Fix the marked terminal boundary
+divisor of Section~\ref{subsec:marked-facet} and let $a,b$ be the respective orders there, normalized
+by ramification. Theorem~\ref{thm:path} shows that $a+b$ is odd.
+Maximizing order on each string selects the maximum for $a>b$
+and the minimum for $a<b$. The choice can change with the path.
+In Figure~\ref{fig:facet} two paths to the same divisor select
+$12x^5y$ and $12xy^5$. The common coefficient comes from the
+differential recovered by matching fields. The choice of
+monomial comes from the orders of the transported coordinates.
 
-\begin{maintheorem}[Comparison with GKT wall-crossing]
-\label{thm:intro-comparison}
-\begin{enumerate}
-\item The wall-crossing transformations of $\mathfrak D$ are not those of
-the GKT transition.  For two labels
-of twists $(1,0)$ and $(0,1)$ and descendent degree one,
-write $t_1,t_2$ for their square-zero variables.
-The \emph{first mixed
-ray} $\RR_{\geq0}(1,1)$, the boundary ray of the generator $X_{1,1}$ attached
-to both labels, has coefficient $-3/4$ in $\mathfrak D$
-and $1/4$ in the slope-ordered factorization of the GKT transition
-(Proposition~\ref{prop:first-decoration}), and the path-ordered product of
-$\mathfrak D$ along either short path from $(-\varepsilon,0)$
-to $(\varepsilon,0)$ just above or below $O_0$ carries $W^{\min}$ to
-$\exp(-t_1t_2X_{1,1})\,W^{\max}$ rather than to $W^{\max}$
-(Proposition~\ref{prop:two-label-transport}).
-\item Fix a finite set of labels of twists $(1,0)$ and $(0,1)$ and
-descendent degree one, let $J$ be a nonempty subset consisting of $p_J$ labels of
-twist $(1,0)$ and $q_J$ of twist $(0,1)$, and put
-$t_J=\prod_{i\in J}t_i$.  After the base change sending $T_1$
-and $T_2$ to the sums of the variables $t_i$ of the labels of twist $(1,0)$
-and $(0,1)$, respectively, the $t_J$-component of the logarithms of the wall factors of $\mathfrak D$ is
-\[
- S_J=p_J!\,q_J!\,a_{p_J,q_J}\,t_JX_{p_J,q_J},
-\]
-where $a_{p,q}$ is the coefficient of $E_{p,q}$ in the factorization of
-$e^{\mathsf A}e^{\mathsf B}$ into ray factors in which the factor of least
-slope acts first ($a_{p,q}=-c_{p,q}$ for $p,q\geq1$, with
-$c_{p,q}$ in Table~\ref{tab:singleton-coefficients}).  It agrees with the
-$t_J$-component of the logarithms of the factors of the GKT transition
-between the extremal chamber indices when $|J|=1$. For one label
-of each twist the discrepancy is that of part~(1)
-(Proposition~\ref{thm:all-order-decoration}).
-\end{enumerate}
-\end{maintheorem}
-
-In part~(1) specialize $T_1,T_2$ to $t_1,t_2$ respectively.
-The two coefficients have different origins.  The coefficient
-$-\frac34$ is forced by consistency at the joint: modulo $t_1^2$ and $t_2^2$
-the only other walls through $O_0$ lie on the two lines carrying
-$e^{\mathsf A}$ and $e^{\mathsf B}$, so the wall of the first mixed ray, the
-diagonal segment from $O_0$ to $B_0$, must carry
-$e^{-\mathsf B}e^{\mathsf A}e^{\mathsf B}e^{-\mathsf A}=\exp([\mathsf A,\mathsf B])$,
-the inverse of the group commutator in
-Theorem~\ref{thm:intro-reconstruction}(4), and
-$[\mathsf A,\mathsf B]=-\frac34t_1t_2X_{1,1}$.
-The coefficient $\frac14$ is forced instead by GKT's chamber conditions,
-which fix the coefficients of $W^{\min}$ and $W^{\max}$, the mixed ones
-included.  The mixed factor of the GKT transition must remove the term
-$2t_1t_2xy^5$ that its singleton factors leave in the image of $W^{\min}$,
-since $W^{\max}$ has no such term; as $X_{1,1}(x^4+y^4)=8x^5y-8xy^5$, this
-factor is $\exp(\frac14t_1t_2X_{1,1})$
-(Proposition~\ref{prop:first-decoration}).
-In part~(2), $p_J!\,q_J!$ is the coefficient of $t_J$ in the image of
-$T_1^{p_J}T_2^{q_J}$ under the base change, because $t_i^2=0$ for every
-label~$i$.  On the GKT side, the critical generators of a support act on
-its balanced monomials through the weighted incidence matrix of a path
-graph, which has full column rank and whose one left-kernel relation is the
-chamber condition of that support; hence the two extremal chamber indices
-determine the logarithms of the factors of the GKT transition uniquely,
-support by support
-(Proposition~\ref{thm:all-order-decoration}).
-
-The GKT factors in (2) are realized in slope order by one
-homotopy of canonical boundary conditions, smooth on each graph
-with fixed descendents (Theorem~\ref{thm:compatible-GKT-realization}).
-This follows from the compatible homotopy theorem for general Fermat
-pairs \cite[\S8, Thm.~8.1]{wuebben2026boundary}.
-Each ray has its own interval and its own times for subsets of
-markings. One retains the graph components prescribing boundary
-values together with their smooth branches. An interval first
-seen on a larger system has constant homotopy on the older
-components. Thus each graph varies on finitely many intervals
-even when the slopes are dense. Appendix~\ref{app:gkt-completion}
-identifies the resulting jumps with the factors in (2).
-
-For a single path the two transports differ by an automorphism
-of the terminal algebra, the residual transport. For several paths,
-Appendix~\ref{app:residual-coherence} computes the associator of
-a degree-weighted correction to multiplication. It is nontrivial in
-the universal algebra (Proposition~\ref{thm:residual-coherence}).
-Whether a triple of paths in $\mathfrak D$ realizes a nontrivial
-associator remains open.
-
-The difference in Theorem~\ref{thm:intro-comparison}(1) is invisible to
-periods.  For two labels of twists $(1,0)$ and $(0,1)$ and descendent
-degree one, for the potentials of
-Section~\ref{sec:positive-descendents} with the singleton terms of
-$W^{\max}$ and mixed terms $t_1t_2(a\,xy^5+b\,x^5y)$, the mixed period class is
-$(6-\frac{a+b}2)[xy\,dx\wedge dy]$.  The GKT chamber condition, which is a
-period condition, therefore fixes $a+b=12$, and the flows of the GKT
-generator $X_{1,1}$ move $(a,b)$ along the line $a+b=12$ without changing any
-period (Proposition~\ref{prop:relative-exact}).  Within that orbit $W^{\max}$
-is singled out by a normal form: on each balanced string only the coefficient with
-the greatest first exponent survives.  This \emph{maximal normal form} carries
-the transport of $W^{\min}$ by $\mathfrak D$ to $W^{\max}$ for every finite
-set of such labels (Proposition~\ref{rem:normal-form-general}).  The same happens for
-two labels of the same twist, where the GKT transition has a factor on a ray
-carrying no wall of $\mathfrak D$ (Proposition~\ref{prop:same-twist}).
-
-Use the standard coordinates $(s_1,s_2)$ on $M^\vee\otimes\RR$.
-In $S_0$ mark a collar of the facet $s_1=-1$ near $(-1,0)$,
-oriented from $p_A=(-1,-1)$ towards $p_B=(-1,1)$. Its primitive tangent
-defines a toric divisor with character orders $(0,-1)$.
-Requiring the deformation to have smaller pole order there
-than the Fermat polynomial selects exactly this normal form.  The
-comparison survives arbitrary turns about $\widetilde A$ because
-the affine and slab contributions to the pole order cancel
-(Theorem~\ref{thm:facet-evaluation}).
-
-The marked facet distinguishes the two axes. To determine the
-orbit from which its representative is taken, use instead the
-toric valuation with orders $(-1,-1)$ given by the conormal
-of the slab at $B_0$. A mixed generating function $\mathcal K$
-gives two triangular coordinate maps $(X,\mathcal K_X)$ and
-$(\mathcal K_Y,Y)$ with the same Jacobian. Take $\mathcal K$ divisible by $XY$,
-with constant term $XY$ in the parameters and linear part the
-negative of the sum of the two incoming Hamiltonians.
-The coefficient of $T_1^pT_2^q$ in $\mathcal K/(XY)$ must be
-homogeneous of degree $p+q$ in $X,Y$, with exponent residues
-$(p,q)$ modulo four. A graded change preserving the axes is
-the identity at zero parameters and obeys this same rule for
-each coordinate divided by its original value.
-
-\begin{maintheorem}[Selection at two divisors]\label{thm:selection}
-The unique generating function with these conditions and strictly
-smaller pole at the radial divisor than $X^4+Y^4$ is
-\[
- \mathcal K=XY+\tfrac12 T_1 X^2 Y+\tfrac12 T_2 X Y^2.
-\]
-Inverting its two maps and reducing the resulting
-potentials by graded, axis- and volume-preserving changes gives
-the two extremal GKT potentials in every finite square-free
-labelled truncation of Proposition~\ref{rem:normal-form-general}.
-Conversely the open invariants determine its mixed derivative
-as the density of the holomorphic representative on the marked
-Fermat fibers (Theorem~\ref{thm:relative-normal}).
-
-For every transverse path from the root lift of
-$o_-=(-\varepsilon,0)$ near the joint to the marked collar in
-$S_0$, let $a,b$ be the orders at the facet of the two
-coordinates carried through the cuts alone. They are unequal.
-The unique representative of greatest divisorial order on each
-balanced string in the transported orbit is the maximum for $a>b$
-and the minimum for $a<b$, in those coordinates. Both cases occur.
-\end{maintheorem}
-
-Indeed the pole order of a term of parameter degree $j$ is $j+2$.
-The strict bound leaves only the constant and linear terms. The
-common Jacobian is $1+T_1X+T_2Y$. After change of variables,
-the integral of the exponential of the negative potential over
-the positive quadrant is linear in the parameters. Its singleton
-coefficients have precisely the prescribed normalization. This proves
-the chamber equations for the constructed potentials
-(Theorem~\ref{thm:density}).
-
-In fact the determinant alone characterizes their orbit
-(Theorem~\ref{thm:orbit}). A rational balanced potential $V$ lies in
-this orbit exactly when there is a graded change $\phi$ preserving
-the axes such that
-\[
- V\circ\phi=X^4+Y^4,\qquad \det D\phi=1+T_1X+T_2Y .
-\]
-With the indicated linear part fixed, the determinant identity
-is equivalent to a pole bound of one at the radial divisor.
-For two labels
-the incoming coefficients are $12$ for the mixed pair and $20$
-for the repeated first twist. Allowing order four changes them
-without changing the walls (Remark~\ref{rem:freedom}).
-Why should the open theory choose the smaller pole? Let
-$F_z=\{X^4+Y^4=z\}$ for $z\ne0$, marked where it meets the axes.
-Pull back the Gelfand--Leray differential of $dx\wedge dy$
-on a level of $V$ by any graded trivialization $\phi$. Its relative class is represented by
-$(\det d\phi)\,dX/(4Y^3)$. The integral along the positive real
-arc on $F_1$ detects each homogeneous coefficient modulo differentials
-of functions vanishing at the markings. The open recursion relations
-fix these integrals. It follows that the class has a unique
-holomorphic representative on the compactified fiber, with density
-$1+T_1X+T_2Y$. A flow tangent to the fibers realizes this density
-in unique graded coordinates with identity reduction
-(Theorem~\ref{thm:relative-normal}). Other trivializations of the
-same potential can violate the pole inequality
-(Example~\ref{ex:pole-gauge}).
-
-To determine the extremal representative, transport the terminal valuation
-back through the cuts. Its two character orders always have odd
-sum, hence cannot coincide. The wall factors preserve the orbit
-in the transported coordinates (Theorem~\ref{thm:path}).
+For the ordered comparison we use the slope factorization
+of \cite{wuebben2026boundary}. The slope of a Hamiltonian
+monomial is the ratio of its second exponent to its first.
+Proposition~\ref{thm:all-order-decoration} compares the two
+factorizations ray by ray. Corollary~\ref{cor:finite-legs}
+realizes finite sequences of jumps. The stronger assertion of
+a single compatible homotopy is conditional on relative
+extension at mixed strata (Appendix~\ref{app:gkt-completion}).
+Appendix~\ref{app:residual-coherence} gives a seven-label
+example in which a degree-weighted correction depends on
+parenthesization.
 
 \subsection{Further results}
 
@@ -593,122 +293,24 @@ a unitriangular linear system. Theorem~\ref{thm:partition} gives a
 determinant for every coefficient, including both extremal choices
 and arbitrary mixtures of primary and descendent labels.
 
-\emph{Two labels of twist $(2,2)$.}  The normalization of the GKT primary
-potential in Appendix~\ref{app:primary-calibration} gives, for two labels of
-twist $(2,2)$ and descendent degree zero, the open invariants $-\frac18$ at
-the balanced graphs with $(k_1,k_2)=(4,0)$ and $(0,4)$, the \emph{balanced
-profiles} of these labels.  This uses both invariance under twist-preserving
-permutations of labels and the separate symmetry exchanging the axes (Lemma~\ref{lem:reflection-fixed} and
-Theorem~\ref{thm:marginal-calibration}).  The sum $-\frac14$ of the two
-invariants agrees with
-the period computation of \cite[Rem.~4.3]{wuebben2026boundary}; it is the
-sum considered in \cite[Ex.~5.5]{grossetal2026survey}, and it differs from
-the value $-\frac18$ printed there.
 
-\emph{Three labels.}  The discrepancy of
-Theorem~\ref{thm:intro-comparison}(1) recurs for three labels, where
-Theorem~\ref{thm:intro-comparison}(2) gives the wall side.  Let $J$ consist
-of three labels of descendent degree one, two of twist $(1,0)$ and one of
-twist $(0,1)$, or conversely.  The only critical exponent $k$ of $J$ is
-$(2,1)$, respectively $(1,2)$.  The $t_J$-component of the logarithms of the
-wall factors is $-\frac34t_JX_k$, which is $S_J$ of
-Theorem~\ref{thm:intro-comparison}(2) with $a_{2,1}=a_{1,2}=-\frac38$,
-whereas that of the factors of the GKT transition is $-\frac12t_JX_k$; the
-two differ by
-$-\frac14t_JX_k$ (Section~\ref{subsec:raywise-factorization}).
+The primary Frobenius comparison and its marginal calibration
+are independent of the period criterion
+(Appendices~\ref{sec:primary-frobenius} and~\ref{app:primary-calibration}).
+Appendix~\ref{app:notation} lists notation and lattice conventions.
 
-Only one of the three affine monodromies of the CPS complex
-preserves $\widetilde M$ (Theorem~\ref{thm:parity-cover}). The
-annulus obtained on passing to the double cover cannot itself be
-the intersection complex of a distinguished toric degeneration
-of a del Pezzo surface in the sense of Carl--Pumperla--Siebert,
-since that complex is a disk (Proposition~\ref{prop:no-CPS-degeneration}).
-
-\emph{Boundary.}  The walls of $\mathfrak D$ other than the two diagonal
-segments leave the annulus transversely through its boundary circles.  Outward
-integral-affine cylinders, of widths $4$ and $16$ (the integers $w$ in the
-normal forms $\bigl(\begin{smallmatrix}1&-w\\0&1\end{smallmatrix}\bigr)$ of
-Theorem~\ref{thm:intro-reconstruction}(1)), continue the annulus beyond
-its boundary circles and separate the exiting walls
-(Propositions~\ref{prop:outward-flares} and~\ref{prop:exit-separation}).  A
-logarithmic compactification is not constructed for the finite levels, the
-finite root stacks of finite subtrees of the path tree, base-changed to a
-truncated coefficient ring (Section~\ref{subsec:kummer-charts}): charts
-identified along dense opens would force
-the holonomy around a boundary circle, a shear, to fix every character, and
-the coefficient rings contain no degeneration parameter to absorb it
-(Remark~\ref{rem:closing-ends}).  These root stacks and
-their Kummer covers are singular in general, and are dominated by log smooth
-Deligne--Mumford stacks with simple normal crossings boundary
-(Appendix~\ref{app:regular-presentation}).
-
-\emph{Primary Frobenius structure.}  Transport through the annular charts
-preserves the primary Frobenius structure of the GKT open mirror theorem
-\cite[Thm.~0.3, Cor.~4.17, Cor.~5.14]{grossetal2022open}: the transported
-derivatives of the primary potential form a basis of the transported Jacobian
-algebra in the polynomial image ring, with product, unit and residue pairing independent of the path in these bases
-(Proposition~\ref{thm:primary-Frobenius}).  This is transport of structure.
-What is specific to the quartic is the normalization of the primary
-potential in the chart where the transport starts, which
-Appendix~\ref{app:primary-calibration} determines: the primary potential has
-a unique representative invariant under exchanging $x$ and $y$
-(Lemma~\ref{lem:reflection-fixed}), and on the marginal line it is the flat
-structure of Noumi and Yamada \cite{noumiyamada1998flat}, with primitive form
-normalized to $dx\wedge dy$ (Theorem~\ref{thm:marginal-calibration}).
-
-\subsection{Method and organization}
-
-The proof of Theorem~\ref{thm:intro-reconstruction} has three steps.  The
-discrete Legendre transform and the exponents of the two singleton fields
-determine the enlarged lattice, the parity cover, and the pathwise Kummer
-rings (Section~\ref{sec:affine-kummer}).  A divergence computation shows that the
-lifted slab maps do not preserve the Hamiltonian derivations of
-$dx\wedge dy$, which leads to the Jacobi bracket on the line bundle
-$\Lcal_\kappa$, and
-the ordered factorization of the commutator of
-the two singleton factors, placed along cofactor directions, gives the
-wall structure $\mathfrak D$ (Section~\ref{sec:jacobi-theta}).  The boundary circles
-are treated in Section~\ref{sec:compactification}.  For
-Theorem~\ref{thm:intro-comparison}, the GKT notions used are recalled in
-Section~\ref{subsec:gkt-recollections}; the $\kappa$-shift embeds the GKT critical Lie
-algebra, and comparing the increasing-slope factorizations ray by ray gives
-the residual factors, the quotients on each ray of the wall factor by the
-factor of the GKT transition (Section~\ref{sec:gkt-decoration}).  The geometric assertion
-uses the relative construction of
-\cite[\S8]{wuebben2026boundary} as explained in
-Appendix~\ref{app:gkt-completion}.
-Section~\ref{sec:primary-frobenius} transports the primary Frobenius
-structure, and Section~\ref{sec:positive-descendents} compares transport through
-$\mathfrak D$ with the GKT transition along a path for two labels of
-descendent degree one, then proves the marked-facet comparison.
-Section~\ref{sec:pole-selection} gives the generating function,
-a Jacobian criterion for its orbit and the transition rule for
-arbitrary rooted paths. It then derives the normalized density
-from relative periods. Section~\ref{sec:coefficients} gives the
-reduced coefficients for general Fermat pairs.
-Appendix~\ref{app:calculations} records the affine and logarithmic
-calculations, Appendix~\ref{app:regular-presentation} the regular
-presentation, Appendix~\ref{app:residual-coherence} products of functions transported
-along different paths, and Appendix~\ref{app:primary-calibration} the normalization
-of the GKT primary potential of $x^4+y^4$.  The proofs of
-Theorems~\ref{thm:intro-reconstruction} and~\ref{thm:intro-comparison} do
-not use Section~\ref{sec:primary-frobenius} or
-Appendices~\ref{app:regular-presentation}, \ref{app:residual-coherence}
-and~\ref{app:primary-calibration}, and of Section~\ref{sec:compactification}
-they use only the labelled truncations of
-Definition~\ref{def:coefficient-window} and the base change
-\eqref{eq:window-map}.
-
-The construction follows the separation between affine and wall data of
-\cite{grosshackingkeel2015,grossetal2018canonical,grosssiebert2022} but
-produces no toric degeneration of the quartic pair.
-Theorem~\ref{thm:selection} uses the two singleton Hamiltonians
-and the strict pole condition in the ordered root chart.
-Theorem~\ref{thm:relative-normal} identifies the representative
-for which this bound follows from the open invariants.
-An intrinsic construction on the annulus remains open
-(Problem~\ref{prob:endpoint}). The primary comparison uses the
-GKT mirror theorem separately.
+\emph{A shorter route to the two main results.}
+After the two-marking calculation in
+Section~\ref{sec:positive-descendents} and the period criterion
+in Section~\ref{sec:pole-selection}, one can take the
+\hyperref[passage:wall-factors]{crossing factors} of
+Section~\ref{subsec:cofactor-supports} and the action on functions
+in the last assertion of Theorem~\ref{thm:annular-consistency}
+as given. Section~\ref{sec:recovery} then recovers the
+differential and proves the obstruction using the core matrix
+\eqref{eq:intro-K}. The calculation in
+\hyperref[passage:two-markings]{\emph{The two markings revisited}}
+returns to the coefficient $12$.
 
 \emph{Conventions.}  Throughout, $\Bbbk$ is an algebraically closed field of
 characteristic zero.  Formal-algebraic constructions are made over $\Bbbk$;
@@ -717,12 +319,10 @@ after base change to $\CC$.  The enumerative coefficient rings are defined
 over $\QQ$ and are base-changed to $\Bbbk$ when used in the root-stack
 construction.
 
-Sources for earlier versions of this paper and its two companions
-\cite{wuebben2026threshold,wuebben2026boundary}, with code reproducing the
-finite computations used here (Table~\ref{tab:singleton-coefficients}, the
-matrices of Appendix~\ref{app:calculations}, and the identities of
-Sections~\ref{sec:gkt-decoration} to~\ref{sec:positive-descendents}), are
-available at \url{https://github.com/bwuebben/open-fjrw-scattering}.
+
+Earlier versions and some computational material are available at
+\url{https://github.com/bwuebben/open-fjrw-scattering}.
+The proofs here do not require access to revision-specific checks.
 
 \subsection*{Acknowledgements}
 I am grateful to Mark Gross for inspiring me to work on these problems.

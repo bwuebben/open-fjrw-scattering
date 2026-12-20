@@ -1,12 +1,12 @@
 """Exact finite-order checks for the scattering of the two initial
-Hamiltonians (Section 3.2) and for the consistency of the diagram D at the
-joint O (Section 3.3).
+Hamiltonians (Section 5.2) and for the consistency of the diagram D at the
+joint O (Section 5.3).
 
-Statements checked: Proposition 3.5 (the ordered factorization, its support
+Statements checked: Proposition 5.5 (the ordered factorization, its support
 in the cone spanned by the shifted exponents (2,1) and (1,2), the symmetry
 c_(b,a) = c_(a,b), and the coefficients of Table 1) and the consistency at the
-joint used in the proof of Theorem 3.7, by a direct loop test with the
-coorientations of Section 3.3, which are those of the table in Section 7.
+joint used in the proof of Theorem 5.7, by a direct loop test with the
+coorientations of Section 5.3, which are those of the table in Section 2.
 
 Conventions.  Write q = kappa + (a,b) with kappa = (1,1).  After absorbing the
 deformation variables into u = t_1 z_1 and v = t_2 z_2, the Hamiltonian
@@ -17,16 +17,16 @@ E_(a,b) acts by
 and A = -E_(1,0)/2, B = -E_(0,1)/2.  Automorphisms act on functions of (u, v)
 and the rightmost factor of a product acts first.  The script first computes
 the factorization of e^A e^B into shifted-ray factors in which the factor of
-least slope acts first (Proposition 3.5(3)); this is the path-ordered product
+least slope acts first (Proposition 5.5(3)); this is the path-ordered product
 along a path that crosses every wall through the joint positively, such as
-the path gamma_+ of Sections 3 and 7.  It then derives the coefficients
-c_(a,b) of the elements C_r and checks the identity of Proposition 3.5(1),
+the path gamma_+ of Sections 2 and 5.  It then derives the coefficients
+c_(a,b) of the elements C_r and checks the identity of Proposition 5.5(1),
 
     e^A e^(-B) e^(-A) e^B = prod_r exp(C_r),   C_r = sum c_(a,b) E_(a,b),
 
 with the slopes of the rays r increasing from left to right.
 
-Coorientation convention (Section 3.3).  Every wall through the joint is
+Coorientation convention (Section 5.3).  Every wall through the joint is
 cooriented so that crossing it in the direction of increasing shifted slope
 is the positive crossing.  The negative half-chords carry e^A and e^B, the
 positive half-chords carry e^A exp(-C_r(2,1)) and e^B exp(-C_r(1,2)), and the
@@ -174,7 +174,7 @@ def in_shifted_cone(a, b):
     return 2 * (a + 1) - (b + 1) >= 0 and 2 * (b + 1) - (a + 1) >= 0
 
 
-# Reference values c_(a,b) of Proposition 3.5 through total degree 12 (a >= b
+# Reference values c_(a,b) of Proposition 5.5 through total degree 12 (a >= b
 # listed; the table is symmetric).  The default run recomputes every entry.
 REFERENCE_COEFFICIENTS_THROUGH_12 = {}
 for (a, b), value in {
@@ -211,9 +211,9 @@ exp_B = exponential_map(singleton_second)
 exp_minus_A = inverse_exponential(singleton_first)
 exp_minus_B = inverse_exponential(singleton_second)
 
-# e^A e^B, the product along the path below the joint (gamma_- of Section 7).
+# e^A e^B, the product along the path below the joint (gamma_- of Section 2).
 lower_word = product([exp_A, exp_B])
-# The word of Proposition 3.5 and its inverse.
+# The word of Proposition 5.5 and its inverse.
 target = product([exp_A, exp_minus_B, exp_minus_A, exp_B])
 target_inverse = product([exp_minus_B, exp_A, exp_B, exp_minus_A])
 assert multiply(target, target_inverse) == IDENTITY
@@ -334,7 +334,7 @@ factor_coefficients = {
     if degree not in ((1, 0), (0, 1))
 }
 
-# Proposition 3.5: e^A e^(-B) e^(-A) e^B = prod_r exp(C_r), slopes increasing
+# Proposition 5.5: e^A e^(-B) e^(-A) e^B = prod_r exp(C_r), slopes increasing
 # from left to right.
 assert ordered_factor_product(factor_coefficients, False) == target
 
@@ -365,8 +365,8 @@ for total_degree in range(2, MAX_LIE_DEGREE + 1):
         assert ((a, b) in factor_coefficients) == expected
 
 
-# Direct loop test at the joint O with the coorientations of Section 3.3,
-# which are those of the table in Section 7.  Here L = [[-2,0],[1,1]] and
+# Direct loop test at the joint O with the coorientations of Section 5.3,
+# which are those of the table in Section 2.  Here L = [[-2,0],[1,1]] and
 # (w_1,w_2)^perp = (w_2,-w_1).  Every wall through O in the direction +-L q is
 # cooriented by (L q)^perp, so that crossing it in the direction of increasing
 # shifted slope is the positive crossing.  The walls and their factors are
@@ -478,7 +478,7 @@ for degree, coefficient in factor_coefficients.items():
     coefficients_by_ray[shifted_ray(*degree)].append((degree, coefficient))
 
 print("maximum Lie degree checked:", MAX_LIE_DEGREE)
-print("factored word: e^A e^(-B) e^(-A) e^B (Proposition 3.5), rightmost factor acting first")
+print("factored word: e^A e^(-B) e^(-A) e^B (Proposition 5.5), rightmost factor acting first")
 print("exact rescaled singleton flows:", exact_first, exact_second)
 print("exact composite: Jacobian determinant 1; expansion agrees with the truncated word")
 print("swap symmetry: (u,v)->(v,u) inverts the word, so c_(b,a) = c_(a,b)")

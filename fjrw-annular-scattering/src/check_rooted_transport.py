@@ -1,7 +1,7 @@
-"""Exact checks of Proposition 3.3, Theorem 5.1, the forward signs and Theorem 7.7.
+"""Exact checks of Proposition 5.3, Theorem 8.1, the forward signs and Theorem 9.3.
 
 All deck and cut actions below use character pullbacks.  The function
-map along an admissible path in Sections 6 and 7 uses the inverse.
+map along an admissible path in Section 9 uses the inverse.
 """
 import sympy as S
 

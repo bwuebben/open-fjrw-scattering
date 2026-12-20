@@ -1,0 +1,365 @@
+\section{Selection by a marked boundary divisor}\label{sec:evaluation}
+
+How can a choice of path matter once the differential is
+independent of winding? In Theorem~\ref{thm:normal-action} we
+identified the planes by matching the two crossing fields.
+Here we carry the ordered coordinates along the path and
+compare their orders at a fixed divisor. This comparison
+can distinguish two monomials with the same quadrant moment.
+
+The radial order gives the same value $-6$ to $xy^5$ and
+$x^5y$. At a divisor where $x,y$ have orders $a,b$, respectively,
+the difference between the orders of $x^5y$ and $xy^5$ is
+$4(a-b)$. The point is to find a divisor for which these orders
+remain distinct after transport and to determine which one is
+larger.
+
+First identify the radial valuation used in
+Section~\ref{sec:pole-selection}. In $\widetilde M^\vee$ (Appendix~\ref{app:calculations}) the direction of the
+distinguished vertex $p_B=(-1,1)$ has primitive vector $4p_B$.
+With $F=\frac14\left(\begin{smallmatrix}1&-1\\0&-2\end{smallmatrix}\right)$,
+$F^t(4p_B)=(-1,-1)$. Thus
+$v_B(X^aY^b)=-a-b$. This is the primitive conormal $N_{B_0}$ in the
+coordinates of \eqref{eq:root-data}, with sign chosen so that the Fermat monomials have poles.
+It is fixed by the $B_0$ shear. The slab variable $(X/Y)^2$ is a
+nonconstant residue there, so its slab polynomial and all its roots
+are units at the generic point. The second valuation, used for the
+endpoints, distinguishes the axes.
+
+\subsection{Finitely many labels}
+
+\begin{proposition}[Maximal normal form]
+\label{rem:normal-form-general}
+Let $\Wcal$ be a labelled truncation (Definition~\ref{def:coefficient-window})
+whose monomial set consists of square-free monomials, so that $R_{\Wcal,N}$ is
+a quotient of $A_{\mathcal I}\otimes_\QQ\Bbbk$, with $A_{\mathcal I}$ the
+labelled ring \eqref{eq:labelled-ring}, under $u_{i,1}\mapsto t_i$ and
+$u_{i,d}\mapsto0$ for $d\neq1$.  For a nonempty support $J$, the \emph{balanced
+string} of $J$ consists of the coefficients of the monomials
+$t_Jx^{k_1}y^{k_2}$ with $(k_1,k_2)$ one of the balanced profiles $b_{J,h}$
+of \eqref{eq:balanced-profiles}, which form an arithmetic progression with
+step $(4,-4)$.  Let $W^{\min}$ and $W^{\max}$ denote the images
+over $R_{\Wcal,N}$ of the extremal GKT potentials of the labels of $\Wcal$.
+\begin{enumerate}
+\item Let $V=x^4+y^4+\cdots$ be a potential over $R_{\Wcal,N}$ supported on
+balanced monomials.  The orbit of $V$ under the group of the GKT critical
+Lie algebra of $\Wcal$, extended to $\Bbbk$, contains exactly one potential whose coefficients on the
+balanced string of each nonempty support $J$ vanish except at $b_J^{\max}$.  We call it the
+\emph{maximal normal form} $\mathcal N^{\max}V$ of $V$.
+\item On the family $V(a,b)$, $\mathcal N^{\max}$ is the operation
+\eqref{eq:endpoint-normal-form}; for the two labels of twist $(1,0)$ of
+Proposition~\ref{prop:same-twist} it is the normal form used there.
+\item The path-ordered product of $\mathfrak D$ along a path in a disk about
+the joint $O_0$ contained in the sheet $S_0$, such as $\gamma_+$, carries
+$W^{\min}$ to the
+potential of a chamber index, and $\mathcal N^{\max}$ carries this potential
+to $W^{\max}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) By \eqref{eq:critical-incidence}, the generator $X_{k_{J,h}}$ carries
+$x^4+y^4$ to a combination of the monomials of the adjacent profiles
+$b_{J,h+1}$ and $b_{J,h}$ with nonzero coefficients.  Modulo the
+contributions of proper divisors of $t_J$, the generators of support $J$
+therefore act on the balanced string of $J$ through a bidiagonal incidence
+matrix with nonzero entries; its image has codimension one and meets the
+line of $b_J^{\max}$ only in zero, so it is a complement of that line.
+Hence the normal form exists and is unique; it is constructed support by
+support, by induction on $|J|$, as in \cite[Thm.~1.1]{wuebben2026boundary}.
+
+(2) The balanced profiles $b_J^{\max}$ of the supports $\{i\}$, $\{j\}$ and
+$\{i,j\}$ are $(5,0)$, $(4,1)$ and $(5,1)$.  The potential
+$V(0,a+b)=Z_{a/8}V(a,b)$ lies in the orbit of $V(a,b)$, and its
+coefficients on the balanced strings vanish except at these profiles, so it is
+$\mathcal N^{\max}V(a,b)$ by (1).  For the two labels of
+Proposition~\ref{prop:same-twist} the profiles $b_J^{\max}$ of the singletons
+and of the pair are $(5,0)$ and $(6,0)$.  The normal form used there is
+obtained by a flow $\exp(c\,tt'X_{2,0})$ of a critical generator, keeps the
+singleton terms $-2(t+t')x^5$ and has no $tt'x^2y^4$ term, so it is
+$\mathcal N^{\max}$ as well.
+
+(3) Such a disk meets only supports through $O_0$, since the supports
+through $O_1$ lie in $S_1$ (Proposition~\ref{prop:proper-supports}).  The
+factors on the supports through $O_0$ are exponentials of elements of the
+GKT critical Lie algebra of $\Wcal$, so the path-ordered product along such a path
+lies in its group and carries $W^{\min}$ to the potential of a chamber index
+by invariance of the quadrant integrals in \eqref{eq:integral}.  The maximal normal form of this
+potential lies in the same orbit, so it is again the potential of a chamber
+index, and its only nonzero balanced coefficients of nonempty support are
+those at the profiles $b_J^{\max}$.  On the retained supports the only such chamber vector is
+$\nu^{\max}$ by the one-block recursion in
+Theorem~\ref{thm:density}, so $\mathcal N^{\max}$ carries the
+transported $W^{\min}$ to $W^{\max}$.
+\end{proof}
+
+Propositions~\ref{prop:two-label-transport}, \ref{prop:normal-form}
+and~\ref{prop:same-twist} make this correction explicit for two labels of
+twists $(1,0)$ and $(0,1)$ and for two labels of twist $(1,0)$.
+
+\subsection{Evaluation at a marked boundary facet}
+\label{subsec:marked-facet}
+
+There is a geometric way to select a representative at one end.
+Mark the facet $s_1=-1$ in the sheet $S_0$ near $(-1,0)$, with
+tangent pointing from $p_A$ towards $p_B$.  Its primitive tangent
+in $\widetilde M^\vee$ is $(0,2)$ in standard coordinates.  It is
+the corresponding kink in Appendix~\ref{app:calculations} and
+pairs with $F(a,b)$ to give $-b$.  The toric partial compactification
+for this ray is
+\[
+ \Spec\Bbbk[x^{\pm1},w],\qquad w=y^{-1},\qquad D=(w=0).
+\]
+We use orders at the generic point of $D$, coefficient by coefficient
+over the Artinian base.  The choice of this oriented ray is part of
+the construction.
+
+Start at $o_-$ in the root lift.  For $j\in\ZZ$ make $j$ turns about
+$\widetilde A$ in the sense of $\gamma_A^2$, then approach $(-1,0)$
+horizontally from $o_-$.  Denote this path, stopped in a collar of
+the facet, by $\lambda_j$.  For one positive turn go into the lower
+left quadrant and circle $A$ twice in the polygon, returning along
+the same approach.  The successive crossings over $c_A$ carry the
+identity and the $\widetilde A$ transition.  There is no other cut
+or wall crossing.  Indeed both chord equations have negative left
+side in this quadrant, and the outgoing rays lie above it.  The
+final horizontal segment is free of walls and cuts as well.
+
+In the terminal polynomial chart write the ordered Fermat coordinates
+as $U,V$, with undeformed potential $U^4+V^4$.  For a balanced
+deformation $P$ in that chart allow changes of coordinates tangent
+to the identity modulo the deformation ideal, preserving both axes,
+$dU\wedge dV$, and the grading.  More explicitly, the logarithmic
+coefficients of an infinitesimal change on support $J$ are polynomials
+in $U,V$ homogeneous of degree $p_J+q_J$ and of residues
+$(p_J,q_J)$ modulo four.  Here $p_J,q_J$ count the two twists as in
+\eqref{eq:balanced-profiles}.  Use their exponentials.  Define
+$\mathcal E_D(P)$ by requiring in this orbit that
+\begin{equation}\label{eq:facet-pole}
+ \operatorname{ord}_D\bigl([t_J](\mathcal E_D(P)-U^4-V^4)\bigr)>-4
+ \qquad(J\ne\varnothing).
+\end{equation}
+Thus the deformation must have strictly smaller pole than the
+undeformed function.  This prescription uses the marked polynomial
+chart and the actual toric divisor in the terminal sheet.
+
+Write $P_{\lambda_j}$ for forward transport of functions,
+the inverse of cut pullback along this wall-free path.
+\begin{theorem}[Boundary evaluation after winding about $\widetilde A$]
+\label{thm:facet-evaluation}
+On every truncation of Proposition~\ref{rem:normal-form-general}
+there is exactly one such representative.  For all $j\in\ZZ$,
+with $U=P_{\lambda_j}x$, $V=P_{\lambda_j}y$,
+\[
+ P_{\lambda_j}^{-1}\mathcal E_D P_{\lambda_j}=\mathcal N^{\max}.
+\]
+The operation agrees on overlaps of this facet collar and commutes
+with restriction of labels, refinement of the Kummer cover and
+further turns about $\widetilde A$.
+\end{theorem}
+
+\begin{proof}
+Write $u=(3,1)$ and $N=(1,-3)$.  The cut pullback of a character is
+$g_A^{\langle N,m\rangle}z^{(1-uN^T)m}$ with
+$g_A^2=1+x^6y^2$ by \eqref{eq:root-data}.  In the forward direction
+it is therefore
+\[
+ z^m\longmapsto h^{\langle N,m\rangle}z^m,\qquad
+ h=\frac{x^3y}{g_A},\qquad h^2=(1+x^{-6}w^2)^{-1}.
+\]
+In particular the two changes of pole order cancel.  The variable
+$h$ is an \'etale unit near $D$ on either branch.  For successive
+crossings use the root of each edge, with inverse powers for reversed
+crossings.  Since $\langle N,u\rangle=0$, $x^6y^2$ stays fixed.
+The resulting formula is $U=Hx$, $V=H^{-3}y$ for a product $H$
+of such units.  Thus $U$ is a unit and $V^{-1}$ a uniformizer at
+the generic points above $D$.  On further finite normalizations
+orders and the reference pole order are multiplied by the same
+ramification index, or equivalently we normalize by $\operatorname{ord}(w)$.
+The strict inequality therefore uses the same valuation on overlaps
+and for all these choices of lifts and roots.
+
+For a monomial $U^aV^b$ in the two logarithmic coefficients of
+a vector field, preservation of volume says
+$(a+1)A+(b+1)B=0$ for their scalar coefficients.  Hence the allowed
+infinitesimal changes are exactly the multiples of $X_{a,b}$ in
+these coordinates, with the stated grading.  Work in increasing
+support size.  On one support each balanced term has the same
+total degree and a distinct pole order $b$.  To cancel a term
+of greatest pole order $b\ge4$, use
+\[
+ X_{a,b-4}(U^4+V^4)
+ =-4(a+1)U^aV^b+4(b-3)U^{a+4}V^{b-4}.
+\]
+The field has the required grading.  The second pole order is
+strictly smaller, and all effects on nonconstant deformation terms
+have larger support or vanish.  This eliminates every pole of
+order at least four.  Conversely the largest such pole of any
+nonzero change on its first support cannot cancel.  This proves
+existence and uniqueness, also after restriction.  The sole allowed
+profile has $b=s_J$, hence is $b_J^{\max}$.  Reading back in the
+source coordinates proves the formula.  The unit calculation proves
+compatibility under further turns.
+\end{proof}
+
+For example, take the two outputs of the local joint calculations
+as inputs at $o_-$ in the same sheet frame.  For $(8,4)$ the
+order-five pole is removed by $Z_1$, giving $(0,12)$.  For $(6,5)$
+the order-four pole requires $\exp(\tfrac12tt'X_{2,0})$, giving
+$(0,7)$ even though the shifted ray $(3,1)$ is outside the
+singleton cone.  For arbitrary incoming coefficients the surviving
+values are respectively $m$ and $(n+1)/3$.  This comparison uses
+the common polynomial chart.  It does not identify the joint paths
+$\gamma_\pm$ with paths to the boundary.
+
+The mark matters.  No nonzero toric divisorial valuation on the
+character lattice is fixed by a positive power of the core, by
+\eqref{eq:K-spectrum}.  Even on $z^\kappa$ the pole order changes
+from $1$ to $9$ under the core pullback.  Thus this particular
+valuation cannot be used unchanged in every lift.
+
+We extend the terminal comparison across all cuts and walls
+by comparing the orders of terms
+in the same string. The absolute bound in \eqref{eq:facet-pole}
+is specific to the marked chart used here.
+\subsection{Crossing arbitrary cuts and walls}
+Fix the terminal divisor $D$ of Theorem~\ref{thm:facet-evaluation}
+in the $S_0$ sheet
+chart, with character orders $(0,-1)$. Write $C_\gamma$ for the
+forward map along a path from the root, omitting all walls. Keep
+the same edge roots on reversal and pass to common finite refinements
+as in Section~\ref{sec:affine-kummer}. Thus $C_\gamma$
+is the inverse of the pullback along the cuts. Use
+$U=C_\gamma(x)$ and $V=C_\gamma(y)$ as ordered variables of the
+image of the root polynomial algebra over the deformation ring.
+All changes below act on this image, with volume $dU\wedge dV$.
+We do not adjoin the Kummer functions to its ring of scalars.
+On each field component, normalize extensions of the valuation
+by the ramification index. Use the underlying actions on functions
+of the Jacobi walls, omitting the line multipliers.
+
+\begin{theorem}[Boundary evaluation along rooted paths]\label{thm:path}
+In the labelled truncations of Proposition~\ref{rem:normal-form-general},
+consider a transverse path as in Definition~\ref{def:Jacobi-wall}
+from $o_-$ in the root lift to the marked collar in $S_0$.
+Start with any balanced potential over this truncation. Set
+$(a,b)=(\operatorname{ord}_D U,\operatorname{ord}_D V)$. Then $a+b$ is odd. In the graded
+axis- and volume-preserving orbit of the transported potential there
+is a unique representative which, on each nonempty support, has
+only terms of greatest possible divisorial order among the allowed
+profiles. In the coordinates $U,V$ it is its maximal normal form for $a>b$
+and its minimal normal form for $a<b$. In particular, starting with either
+potential of Theorem~\ref{thm:density} or one of its reductions
+recovers an extremal GKT potential after every such path.
+
+The transition law on changing the path from $\gamma$ to $\delta$
+between these charts is $C_\delta C_\gamma^{-1}$ on their image
+algebras, followed, if the sign changes, by reduction to the opposite
+extremum. It composes on the selected representatives.
+\end{theorem}
+
+\begin{proof}
+Read the cut word backwards, starting with $v=(0,-1)^t$ at the end.
+A monomial map $z^m\mapsto z^{Mm}$ sends $v$ to $M^tv$.
+For the inverse of the edge pullback $P_V$ in Section~\ref{sec:affine-kummer}
+the rule is
+\begin{equation}\label{eq:val}
+ v\longmapsto v+\max(0,\langle v,w\rangle)N .
+\end{equation}
+For the opposite crossing subtract the same multiple. Here are the
+vectors in the two character coordinates, with $w=\epsilon_V u_V$:
+\[
+\begin{array}{c|rrrr}
+ &\widetilde A&B_0&B_1&\widetilde C\\\hline
+ w&(3,1)&(1,-1)&(-5,-3)&(-1,-3)\\
+ N&(1,-3)&(-1,-1)&(-3,5)&(-3,1).
+\end{array}
+\]
+Indeed $g^d=f(z^{2w})$, with $f$ monic of degree $d/2$
+and constant term one. The forward image of $z^m$ is
+$z^m(z^w/g)^{\langle N,m\rangle}$.
+We prove the valuation rule and parity together, starting with
+the terminal toric valuation. If the coordinate sum of $v$ is
+odd, $\langle v,w\rangle$ is odd for each of the four columns.
+Thus the two extreme terms of the slab polynomial have unequal
+orders. The order of $g$ is $\min(0,\langle v,w\rangle)$ and its
+leading term is a scalar times $1$ or $z^w$, respectively for
+positive or negative pairing. This holds on every branch, including
+at $a_\rho=\pm2$. It gives \eqref{eq:val} and the opposite rule
+since $\langle N,w\rangle=0$. The leading monomial map is
+unimodular for the same reason. Hence it identifies the two
+rank-one kernels of the order maps on the character lattices.
+A primitive generator on one side goes to a generator on the other
+up to sign. Its residue is therefore a nonzero scalar times the
+previous transcendental residue or its inverse. After division
+by any leading monomial, the terms of least order in a Laurent
+polynomial give a nonzero Laurent polynomial in this residue.
+This excludes cancellation at every step.
+
+Both entries of each $N$ are odd. Hence both signs preserve the
+parity of the sum. The core matrix $K$ of \eqref{eq:intro-K} and
+its inverse are the identity modulo two. This proves the induction,
+including the last compound edge with pullback
+$P_K^{-1}P_{\widetilde C}$. For instance, on the loop
+$\gamma_C^2$ the two pullbacks compose to
+$P_K(P_K^{-1}P_{\widetilde C})=P_{\widetilde C}$. Following
+this loop by the final approach of $\lambda_0$ gives $(-9,2)$
+by \eqref{eq:val}, hence the minimum. The direct approach gives
+$(0,-1)$ and the maximum. The loop can be based at $o_-$ using
+a connecting path in $S_0$, since wall crossings do not enter
+the cut word.
+
+At a lifted wall the action in the current chart is the conjugate of
+the root factor by the cut transport to that lift, by the definition
+preceding Theorem~\ref{thm:annular-consistency}. It follows by induction over crossings
+that the entire forward map on the root polynomial algebra is
+$C_\gamma G_\gamma$, where $G_\gamma$ is a product of the signed
+root factors. Each of these belongs to the graded volume-preserving
+group of the elimination above. Thus in the cut coordinates the
+orbit is unchanged by the intervening wall factors. Indeed the logarithm on $t_J$
+is a multiple of $X_{p_J,q_J}$ by
+Proposition~\ref{thm:all-order-decoration}, with either crossing
+sign. This argument uses the rooted action throughout.
+
+On a fixed string the order changes by $4(a-b)$ at each step
+$(4,-4)$. There are no ties. The reduction in the indicated direction
+gives exactly the asserted representative. For $(0,-1)$ the
+condition is the pole cutoff of Theorem~\ref{thm:facet-evaluation}. For general
+orders it compares profiles within a string. The original absolute
+cutoff need not survive. Finally, in root coordinates both reductions
+are constant on an orbit, so
+$\mathcal N^\epsilon\mathcal N^\eta=\mathcal N^\epsilon$ for either pair of signs.
+This proves the transition law and its composition.
+\end{proof}
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\node (root) at (0,0) {$o_-$};
+\node (up) at (4,.68) {$(0,-1)$};
+\node (down) at (4,-.68) {$(-9,2)$};
+\node (plus) at (8,.68) {$x^5y$};
+\node (minus) at (8,-.68) {$xy^5$};
+\draw[->] (root)--node[above,sloped] {direct} (up);
+\draw[->] (root)--node[below,sloped] {via $\gamma_C^2$} (down);
+\draw[->] (up)--node[above] {$a>b$} (plus);
+\draw[->] (down)--node[below] {$a<b$} (minus);
+\end{tikzpicture}
+\caption{The same marked facet $s_1=-1$ reached by two paths.
+The middle column records the orders of the transported variables.
+On the mixed string the final column gives the selected monomial
+in the original coordinates. For the two-label chamber orbit both coefficients are $12$.}
+\label{fig:facet}
+\end{figure}
+
+Thus the direct path selects $12x^5y$ and the path via
+$\gamma_C^2$ selects $12xy^5$ on the two-label chamber orbit,
+in the original coordinates. Both paths end at the same facet.
+It is the transport of the ordered coordinates that changes
+the comparison. The proof uses conjugation along the rooted
+path. Repeating the same factors on every visit to a sheet
+would give no such conjugation.
+
+Once the end of each string is specified, how much of this
+geometry is needed to calculate its coefficient?

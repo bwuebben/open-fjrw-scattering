@@ -1,8 +1,8 @@
-\section{Compatible completion of GKT homotopies}
+\section{Compatible GKT homotopies under relative extension}
 \label{app:gkt-completion}
 
-This appendix proves Theorem~\ref{thm:compatible-GKT-realization}, the
-geometric realization of the GKT factors in Theorem~\ref{thm:intro-comparison}(2).
+This appendix explains the additional hypothesis in
+Corollary~\ref{thm:compatible-GKT-realization}.
 The labels and monomials of a labelled truncation
 (Definition~\ref{def:coefficient-window}) do not by themselves define a
 restriction map on canonical families: by the assembling relation
@@ -12,16 +12,38 @@ components of the bases of its boundary graphs.  We therefore restrict along
 finite systems of graph data closed under this relation, the finite
 assembling-closed systems of Definition~\ref{def:finite-partial-system}.
 
-We apply the theorem on compatible homotopies for all Fermat
-pairs \cite[\S8, Thm.~8.1]{wuebben2026boundary}. Recall
-its content. Given two symmetric chamber indices compatible under
-restriction to finite label sets and a total order on the boundary
-rays, it realizes their ordered transition on disjoint time
-intervals by a single family of canonical homotopies smooth on
-each graph with fixed descendent vector. The finite systems must
-retain all connected types needed for the boundary values.
-We identify those systems here and spell out what compatibility
-gives for the quartic coefficients. Fix a countable set $I_\infty$
+In applying the argument of \cite[\S8]{wuebben2026boundary},
+we require the following relative extension property. At each
+enlargement, both the endpoint and the interval extensions with
+the prescribed branches, collars, counts and subset times must
+be possible relative to the earlier system. At both ends of
+each interval, and whenever we require a canonical family,
+impose \eqref{eq:GKT-assembling} on every zero and exchange
+stratum, including the assigned sections on the mixed bases.
+For the homotopy itself the assembling rule of
+\cite[Def.~3.36(2)]{grossetal2022open} is on strata with only
+open vertices. In addition we require witnesses for all
+cotangent restrictions of \cite[Defs.~3.24, 3.27]{grossetal2022open}
+where required, including those needed on assembly in larger
+systems. Neither transversality nor matching on the open
+vertices supplies these data.
+
+For example, take three first descendents of twist $(1,0)$
+and one of twist $(0,1)$. A critical disk with actual counts
+$(4,2)$ can attach by an $r$-tail to an $s$-tail of the
+empty $(0,4)$ disk, giving counts $(3,5)$. Bubble two of
+the first three markings and the last on a sphere. Node twists
+$(2,1)$ on the disk and $(0,1)$ on the sphere are complementary
+and the sphere twist sums are $(2,2)$. At the remaining marking
+the projection on this mixed stratum must be independent of
+the cross-ratio of the four special points on the sphere.
+On the critical factor alone the sphere stratum is interior
+relative to real faces. A perturbation supported there near
+a zero-free point could vary with that cross-ratio while
+preserving transversality and real face data. This explains
+the extra requirement.
+
+Fix a countable set $I_\infty$
 with infinitely many labels of each twist.
 
 \subsection{Finite assembling-closed systems}
@@ -36,14 +58,24 @@ descendent vector $\mathbf d$, write
  \operatorname{supp}(\delta)=u_{I(\Gamma),\mathbf d}.
 \end{equation}
 We call $\delta$ a \emph{graph datum}.  A family of canonical
-multisections satisfies the assembling relation \eqref{eq:GKT-assembling} on
-every assembling stratum $\Lambda$ of $\Gamma$ with only open vertices.  The
+multisections satisfies \eqref{eq:GKT-assembling} on every
+zero and exchange stratum $\Lambda$ of $\Gamma$. The
 \emph{assembling constituents} of $\delta$ are the connected component data
 of $B\Gamma$ and of all $B\Lambda$ occurring there, with restricted
 descendent vectors; by \eqref{eq:GKT-assembling}, their multisections
 prescribe the multisection of $\delta$ on the boundary.  The
 \emph{assembling closure} of a set of graph data consists of these data and
 their iterated assembling constituents.
+
+In taking this closure we keep the assigned restrictions on
+all constituent strata as auxiliary data, with the same
+restriction maps. For instance, a component with a contracted
+boundary tail has no open vertex \cite[Def.~1.37(3)]{grossetal2022open}.
+It can be its own base. In that case we keep the prescribed
+positive restriction there, without introducing a new smooth
+disk or a recursive choice. Retained partially stable factors
+use the point convention of \cite[Defs.~2.8, 3.5]{grossetal2022open}.
+The relative extension hypothesis includes these restrictions.
 
 \begin{definition}\label{def:finite-partial-system}
 A \emph{finite assembling-closed system} is a triple
@@ -52,8 +84,9 @@ $\mathbb D=(I,\mathscr P,\mathcal E)$ such that:
 \item $I\subset I_\infty$ is finite and twist labelled; $\mathscr P$ is a finite
 divisor-closed set of labelled monomials, containing $1$ and invariant under
 twist-preserving permutations of $I$;
-\item $\mathcal E$ is a finite set of graph data containing every iterated
-assembling constituent and connected component datum of each of its elements;
+\item $\mathcal E$ is a finite set of graph data and auxiliary
+stratum data containing every iterated assembling constituent and
+connected component datum of each of its elements;
 \item $\operatorname{supp}(\delta)\in\mathscr P$ for every $\delta\in\mathcal E$;
 \item if a support $u\in\mathscr P$ carries a balanced graph, then $\mathcal E$
 contains every smooth connected datum of support $u$ whose graph is balanced or
@@ -70,25 +103,31 @@ Disconnected types use independent external sums on the components.
 In particular one need not add arbitrary disjoint products with the
 two unmarked Fermat types at each stage.
 
-\begin{proof}[Proof of Theorem~\ref{thm:compatible-GKT-realization}]
+\begin{proof}[Proof of Corollary~\ref{thm:compatible-GKT-realization}]
 Enumerate the graph data and enlarge the system at each step by
 the next datum, its support and all divisors. Include the connected
 types of (4), close under assembly and take the indicated finite
 permutation orbits. A constituent has support dividing its parent's
-support. On smooth connected graphs the order used in
-\cite[(5.49)]{grossetal2022open} is lexicographic on
-\[
- \bigl(|I(\Gamma)|,4k_1+4k_2+8k_{12},-k_{12}\bigr).
-\]
-Here the $k$'s count actual tails. The proper constituents precede
-their parent and there are finitely many at each step. The third
-entry is bounded below for fixed second entry, so the closure is
-finite. These are the systems of
-\cite[\S8]{wuebben2026boundary} at $r=s=4$.
+support. To see finiteness also for mixed bases, use the real
+dimension of the stratum. Passing to a proper boundary stratum
+strictly lowers it. Normalizing an existing boundary node keeps
+its two special points and introduces no smoothing parameter.
+Forgetting and stabilizing cannot raise dimension, nor can
+taking one component of a product. Here an unstable factor
+treated as a point has dimension zero
+\cite[Defs.~2.8, 3.5]{grossetal2022open}. Between proper
+degenerations the operations of taking components and forming
+bases terminate. They only detach existing edges, forget tails
+and contract unstable components. Each nontrivial step decreases
+the triple of vertex, edge and tail counts in lexicographic order.
+There are only finitely many one-step choices. Thus closure
+is finite. We use this closure throughout the relative argument
+of \cite[\S8]{wuebben2026boundary}.
 
 The two extremal indices restrict compatibly by the one-profile
 chamber recursion. They are symmetric by uniqueness. Apply the
-cited theorem in increasing slope order. Its relative construction
+relative steps just assumed in increasing slope order, as in
+\cite[Thm.~8.1]{wuebben2026boundary}. Its relative construction
 uses specified smooth branch presentations at the faces and
 positive neighborhoods in the product with time. These choices
 matter. Equality of weights of multisections alone need not
@@ -108,7 +147,7 @@ Consequently a graph in $\mathbb D_n$ can change only on the
 finitely many intervals already visible on $\mathbb D_n$.
 This gives the asserted smoothness and the inverse limit.
 
-Finally, the jump formula of \cite[Thm.~5.9]{grossetal2022open}
+Finally, the jump formula of \cite[(5.33)--(5.37), proof of Thm.~5.9]{grossetal2022open}
 uses the sign in Section~\ref{subsec:gkt-recollections}.
 On each interval freeness of the enlarged action identifies the
 total jump with the factor taking its left endpoint to its right

@@ -1,6 +1,6 @@
 """
 Exact checks for the P(1,1,2) degeneration, the parity cover and the annular
-lattice data (Sections 2 and 3 and Appendix A of the paper).
+lattice data (Sections 4 and 5 and Appendix A of the paper).
 
 Run from this directory with:
     sage check_p112_degeneration.sage
@@ -96,7 +96,7 @@ assert p_XY.dot_product(v_Y) == -1
 
 # The direct map above lands in the mirror bounded cell Delta^vee.  The
 # integral cofactor map L=det(iota)iota^(-T) gives the support directions in
-# the plane of Delta (Section 2.2).  Only the lattice identities are checked
+# the plane of Delta (Section 4.2).  Only the lattice identities are checked
 # here.
 iota_cofactor = matrix(ZZ, iota.det() * iota.inverse().transpose())
 assert iota_cofactor == matrix(ZZ, [[-2, 0], [1, 1]])
@@ -277,7 +277,7 @@ assert gcd([abs(a) for a in (M_q - identity_matrix(ZZ, 2)).list()]) == 4
 # Exact degeneration to the toric boundary.  For q != 0, completing the
 # square returns the original quartic pencil with
 # s_eff = s + 1/(4 q^2).  The code variable q plays the role of the
-# degeneration parameter eta of Section 2.1 of the paper; the pencil is
+# degeneration parameter eta of Section 4.1 of the paper; the pencil is
 # written here as Z^2 = X^4 + s X^2 Y^2 + Y^4, so the shift of s has the
 # opposite sign to the one in the paper.
 Rq = PolynomialRing(QQ, names=("q", "s"))
@@ -382,7 +382,7 @@ assert j_slab == j_gkt_via_a
 # nodal values a=+/-2.  The generic class has order four by the simple zero
 # valuations of 1+a*z+z^2.  At a nodal value the slab is a square, and the degree-four
 # equation splits into two quadratic components.  The valuation argument is
-# given in the proof of the infinite Kummer orbit theorem (Section 2.5); this
+# given in the proof of the infinite Kummer orbit theorem (Section 4.5); this
 # block checks the identities.
 Rzg = PolynomialRing(QQ, names=("zroot", "groot"))
 (zroot, groot) = Rzg.gens()
@@ -542,7 +542,7 @@ assert first_desc_support_direction + second_desc_support_direction == (
 ) * first_bracket_support_direction
 
 # The singleton supports must be full chords through O, not positive
-# half-rays: the local word at the joint (Section 3.3) crosses each incoming
+# half-rays: the local word at the joint (Section 5.3) crosses each incoming
 # wall twice.
 # Their negative halves meet the bottom facet at the following exact points.
 first_desc_negative_endpoint = -QQ(1) / 3 * first_desc_support_direction
@@ -773,7 +773,7 @@ assert second_desc_normal.dot_product(quarter_y) == -QQ(1) / 2
 # the punctured affine base whose parity character is nontrivial around A and
 # C and trivial around B, the lifted local monodromies are T_A^2, T_B, T_C^2.
 # All three preserve M_tilde.  Only this necessary integral monodromy
-# condition is checked here; the cover itself is constructed in Section 2.3.
+# condition is checked here; the cover itself is constructed in Section 4.3.
 facet_monodromy_on_base_double_cover = {
     "A": F_inverse * facet_monodromy["A"] ** 2 * F,
     "B": F_inverse * facet_monodromy["B"] * F,
@@ -822,7 +822,7 @@ assert all(
 # In one fixed F-basis the second B monodromy is the conjugate A*B*A^(-1).
 # All four lifted monodromies are primitive unipotent on M_tilde.  B_0 and B_1
 # are focus-focus points; the branch points over A and C are pullbacks of
-# focus-focus germs under z -> z^2 (Theorem 2.3).
+# focus-focus germs under z -> z^2 (Theorem 4.3).
 lifted_singularity_monodromies = {
     "A": facet_monodromy_on_base_double_cover["A"],
     "B_0": facet_monodromy_on_base_double_cover["B"],
@@ -1315,7 +1315,7 @@ assert annulus_core_monodromy.charpoly() == polygen(ZZ) ** 2 - 18 * polygen(ZZ) 
 # its exact eigenvalues 9+/-4*sqrt(5) are not roots of unity, so no nonzero
 # lattice exponent has finite orbit.  The finite power loop below is a guard
 # on the implemented matrix convention; the argument for all periods is the
-# hyperbolic core holonomy theorem of Section 3.
+# hyperbolic core holonomy theorem of Section 5.
 core_fixed_exponent_matrix = annulus_core_monodromy - identity_matrix(ZZ, 2)
 assert core_fixed_exponent_matrix.det() == -16
 assert core_fixed_exponent_matrix.rank() == 2

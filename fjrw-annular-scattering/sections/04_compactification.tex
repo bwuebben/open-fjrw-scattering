@@ -1,22 +1,22 @@
 \section{The annular ends and the finite root-stack presentations}
 \label{sec:compactification}
 
-Except for the two diagonal segments, which end at $B_0$ and $B_1$, the
-walls of the wall structure $\Dscr$ of Theorem~\ref{thm:annular-consistency} reach
-the boundary circles of $\overline\Acal$ transversely.  On the affine side
-each boundary circle has an outward integral-affine continuation, a flare,
+Follow one of the two chords in Figure~\ref{fig:cofactor-supports}
+past the edge of the polygon. Does it meet another wall?
+Every wall of $\Dscr$ except the two diagonals ending at
+$B_0,B_1$ reaches a boundary circle transversely. Each circle
+has an outward integral-affine continuation, a \emph{flare},
 on which the continued supports separate
-(Propositions~\ref{prop:outward-flares} and~\ref{prop:exit-separation}),
-and Remark~\ref{rem:closing-ends} explains why the natural gluing of toric
-charts over the flares does not close the ends.  The finite root-stack
-presentations of Section~\ref{sec:affine-kummer} are quotients of Kummer
-covers of a torus by finite groups of roots of unity; the lifted transitions
-are defined on these covers away from the root divisors, and not on the
-quotients (Section~\ref{subsec:root-stage-regularity}).  The covers are
-singular in general, and both the presentations and their Kummer covers are
-dominated by log smooth objects with regular closed fiber; these two facts
-are proved in Appendix~\ref{app:regular-presentation}.  Throughout,
-$\partial_i\overline\Acal$ ($i=0,1$) denotes
+(Propositions~\ref{prop:outward-flares} and~\ref{prop:exit-separation}).
+The natural gluing of toric charts there leaves the ends open
+(Remark~\ref{rem:closing-ends}).
+
+There is also a question about extending the coefficients.
+At finite order the transitions use roots of slab functions
+away from their zero divisors. We describe the finite
+presentations here. Appendix~\ref{app:regular-presentation}
+treats their singularities and the modifications needed for
+regularity. Throughout, $\partial_i\overline\Acal$ ($i=0,1$) denotes
 the boundary circle whose holonomy has the normal form of width $w_i$ in
 \eqref{eq:boundary-holonomies}, so that $(w_0,w_1)=(4,16)$.
 
@@ -77,8 +77,8 @@ Section~\ref{subsec:root-stage-regularity}.
 
 Fix $i\in\{0,1\}$.  By Appendix~\ref{app:calculations}, a collar of
 $\partial_i\overline\Acal$ develops, in affine coordinates
-$(\mathsf x,\mathsf y)$ whose $\mathsf x$-axis is the invariant line of the
-boundary holonomy, onto a strip $\{0\leq\mathsf y<\epsilon\}$ with
+$(\mathsf x,\mathsf y)$ whose $\mathsf x$-axis is preserved as a set by
+the boundary holonomy, onto a strip $\{0\leq\mathsf y<\epsilon\}$ with
 $\partial_i\overline\Acal$ on the line $\mathsf y=0$.  We write these
 tangent--normal coordinates in sans-serif type to distinguish them from the
 Landau--Ginzburg variables $x,y$.  The affine holonomy of the boundary loop
@@ -87,8 +87,9 @@ is
  \gamma_i(\mathsf x,\mathsf y)=(\mathsf x+\ell_i-w_i\mathsf y,\;\mathsf y),
  \qquad \ell_i=w_ih_i,
 \end{equation}
-with $(\ell_i,w_i,h_i)$ as in \eqref{eq:development-data}.  Its linear part
-is the normal form in \eqref{eq:boundary-holonomies}, and it fixes the
+with $(\ell_i,w_i,h_i)$ as in \eqref{eq:development-data}.
+The linear part has the normal form in \eqref{eq:boundary-holonomies}.
+The fixed line $\mathsf y=h_i$ of $\gamma_i$ contains the
 common apex $(\mathsf x,\mathsf y)=(\phi_i,h_i)$ of the developed facets,
 which is the developed image of both joints $O_0$ and $O_1$.  A wall support
 meeting $\partial_i\overline\Acal$ develops to a segment of a ray from the
@@ -249,56 +250,80 @@ increases, and the left side is a support-free ray
 \end{figure}
 
 \begin{remark}[Closing the ends]\label{rem:closing-ends}
-The flares are integral-affine objects.  The natural way to close the ends
-algebraically places a toric chart, with the Kummer roots of the finite
-level, over each of the regions into which the continued supports and a
-support-free ray cut the compact part $\{\mathsf r\leq\mathsf r_0\}$ of
-$\overline{\mathcal F}_i$, for some $\mathsf r_0>0$.  It transports these
-charts through the wall automorphisms met on the way from a base region and
-identifies consecutive charts along dense toric opens.  Composing each
-chart with the inverse of its transport identifies all of them with a
-single chart over $R_{\Wcal,N}$, every identification across a support with
-the identity, and the identification across the support-free ray with the
-holonomy of the coefficient system around $\partial_i\overline\Acal$: the
-transport \eqref{eq:coefficient-holonomy}
-along a loop parallel to $\partial_i\overline\Acal$, together with the wall
-factors met by that loop.  Since the identifications are along dense opens,
-their composite around $\partial_i\overline\Acal$ is defined on a dense open
-subset of a chart.  If the charts are glued to an algebraic space or a
-formal scheme, the cocycle condition forces this composite to be the
-identity there.  If they are glued as \'etale charts of a Deligne--Mumford
-stack, in the way that the Kummer covers $P_T$ of
-Section~\ref{subsec:root-stage-regularity} are charts of the root stacks
-$\Xfrak_T$, the cocycle condition forces the composite, over the dense open
-on which the stabilizers are trivial, to be an automorphism of the chart
-over the stack; such an automorphism fixes the characters $z^m$, which are
-functions on the coarse space.  In either case the composite fixes every
-character on a dense open.  By \eqref{eq:coefficient-holonomy}, modulo
-$\mathfrak m_\Wcal$ it sends $z^m$ to $c_\gamma(m)z^{Um}$, where $\gamma$ is
-the loop, $U$ is the linear holonomy of $\partial_i\overline\Acal$, of width
-$w_i$, and $c_\gamma(m)$ is a product of transported roots.  The gluing
-therefore requires $c_\gamma(m)=z^{m-Um}$ for every $m\in\widetilde M$, and
-this fails.  The requirement is unchanged under conjugation by transport, so
-we may base $\gamma$ in $S_0$.  With the conventions of
-Section~\ref{subsec:kummer-charts}, $\gamma$ is then
-$\gamma_A\gamma_B\gamma_C$, with $U=U_0$, for $i=0$, and
-$\gamma_A^2\gamma_B\gamma_C\gamma_A^{-1}$, with $U=U_1$, for $i=1$; it
-crosses the arcs carrying the lifted slab maps at $B_1$ and $\widetilde C$,
-respectively at $\widetilde A$ and $B_0$.  For $m=u_{\widetilde C}$ if $i=0$,
-and $m=K^{-1}u_{B_0}$ if $i=1$, the root factor of the second of these slab
-maps is trivial, and
+The flares are integral-affine objects. To close an end
+algebraically, one might try gluing toric charts along dense
+opens. We test this construction with the characters marked.
+
+\emph{The gluing condition.}
+Fix $\mathsf r_0>0$. Cut the compact part
+$\{\mathsf r\leq\mathsf r_0\}$ of $\overline{\mathcal F}_i$
+along the continued supports and one support-free ray.
+Place a toric chart with the Kummer roots of the finite
+level over each region. Starting from a base region,
+transport the charts by the wall automorphisms and identify
+consecutive charts along dense toric opens.
+
+Composing each chart with the inverse of its transport
+identifies all the charts with one chart over $R_{\Wcal,N}$.
+The identifications across supports become identities.
+The remaining identification, across the support-free ray,
+is transport around a loop $\gamma$ parallel to
+$\partial_i\overline\Acal$. It includes the coefficient
+transport \eqref{eq:coefficient-holonomy} and the wall
+factors along $\gamma$.
+
+The composite is defined on a dense open of a chart. For
+gluing by open immersions into an algebraic space or formal
+scheme, the cocycle condition forces it to be the identity
+there. For \'etale charts of a Deligne--Mumford stack, assume
+also that the marked characters descend as coarse coordinates.
+This hypothesis goes beyond triviality of generic stabilizers.
+On the dense open with trivial stabilizers, the cocycle
+condition makes the composite a map over the stack wherever
+it is defined. It therefore fixes the pullbacks of the
+coarse coordinates, in particular the marked characters,
+as for the charts $P_T$ of the root stacks $\Xfrak_T$
+in Section~\ref{subsec:root-stage-regularity}.
+
+\emph{The boundary loops.}
+In either case the composite must fix every character on a
+dense open. Modulo $\mathfrak m_\Wcal$ it sends $z^m$ to
+$c_\gamma(m)z^{Um}$ by \eqref{eq:coefficient-holonomy}.
+Here $U$ is the linear holonomy of width $w_i$ and
+$c_\gamma(m)$ is a product of transported roots. Hence gluing
+requires $c_\gamma(m)=z^{m-Um}$ for every $m\in\widetilde M$.
+
+The identity seam connects the two marked bottom charts, so
+we may base both loops in $S_0$ without changing the marked
+characters. With the conventions of
+Section~\ref{subsec:kummer-charts}, the two loops and the
+characters we test are
+\[
+\begin{array}{c|c|c|c|c}
+ i & \gamma & U & \text{slab maps in order} & m\\ \hline
+ 0 & \gamma_A\gamma_B\gamma_C & U_0 &
+ B_1,\widetilde C & u_{\widetilde C}\\
+ 1 & \gamma_A^2\gamma_B\gamma_C\gamma_A^{-1} & U_1 &
+ \widetilde A,B_0 & K^{-1}u_{B_0}
+\end{array}
+\]
+In each row the second slab map contributes a trivial root
+factor for the indicated $m$. We obtain
 \[
  c_\gamma(u_{\widetilde C})=f_{B_1}^{-1},
  \qquad
  c_\gamma(K^{-1}u_{B_0})=f_{\widetilde A}^{\,2},
 \]
-with the slab functions of Section~\ref{subsec:kummer-charts}.  These have
-nonzero divisor on the torus, whereas $z^{m-Um}$ is a unit, so the natural
-construction does not close the ends.  In Mumford's degenerations, of which
+with the slab functions of Section~\ref{subsec:kummer-charts}.
+Each expression has nonzero divisor on the torus. Since
+$z^{m-Um}$ is a unit, the proposed gluing fails at both ends.
+
+In Mumford's degenerations, of which
 the Tate curve is the simplest case, and in the constructions of
 \cite{grosshackingkeel2015,grosssiebert2022}, a nontrivial holonomy around a
-circle is realized over a degeneration parameter: the special fibers of the
-charts are then reducible, and charts that are not adjacent need not meet.
+circle is realized over a degeneration parameter. The special
+fibers of the charts are then reducible, and nonadjacent
+charts need not meet.
 The rings $R_{\Wcal,N}$ contain no such parameter.  A logarithmic
 compactification of the finite levels, and in particular a closure of the
 flares by boundary divisors flat over $R_{\Wcal,N}$, remains open.
@@ -326,7 +351,7 @@ dual intersection complex is homeomorphic to $\RR^2$
 whereas an annulus and an open cylinder have $H^1(-,\Bbbk)\simeq\Bbbk$.
 \end{proof}
 
-The disk-shaped complex of the quartic pair in
+The affine disk chosen in
 Section~\ref{sec:affine-kummer} is of the kind treated in
 \cite[\S8.1]{carletal2024}: the monodromy $T_B$ has width two, so the
 singular point $B$, of order two in the terminology of
@@ -485,14 +510,19 @@ conormal $N$, and $\langle N,m\rangle=1$ for some $m$.  Over
 $\mathbb T\setminus D_T$ the functions on $\Xfrak_T$ are the functions on
 $\mathbb T\setminus D_T$, and the roots are not among them.
 
-The Kummer covers, and with them the presentations, are not regular in
-general.  If $T$ contains the three Kummer edges at which the transported
-$B_0$-radicands $f_B\bigl((1+x_A^{-1})^{4n}x_B\bigr)$, $n=0,1,2$, of
-Theorem~\ref{thm:infinite-root-orbit} are adjoined, then at the points over
-a specific point of $\mathbb T$, at which the root divisors of these three radicands
-meet pairwise transversely, $P_T$ is neither regular nor log regular, for
-the trivial log structure or for the log structure of its roots, and
-$\Xfrak_T$ is not regular (Proposition~\ref{prop:root-stage-nonregular}).
+The Kummer covers, and with them the presentations, can
+be singular. For example, take $a_\rho\ne\pm2$ and suppose
+$T$ contains the three edges adjoining
+roots of the transported $B_0$-radicands
+$f_B\bigl((1+x_A^{-1})^{4n}x_B\bigr)$ for $n=0,1,2$ in
+Theorem~\ref{thm:infinite-root-orbit}. At a point of
+$\mathbb T$ the three reduced root divisors meet pairwise
+transversely. Above this triple intersection $P_T$ is singular
+and fails to be log regular both for the trivial log structure
+and for the log structure of its roots. The stack $\Xfrak_T$
+is singular there as well
+(Proposition~\ref{prop:root-stage-nonregular}).
+
 Regularity is recovered by a proper modification
 (Theorem~\ref{thm:regular-presentation}).  For every finite rooted subtree
 $T$ there is a proper morphism $p_T:\mathcal Y_T\to\Xfrak_T$, an
@@ -508,3 +538,8 @@ regular closed fibers, and the construction is compatible with enlarging
 $T$ and with the surjections $R_{\Wcal',N'}\to R_{\Wcal,N}$ between
 truncated coefficient rings.  Appendix~\ref{app:regular-presentation} proves
 both results.
+
+Thus extending the chords along a flare introduces no further
+joint that could change the diagonal coefficient. To compare
+$-3/4$ with $1/4$ we must examine the two rules that assign a
+factor to the same ray.

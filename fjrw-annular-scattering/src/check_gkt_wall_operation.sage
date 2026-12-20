@@ -1,4 +1,4 @@
-"""Exact checks for the first mixed truncation of Section 5 (Proposition 5.3).
+"""Exact checks for the first mixed truncation of Section 2 (Proposition 2.1).
 
 The truncation has two distinct labels
 
@@ -7,7 +7,7 @@ The truncation has two distinct labels
 
 so t1^2=t2^2=0.  The script checks the GKT chamber equation, the
 increasing-slope GKT transition, and its raywise comparison with the
-diagram D.  With the coorientations of Section 3, the path gamma_+ crosses
+diagram D.  With the coorientations of Section 5, the path gamma_+ crosses
 every wall through the joint positively: the chords carry
 Sigma_1=exp(-t1 X_10/2) and Sigma_2=exp(-t2 X_01/2), and the first mixed wall carries Z_{-3/4}, where
 Z_c=exp(c t1 t2 X_11).  Then Z_{-3/4} = G R with G=Z_{1/4} the factor of the GKT transition

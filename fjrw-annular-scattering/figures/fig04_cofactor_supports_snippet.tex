@@ -29,12 +29,12 @@
   \fill[blue!75!black] (.667,-.5) circle (1.25pt);
   \fill[red!70!black] (.333,-.5) circle (1.25pt);
 
-  \draw[completion] (O)--(-1,.90);
-  \draw[completion] (O)--(-.80,.90);
-  \draw[completion] (O)--(-.50,.50);
-  \draw[black!35,densely dotted] (-.50,.50)--(pB);
+  \draw[completion,-{Latex[length=1.3mm,width=.9mm]}] (O)--(-1,.90);
+  \draw[completion,-{Latex[length=1.3mm,width=.9mm]}] (O)--(-.80,.90);
+  \draw[completion,-{Latex[length=1.3mm,width=.9mm]}] (O)--(-.50,.50);
+  \draw[black!75,thick,densely dotted] (-.50,.50)--(pB);
   \node[focus] at (-.50,.50) {};
-  \draw[black!65,thin] (-.46,.53) -- (.30,.72) node[right,inner sep=1pt] {$B$};
+  \draw[black!65,thin] (-.46,.53) -- (.02,.62) node[right,inner sep=1pt] {$B$};
 
   \fill[black] (O) circle (1.45pt);
   \node[right=1.5pt] at (O) {$O$};
@@ -60,29 +60,51 @@
   \coordinate (Ozero) at (5.35,-.12);
   \coordinate (Oone) at (7.35,.12);
 
-  \draw[singletonone] (4.58,-1)--(Ozero)--(4.58,1);
-  \draw[singletontwo] (5.76,-1)--(Ozero)--(5.76,1);
+  \draw[singletonone] (5.76,-1)--(Ozero)--(4.58,1);
+  \draw[singletontwo] (4.58,-1)--(Ozero)--(5.76,1);
   \draw[completion] (Ozero)--(4.88,1);
   \draw[completion] (Ozero)--(5.10,.64);
   \draw[completion] (Ozero)--(5.53,1);
   \node[focus] at (5.10,.64) {};
   \draw[black!65,thin] (5.16,.65) -- (5.92,.76) node[right,inner sep=1pt] {$B_0$};
 
-  \draw[singletonone] (6.94,-1)--(Oone)--(6.94,1);
-  \draw[singletontwo] (8.12,-1)--(Oone)--(8.12,1);
-  \draw[completion] (Oone)--(7.10,-1);
-  \draw[completion] (Oone)--(7.56,-.70);
+  \draw[singletonone] (8.12,-1)--(Oone)--(6.94,1);
+  \draw[singletontwo] (6.94,-1)--(Oone)--(8.12,1);
+  \draw[completion] (Oone)--(7.17,-1);
+  \draw[completion] (Oone)--(7.60,-.64);
   \draw[completion] (Oone)--(7.82,-1);
-  \node[focus] at (7.56,-.70) {};
-  \draw[black!65,thin] (7.62,-.70) -- (8.34,-.44) node[right,inner sep=1pt] {$B_1$};
+  \node[focus] at (7.60,-.64) {};
+  \draw[black!65,thin] (7.66,-.64) -- (8.34,-.44) node[right,inner sep=1pt] {$B_1$};
 
-  \node[focus,label={[black!70]above:$\widetilde A$}] at (6.08,-.62) {};
-  \node[focus,label={[black!70]above:$\widetilde C$}] at (6.61,-.62) {};
+  \node[focus,label={[black!70]above right:$\widetilde A$}] at (4.35,0) {};
+  \node[focus] at (8.35,0) {};
+  \node[focus,label={[black!70]above:$\widetilde C$}] at (6.35,0) {};
   \fill[black] (Ozero) circle (1.45pt);
   \fill[black] (Oone) circle (1.45pt);
   \node[left=5pt] at (Ozero) {$O_0$};
   \node[right=5pt] at (Oone) {$O_1$};
   \node[anchor=south] at (6.35,1.22)
     {\textbf{(b)} two disjoint lifts in $\mathcal A^\circ$};
+\end{scope}
+
+% Detail of (a), in the orthogonal coordinates
+% t=(s_1-s_2+2)/2, u=(s_1+s_2)/2, at a common magnification.
+\begin{scope}[shift={(.05,-3.46)}]
+  \begin{scope}[x=8.3cm,y=8.3cm]
+    \fill[black!3] (0,0)--(.15,-.15)--(1,-.15)--(1,.15)--(.45,.15)--cycle;
+    \draw[black!65,thick] (.15,-.15)--(0,0)--(.45,.15);
+    \draw[singletonone] (.125,-.125)--(1,0);
+    \draw[singletontwo] (.375,.125)--(1,0);
+    \draw[completion] (1,0)--(.05,-.05);
+    \draw[completion] (1,0)--(.15,.05);
+    \draw[completion] (1,0)--(.5,0);
+    \draw[black!75,thick,densely dotted] (.5,0)--(0,0);
+    \node[focus] at (.5,0) {};
+    \draw[black!65,thin] (.5,.015)--(.54,.125) node[right,inner sep=1pt] {$B$};
+    \fill (1,0) circle (1.45pt) node[right=1pt] {$O$};
+    \node[left=1pt] at (0,0) {$p_B$};
+    \node[below=2pt] at (.5,-.15)
+       {\textbf{(c)} the diagonal wall $OB$ and the cut $Bp_B$};
+  \end{scope}
 \end{scope}
 \end{tikzpicture}

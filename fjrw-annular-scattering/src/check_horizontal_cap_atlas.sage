@@ -6,7 +6,7 @@ invariant tangent-normal chart, checks the lengths, widths, heights and the
 common apex of Appendix A, computes the slopes of the exiting supports in
 both cofactor representatives, and checks the slope envelopes and the
 separation inequalities used for the proposition on separation of the exits
-in Section 4.
+in Section 7.
 
 Usage: sage check_horizontal_cap_atlas.sage
 """
@@ -73,7 +73,7 @@ for base_frame in (first_base_frame, second_base_frame):
 
 # The first columns are the invariant primitive tangents, oriented along
 # A -> B -> C -> A.  In these bases the boundary holonomies are precisely
-# T^(-4),T^(-16), as in Section 4 and Appendix A.
+# T^(-4),T^(-16), as in Section 7 and Appendix A.
 collar_bases = (
     matrix(ZZ, [(1, -1), (0, 1)]).transpose(),
     matrix(ZZ, [(1, -2), (0, 1)]).transpose(),
@@ -161,7 +161,7 @@ def outward_slope(boundary_index, facet, direction, positive):
     linear, _ = developed_boundaries[boundary_index][facet]
     outward_direction = direction if positive else -direction
     developed_direction = linear * outward_direction
-    # The developed interior has second coordinate >0.  Section 4
+    # The developed interior has second coordinate >0.  Section 7
     # attaches the flare with r=-y.  We record xi=-dx/dr, so every ray is
     # x=phase-xi*(r+h_i) and the useful envelopes stay positive.
     return (-developed_direction[0] / (-developed_direction[1])).factor()

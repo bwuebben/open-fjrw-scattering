@@ -1,13 +1,13 @@
-"""Exact checks for the outward affine flares of Section 4.
+"""Exact checks for the outward affine flares of Section 7.
 
 Checks the affine statements of the proposition on outward affine flares:
 the flare action (x,r) -> (x+ell+w*r, r) for the two boundary widths 4 and
 16, its powers, the invariance of the outward coordinate, and the agreement
 of the flare action with the collar holonomy (x,y) -> (x+ell-w*y, y) under
 y=-r, with ell=w*h from the development data of Appendix A.  It also checks
-that the four lifted monodromies of Section 2 are primitive unipotent with a
+that the four lifted monodromies of Section 4 are primitive unipotent with a
 common sign in oriented bases, and the action of the monodromies on the
-residue lattice stated in Section 3.  No algebraic statement about the ends
+residue lattice stated in Section 5.  No algebraic statement about the ends
 is checked.
 
 Usage: sage check_outward_affine_caps.sage
@@ -70,7 +70,7 @@ for index, (length, width, height) in development.items():
     assert bool(collar[0].subs({Y: height}) == X)
 
 # The two boundary holonomies have widths four and sixteen and act trivially
-# on the residue lattice (Z/4)^2 of Section 3.
+# on the residue lattice (Z/4)^2 of Section 5.
 outer_holonomies = {
     "width_4": matrix(ZZ, [[1, -4], [0, 1]]),
     "width_16": matrix(ZZ, [[1, -16], [0, 1]]),
@@ -80,7 +80,7 @@ assert all(
     for holonomy in outer_holonomies.values()
 )
 
-# Every lifted monodromy of Section 2 is a primitive trace-two shear.  In an
+# Every lifted monodromy of Section 4 is a primitive trace-two shear.  In an
 # oriented basis (invariant tangent, complement) with determinant +1 all four
 # have the same normal form [[1,1],[0,1]].
 focus_holonomies = {
@@ -120,7 +120,7 @@ for label, holonomy in focus_holonomies.items():
     focus_normal_forms[label] = normal_form
 
 # Each of these monodromies acts on the residue lattice (Z/4)^2 by the
-# matrix P_res of Section 3.
+# matrix P_res of Section 5.
 P_residue = matrix(Integers(4), [[2, 1], [3, 0]])
 for holonomy in focus_holonomies.values():
     assert holonomy.change_ring(Integers(4)) == P_residue

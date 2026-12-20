@@ -1,9 +1,9 @@
-"""Exact checks for the two-label truncations of Section 7.
+"""Exact checks for the two-label truncations of Section 2.
 
 Two labels of twists (1,0) and (0,1), one descendent each, over
 Q[t1,t2]/(t1^2,t2^2).  The script verifies:
 
-1. the derivatives of Section 7 and the bracket [X_(1,0), X_(0,1)] = -3 X_(1,1);
+1. the derivatives of Section 2 and the bracket [X_(1,0), X_(0,1)] = -3 X_(1,1);
 2. the commutation relation S2 S1 = U_(3/4) S1 S2 on polynomials;
 3. the crossing points, orders and signs of the two local paths;
 4. the transported potential W^tr = V(8,4), the GKT transition and U_1;
@@ -256,7 +256,7 @@ ok(mixed_period_class(V2(p_, q_), t, tp) == {(2, 0): sp.Rational(21, 4) - p_ / 4
 Wmin2_p = sp.expand(W0 - 4 * (t + tp) * x * y**4 + p_ * t * tp * x**2 * y**4)
 ok(mixed_period_class(Wmin2_p, t, tp) == {(2, 0): 5 - p_ / 4},
    "same-twist period class, least-exponent singleton terms")
-# the four nabla_0-relations quoted in Section 7.3 and the tt'-parts they reduce
+# the four nabla_0-relations quoted in Section 2.4 and the tt'-parts they reduce
 ok(reduce_class((2, 4)) == (-hb / 4, (2, 0)), "[x^2 y^4] = -(hbar/4)[x^2]")
 ok(reduce_class((2, 8)) == (sp.Rational(5, 16) * hb**2, (2, 0)), "[x^2 y^8] = (5/16) hbar^2 [x^2]")
 ok(reduce_class((6, 0)) == (-sp.Rational(3, 4) * hb, (2, 0)), "[x^6] = -(3 hbar/4)[x^2]")

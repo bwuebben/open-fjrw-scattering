@@ -1,0 +1,381 @@
+\section{Reconstruction and the obstruction to an invariant pencil}
+\label{sec:recovery}
+
+At either joint, cross each chord towards the mixed ray.
+Even if we forget the coordinates on the sheet, we can
+recover them from the two infinitesimal actions and their
+bracket. Matching these fields then identifies the planes
+across the cuts. To find the density of
+Theorem~\ref{thm:relative-normal} we then need only the linear
+terms of two functions on the axes.
+
+\subsection{Recovering the plane}\label{subsec:plane-from-fields}
+
+Use the function diagram in the last assertion of
+Theorem~\ref{thm:annular-consistency}. Retain its two sheets,
+embedded supports with paired cut banks, directed wall maps
+and unordered pair $I$
+of normalized formal parameters, common to both sheets. The
+two parameters may be permuted together with their walls. We
+allow simultaneous conjugation of the actions in each sheet
+by a parameter-independent isomorphism of function fields over $\Bbbk$.
+We take derivatives on the full diagram before any deletion
+of labels. We also specify the Fermat type of degree four.
+
+At either joint two chords are visible to first order and just
+one additional ray to second order. Call the side of each
+chord containing the open ray its inner side. For $i\in I$
+differentiate the crossing \emph{towards} that side in the
+parameter $T_i$ of its chord at zero. Write $C_i$ for the
+resulting derivation. In a temporary ordering set
+\[
+ E=C_1\wedge C_2,\qquad X_i=\frac{\mathcal L_{C_i}E}{E}.
+\]
+This ratio is taken in the one-dimensional space of bivectors
+over the sheet function field. In the coordinates $X,Y$ of
+our two sheets the direction $(-1,1)$ pairs positively with
+$(3,4)$ and negatively with $(3,2)$. Consequently
+\[
+ C_1=-\tfrac12 X^2\partial_X+XY\partial_Y,\qquad
+ C_2=XY\partial_X-\tfrac12Y^2\partial_Y.
+\]
+In particular $E=-3X^2Y^2\partial_X\wedge\partial_Y/4$ and
+\[
+ [C_1,C_2]=-Y C_1+X C_2,\qquad (X_1,X_2)=(X,Y).
+\]
+Thus the two ratios are algebraically independent and generate
+a polynomial plane in the function field. They transform as
+functions under conjugation. Reordering changes both signs in
+each ratio. Reversing a convention for positive crossing while
+inverting its map leaves the directed derivative unchanged.
+
+There is exactly one $\Bbbk$-isomorphism of these polynomial algebras
+intertwining the two indexed fields. Indeed the ratios force
+the images of the generators, and the displayed formulas show
+that these images work. These isomorphisms therefore compose.
+Use them at every cut. In this abstract plane form
+$F_z=\{X_1^4+X_2^4=z\}$ with the eight marks as before.
+This step uses the specified Fermat type. In particular we
+have made no assertion that a slab map preserves this plane.
+
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\node[draw,circle] (a) at (0,0) {$S_0$};
+\node[draw,circle] (b) at (6,0) {$S_1$};
+\draw[->,very thick] (a) to[bend left=46] node[above] {$\mathsf{C}_0$} (b);
+\draw[->,very thick] (a) to[bend right=46] node[below] {$\mathsf{A}_0$} (b);
+\draw[->,dashed] (b) to[bend right=13] node[above] {$\mathsf{C}_1$} (a);
+\draw[->,dashed] (b) to[bend left=13] node[below] {$\mathsf{A}_1$} (a);
+\draw[->,dashed] (a) to[loop left,looseness=7] node[left] {$\mathsf{B}_0$} (a);
+\draw[->,dashed] (b) to[loop right,looseness=7] node[right] {$\mathsf{B}_1$} (b);
+\end{tikzpicture}
+\caption{The graph of cuts. The subscript on a cut such as
+$\mathsf C_1$ indexes the departing sheet, whereas the
+subscript on a field $C_1$ indexes its parameter.
+Arrows give the paths for the
+pullbacks in the table in the proof of
+Theorem~\ref{thm:normal-action}. Gluing along just the solid edges gives a smaller
+annulus with core $\mathsf C_0 \mathsf A_0^{-1}$. The other four edges restore
+the loops about $\widetilde A,\widetilde C,B_0,B_1$.
+Each vertex contains one joint. The inward crossings increase
+$3s_1+4s_2$ and decrease $3s_1+2s_2$, respectively.}
+\label{fig:six-cuts}
+\end{figure}
+
+\subsection{The normal action of a crossing}
+
+Put $\mathfrak n=(X,Y)$. A wall map $g$ preserves each axis
+ideal and acts identically modulo $\mathfrak n^2$. Its two
+normal multipliers are
+\[
+ n_X(g)=(g(X)/X)|_{X=0},\qquad n_Y(g)=(g(Y)/Y)|_{Y=0}.
+\]
+Both equal one at the origin, so define a single unit on the
+union of the axes. Write $J(g)$ for this unit minus one
+modulo $\mathfrak n^2$. Here we take a jet in the plane,
+independently of the order in the parameters. Changing a
+local equation by a unit $u$ introduces the factor $g(u)/u$,
+which is one to this order. Although points on an axis may
+move, the chain rule
+$n_X(gh)=n_X(g)\bar g(n_X(h))$, with $\bar g$ the restriction
+to that axis, gives
+\[
+                     J(gh)=J(g)+J(h).
+\]
+Indeed $\bar g$ acts trivially on first jets and products of
+two linear terms vanish. The same proof applies to $n_Y$.
+
+We now use the directed wall maps in the fixed sheets with
+the common normalized parameters of
+Section~\ref{subsec:plane-from-fields}. Along a path transverse
+to walls and cuts, add $J(g)$ at each wall and identify the
+fields at each cut. Thus at a cut we continue to write
+$X_i$ for the coordinate recovered from the field with index
+$i$. The character pullback need not carry one such coordinate
+to the other.
+Write $h_i$ for the indicator of the inner side of chord $i$.
+We first work modulo any fixed parameter order, so a transverse
+path meets only finitely many relevant supports. Endpoints are
+off those supports.
+
+\begin{theorem}[Reconstruction from the directed crossings]\label{thm:normal-action}
+In the above category the sum for a path from $p$ to $q$ is
+\begin{equation}\label{eq:normal-increment}
+                  \sum_{i\in I}(h_i(q)-h_i(p))T_i X_i.
+\end{equation}
+In particular go from the sector opposite the additional ray
+to either side of that ray inside the sector containing it.
+Add one to the resulting jet, extend it to an affine linear
+polynomial, and apply plane adjunction on the quartic.
+The resulting differential is independent of path, sheet and
+lift. With no ordering it takes values in
+$\det(\QQ^{I})$. In an ordering it is
+\[
+             (1+T_1X+T_2Y)\omega_z .
+\]
+Its relative class agrees with that of every chamber potential
+in the indicated sector, after polarization. It is the only
+class represented by graded polynomial densities with this
+constant and singleton part satisfying the two extension
+conditions of Theorem~\ref{thm:relative-normal}.
+\end{theorem}
+
+\begin{proof}
+The flow of $C_1$ for time $T_1$ sends $X$ to
+$X/(1+T_1X/2)$ and $Y$ to $Y(1+T_1X/2)^2$.
+Its increment is $T_1X$. Interchanging the coordinates gives
+$T_2Y$ for $C_2$. Thus the second chord contributes the
+negative of its increment in a positive horizontal crossing.
+All remaining logarithmic terms have coordinate ratios of
+spatial degree at least two by the grading of
+Proposition~\ref{prop:singleton-completion}. They contribute
+zero even on a half-chord carrying a correction.
+
+In the original chart the indicators are those of
+$3s_1+4s_2>0$ and $3s_1+2s_2<0$. They agree on the two banks
+of every cut because the projection to the disk agrees.
+For clarity the table gives also the actual character
+pullbacks in the direction of the original loops.
+Subscripts on cuts in the graph and table denote the departing
+sheet. We use sans serif for cut names. Write $P_K$
+for the monomial pullback of $K$ and $P_V$ for the full local
+pullback at a singularity. Reversal uses the same edge root.
+\[
+\begin{array}{c|c|c|c}
+ \text{cut}&(h_1,h_2)&\text{pullback}&\text{reverse}\\ \hline
+ \mathsf{A}_0&(0,1)&1&1\\
+ \mathsf{A}_1&(0,1)&P_{\widetilde A}&P_{\widetilde A}^{-1}\\
+ \mathsf{B}_0&(1,1)&P_{B_0}&P_{B_0}^{-1}\\
+ \mathsf{B}_1&(1,1)&P_{B_1}&P_{B_1}^{-1}\\
+ \mathsf{C}_0&(1,0)&P_K&P_K^{-1}\\
+ \mathsf{C}_1&(1,0)&P_K^{-1}P_{\widetilde C}&P_{\widetilde C}^{-1}P_K
+\end{array}
+\]
+Only the second column is needed for telescoping. Each
+increment is the jump of the corresponding summand in
+\eqref{eq:normal-increment}. This proves the path formula,
+including for turns about any puncture. It uses no consistency
+assertion at a singular endpoint. The result commutes with
+finite restriction and hence passes to the completion.
+The sector $h=(0,0)$ contains $(\varepsilon,-\varepsilon)$.
+The sector $h=(1,1)$ contains the diagonal direction. The west
+and east endpoints of Figure~\ref{fig:two-paths} instead have
+values $(0,1)$ and $(1,0)$.
+
+Restriction of affine linear polynomials to the first
+neighborhood of the origin is an isomorphism of vector spaces.
+The origin itself is off the smooth fiber. By adjunction on
+the plane quartic the corresponding canonical forms are
+$\omega_z,X\omega_z,Y\omega_z$, also seen from their behavior
+at infinity in Theorem~\ref{thm:relative-normal}. Exchanging
+the two parameters exchanges the coordinates and changes
+$\omega_z$ to $-\omega_z$. Tensoring with $e_1\wedge e_2$
+for the corresponding basis of $\QQ^I$ cancels exactly this
+sign. Without that compensation even the constant class
+changes sign, as the arc detects.
+
+Finally the moment calculation in \eqref{eq:integral} identifies
+the class with the chamber class. For uniqueness, apply the
+scaling and residue parts of the proof of
+Theorem~\ref{thm:relative-normal} to the difference, coefficient
+by coefficient. These arguments use only the grading of the
+densities and the vanishing of their difference through degree
+one. This last comparison is the first use of the chamber
+equations in the construction.
+\end{proof}
+
+
+\begin{corollary}[Forgetting the parameters]\label{cor:forget}
+Suppose instead that on each sheet we retain the character
+torus with its identity, the directed wall maps over a complete
+formal two-dimensional base with its closed point, and the
+paired banks of the cuts. For each chord retain which side
+contains the mixed ray and which side borders each bank.
+We may forget the parameters,
+even the identification of the two formal bases. For diagrams
+obtained from the present one by independent changes of formal
+parameters and torus group coordinates, this data recovers the
+unordered parameters and the conclusion of
+Theorem~\ref{thm:normal-action}. We still specify the quartic type.
+\end{corollary}
+\begin{proof}
+At each joint the linear part of each inward crossing minus
+the identity is a nonzero simple tensor in the cotangent space
+of the base tensored with the derivations of the function field.
+Write it as $l_i\otimes D_i$. The ambiguity in $D_i$ is
+multiplication by a nonzero scalar $a_i$. Compute the two
+ratios above using $D_i$ in place of $C_i$. With $D_i=a_i C_i$
+they are $a_i X_i$, since the common factor $a_1a_2$ of the
+wedge cancels. Their values at the torus identity are $a_i$,
+since the original $X_i$ are characters. Divide each ratio
+and each field by that value. This recovers the coordinates
+and fields on that sheet without choosing the $l_i$.
+
+For the full inward crossing $g$ on either half of the chord,
+take the first \emph{spatial} jet of its normal multiplier.
+By the flow calculation above this jet is $1+J(g)=1+T_iX_i$
+to \emph{all} parameter orders. Its linear coefficient gives the element
+$T_i$ of the complete local ring itself. The two elements are
+a regular system of parameters since their linear parts form
+a basis. This procedure commutes with formal reparametrization,
+including changes tangent to the identity.
+
+To pair the two chords across sheets, compare their indicators
+on one cut joining different sheets. The two entries there
+are distinct, forcing the bijection. The table shows that
+every other such cut gives the same bijection. A cut returning
+to the same sheet uses its own indexed pair. We have therefore
+recovered a single unordered index set and an identification
+of the formal bases by matching parameters. The construction
+on finite quotients is obtained by restriction from this full
+input, since deleting a chord at the outset would destroy
+the test.
+\end{proof}
+
+The identity here belongs to each sheet torus. The actual
+cut maps need neither preserve it nor be defined there.
+With unrestricted function-field conjugacy the evaluation
+step is unavailable. In that category the preceding theorem
+retains normalized parameters.
+
+\begin{remark}[What determines the response]
+At each ordinary truncation retaining both parameters, take
+the rational nilpotent Lie algebra generated by $T_i C_i$,
+without closing under multiplication by parameters.
+Its exponential group has abelianization $\QQ^2$. Indeed
+higher Lie words span the derived algebra and the linear
+coefficients separate the generators. In the group, commutators
+give the corresponding brackets modulo the next length.
+Rational multiples are obtained by scaling one letter, and
+descending induction on length gives the entire derived
+subgroup. The ordered factors of the singleton wall product lie in this group, since the
+successive homogeneous ray projections of Lie words retain
+their bidegrees. Thus an additive response is fixed by its
+values on the two singleton subgroups. Matching normal jets
+specifies these values.
+
+On a truncation retaining $T_1T_2$, consistency alone permits a different rule. In the abelian
+coordinates $\alpha,\beta$ along these generators add
+$c\alpha\beta T_1T_2[XY\omega_z]$ to the response of a product.
+This agrees on singleton subgroups and respects exchange with
+the same sign convention. It is independent of factorization
+but fails additivity, and for $c\alpha\beta\ne0$ the extra
+term has nonzero residues. Likewise the normalized parameters
+matter. Re-expressing the same crossings in $T'_i=\lambda_i T_i$ with $\lambda_i\ne0$ divides $C_i$ and
+$X_i$ by $\lambda_i$. Unequal fourth powers change the Fermat
+pencil in the fixed plane.
+\end{remark}
+
+\subsection{Why the pencil cannot be transported in the torus}
+
+Only the identity row of the table intertwines the two
+indexed fields in the fixed presentations. Such an intertwiner
+must match the recovered coordinates. The core already changes
+their exponents. In each of the four other rows a character
+picks up a primitive power of a root, since the conormal is
+primitive and the extra monomial factor is unimodular. This
+power cannot be a Laurent monomial on any branch, since
+raising to the root degree exhibits a nonconstant slab divisor.
+The argument covers inverses, independent root choices and
+the doubled divisor at a nodal value. In particular, using the
+actual cuts to carry the two axis equations into an image
+algebra does not identify them with the two fixed equations
+on the next sheet. There is a stronger obstruction that allows
+even a change of the pencil.
+Work over $\CC$ in deformation order zero. Let $\sigma$ denote the
+monomial core return \eqref{eq:intro-K} on $\CC(X,Y)$.
+
+\begin{theorem}[Obstruction to an invariant pencil]\label{thm:pencil}
+For $h\in\ZZ\setminus\{0\}$ extend $\sigma^h$ to an automorphism $\tau$ of
+an algebraic closure of $\CC(X,Y)$. There is no nonconstant
+algebraic function $f$ over this field of rational functions
+for which $f$ and $\tau f$ are algebraically dependent over
+$\CC$. In particular a transported algebraic pencil cannot
+return to the same pencil even up to an algebraic change of
+parameter or on a finite cover.
+\end{theorem}
+\begin{proof}
+First a nonzero rational function $r$ satisfying
+$\sigma^h r=\mu r$ for constant $\mu\ne0$ must be constant.
+Its divisor on the torus has finite support on irreducible
+curves, permuted by $\sigma^h$. A periodic irreducible Laurent
+polynomial would have its finite exponent support preserved up
+to translation by a power of $K$. The finite difference set
+would then be periodic. Hyperbolicity excludes every nonzero
+periodic vector. A single monomial is a unit. Hence the divisor
+is zero and $r$ is a constant times a monomial, whose exponent
+must again be zero. In particular $\mu=1$. If $r$ is nonzero and
+algebraic and $\tau r=\mu r$, its finite extension generated
+over $\CC(X,Y)$ is stable under $\tau$. Taking the field norm
+gives $\mu^{[\CC(X,Y,r):\CC(X,Y)]}=1$.
+
+Write the logarithmic gradient as the column
+$g=(Xf_X,Yf_Y)^t$. Derivations extend uniquely in characteristic
+zero. Algebraic dependence for a nonconstant $f$ implies
+$d(\tau f)$ is proportional to $df$, so
+$K^h\tau(g)$ is proportional to $g$, by the chain rule.
+In a constant eigenbasis of $K$ the ratio of the two components,
+if both are nonzero, is therefore an algebraic eigenfunction
+with multiplier the ratio of the eigenvalues of $K^h$ in some
+order. This contradicts the norm calculation. Thus $g$ lies
+on one constant irrational eigenline.
+
+Take a nonzero constant logarithmic derivation annihilating
+that line. It has irrational slope and kills $f$. Its rational
+constants are just $\CC$: for coprime Laurent numerator and
+denominator of a nonzero constant of the derivation, each
+divides its derivative. A derivative has support contained in
+the original support. Comparing Newton polytopes of a product
+shows that the quotient is scalar whenever the derivative is
+nonzero. Distinct monomials have distinct weights, so numerator
+and denominator are monomials of the same weight, hence have
+the same exponent. The zero derivative case follows from the
+same weights. Differentiating the monic minimal polynomial of
+$f$ now shows that all its coefficients are rational constants
+of the derivation, since the differentiated polynomial has
+smaller degree. Hence $f\in\CC$, a contradiction.
+\end{proof}
+
+This excludes an embedded flat pencil already for the monomial
+core. It does not exclude a construction with a different sheaf,
+a correspondence of higher dimension, or the abstract additive
+class above.
+
+\begin{problem}\label{prob:endpoint}
+Is there a construction on compactified moduli of open spin
+disks that gives the normal action in
+Theorem~\ref{thm:normal-action} and respects gluing, including
+strata with sphere bubbles?
+\end{problem}
+The comparison with disks so far is through labelled moments.
+The field identifications supply no family of boundary
+conditions on those moduli spaces.
+
+One can see the distinction already at the ends of the
+supports. The diagonal from a joint stops at a singular point.
+The two chords reach the boundary circles. We first follow
+their wall actions out to the ends of the annulus.
+Section~\ref{sec:evaluation} will show how a path to a marked
+boundary divisor can distinguish the two extremal potentials.
