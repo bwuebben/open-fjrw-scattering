@@ -1,24 +1,16 @@
 \section{Realizations in the smooth locus}\label{sec:realizations}
 \subsection{A slice in smooth disk moduli}
 
-Suppose $d_i\ge1$, $l=u_1+u_2\ge4$. Take the cyclic component
-with one run of $r$-tails followed by one run of $s$-tails.
-The start of the first run distinguishes a tail. Send it to
-$\infty$ and the next two boundary points in cyclic order to
-$0,1$ in the upper half-plane $\mathbb H$. Denote by $B$ the
-remaining ordered boundary coordinates. We have a chart on the
-whole smooth component
-\begin{equation}\label{eq:chart}
- M^\circ=\mathcal B\times\operatorname{Conf}_n(\mathbb H),
- \qquad \mathcal B=\{1<B_1<\cdots<B_{l-3}\}.
-\end{equation}
-Here configurations are ordered by the labels. The cyclic word
-has no nontrivial rotational symmetry. The graded lifts exist by
-\eqref{eq:crit} and are unique up to isomorphism. There is no
-isotropy on this chart by \cite[Prop.~1.26, \S2.1]{GKT}.
-We denote the interior positions by $z_i$, now using $z$ as a
-coordinate on the double.
+The proof of Corollary~\ref{cor:localfive} moved a finite
+set of zeros already present. We now prescribe an entire
+covering as the zero set on one smooth component. The
+construction is flexible. We first separate the choices it
+permits from the properties of the residue map.
 
+For $d_i\ge1$ and $l=u_1+u_2\ge4$ use the component
+and chart \eqref{eq:chart} of \S\ref{sec:phases}. Recall
+that the single tails form two runs and that the first
+three boundary points have been sent to $\infty,0,1$.
 Take one copy of each $L_i$, and call the remaining bundle $E'$.
 Its rank is $l-2$ since $\dim M^\circ=2n+l-3$. It is trivial on
 this chart. Indeed $dz$ frames the cotangent lines. The fiber of
@@ -98,7 +90,7 @@ identities. This proves the assertion on this graph.
 
 \begin{remark}[The two affected balanced profiles]\label{rem:assembly}
 We use the lemma on a maximal label set, with one choice of
-degrees. Start with the presented families of \cite[\S8]{II}.
+degrees. Start with the presented families of \cite[\S4]{II}.
 The cutoffs act on each local branch and the new binary choice
 is a single joint choice for all components of the section, of
 weights $w,1-w$ when $w<1$, with just one branch for $w=1$. Its
@@ -108,10 +100,10 @@ Work at each parameter separately when completing the
 endpoints to canonical families. Reassemble dependent data in
 the graph induction of \cite[pp.~112--115]{GKT}, using the
 extension of matching face presentations of
-\cite[Lem.~8.3 and proof of Lem.~8.4]{II}. All proper supports
+\cite[Lem.~4.2 and proof of Lem.~4.3]{II}. All proper supports
 remain fixed. For the jump calculation retain the prescribed
 critical cylinder in the induction of
-\cite[proof of Lem.~8.5]{II}, with time $T_J=t_0$.
+\cite[proof of Lem.~4.4]{II}, with time $T_J=t_0$.
 Its boundary germs are unchanged, all its zeros lie at that
 time and are transverse, and the other critical profiles can
 be held constant as shown below. The affected balanced cylinders
@@ -119,42 +111,7 @@ then have the prescribed boundary data in the proof of
 \eqref{eq:jump}. We do not require a transverse extension over
 the parameter space on these other graphs.
 
-We check which profiles can be affected, including through a
-chain of extensions on the same label set. On a component with
-$l_i$ single tails and $c$ fully twisted tails write
-$N=s(l_1+c)+r(l_2+c)$. In a boundary assembly step from a
-changed component to a connected parent all other components
-are empty of interior labels. On each such component the
-congruences of \cite[(2.22)--(2.23)]{GKT} give
-\[
- l_1+c=1+p_1r,\qquad l_2+c=1+p_2s,\qquad p_i\ge0 .
-\]
-In particular there is an alternating flag for each grading.
-After forgetting the flags with zero twist and alternation, a
-stable empty component has $p_1+p_2\ge1$. A partially stable
-or deleted component has $p_1=p_2=0$. Counting half-nodes
-before detachment, \cite[(5.49)]{GKT} now gives
-\[
- N_{\rm parent}-N_{\rm child}
-       =rs\sum_{\text{stable empty}}(p_1+p_2),\qquad
- c_{\rm parent}-c_{\rm child}
-       =\sum_{\text{stable empty}}c_v-q .
-\]
-Here $q$ is the number of forgotten flags less the number of
-deleted disks. Each forgotten flag has fully twisted opposite
-and each deleted disk retains a single fully twisted flag.
-Each partially stable disk loses at least one flag and each
-deleted disk at least two, so $q$ bounds their combined number
-from above \cite[proof of Lem.~8.5]{II}.
-
-A proper step preserving $N$ must therefore strictly decrease
-$c$. Starting at $c=0$ this is impossible. All critical profiles
-have the same $N$, and balanced profiles have $N$ larger by
-$rs$. Thus a chain to a balanced profile has just one increasing
-step, necessarily first. Its sole stable empty component has
-$p_1+p_2=1$, hence $c_v\le1$. To end with $c=1$ requires
-$q=0$, $c_v=1$ and no subsequent steps. This is precisely
-gluing to an empty rooted disk with $r$ or $s$ single tails.
-Thus the change at balanced profiles is confined to the two
-types of faces used in \eqref{eq:jump}.
+The argument in \S\ref{sec:propagation} applies to these
+reassembled data. The two neighboring balanced profiles there
+are the only ones on these labels that can change.
 \end{remark}

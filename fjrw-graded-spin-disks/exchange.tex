@@ -6,7 +6,7 @@ $t$ on all components. A second parameter $\lambda$ varies
 the homotopy. All assertions here are on a finite system
 restricted to the union $J$ of the two nonempty disjoint
 supports $A,B$. Fix transverse presented endpoints with matching collars
-and uniform positivity as in \cite[\S8]{II}.
+and uniform positivity as in \cite[\S4]{II}.
 Write $v,w$ for the critical profiles on $A,B$ and
 $u=v+w-\kappa$ for the resulting profile on $J$. Assume
 $\det(v,w)\ne0$. Choose the two events consecutive except
@@ -14,7 +14,9 @@ for the intervening event $u$. The latter commutes with
 every event on this system because every support meets $J$.
 
 \begin{theorem}\label{thm:swap}
-There is a family on the critical cylinders with the two
+For the two events above on disjoint supports with
+$\det(v,w)\ne0$, there is a family on the critical
+cylinders with the two
 times $t_0-\lambda,t_0+\lambda$ and the time of $u$ fixed
 at $t_0$. All other critical times stay outside this interval.
 For small nonzero $\lambda$ the paths extend separately
@@ -38,7 +40,22 @@ of critical times in \cite[Lem.~3.40]{GKT}.
 \end{theorem}
 
 \begin{proof}
-We describe the construction near $\lambda=0$.
+\emph{Local model.}
+Suppose the two child germs vanish at $t_0$ and their times
+on the face are read at $t+\lambda$ and $t-\lambda$. With
+$x\ge0$ the inward distance, we want the two time arguments
+on the parent to be
+\[
+                 t+\lambda-x,\qquad t-\lambda+x .
+\]
+Their common value is $t_0$ precisely at $t=t_0,x=\lambda$.
+The derivative in $(t,x)$ has determinant $2$. This local
+choice puts every entering branch on the same side of the
+crossing, irrespective of its orientation. We must justify
+that the germs can be arranged this way, that these are the
+only face zeros and that the other cylinders can be completed.
+
+\emph{Families on smaller sets of labels.}
 Use the finite induction of Lemma~\ref{lem:clock}, fixing
 the spatial presentations at the time ends. On proper
 supports at $\lambda=0$ only the two indicated events
@@ -49,12 +66,12 @@ Extend in a small parameter interval, as follows.
 
 On each successive datum extend the assembled faces and
 constant time collars with the parameter carried along
-in \cite[Lem.~8.3]{II}. In a corner chart the retraction of
+in \cite[Lem.~4.2]{II}. In a corner chart the retraction of
 the index spaces is the spatial collar retraction times the
 identity in the new parameter. The alternating extension of
 the branches by projection to coordinate faces leaves the
 parameter unchanged. The choices of positive neighborhoods
-and local cutoffs in \cite[\S8]{II} apply over a compact
+and local cutoffs in \cite[\S4]{II} apply over a compact
 parameter interval, shrinking it when necessary. Perturb on
 the central slice relative to the prescribed germs, extending
 each perturbation in the parameter by a cutoff. In particular
@@ -84,6 +101,7 @@ derivative in Lemma~\ref{lem:clock}. It persists at nearby
 moving times by compactness after shrinking the parameter
 interval. Subsequent graphs use the modified families.
 
+\emph{The face and its collar.}
 On a critical parent a face zero now requires $q=0$ and all
 components of excess one without roots, by the dimension
 calculation in Lemma~\ref{lem:clock}. The only possible
@@ -97,33 +115,28 @@ the section is the external sum. The map
 $(t,\lambda)\mapsto(t+\lambda,t-\lambda)$ has nonzero
 Jacobian, so the face zeros are transverse with both parameters.
 
-Let $x\ge0$ be an inward collar coordinate at such a face
-point. Pull the whole face presentation into the collar
-using the face parameters $(t,\lambda-x)$ and a bundle
-identification constant in the normal coordinate. This
-uses a slightly larger parameter interval on the face.
-It agrees exactly at $x=0$ and can be prescribed on smaller
-disjoint charts before the relative perturbation. The zeros
-in these charts are precisely
-\[
-                        t=t_0,\qquad x=\lambda .
-\]
-The derivative in $(t,x)$ of the two local time arguments
-has determinant $2$. Hence these zeros are transverse
-on each positive slice. At $\lambda=0$ the derivative on
-the cylinder including the normal is still invertible.
+Now pull the entire face presentation into the collar using
+$(t,\lambda-x)$ and a bundle identification constant in the
+normal direction. Use a slightly larger parameter interval on
+the face. This prescription agrees at $x=0$ and can be made
+on disjoint smaller charts before the relative perturbation.
+We have obtained the local model above. Its zeros are
+transverse on each positive slice, and the normal derivative
+still supplies the second direction at $\lambda=0$.
+
 Off these charts arrange the remaining central interior
 zeros transversely, separate their positions, move their
 times to $t_0$ and keep them constant for small $\lambda$,
 as above. No additional zeros occur after shrinking.
 
+\emph{Completing the two paths.}
 One may stop the parameter construction at these critical
 data. On each nonzero side all the required times are
 separated, and the prescribed critical cylinders can be
 kept in completing the path as in Lemma~\ref{lem:clock}.
 For precision, a change on a rootless critical datum cannot
 propagate to another critical datum on the same support,
-by Remark~\ref{rem:assembly}. On subdata with the same
+by Section~\ref{sec:propagation}. On subdata with the same
 support needed before the critical cylinders, the extension
 argument above uses the same excess bound. Excess-one data
 with two roots cannot have the indicated two rootless
@@ -132,7 +145,7 @@ number of roots. The balanced cylinders on $J$ can therefore
 be completed separately on either side. We make no assertion
 of transverse balanced corners on the central path.
 
-It remains to fix the orientation. The product weights follow
+\emph{The common sign.} The product weights follow
 from external sums. By Proposition~\ref{prop:node} the
 comparison signs for the different flag choices are
 $\delta$ times a common sign, after extracting the two
@@ -141,7 +154,7 @@ lines depend only on ranks and dimensions, and the same
 collar coordinates were used at every zero. To determine
 this common sign independently of conventions for grouping
 the lines, use the ordered jump law on the two regular sides.
-The endpoint transition is unique by \cite[Lem.~2.5]{II}.
+The endpoint transition is unique by \cite[Lem.~2.8 and Rem.~3.4]{II}.
 Cancel the common factors. The negative side acts by the
 $w$ event first and the positive side by the $v$ event first.
 Since $[D_v,D_w]=-\det(v,w)D_u$ and further brackets
@@ -164,7 +177,7 @@ comparison depends only on the two graph data. This fixes
 the same sign in all cases.
 \end{proof}
 
-\subsection{The five faces of the mixed quartic disk}
+\subsection{The five faces of the mixed quartic disk}\label{sec:fivefaces}
 
 For $v=X,w=Y$ the two smooth critical spaces have dimension
 two and bundle rank three. The parent has four single tails
@@ -174,8 +187,21 @@ disks involved the labelled interior marks and boundary
 data leave no isotropy. On a singleton there is just one
 word up to rotation. For the two singletons choose one
 transverse zero of weight $1/2$ each, of signs $+,-$ in
-this order. This choice is possible by the local construction
-of Section~\ref{sec:transport} starting at the minimum.
+this order. Start at the minimum. To make either choice, use a small
+ball with trivial isotropy as in \cite[Lem.~5.17]{GKT}.
+Contract the normalized branches to a common constant inside
+the ball by choosing a missed antipode at its center. In a
+smaller chart write this constant as $(-1,0)$ and let $p$
+denote spatial coordinates centered at the chosen point.
+On half the weight turn on the last coordinates $\chi(p)p$
+while keeping the first equal to $-1$. Then replace the first
+by $-1+2\chi(p)\tau(t)$, where $\chi$ is a cutoff equal to
+one near the center and $\tau$ increases from zero to one
+through $1/2$ at $t_0$ with positive derivative. Keep the
+end collars constant. The only zero is at $(t_0,0)$ and a
+choice of real frame fixes its sign. Leave the other half
+of the weight unchanged.
+
 Their logarithmic changes are both $-1/2$, exactly the
 amount required to reach the singleton maxima. The empty
 data can be held fixed. Extend both endpoint families on
@@ -204,5 +230,7 @@ logarithmic coefficient $1/4$. In particular a continuation
 of just these extra branches within their smooth components
 cannot put them all on the first component.
 
-We return to the positions of these branches in
-Corollary~\ref{cor:localfive}.
+There are two positive and one negative contribution on
+$HHVV$. Do these three also go to the same residue solution for a suitable choice of bases?
+We answer this in \S\ref{sec:phases} after identifying the
+two residue lists on the double.

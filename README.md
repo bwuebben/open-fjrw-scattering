@@ -120,14 +120,16 @@ solutions as two residues diverge with fixed sum. In the quartic example,
 
 ### Paper 5. Witten bundles, residue equations and wall-crossing on graded spin disks
 
-[The graded spin disk construction](fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf)
-computes signed critical counts by cutting homotopies at the critical
-times. A local exchange of two times explains the change of the mixed
-coefficient. Determinants of multiplication on spin divisors give the
-residue equations after choices of frames and pole. At normalized boundary
-strata the signs can be compared over each individual residue solution.
-The geometric realization along a single degenerating homotopy with the
-extremal ends fixed remains open.
+[The second edition](fjrw-graded-spin-disks/fjrw-graded-spin-disks.pdf)
+opens with five gluings and three residue solutions. On the critical
+cylinder four gluings have positive sign and one has negative sign.
+Which solution receives the negative gluing? The table on page 22
+shows how it accompanies two positive ones. The matching depends on
+choices, but a degree-one map of tori determines the signed multiplicity
+over each solution (Theorem 8.1). Cutting the homotopy gives the initial
+mixed coefficient of 1. Interchanging two critical times changes it
+to ¼. A geometric realization throughout a degeneration with the
+extremal ends fixed and the persisting zeros included remains open.
 
 ### Paper 6. Signed residue correspondences and wall-crossing on graded spin disks
 

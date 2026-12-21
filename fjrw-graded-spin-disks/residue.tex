@@ -1,36 +1,8 @@
-\subsection{A coordinate on the double}
-The following normalization is fixed before specifying any
-target. For a configuration in the chart \eqref{eq:chart} put
-\begin{equation}\label{eq:radial}
- D=1+\sum_i\frac{|z_i-\mathrm i|^2}{\operatorname{Im} z_i},
- \qquad \zeta=D(z-\mathrm i),\qquad \zeta_i=D(z_i-\mathrm i).
-\end{equation}
-This gives an orientation-preserving real analytic diffeomorphism
-from $\operatorname{Conf}_n(\mathbb H)$ onto
-$\operatorname{Conf}_n(\CC)$. Indeed on a ray
-$z_i=\mathrm i+t v_i$ each summand is
-$t^2|v_i|^2/(1+t\operatorname{Im}v_i)$, nondecreasing for
-$t\ge0$ in its domain. The radial coordinate $tD$ has positive
-derivative and tends to infinity at the end of the ray, even
-when a mark reaches the real line in finite time.
-At the center the derivative is the identity. The common
-dilation preserves all diagonals in both directions.
-The dependence on moduli is real analytic, while $\zeta$ is
-an affine coordinate on each individual marked double.
-
 \subsection{The two residue lists}
 Take $a,b\ge1$, $n=a+b$, and $a$ first descendents of twist
 $(1,0)$ and $b$ of twist $(0,1)$. We use the critical graph of
 tail counts $(a+1,b+1)$. The Witten ranks are $a,b$.
-Put the first two interior markings at $0,1$ by complex affine
-normalization on a separate copy of the line. Call the resulting
-positions $w_i$, with $P,Q$ the monic polynomials of the first
-and second types. For $C_1,C_2\in\CC^*$ take the map
-\begin{equation}\label{eq:paired}
- \left(\frac{C_2^2}{C_1}\frac{Q(p)^2}{P'(p)}\right)_{P(p)=0},
- \qquad
- \left(\frac{C_1^2}{C_2}\frac{P(q)^2}{Q'(q)}\right)_{Q(q)=0}.
-\end{equation}
+Use the framed residue map \eqref{eq:paired}.
 Let $V$ be a nonempty Zariski open in the target torus over which
 this is finite \'etale. The map has degree $3d_{a,b}$, where
 $d_{a,b}$ is the degree after separate projectivization and
@@ -50,14 +22,12 @@ The coefficient of $t_J D_{(a+1,b+1)}$ in the logarithm
 of the change \eqref{eq:jump} is $-3d_{a,b}/2^n$.
 \end{theorem}
 \begin{proof}
-Set $\zeta_i=C_1+C_2w_i$ and use \eqref{eq:radial}. In the
-other direction
-\[
- C_1=\zeta_1,\qquad C_2=\zeta_2-\zeta_1,\qquad
- w_i=(\zeta_i-\zeta_1)/(\zeta_2-\zeta_1).
-\]
-These changes after \eqref{eq:radial} are biholomorphic where
-$z_1\ne\mathrm i$.
+Use the coordinates $\zeta_i=C_1+C_2w_i$ following
+\eqref{eq:radial}. These turn the complex variables of
+the framed map into actual marked positions. The map from
+the $z_i$ to the $\zeta_i$ has positive real Jacobian and
+the remaining change is biholomorphic on $z_1\ne\mathrm i$.
+
 One can use the entries of \eqref{eq:paired} minus $\xi$ in
 Lemma~\ref{lem:slice} with the stated weight. Alternatively,
 use the actual cotangent multisection \eqref{eq:branch} in
@@ -72,7 +42,7 @@ The resulting branches agree where the cutoff vanishes.
 A zero of the first coordinate requires a positive cutoff,
 so the complex equations and the remaining boundary equations
 already hold. Hence the cutoff is one, and
-Theorem~\ref{thm:branch} gives the weight and transversality.
+Lemma~\ref{thm:branch} gives the weight and transversality.
 The time and boundary coordinates supply the remaining $n$
 real equations.
 The finite covering gives properness and all complex solutions
@@ -83,7 +53,11 @@ ordinary parameters gives exactly the coefficient of
 \cite[Thm.~2.1]{IV}.
 \end{proof}
 
-For $(1,1)$ the three solutions give $-3/4$. The spatial
+For $(a,b)=(1,1)$ this is a family with exactly three
+zeros over each target, giving $-3/4$ in the logarithm.
+In Corollary~\ref{cor:localfive} we had five new branches
+distributed over those same three pairs of scalars, as
+well as the persisting zeros of signed count $-1$. The spatial
 boundary data on the critical cylinder stay fixed. The
 change of section modifies the assembled boundary data on
 the two balanced profiles in Remark~\ref{rem:assembly}. The

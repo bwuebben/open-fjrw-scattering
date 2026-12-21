@@ -1,7 +1,8 @@
 \section{Orientations of disk corners}\label{sec:corners}
 
-There is another comparison which uses no choice of section.
-Here we retain the boundary markings used at each node. All
+To follow the zeros through a change of order we shall need
+the sign of each choice of boundary markings. We compute first
+the spatial sign, before introducing any homotopy parameter. All
 orientation comparisons concern the graded determinant line of
 $TM\oplus E$, with outward normal first. This is the relative
 orientation convention of \cite[Ex.~2.42, Def.~2.54]{GKT}.
@@ -57,6 +58,21 @@ fresh interior marking of twist $(0,0)$ and degree one.
 Use single counts $(r,0)$ or $(0,s)$ to supply the complementary
 flag. Denote the sign of the ordered pair of flags from $R,A$
 by $\delta_0$. The two nodes have independent outward normals.
+The two ways to group the three disks are
+\[
+\begin{tikzpicture}[x=1cm,y=1cm,baseline=-.5ex,>=Stealth]
+ \foreach \x/\l in {0/R,2.15/A,4.3/B}{
+  \draw (\x,0) circle (.45);
+  \node at (\x,0) {$\l$};
+ }
+ \draw (.45,0)--node[above] {\small $N_{RA}$} (1.7,0);
+ \draw (2.6,0)--node[above] {\small $N_{AB}$} (3.85,0);
+ \draw[->] (4.95,.10) -- (5.95,.50)
+    node[right] {$R\,(A\,B)$};
+ \draw[->] (4.95,-.10) -- (5.95,-.50)
+    node[right] {$(R\,A)\,B$};
+\end{tikzpicture}
+\]
 Cutting first between $R$ and $C$ gives the sign
 $(-1)^{K_2(C)}\delta_0$ times the unknown sign for $A,B$,
 with normals in the order $N_{RA},N_{AB}$. Here the second

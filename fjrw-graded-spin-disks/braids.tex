@@ -16,25 +16,13 @@ present and vary the distinct marks in the upper half-plane
 and the two complex frames in $(\CC^*)^2$. Use $dz$ with
 the root at infinity. By a rule on this space we mean a
 holomorphic map to $\operatorname{Sym}^N(\CC^n)$, $N>0$,
-equivariant under permutations within each type. We assume
-the following about the projection to a single output
-coordinate, retaining multiplicities.
-\begin{enumerate}
-\item The monic polynomial of this projection is
-$P_c(T;f_i,g_i)$, the same for all marks of type $c$.
-Its coefficients are polynomials in the two leading
-coefficients only. It is homogeneous of weight $N$ for
-weights $1,2,1$ on $T,f,g$.
-\item Its constant term is nonzero on both punctured axes.
-It admits a local holomorphic factorization into linear
-factors wherever $fg\ne0$.
-\end{enumerate}
-The first condition is locality and invariance under changes
-of parameter for the individual coordinate. The second asks
-for extension across the axes with no vanishing \emph{coordinate}
-there. This is a one-mark condition. Every pair with $f_i g_i\ne0$
-is realized by varying the frames. We require no extension of
-the joint rule to independent pairs.
+equivariant under permutations within each type. Require the two conditions of
+\S\ref{sec:onemark} on each projection, with $P_c$ fixed
+on the whole space of framed disks. In particular the
+same polynomial is used throughout a type. These conditions
+refer to a single coordinate at a time. Every pair with
+$f_i g_i\ne0$ occurs by varying the frames. We make no
+assumption that the joint rule extends to independent jets.
 
 \begin{theorem}\label{thm:braids}
 On this space of disks $2^n$ divides $N$. If $N=2^n$,
@@ -54,17 +42,9 @@ single nonzero target per type.
 \end{theorem}
 
 \begin{proof}
-Each irreducible monic factor of $P_c$ has even degree $e$,
-by the two axes as in Theorem~\ref{thm:minimal}. Set
-$t=f/g^2$ and $U=T/g$. On $fg\ne0$ the equation of the
-factor is an irreducible equation of degree $e$ in $U$
-over $\CC(t)$. Indeed localization at $fg$ preserves the
-factor and homogeneity removes $g$. Its normalized cover of
-$\CC^*$ is connected and unramified. Even at coincidences
-of roots, the local factorization separates the graphs of
-the distinct germs on the normalization. Since
-$\pi_1(\CC^*)=\ZZ$, the roots over a general point form a
-single cycle of length $e$ under one turn of $t$.
+By \S\ref{sec:onemark}, the roots of each irreducible
+factor form one cycle of even length $e$ under a turn of
+$t=f/g^2$.
 In particular they map, compatibly with continuation, to
 the two choices of $\sqrt{t}$ by reduction modulo two.
 Choose this map once for each factor of each type. Multiplying
@@ -111,9 +91,12 @@ transitively on its signs without changing our factors or
 signs. For size different from two all factors in the group
 agree, by permutation equivariance and the preceding parity
 argument. For size two they are interchanged by a half turn.
-Each quadratic gives $Ag+Bv$ by the discriminant argument of
-Theorem~\ref{thm:minimal}, with the sign of $B$ fixed by
-the chosen identification with the square roots of $f$.
+Write a quadratic as $T^2+c gT+d f+k g^2$ with $dk\ne0$
+by the axis conditions. If $c^2\ne4k$ its discriminant
+$(c^2-4k)g^2-4df$ has a simple zero off the axes, contrary
+to local splitting. Hence the roots are
+$-cg/2\pm\sqrt{-df}$, with the identification with the
+square roots of $f$ fixing one choice of $\sqrt{-d}$.
 The formula at general configurations extends across root
 coincidences by continuity into the symmetric power.
 
@@ -144,3 +127,13 @@ rule on a two-mark group. The marginal distributions are
 unchanged but the degree drops by half. Thus motions on the
 disk alone detect an actual difference between labelled and
 symmetric rules.
+
+It is useful to compare this result with two statements for
+independent jets. For regular equivariant rules with the axis
+and simplicity conditions of Theorem~\ref{thm:weight}, the
+total weight over the ratio vectors giving a zero tuple is
+$2^{-n}$. For natural finite-jet rules with the hypotheses of
+Theorem~\ref{thm:minimal}, the least degree $2^n$ forces all
+the square-root tuples, without the two-mark exception.
+The proofs in Appendix~\ref{sec:jets} use independence of
+the jet variables in place of motions of the marks.

@@ -1,6 +1,12 @@
-\section{The determinant and the residue pairing}\label{sec:glue}
+\section{The two differentials and their orders at a split}\label{sec:glue}
 
 \subsection{Complementary boundary markings}
+An operator on the sum of the tail fibers generally mixes
+these fibers. Thus a single gluing does not give its
+determinant. We group the gluings by fixing a marking on a
+second disk and allowing all possible partners on the
+evaluation disk.
+
 Take an auxiliary rootless critical disk on disjoint labels with
 single counts $u=(u_1,u_2)$, both positive. Such a disk can be
 made from $u_1-1$ first descendents of twist $(1,0)$ and $u_2-1$
@@ -109,6 +115,25 @@ $\{(\zeta^2,\zeta):\zeta^3=1\}$. It acts on the frames.
 It is unrelated to isotropy of the smooth graded disk, which
 is trivial for fixed markings by \cite[Prop.~1.26]{GKT}.
 \end{proof}
+
+\subsection{The framed residue map}\label{sec:pairedmap}
+For the paired problem we use the following coordinates.
+Take $a,b\ge1$ marks of the two respective elementary types
+and write $n=a+b$.
+Put the first two interior markings at $0,1$ by complex affine
+normalization on a separate copy of the line. Call the resulting
+positions $w_i$, with $P,Q$ the monic polynomials of the first
+and second types. For $C_1,C_2\in\CC^*$ take the map
+\begin{equation}\label{eq:paired}
+ \left(\frac{C_2^2}{C_1}\frac{Q(p)^2}{P'(p)}\right)_{P(p)=0},
+ \qquad
+ \left(\frac{C_1^2}{C_2}\frac{P(q)^2}{Q'(q)}\right)_{Q(q)=0}.
+\end{equation}
+This is a map from the normalized configuration space with
+two nonzero scalars to $(\CC^*)^n$. We refer to a solution
+with $C_1,C_2$ retained as a framed solution. Omitting the
+scalars and projectivizing each list separately gives the
+map of \cite[Thm.~2.1]{IV}.
 
 \subsection{Local uniqueness}
 There is little freedom in realizing the same characters by

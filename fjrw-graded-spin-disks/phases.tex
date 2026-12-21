@@ -1,17 +1,90 @@
-\section{From cut flags to individual residue solutions}\label{sec:phases}
+\section{From gluing histories to individual solutions}\label{sec:phases}
 
-We refine the determinant sum by keeping the arguments of the
-leading coefficients of a degenerating configuration. The
-refinement uses a choice of initial points on circles in a
-two-torus. Its signed multiplicities will be independent of
-these choices.
+\subsection{The five choices revisited}\label{sec:fiveclasses}
+Read the words $HHV,HVV$ of \S\ref{sec:swap} on the torus
+$\mathbb T=\RR^2/\ZZ^2$, with one full horizontal or vertical
+turn for each letter. Start them at $A=(0,0)$ and
+$B=(1/4,1/2)$. Each complementary pair of occurrences crosses
+once in the interiors of the steps. Distinguish occurrences
+even when the intersections coincide on the torus.
+
+Lift both paths to the plane from these representatives of
+$A,B$. At a crossing let $\nu$ be the first lifted point
+minus the second. It is integral. For instance the first $H$
+of the first word meets the first $V$ of the second at the
+lifts $(1/4,0)$ and $(5/4,1)$, giving $\nu=(-1,-1)$.
+An extra turn around either word changes the difference by
+$X$ or $-Y$. Hence we keep the class
+\[
+ j=\nu_1+\nu_2\bmod 3,\qquad
+ \ZZ^2/(\ZZ X+\ZZ Y)\simeq\ZZ/3 .
+\]
+
+Why does this class select a residue solution? In turns, the
+arguments $p$ of $C_1,C_2$ for the two unit targets satisfy
+$\det(X,p)=\det(Y,p)=0$ in $\RR/\ZZ$. These are precisely
+the straight circles through $A,B$ in directions $X,Y$.
+Keeping the same difference of lifts, solve
+\[
+            s'X-(B+t'Y)=\nu .
+\]
+Then $3s'=2\nu_1-\nu_2$, so $s'\equiv-j/3\bmod 1$ and
+$p=(2s',s')$. The absolute values of both scalars are one.
+Put $\omega=\exp(2\pi\mathrm i/3)$. The five rows of
+\S\ref{sec:swap}, with occurrences numbered from the chosen
+starts, now give the following table. The weights include the
+two singleton signs and the cylinder orientation.
+\[
+\begin{array}{cccrcr}
+\toprule
+ \text{pair}&\text{cyclic word}&\nu&j&(C_1,C_2)&\text{weight}\\
+\midrule
+ H_1,V_1&HHVV&(-1,-1)&1&(\omega,\omega^2)& 1/4\\
+ H_1,V_2&HVHV&(-1,-2)&0&(1,1)& 1/4\\
+ H_2,V_1&HVHV&(0,-1)&2&(\omega^2,\omega)& 1/4\\
+ H_2,V_2&HHVV&(0,-2)&1&(\omega,\omega^2)& 1/4\\
+ V,H    &HHVV&(1,0)&1&(\omega,\omega^2)&-1/4\\
+\bottomrule
+\end{array}
+\]
+For these choices the three rows on $HHVV$ go to a single
+solution. The other two rows go to different solutions.
+Each solution receives signed weight $1/4$. The table uses cylinder signs. The spatial comparison at a single
+node has sign $-\delta$ by Proposition~\ref{prop:node}.
+The product of the two singleton signs is $-1$, giving
+$\delta$ on the cylinder.
+
+\subsection{One joining}
+The argument giving equal signed multiplicities works for any
+two child directions $u,v$ with $\det(u,v)>0$. Give their
+word loops distinct first and distinct second base coordinates.
+Write $\widetilde A(s),\widetilde B(t)$ for lifted paths with
+period displacements $u,v$, and $\Lambda=\ZZ u+\ZZ v$.
+Consider
+\[
+ (\RR/\ZZ)^2\longrightarrow\RR^2/\Lambda,\qquad
+ (t,s)\longmapsto\widetilde A(s)-\widetilde B(t)\pmod\Lambda .
+\]
+On homology the columns $-v,u$ form a positive basis of
+$\Lambda$. The degree is one. Each integral class is a
+regular value since its preimages lie in step interiors and
+the steps there are complementary. The local sign in the
+displayed order of parameters is
+$\det(-e_B,e_A)=\det(e_A,e_B)=\delta$.
+Thus the signs sum to one over \emph{each} of the
+$\det(u,v)$ integral classes. Projecting the target further
+to $\mathbb T$ would give only their sum.
+
+For a tree we must identify the straight parameter pairs with
+solutions of the equations and make the correspondence at one
+joining compatible with the next. We do these in turn.
 
 \subsection{The leading equations}
 Put $X=(2,1)$ and $Y=(1,2)$. Call the $a+b$ labels of the two
 residue lists \emph{ordinary} to distinguish them from the
 balanced input of Section~\ref{sec:transport}. Take a smooth
-critical disk for each ordinary label, with its twist and first
-descendent of Section~\ref{sec:realizations}, and single counts
+critical disk for each ordinary label, with the corresponding elementary
+twist, first descendent and single counts
 $u_i=X$ or $Y$. Invert the second list of \eqref{eq:paired} and
 write the resulting coordinates as
 \begin{equation}\label{eq:evaluate}
@@ -24,6 +97,7 @@ $\alpha^{-U}C$ componentwise, where
 $U_I=\kappa+\sum_{i\in I}(u_i-\kappa)$ and $U$ uses all labels.
 The vector $U_I$ is exactly the pair of surviving tail counts.
 
+\emph{Orders and scales.}
 Use Puiseux series over $\CC$ with generic rational orders $h_i$
 of the targets. Recall the tree calculation
 \cite[Lem.~2.2]{IV}. In this calculation $P$ denotes a point of the real evaluation plane.
@@ -57,8 +131,8 @@ and are linear in the direction. This replaces the pair by
 $w$ up to the determinant factor. At the top only the two
 columns of the orders of $C$ remain.
 
-Use additive arguments in $\RR/\ZZ$ and put
-$\mathbb T=\RR^2/\ZZ^2$. Divide the leading target at $i$ by
+\emph{Leading coefficients.}
+Use additive arguments in $\RR/\ZZ$. Divide the leading target at $i$ by
 \[
                \epsilon_i=(-1)^{\sum_{j>i}\det(u_i,u_j-\kappa)}
 \]
@@ -78,7 +152,8 @@ leading map is monomial with invertible logarithmic Jacobian.
 Clearing denominators and applying the formal implicit function
 theorem proves the assertion.
 
-Choose $A_i\in\mathbb T$ with $\det(u_i,A_i)=\alpha_i$.
+It remains to see why a phase solution amounts to successive
+straight intersections. Choose $A_i\in\mathbb T$ with $\det(u_i,A_i)=\alpha_i$.
 Represent the leaf by the loop $A_i+t u_i$, $t\in\RR/\ZZ$.
 It parametrizes the entire solution circle once by primitivity.
 At a vertex choose a pair of parameters giving the same point
@@ -103,6 +178,11 @@ the solution circles.
 \end{theorem}
 
 \begin{proof}
+We construct the assignment from the leaves upwards. To sum
+the signs over a specified solution we will work in the
+opposite direction.
+
+\emph{The word intersections.}
 Choose a starting flag on every leaf disk. At $A_i$ draw its
 cyclic word as a piecewise linear loop, each $H$ a full positive
 horizontal turn and each $V$ a full positive vertical turn.
@@ -118,7 +198,10 @@ base draw the surviving word as above in the boundary order
 of the smoothing. This is a new loop, of homology class
 $u+v-\kappa$ for child velocities $u,v$.
 
-We describe the comparison at a single vertex. Suppose paths
+\emph{Transport of the bases.}
+The base of the new word loop need not be the base of the
+corresponding straight loop. We carry a path between them
+to the next joining. Suppose paths
 from the two word bases to the corresponding straight loop bases
 are given. At the leaves they are constant. Lift the paths to
 $\RR^2$ with endpoints $a',b'$, and lift the two word loops
@@ -140,38 +223,88 @@ Changes of lifts or of parameter representatives also translate
 the segment by an integer vector and preserve the parameter pair
 modulo one. This defines the map inductively.
 
-Let $\Lambda=\ZZ u+\ZZ v$. The straight parameter pairs are in
-bijection with $\ZZ^2/\Lambda$ by the equation just solved.
-The sum of intersection signs in each such class is one.
-Indeed consider
-\[
- (\RR/\ZZ)^2\longrightarrow\RR^2/\Lambda,\qquad
- (t,s)\longmapsto\widetilde A(s)-\widetilde B(t)\pmod\Lambda .
-\]
-On homology the columns $-v,u$ form a positive basis of
-$\Lambda$, since $\det(u,v)>0$. The degree is one. Each integral
-class has all its preimages in interiors of steps, with local
-sign $\det(e_A,e_B)$. For each fixed history below the vertex
-the sum is thus one over the specified straight intersection,
-regardless of the paths already produced. Summing first at the
-top and then down the tree proves the theorem.
+\emph{The sum over one solution.}
+Fix the straight parameter pairs supplied by that solution.
+For each fixed pair of histories below the top vertex the
+paths just constructed specify $a',b'$. The real equation
+for $s',t'$ identifies the straight parameter pairs modulo
+one bijectively with $\ZZ^2/(\ZZ u+\ZZ v)$. Indeed adding a
+lattice vector changes the parameters by integers, and the
+converse follows from the same equation. The calculation for
+one joining shows that the sum of $\delta$ over the prescribed
+pair is one, irrespective of the paths already produced.
+
+Thus summing first at the top leaves the product of the
+two lower sign sums. Repeating this argument down to the
+leaves gives one. Formula~\eqref{eq:unrooted} supplies the
+spatial comparison sign.
 \end{proof}
 
-\begin{example}
-Take the words $HHV,HVV$, with base difference given by placing
-the first at zero and the second at $(\alpha,\beta)$ with
-$0<\alpha,\beta<1$. The class of $\nu$ is
-$\nu_1+\nu_2\bmod 3$. The four positive intersections have
-classes $1,0,2,1$ in order of horizontal and then vertical
-occurrence. The negative intersection has class $1$. Hence
-one solution has three preimages and the other two have one
-each. All have the same signed multiplicity. Forgetting the
-two scalars in \eqref{eq:paired} identifies the three solutions.
+\begin{example}\label{ex:fiveclasses}
+For $HHV,HVV$ the calculation of \S\ref{sec:fiveclasses}
+works with any relative word base $(\alpha,\beta)$ with both
+coordinates strictly between zero and one. With the first
+base at zero the five classes are again $1,0,2,1,1$.
+They describe the intersections for straight loops with
+these bases. In the unit-target example the three framed
+solutions become one on forgetting the scalars.
 \end{example}
 
 \subsection{Returning to the five faces}
-Consider again the family of Section~\ref{sec:swap} with
-one zero on each singleton cylinder.
+We can now ask for the positions of the five actual
+branches of \S\ref{sec:swap}, taking one zero on each
+singleton cylinder. We need a chart which records both
+scalars even when the normalized positions are fixed.
+We describe it for general $n$ for use also in
+\S\ref{sec:realizations}.
+
+Suppose $d_i\ge1$, $l=u_1+u_2\ge4$. Take the cyclic component
+with one run of $r$-tails followed by one run of $s$-tails.
+The start of the first run distinguishes a tail. Send it to
+$\infty$ and the next two boundary points in cyclic order to
+$0,1$ in the upper half-plane $\mathbb H$. Denote by $B$ the
+remaining ordered boundary coordinates. We have a chart on the
+whole smooth component
+\begin{equation}\label{eq:chart}
+ M^\circ=\mathcal B\times\operatorname{Conf}_n(\mathbb H),
+ \qquad \mathcal B=\{1<B_1<\cdots<B_{l-3}\}.
+\end{equation}
+Here configurations are ordered by the labels. The cyclic word
+has no nontrivial rotational symmetry. The graded lifts exist by
+\eqref{eq:crit} and are unique up to isomorphism. There is no
+isotropy on this chart by \cite[Prop.~1.26, \S2.1]{GKT}.
+We denote the interior positions by $z_i$, now using $z$ as a
+coordinate on the double.
+
+The following normalization is fixed before specifying any
+target. For a configuration in the chart \eqref{eq:chart} put
+\begin{equation}\label{eq:radial}
+ D=1+\sum_i\frac{|z_i-\mathrm i|^2}{\operatorname{Im} z_i},
+ \qquad \zeta=D(z-\mathrm i),\qquad \zeta_i=D(z_i-\mathrm i).
+\end{equation}
+This gives an orientation-preserving real analytic diffeomorphism
+from $\operatorname{Conf}_n(\mathbb H)$ onto
+$\operatorname{Conf}_n(\CC)$. Indeed on a ray
+$z_i=\mathrm i+t v_i$ each summand is
+$t^2|v_i|^2/(1+t\operatorname{Im}v_i)$, nondecreasing for
+$t\ge0$ in its domain. The radial coordinate $tD$ has positive
+derivative and tends to infinity at the end of the ray, even
+when a mark reaches the real line in finite time.
+At the center the derivative is the identity. The common
+dilation preserves all diagonals in both directions.
+The dependence on moduli is real analytic, while $\zeta$ is
+an affine coordinate on each individual marked double.
+
+In these plane coordinates put $\zeta_i=C_1+C_2w_i$ with
+$w_1=0,w_2=1$. The inverse is
+\[
+ C_1=\zeta_1,\qquad C_2=\zeta_2-\zeta_1,\qquad
+ w_i=(\zeta_i-\zeta_1)/(\zeta_2-\zeta_1).
+\]
+The changes after \eqref{eq:radial} are biholomorphic on
+the open set $z_1\ne\mathrm i$. For $n=2$ they record just
+the two scalars. On the other cyclic component $HVHV$ we
+use a local choice of first $H$.
 \begin{corollary}\label{cor:localfive}
 On a fixed positive slice, over a sufficiently small ball of
 general residue targets, the five extra branches can be
@@ -181,14 +314,14 @@ They continue to the five gluing faces of Section~\ref{sec:swap}. The placement
 uses choices of boundary charts and interior isotopies.
 \end{corollary}
 \begin{proof}
-Use the three classes of the example following
-Theorem~\ref{thm:flags}, of signed multiplicity one each.
+Use the three classes of \S\ref{sec:fiveclasses}, of signed
+multiplicity one each.
 Locally the three lifts are distinct smooth functions of
 the targets. In each cyclic word choose a first $H$ and
 normalize three boundary points as in \eqref{eq:chart}.
 For $HVHV$ this uses a local lift of the cyclic labelling.
 In these charts use the two inverse radial positions of
-Theorem~\ref{thm:paired} for the assigned lift. Choose
+$(C_1,C_1+C_2)$ for the assigned lift. Choose
 different fourth boundary coordinates for repeated images
 and avoid the persistent zero points. The target points are
 then distinct in the smooth spaces, shrinking the ball if

@@ -23,6 +23,64 @@ $x$-exponent allowed on each set the minimum, and the one
 with only the greatest allowed the maximum. We will use the
 vanishing of coefficients at the other profiles.
 
+\subsection{Which disks see a change of section?}\label{sec:propagation}
+Fix the degrees and work on a maximal set of labels. Suppose
+we change a section in the interior of a critical disk space
+and reassemble all dependent boundary data. On these same
+labels no other critical profile is affected. Among balanced
+profiles only the two neighbors in \eqref{eq:jump} can change. We need this assertion also for changes that might
+propagate through several successive assemblies.
+
+Recall how the boundary data are obtained. On a relevant
+boundary stratum without internal edges, detach the boundary
+nodes. Forget each half-node at which twist and alternation
+vanish in both spin structures and stabilize
+\cite[Defs.~2.8, 3.5 and Obs.~3.12]{GKT}. The sections on the
+remaining components give an external sum. For instance,
+if a three-pointed disk carries two single tails of opposite
+types and the forgotten half-node, it retains just the two
+tails. This partially stable disk has rank zero. Its two
+cyclic orders before forgetting give the two exchange faces.
+Write $q$ for the number of forgotten flags less the number
+of disks deleted altogether.
+
+On a component with
+$l_i$ single tails and $c$ fully twisted tails write
+$W=s(l_1+c)+r(l_2+c)$. In a boundary assembly step from a
+changed component to a connected parent all other components
+are empty of interior labels. On each such component the
+congruences of \cite[(2.22)--(2.23)]{GKT} give
+\[
+ l_1+c=1+p_1r,\qquad l_2+c=1+p_2s,\qquad p_i\ge0 .
+\]
+In particular there is an alternating flag for each grading.
+After forgetting the flags with zero twist and alternation, a
+stable empty component has $p_1+p_2\ge1$. A partially stable
+or deleted component has $p_1=p_2=0$. Counting half-nodes
+before detachment, \cite[(5.49)]{GKT} now gives
+\[
+ W_{\rm parent}-W_{\rm child}
+       =rs\sum_{\text{stable empty}}(p_1+p_2),\qquad
+ c_{\rm parent}-c_{\rm child}
+       =\sum_{\text{stable empty}}c_v-q .
+\]
+Each forgotten flag has a fully twisted opposite
+and each deleted disk retains a single fully twisted flag.
+Each partially stable disk loses at least one flag and each
+deleted disk at least two, so $q$ bounds their combined number
+from above \cite[proof of Lem.~4.4]{II}.
+
+A proper step preserving $W$ must therefore strictly decrease
+$c$. Starting at $c=0$ this is impossible. All critical profiles
+have the same $W$, and balanced profiles have $W$ larger by
+$rs$. Thus a chain to a balanced profile has just one increasing
+step, necessarily first. Its sole stable empty component has
+$p_1+p_2=1$, hence $c_v\le1$. To end with $c=1$ requires
+$q=0$, $c_v=1$ and no subsequent steps. This is precisely
+gluing to an empty rooted disk with $r$ or $s$ single tails.
+Thus the change at balanced profiles is confined to the two
+types of faces used in \eqref{eq:jump}.
+
 \subsection{Ordering the critical times}
 An event is a critical profile $v$ on a specified set $B$.
 Its time is denoted by $t(B,v)$, distinguished from the
@@ -54,16 +112,17 @@ and $r v_2 c_{B,v}$.
 \end{lemma}
 
 \begin{proof}
+\emph{Endpoints.}
 We detail the scheduling since \cite[Lem.~3.40]{GKT} assigns
 one time per subset, and a single subset can have several
 critical profiles. Use the finite closure and matching branch
-presentations of \cite[\S8]{II}. A presentation retains the
+presentations of \cite[\S4]{II}. A presentation retains the
 local branch indices, their weights and their identifications
 on the assembled faces. Work with both endpoints transverse.
 The chamber equations on an extremal support have just one
 unknown with a nonzero multiplier. Existence follows from
 \cite[Thm.~5.13]{GKT} with the presentation construction
-of \cite[Lem.~8.4]{II}. Equivalently, in that construction
+of \cite[Lem.~4.3]{II}. Equivalently, in that construction
 start with arbitrary transverse extensions on each successive
 support. Eliminate coefficients $N_I,\ldots,1$ in this order for
 the minimum, using the adjacent modification on the critical
@@ -71,11 +130,12 @@ disk of that index. For the maximum eliminate $0,\ldots,N_I-1$
 using the next index. The multipliers in \eqref{eq:jump}
 are nonzero and the changes leave the proper supports fixed.
 The scope of each modification is recalled in
-Remark~\ref{rem:assembly}. This uses neither a prescribed
+Section~\ref{sec:propagation}. This uses neither a prescribed
 value at the surviving profile nor any prescribed count for
 the homotopy between the endpoints.
 
-Use the induction in the proof of \cite[Lem.~8.5]{II}
+\emph{Moving the critical zeros.}
+Use the induction in the proof of \cite[Lem.~4.4]{II}
 directly between these endpoints. Assign distinct times to
 the connected data of excess one with zero or two roots,
 keeping all cyclic orders of a datum together. Insert the
@@ -86,13 +146,23 @@ without internal edges. Write $\ell$ for
 the number of stable components of its detached base, $q$
 the number of forgotten flags minus the number of deleted
 components, $e$ the parent excess and $c$ the number of roots.
-Then
+If $\sigma$ components are partially stable
+and $d$ are deleted, the number $f$ of forgotten flags is at
+least $\sigma+2d$. Each boundary edge loses at most one flag,
+so $f\le\ell+\sigma+d-1$. Thus $q=f-d$ satisfies
 \[
-       \sum e_i=e+q+\ell-1,\qquad \sum c_i=c+q .
+ \sigma+d\le q\le\ell+\sigma-1,\qquad
+ \sum e_i=e+q+\ell-1,\qquad \sum c_i=c+q .
 \]
-Here $q\ge0$ bounds the number of partially stable and deleted
-components together. These are the dimension and flag counts
-in \cite[proof of Lem.~8.5]{II}. The assembly restricts
+Here the sums run over the stable components. Indeed the
+codimension is $\ell+\sigma+d-1$, and forgetting subtracts
+$f$ from the dimension before replacing the formal dimensions
+$-1,-2$ of the unstable disks by zero. Ranks add. For the root
+count each forgotten flag has a fully twisted opposite and
+each deleted disk retains one root
+\cite[proof of Lem.~4.4]{II}.
+
+The assembly restricts
 to further internal strata. An interior node adds real
 codimension two, so transversality there excludes it from
 the zero sets of excess zero and one on a cylinder.
@@ -106,21 +176,31 @@ moved to its assigned time by the spatial separations and
 increasing time diffeomorphisms in that proof. Boundary
 presentations are unchanged.
 
-For a balanced parent the same dimension argument leaves
-the exchange faces and one balanced component joined to one
-critical component. Indeed two excess-one factors cannot
-vanish together, $q\le1$, and $q=1$ with a zero leaves just
-one excess-one component and a partially stable exchange
-disk. The two exchange orders restrict to the same datum
-and cancel \cite[Lem.~5.3]{GKT}. On the other faces impose
-transversality of balanced slices at every assigned time,
-as in \cite[proof of Lem.~8.5]{II}. The inward derivative
-can be chosen to supply the time direction there. All
-perturbations are relative to the prescribed face and end
-data, with the same positivity neighborhoods. This argument
-requires separation on disjoint supports and never uses
-equality of times on different connected profiles.
+\emph{Balanced faces.}
+For a balanced parent $e=0$, $c=1$. At a zero all $e_i\le1$,
+so $q\le1$. If $q=0$ there is one component of excess zero
+and all others have excess one. Two of the latter cannot
+vanish at once. Thus there is just one boundary edge, joining
+a balanced disk to a critical disk. If $q=1$ all the stable
+components have excess one, with two roots in total. Their
+separate times force $\ell=1$. The bounds on $q$ now give
+$\sigma=1,d=0$. This is the partially stable exchange disk
+of \S\ref{sec:propagation}.
 
+On each of these faces require transversality of the balanced
+slices at the assigned times as in \cite[proof of Lem.~4.4]{II}.
+At a zero the tangential spatial derivatives span a hyperplane
+and the time derivative supplies the missing direction.
+Choose the inward derivative equal to the time derivative
+modulo this hyperplane. A term linear in the inward coordinate
+with a cutoff prescribes this jet and leaves the face values
+fixed. All perturbations are relative to the prescribed face
+and end data, with the same positivity neighborhoods.
+
+\emph{Signed change.}
+The two exchange orders restrict to the same datum and cancel
+in the signed sum \cite[Lem.~5.3]{GKT}. Their zeros were
+included in the transversality argument.
 Apply the relative Euler class identity of \cite[Lem.~2.22,
 (5.35)--(5.37)]{GKT} to one interval containing just the
 specified event. The sum over complementary flags gives
@@ -133,6 +213,11 @@ This proves \eqref{eq:face}.
 \end{proof}
 
 \subsection{Cutting the balanced cylinders}\label{sec:moment}
+A jump on $J$ contributes to two balanced coefficients.
+We will weight them so that its two contributions cancel.
+Cutting the list between the two coefficients will then
+detect that jump alone among all jumps on $J$.
+
 Define the moment of an exponent by
 \[
  M(u,v)=M_r(u)M_s(v),\qquad
@@ -162,7 +247,7 @@ the negative one-block term. Its moment is zero for
 $|J|>1$ and $(-1)^{d_i+1}$ for a singleton
 \cite[Notation~3.42, Def.~3.47]{GKT}, \cite[\S9]{III}.
 The identity holds initially and is preserved by each
-square-zero jump by \cite[Lem.~2.5]{II}. In particular no
+square-zero jump by \cite[Lemmas~2.7--2.8]{II}. In particular no
 simultaneous transversality on infinitely many graph data
 is needed at a cut.
 
@@ -194,6 +279,16 @@ coefficients $r_{J,u}$ and $g_{J,u}$ of \cite[Cor.~4.1]{IV}.
 \begin{proof}
 The equality of the two expressions for $D_j$ follows by
 taking the last factor in each of the two moment products.
+We compute the two parts of the weighted sum just before
+$t_*$. The useful ends of the cylinders lie on opposite
+sides of $t_*$.
+\[
+\begin{array}{c|cccc}
+ &0&t_*^-&t_*^+&1\\ \hline
+ k\ge j& 0&F_H& &\\
+ k<j  & &D_jc_{J,u_j}-F_L&-F_L&0
+\end{array}
+\]
 Integrate the relative Euler identity on the upper cylinders
 from time zero up to the cut just before the event. All
 initial upper counts vanish. Every full-support jump earlier
@@ -217,7 +312,7 @@ This proves the recursion without importing either value on
 the full support. Finally the jumps in order act by the
 exponentials of \eqref{eq:jump}. Parallel factors commute
 and their logarithms add. Uniqueness of ordered factorization
-\cite[\S8]{II} proves the last assertion and independence
+\cite[Prop.~3.1]{II} proves the last assertion and independence
 of the order chosen among ties.
 \end{proof}
 

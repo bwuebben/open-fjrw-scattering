@@ -1,6 +1,8 @@
 \pdfoutput=1
 \documentclass[11pt]{amsart}
 \usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
 \usepackage[margin=1.2in]{geometry}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \setlength{\emergencystretch}{2em}
@@ -22,7 +24,7 @@
 \title[Wall-crossing on graded spin disks]{Witten bundles, residue equations and
 wall-crossing on graded spin disks}
 \author{Bernd Johannes Wuebben}
-\date{December 18, 2026.\protect\\This version: December 18, 2026}
+\date{December 18, 2026.\protect\\This version: December 20, 2026}
 \subjclass[2020]{14N10 (primary); 14H81, 14J33, 14T90 (secondary)}
 \keywords{Open FJRW theory, graded spin disks, relative Euler classes,
 residues, Hamiltonian wall-crossing}
@@ -31,105 +33,111 @@ pdftitle={Witten bundles, residue equations and wall-crossing on graded spin dis
 pdfsubject={Enumerative geometry and open FJRW theory}}
 \begin{document}
 \begin{abstract}
-For $x^r+y^s$, $r,s\ge3$, we compute signed counts of zeros
-of descendent Witten multisections on graded spin disks of
-excess rank one in ordered homotopies
-between the open FJRW potentials supported at the least and
-greatest allowed $x$-exponents. Cutting the homotopies on disks
-of excess rank zero at each critical time and applying the
-chamber identity of Gross, Kelly and Tessler gives a recursion
-on proper subsets of the insertion labels. We construct a local
-interchange of two critical times on disjoint label sets with
-nonparallel vectors of boundary marking counts. Each pair of
-vanishing branch germs contributes one new branch for each
-pair of complementary boundary markings.
+For $x^r+y^s$, $r,s\ge3$, we compute signed counts of zeros of Witten
+multisections on graded spin disks at individual wall crossings
+between the open FJRW potentials supported at the least and greatest
+allowed $x$-exponents. For finitely many labels we prescribe the
+order of crossings. We cut the homotopy and use the chamber
+identity of Gross, Kelly and Tessler to reduce each count to
+proper subsets of the labels. We interchange crossings on disjoint label sets with
+nonparallel boundary count vectors, retaining even cancelling pairs.
 
-For $n$ first descendents of twists $(1,0)$ and $(0,1)$, both
-present, we relate these gluings to a pair of rational
-differentials $F,G$ determined by the interior spin divisors,
-a boundary pole and two scalar frames. The residue equations
-for $G^2/F$ and $F^2/G$ at fixed nonzero targets admit a
-realization by pairs of cotangent branches on smooth disks.
-These branches obstruct gluing at a general splitting
-separating two marks of the same type.
-Boundedness at the mark on the side carrying the pole forces
-both branches at the other mark to tend to zero.
+Consider $n$ first descendents of twists $(1,0)$ and $(0,1)$,
+both present. The zero divisors of two rational differentials
+$F,G$ are the respective sums of marks. Their only pole is a
+common boundary point at infinity. Prescribe the residues of
+$G^2/F$ and $F^2/G$ at the marks, working up to affine changes
+of coordinate and retaining both scalars. For generic Puiseux
+targets we assign successive gluings of complementary boundary
+marks on each admissible degeneration tree to individual solutions.
+The assignment depends on choices. A degree-one map of tori
+shows that over each solution the signs comparing orientations
+at disk corners, before adding homotopy times, sum to $(-1)^{n-1}$.
 
-On the normalized boundary we instead compare individual
-gluings with solutions of the residue equations. For generic
-Puiseux orders and leading constants, we assign the gluings
-on each degeneration tree to solutions with two marks fixed
-at $0,1$ and both scalar frames retained. The assignment depends on choices, but the
-spatial orientation signs sum to $(-1)^{n-1}$ over each solution.
+For fixed nonzero residues we realize the equations on smooth
+disks by pairs of cotangent branches. At a general split separating
+two marks of one type, if both branch values at the mark on the
+pole component stay bounded, both values at the other mark tend to zero.
 \end{abstract}
 \maketitle
 
 \section{Introduction}
 
-A change of boundary conditions in genus-zero open FJRW theory
-can change the signed counts of zeros of sections of Witten bundles
-with cotangent line summands. Gross, Kelly and Tessler
-\cite{GKT} express the difference by a sum over boundary faces
-of a homotopy. In two variables these faces give Hamiltonian
-transformations, which can be put in slope order
-\cite{I,II}. We ask how to recover the count at a single
-critical time from the geometry of the homotopy, and how
-much of the zero set itself can be recovered from the
-rational differentials that occur in the factorization.
+\subsection{Five gluings and three solutions}
+For $x^4+y^4$ take
+two graded spin disks, each with one first descendent, of
+twists $(1,0)$ and $(0,1)$ respectively. A boundary marking
+of type $H$ or $V$ alternates for the first or second spin
+grading alone. The critical disks have cyclic words $HHV$
+and $HVV$, with count vectors $X=(2,1)$ and $Y=(1,2)$.
 
-\subsection{A change of order}
-Consider the two first descendents of twists $(1,0)$ and
-$(0,1)$ for $x^4+y^4$. The critical disks carrying them
-separately have respectively $X=(2,1)$ and $Y=(1,2)$
-boundary markings of the two types. Here a boundary marking
-of the first type alternates for the first spin grading alone,
-and similarly for the second. A first descendent contributes
-one copy of the cotangent line at its interior mark.
-One can join these
-disks by choosing a marking on each of complementary types.
-There are four choices in one order of types and one in
-the other. The two orders have opposite signs. With the
-weight $1/2$ on each disk, the five choices give a signed
-difference of $3/4$.
+Joining an $H$ of the first disk to a $V$ of the second gives four
+gluings of cylinder sign $+1$. Joining a $V$ to an $H$ gives one of
+sign $-1$ (\S\ref{sec:swap}).
 
-There are two questions about this number. Which coefficient
-changes by $3/4$? What determines its initial value?
-For $z^m=x^{m_1}y^{m_2}$ set
+Put the two interior marks at $0,1$ on a projective line.
+For $F=C_1 z\,dz$ and $G=C_2(z-1)\,dz$, prescribing
+residue one for $G^2/F$ at zero and for $F^2/G$ at one gives
 \[
- D_u z^m=\det(m,u)z^{m+u-(1,1)} .
+ C_2^2/C_1=C_1^2/C_2=1,\qquad
+ (C_1,C_2)=(\zeta^2,\zeta),\quad\zeta^3=1 .
 \]
-Our convention is $\iota_{D_u}(dx\wedge dy)=d(z^u)$.
-Order the factors by the slope $u_2/u_1$ in time, with the
-rightmost operator acting first. Use distinct square-zero
-variables for the two insertions.
-The single-label logarithms have coefficients $-1/2$ on
-$D_X,D_Y$. Acting first by the larger slope and then
-rewriting with the smaller slope first introduces a term
-$-3/4$ on $D_{(2,2)}$ times the product of the variables.
-For the transition between the extremal potentials there
-is already a mixed term before reordering. Its coefficient
-is $1$, giving $1/4$ after reordering.
+Thus the three solutions differ only in the two scalars.
 
-Indeed, gluing removes one marking of each type, so the vector
-of counts on the joined disk is $X+Y-(1,1)=(2,2)$. With the
-above convention
+The signed count is $4-1=3$. Which gluings contribute to each solution?
+In particular, where does the negative gluing go?
+
+Two positive gluings accompany the negative one. The other two
+solutions receive one apiece. Each solution has signed multiplicity one on the cylinder
+before weighting. The two singleton signs have product $-1$, reversing
+the corner sign of the abstract (\S\ref{sec:fiveclasses},
+Theorem~\ref{thm:flags}).
+
+\subsection{The contribution of one critical time}
+In genus-zero open FJRW theory the signed count of zeros of a
+Witten multisection can depend on its boundary values.
+A first descendent adds a cotangent line to the bundle.
+On a critical disk there is no root and the real rank
+exceeds the dimension of the moduli space by one. Thus
+one expects isolated zeros on the critical cylinder, the
+product of this space with the time interval. Gross, Kelly and Tessler \cite{GKT} express the change
+of a count by a sum over boundary faces of a homotopy. For
+$x^r+y^s$ these faces give Hamiltonian transformations
+\cite{I,II}. We use the convention
 \[
-                [D_X,D_Y]=-\det(X,Y)D_{(2,2)} .
+ D_u z^m=\det(m,u)z^{m+u-\kappa},\qquad
+ z^m=x^{m_1}y^{m_2},\qquad \kappa=(1,1).
 \]
-The bracket thus records both the surviving markings and
-the signed difference $4-1$. The residue count of \cite{IV}
-accounts for the bracket. The question about the initial
-value requires information about the endpoints of the homotopy.
-We treat these two contributions separately throughout.
+Thus $\iota_{D_u}(dx\wedge dy)=d(z^u)$. We read operators
+from right to left and use a distinct square-zero variable
+for each label.
 
-\subsection{Counting on the two sides of a critical time}
+Let the two critical times in our example exchange order.
+For suitable multisections the five gluings give five new
+branches of zeros. Each has weight $1/4$, the product of the
+two individual weights $1/2$. Their total contribution to the
+signed count on the critical cylinder is $3/4$. On the joined
+disk one mark of each type has been used up, so the remaining
+counts are $U=X+Y-\kappa=(2,2)$. For these two labels the
+Hamiltonian coefficient on $D_U$ is the negative of the
+cylinder count, by \eqref{eq:jump}.
+
+The logarithms for the two individual labels have coefficients $-1/2$ on
+$D_X,D_Y$. Since $[D_X,D_Y]=-3D_U$, reordering them to make
+the smaller slope $u_2/u_1$ act first changes the mixed coefficient
+by $-3/4$. For the transition between the two extremal
+potentials this coefficient is already $1$ before the
+interchange. Afterwards it is $1/4$. The residue count of
+\cite{IV} explains the bracket. Where does the initial $1$
+come from?
+
+\subsection{Cutting the homotopy}
 Fix $r,s\ge3$ and finitely many labelled interior insertions
 for $x^r+y^s$, each with prescribed twists and descendent
-degree. The homotopies of \cite{GKT} compare the signed degrees on disks with one distinguished
+degree. The homotopies compare the signed degrees on disks with one distinguished
 boundary marking, called the root. These disks are balanced
-when the bundle rank equals the dimension. A critical disk
-has no root and excess rank one. Its zeros in a homotopy
-change the balanced degrees. The two potentials in this
+when the bundle rank equals the dimension. Zeros on critical
+cylinders change these balanced degrees. The two potentials in this
 paper are supported at the least and the greatest allowed
 $x$-exponents on each label set. The ordered factorization
 and its realization by critical homotopies were studied
@@ -182,49 +190,50 @@ critical profiles even when they have the same labels.
 Lemma~\ref{lem:clock} constructs it on the finite collection
 of disks needed for the recursion.
 
-In the example the moment
-at the cut is $1/4$ on the product of the two surviving
-singleton monomials. Their coefficients are both $-4$
-in one order and both $-2$ in the other. This determines
-both signed mixed coefficients without
-using either mixed endpoint value. Section~\ref{sec:mixed}
-gives the calculation through three labels.
+For the two quartic labels the balanced monomials are $xy^5$
+and $x^5y$. The first singleton event affects only the former,
+the last only the latter, so $F_H=F_L=0$. The denominator
+is $4$. The moment of the product of the surviving singleton
+monomials is $1/4$. When $Y$ acts first, both singleton
+coefficients at the cut are $-4$. Thus $A_J=4$ and the
+initial coefficient is $1$. When $X$ acts first the two
+coefficients are $-2$, giving $A_J=1$ and mixed coefficient
+$1/4$. We have recovered both answers without prescribing
+either mixed endpoint value (\S\ref{sec:mixed}).
 
-\subsection{What happens to the zeros when two times cross}
-For disjoint label sets $A,B$ with nonparallel critical
-vectors $v,w$, restrict to the union $J=A\cup B$. Bring
-the two times together with only the time of the joined
-profile $u=v+w-(1,1)$ between them. Theorem~\ref{thm:swap}
-varies the order with a second parameter $\lambda$ while
-the homotopy time is shared by the components. On the
-two sides of the crossing the counts satisfy
+\subsection{Why all five branches enter}
+Take two critical events on disjoint nonempty sets of labels
+with nonparallel boundary count vectors $v,w$. On the union
+of the sets, place only the joined event between them.
+Use a common homotopy time $t$ and vary the two times as
+$t_0-\lambda,t_0+\lambda$. At a simultaneous zero on the
+face the two components see times $t+\lambda,t-\lambda$.
+In an inward collar coordinate $x\ge0$, replace $\lambda$ by
+$\lambda-x$. The two equations become
 \[
-            c_{J,u}(+)-c_{J,u}(-)
-                   =-\det(v,w)c_{A,v}c_{B,w}.
+         t+\lambda-x=t_0=t-\lambda+x .
 \]
-The assertion about individual branches is stronger than this
-identity. On the normalized face, each pair of vanishing germs
-and each choice of complementary markings gives one branch
-entering the interior on the positive side. The weight is
-the product of the two branch weights. Comparing orientations
-in \S\ref{sec:corners} distinguishes the two orders of the
-chosen types, including pairs whose contributions cancel.
+Thus $t=t_0$ and $x=\lambda$. Every pair of vanishing branch
+germs and every choice of complementary markings gives a
+branch on the positive side, even when two contributions
+cancel. The interior zeros already present persist.
 
-The five new branches in the example have total signed
-weights $1/4$ and $1/2$ on the two cyclic orders of the
-parent. The original zeros persist. The family is local
-at a crossing of two times on disjoint supports. We complete
-the balanced homotopies separately on its two regular sides.
-At the crossing itself two disjoint disks vanish at the same
-time, so the central path does not have separated events.
+Theorem~\ref{thm:swap} justifies this prescription on the
+critical cylinders. Comparing the two orders of cutting a
+corner determines the relative signs of the choices. The
+ordered jump law fixes their common sign. The balanced
+homotopies are completed separately on the two regular
+sides. At $\lambda=0$ the path has simultaneous critical
+zeros on disjoint disks.
 
-\subsection{What determines the marked configurations?}
-A signed count leaves the positions of its zeros undetermined.
-We now restrict to $a>0$ first descendents of twist $(1,0)$
-and $b>0$ of twist $(0,1)$, and put $n=a+b$. There are two
-issues. One needs a way to read the equations on a spin disk.
-One must then decide whether a section with those equations
-can satisfy the required boundary conditions.
+\subsection{From boundary markings to residues}
+Let $a,b>0$ count the first descendents of twists $(1,0)$
+and $(0,1)$ respectively, and put $n=a+b$. We explain first
+why the residue equations involve these particular powers
+of the two differentials. For this calculation we change
+disks. The two disks at the crossing were rootless. The
+evaluation in \S\ref{sec:eval} takes place on a rooted disk
+whose bundle has excess rank two for these descendents.
 
 On the rational double choose a distinguished boundary point
 as the pole of an affine coordinate $z$. The two coarse spin
@@ -253,32 +262,76 @@ markings. The choice of pole, the frames and the determinant
 operation are additional data. The spin equation itself
 specifies the divisors.
 
-At each of the $n$ marks let $f$ be the first jet of the
-vanishing differential and $g$ the value of the other.
-The residue $g^2/f=\xi\ne0$ is realized by the cotangent
-branches $g\pm\sqrt{\xi f}$. If the jets vary independently,
-Theorem~\ref{thm:minimal} forces these branches in least
-degree $2^n$ under coordinate equivariance, algebraic
-extension, local holomorphic splitting for $fg\ne0$ and
-exclusion of a zero tuple on the punctured coordinate axes.
+\subsection{A signed count over each solution}
+On the normalization of a boundary stratum we retain the
+individual markings used at the nodes. A history specifies a
+pair of complementary markings at each step of a binary tree
+of joinings. Two histories can give the same nodal disk.
+The tree records the order of the joins and can differ from
+the dual graph.
 
-On framed disks Theorem~\ref{thm:braids} gives the same
-least degree with an additional possibility for a group
-of two marks. Here the holomorphic joint rule is equivariant
-under permutations within each type. Its projection at each
-mark is given by a common monic polynomial $P(T;f,g)$ for
-the type, homogeneous of weights $(1,2,1)$, locally split
-for $fg\ne0$ and without zero roots on the punctured axes.
-Without permutation equivariance the degree can drop by half.
+Draw each cyclic word as a loop on $\RR^2/\ZZ^2$, using a
+full horizontal or vertical turn for each letter. With
+suitable starting points each complementary pair gives one
+intersection. Straightening the loops preserves the total
+intersection number. To recover the sign sum over a
+\emph{particular} solution we need a finer invariant.
 
-Theorem~\ref{thm:collapse} gives an obstruction in every
-fixed degree. At a general disk splitting with two marks
-of one type on opposite sides, bounded cotangent components
-on the side carrying the boundary pole force all components
-at the other mark to tend to zero. This rules out assembly
-by external sums of such rules.
+For two loops of directions $u,v$ in increasing slope order,
+lift the loops to the plane. At a crossing their difference
+is integral, with class well defined modulo
+$\Lambda=\ZZ u+\ZZ v$. Each such class specifies one pair
+of parameters at which the straight loops meet. Now take
+the difference of the lifted loops with values in
+$\RR^2/\Lambda$. Taking the second parameter first, the columns $-v,u$ on homology form a
+positive basis of this lattice. The map therefore has degree
+one. Over \emph{each} integral class the signs of the
+crossings sum to one.
 
-\subsection{Smooth disks and fixed ends}
+For generic Puiseux orders and leading constants, the
+straight intersections give the phases in the leading
+equations of \cite[Lem.~2.2]{IV}. One must keep both
+parameters even when a loop covers its image several times.
+At each joining we carry a path from the new word base
+to the new straight base, so the assignment continues up
+the tree. To count the histories of a given solution we
+work downwards. At the top joining the degree calculation
+applies for every fixed pair of histories below it. The product of
+the marking signs thus sums to one over each framed solution.
+The spatial orientations supply a further sign $(-1)^{n-1}$
+(Theorem~\ref{thm:flags}). In the quartic example we can
+also place the five actual branches at the prescribed marked
+positions on one positive slice over a small ball of targets
+(Corollary~\ref{cor:localfive}).
+
+\subsection{Extending the comparison}
+Can the residue equations themselves be imposed on sections
+as the disk splits? At an elementary mark let $f$ be the first
+jet of the vanishing differential and $g$ the other value.
+The equation $g^2/f=\xi\ne0$ is cut out by the two cotangent
+branches $g\pm\sqrt{\xi f}$. Separate two marks of one type,
+leaving one with the pole. In the ratios of the two jets and
+of the two opposite values the scalar frames cancel. With
+the mark away from the pole in the numerator, both ratios
+tend to zero. If
+the branches stay bounded on the pole side, both branches on
+the other side tend to zero. This precludes continuous
+assembly by external sums with a nondegenerate rule there.
+
+Theorem~\ref{thm:collapse} proves this even for a common
+homogeneous polynomial of fixed degree satisfying the local
+conditions of \S\ref{sec:onemark}. Bounding all its roots
+on one component controls the individual terms of their
+expansions on a cyclic cover. The polynomial may vary with
+the disk. For the permutation-equivariant rules on framed disks
+of Theorem~\ref{thm:braids}, the number of branches counted
+with multiplicity is divisible by $2^n$. At equality a group
+of exactly two marks can exchange two different pairs of
+coefficients. This exception concerns the form of the rule.
+Appendix~\ref{sec:jets} treats independent jets.
+
+\subsection{Realizations in the interior and fixed ends}
+There is more freedom away from the boundary.
 Fix the first two labelled points at $0,1$ by an affine change
 on the double. Retain both nonzero scalars $C_1,C_2$ and
 prescribe the two lists of residues themselves. The dominance
@@ -296,11 +349,14 @@ change to record the two scalars. Each zero has weight $2^{-n}$
 and the same orientation sign. For two labels the three
 solutions give the change $-3/4$ in the logarithmic Hamiltonian.
 In particular this construction alone does not give the
-extremal transition. The analogue
-for a single differential with a double pole is
-Theorem~\ref{thm:carry}. For $n\ge2$ a winding obstruction
+extremal transition. For a different problem, reducing the potential by
+one step, a single differential can account for the entire
+coefficient to be removed. Theorem~\ref{thm:carry} gives a
+second family, with a double pole in the first reduction
+across a multiple of $r$. For $n\ge2$ a winding obstruction
 prevents keeping both ends fixed over the full target open
-set with just the prescribed marked zeros and locally
+set with just the prescribed marked zeros, nonzero
+signed total, transversality on each slice and locally
 uniformly compact interior variation
 (Theorem~\ref{thm:obstruction}).
 
@@ -313,40 +369,22 @@ sheet. This also explains why the conclusion singles out
 the prescribed zeros and their total signed count. Additional
 zeros could contribute to the same integral.
 
-\subsection{Comparison at individual solutions}
-The final comparison takes place on the normalization of a
-boundary stratum, where the separate markings used at a node
-are still visible. A cyclic order of markings gives a loop
-in a two-torus by taking one horizontal or vertical turn
-for each occurrence. Two such loops in general position
-intersect once for each pair of complementary markings.
-Replacing the loops by straight representatives keeps their
-algebraic intersection number and relates the intersections
-to the arguments in the leading monomial equations of
-\cite{IV}. Retaining the original loops allows us to distribute
-the signs among the individual solutions of those equations.
+There is a further application of the signed comparison
+on the normalized boundary. Give each critical leaf its own
+time and attach trees to a fixed balanced disk. The signed
+counts recover the chamber coefficients of \cite{IV}
+(Theorem~\ref{thm:cornercount}). For nonnegative input
+$m$ with $m_1+1>2(m_2+b+1)$, Proposition~\ref{prop:positive}
+assigns the histories, with a prescribed order of parallel
+attachments, to individual solutions whose marks all tend to
+zero. The inequality keeps the slopes of the successive path
+segments below all ordinary slopes, so that the displaced
+crossings remain separated from the origin. Again the products
+of marking signs sum to one over each such solution.
 
-For a fixed admissible tree we assign gluing
-histories to individual Puiseux solutions of the residue
-equations. The assignment requires choices, but the spatial
-signs over each solution sum to $(-1)^{n-1}$
-(Theorem~\ref{thm:flags}). Using independent parameters on the components, we can
-also attach the trees successively to a balanced disk. The
-resulting signed count recovers the chamber coefficients of \cite{IV}
-(Theorem~\ref{thm:cornercount}). For a nonnegative integral
-input exponent $m$ with $m_1+1>2(m_2+b+1)$,
-Proposition~\ref{prop:positive} refines this rooted count
-to individual solutions of the weighted residue equations.
-With the prescribed order of parallel attachments, the sum
-of the products of the marking signs is one over each solution
-whose finite marks all tend to zero.
-
-In the two-label example the five branches can be moved
-to the marked configurations over a small target ball
-(Corollary~\ref{cor:localfive}). It remains open whether
-a geometric choice of homotopy realizes the residue
-equations throughout a degeneration with the extremal
-ends fixed, including the persisting zeros.
+It remains open whether a geometric choice of homotopy
+realizes the residue equations throughout a degeneration
+with the extremal ends fixed, including the persisting zeros.
 
 \input{disks}
 \input{cuts}
@@ -356,19 +394,22 @@ ends fixed, including the persisting zeros.
 \input{evaluation}
 \input{gluing}
 \input{nodes}
+\input{phases}
 \input{cotangent}
 \input{assembly}
+\input{braids}
 \input{cylinders}
 \input{residue}
 \input{osculation}
 \input{carry}
 \input{trace}
-\input{phases}
 \input{rooted}
 
+\appendix
+\input{jets}
+
 \subsection*{Acknowledgements}
-The author used language models for mathematical exploration,
-literature searches, drafting, computation and critical reading.
+The author used LLMs during the development of this work for literature exploration, editorial and coding assistance and as an adversarial reader.
 
 \begin{thebibliography}{GKT26}
 \bibitem[GT22]{GT} Q.~Gendron, G.~Tahar,
@@ -380,12 +421,12 @@ Lett. Math. Phys. \textbf{112} (2022), Art.~33,
 \textbf{30} (2026), 2779--2960.
 Numbering follows \href{https://arxiv.org/abs/2203.02435v3}{arXiv:2203.02435v3}.
 \bibitem[I]{I} B.~J.~Wuebben,
-\emph{The central-charge threshold for wall-crossing in two-variable
-open FJRW theory}, second edition, December 18, 2026,
+\emph{The central-charge threshold for primary wall-crossing in two-variable
+open FJRW theory}, third edition, December 20, 2026,
 \href{https://doi.org/10.5281/zenodo.23643210}{doi:10.5281/zenodo.23643210}.
 \bibitem[II]{II} B.~J.~Wuebben,
 \emph{Slope-ordered factorization of wall-crossing in two-variable
-open FJRW theory}, third edition, December 18, 2026,
+open FJRW theory}, fourth edition, December 20, 2026,
 \href{https://doi.org/10.5281/zenodo.23643214}{doi:10.5281/zenodo.23643214}.
 \bibitem[III]{III} B.~J.~Wuebben,
 \emph{Annular scattering in quartic open FJRW theory}, third edition,
@@ -393,10 +434,7 @@ December 18, 2026,
 \href{https://doi.org/10.5281/zenodo.23643218}{doi:10.5281/zenodo.23643218}.
 \bibitem[IV]{IV} B.~J.~Wuebben,
 \emph{Simultaneous residues of rational differentials and Hamiltonian
-wall-crossing}, first edition, December 18, 2026,
+wall-crossing}, third edition, December 20, 2026,
 \href{https://doi.org/10.5281/zenodo.25403221}{doi:10.5281/zenodo.25403221}.
 \end{thebibliography}
-
-\bigskip
-\noindent{\sc Bernd Johannes Wuebben, New York, NY,} \texttt{wuebben@gmail.com}
 \end{document}

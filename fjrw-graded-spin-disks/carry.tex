@@ -1,6 +1,9 @@
 \subsection{Direct realization of a reduction step}
-Here we use a different residue map and prescribe the initial
-chamber. Put
+For the reduction step the starting profile is prescribed.
+Below the first multiple of $r$ we use simple poles. On a
+minimal set reaching or exceeding it we transfer $r$ units of the first twist
+sum to $s$ units of the second exponent. This is where a
+double pole enters. Put
 \[
  A=\sum a_i,\quad B_i=b_i+s(d_i-1),\quad B=\sum B_i,\quad
  K=\lfloor A/r\rfloor,\quad \rho=A-rK,\quad b_*=B+sK.
@@ -65,6 +68,7 @@ $x^\rho y^{s+b_*}$ is
 \end{theorem}
 
 \begin{proof}
+\emph{The residue data.}
 Use the coordinate $\zeta$ of \eqref{eq:radial} throughout
 this proof. In the first case put $\zeta_*=0$, $m_h=1$ and $B'_h=B_h$
 on all labels. In the second put $\zeta_*=\zeta_j$ and index the finite
@@ -81,6 +85,7 @@ residue at infinity determined by their sum. We prescribe new
 data in the double-pole problem. We do not collide two poles
 with fixed individual residues.
 
+\emph{The scalar normalization.}
 The one-zero theorem of Gendron and Tahar
 \cite[Thm.~1.2]{GT} gives $G$ isomorphism classes for general
 residues, since the number of labelled poles is $n+1-K$.
@@ -102,12 +107,13 @@ offsets and $\zeta_j$ in the second case. Pulling back by
 coverings, including monodromy. The unused descendent
 copies of $L_i$ belong to $E'$ in Lemma~\ref{lem:slice}.
 
+\emph{The two coefficients.}
 For the initial data, setting every other coefficient at $J$ to
 zero leaves one equation with positive multiplier for the chosen
 profile, by the chamber equations \cite[Notation~3.42, Def.~3.47]{GKT}.
 There are at least two profiles since all $d_i\ge1$.
 Realize the resulting data by \cite[Thm.~5.13]{GKT} with the
-presentations of \cite[\S8]{II}. Apply Lemma~\ref{lem:slice}
+presentations of \cite[\S4]{II}. Apply Lemma~\ref{lem:slice}
 with the indicated sign and weight. By \eqref{eq:jump} the
 change of the first coefficient is
 \[

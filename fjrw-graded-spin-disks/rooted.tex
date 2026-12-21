@@ -1,5 +1,15 @@
 \section{Chamber coefficients on rooted corners}\label{sec:transport}
 
+Return to the normalized boundary. We now give each critical
+leaf its own time and attach the trees of \S\ref{sec:phases}
+to a fixed balanced disk. A joining to a balanced component
+of current counts $r'$ contributes $\det(r',u)$ after
+summing the marking signs and changes the counts to
+$r'+u-\kappa$. These are exactly the coefficient and exponent
+in $D_u z^{r'}$. This explains why rooted corners compute the
+transport of a monomial. We first compute the signed count
+and then ask which individual solutions it counts.
+
 \subsection{A count with independent parameters}
 We recall the chamber convention of \cite[\S3]{IV}. Here
 $T_1,T_2$ are ordinary formal variables, one per type. In the
@@ -46,14 +56,9 @@ a joining with determinant zero is allowed.
 For each critical leaf take a transverse homotopy with a single
 smooth zero of weight $1/2$, positive on $X$ and negative on
 $Y$. These signs give generator $-D_{u_i}/2$ in
-\eqref{eq:jump}. They can be realized in any small ball with
-trivial isotropy by the construction of
-\cite[Lem.~5.17]{GKT}. Explicitly, contract the old normalized
-branches to a common constant inside the ball by choosing a
-missed antipode at its center. On a smaller ball interpolate on
-half the weight as in \eqref{eq:section}, with all spatial
-coordinates in place of its last two blocks. This gives one
-zero of the required sign. More generally one may take any
+\eqref{eq:jump}. The local construction in
+\S\ref{sec:fivefaces} realizes them in any small ball with
+trivial isotropy. More generally one may take any
 finite transverse counts on the free smooth loci with these
 signed totals.
 
@@ -172,8 +177,13 @@ coefficients of integral arguments are integral. A negative
 exponent need never be interpreted as a number of markings.
 
 \subsection{A range with individual lifts}
-For some balanced inputs there is a further interpretation
-without interpolation. Use the weighted residue map of
+In the example just considered several histories had negative
+sign. To assign signed multiplicity one to each specializing
+solution, we now choose the input so that all the attachment
+determinants are positive. A second issue is the order of
+parallel attachments. It does not affect the coefficient,
+but we need the order given by the separated intersections
+to identify individual solutions. Use the weighted residue map of
 \cite[Thm.~3.1]{IV} on distinct nonzero finite marks, with
 $P,Q$ as in \eqref{eq:paired} but without affine normalization.
 Put $h=m_1-2m_2,\ k=2m_1-m_2$. The entries are
@@ -216,6 +226,7 @@ The generic degree of \eqref{eq:weighted} is
 \]
 \end{proposition}
 \begin{proof}
+\emph{A free leaf and the top scale.}
 We give the changes in the degeneration argument of
 \cite[Thm.~3.1]{IV}, which treats $m_1>0,\ m_2<-b-1$.
 Insert a free leaf at zero of direction $m+\kappa$ with no
@@ -244,6 +255,7 @@ attachment. Conversely the consecutive intersections determine
 all lengths uniquely. The orders $\eta_i$ specify the displaced
 ordinary lines $\det(u_i,P)=\eta_i$.
 
+\emph{Order of crossings.}
 To compare the displaced and central crossings we need to
 keep the backward path away from the origin even as its
 direction changes. Choose
@@ -275,6 +287,7 @@ so even unrestricted solutions have positive top order by
 $\det(u,r'+u)<0$. Acting first by the inverse singleton
 $X$ flow and then by the inverse $Y$ flow gives the degree.
 
+\emph{Signs over a prescribed lift.}
 It remains to specify the map on the individual lifts.
 Compute $\epsilon_i$ in the entire planar order, including
 the free leaf first and all later ordinary subtrees. Use these
@@ -319,8 +332,8 @@ coordinates $p,q-p$. The other possibility has
 $\gamma=\alpha=-R/2,\ \beta=5R/8$ and gives $16$ lifts in
 $p,q$. Indeed $\gamma=\beta\le\alpha$ is impossible.
 At the ordinary node there are five choices. At the balanced
-node there are eight, all positive. Hence $32-8=24$, and
-each of the $24$ specializing solutions receives signed
-multiplicity one. The equality of the raw number of histories
-and the full degree $40$ in this example plays no role.
+node there are eight, all positive. Hence $32-8=24$.
+Thus the $40$ histories distribute over the $24$ specializing
+solutions, with signed multiplicity one over each. The other
+$16$ solutions have a mark escaping to infinity.
 \end{example}
