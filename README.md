@@ -109,7 +109,7 @@ and the concluding calculation on page 75.
 
 ### Paper 4. Simultaneous residues of rational differentials and Hamiltonian wall-crossing
 
-[The second edition](fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf)
+[The third edition](fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf)
 counts configurations on a line with two prescribed lists of residues.
 The finite simple poles of each differential are the double zeros of the
 other. The same weighted trees govern collisions of poles and interchanges
