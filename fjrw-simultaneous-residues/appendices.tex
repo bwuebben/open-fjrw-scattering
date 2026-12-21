@@ -57,9 +57,12 @@ by its two vectors. The last column will give the root degrees.
  C&1&(-16,-10)&(5,-8)&3&4&1
 \end{array}
 \]
-Finally $6G_i$ is integral on every sheet, while $p_AG_0$ has
-denominator six. The bounded kinks include $p_A$ and all the
-kinks are lattice vectors before passage to these frames.
+Finally all the kinks are integral covectors in the original
+coordinates. Since $6G_i$ is integral on every sheet, multiplying
+the polarization by six makes every kink integral in the new
+frames. Conversely the bounded kinks include $p_A$. The first
+row of the table gives $p_AG_0=(-2,5)/6$, so no smaller positive
+multiple suffices.
 \end{proof}
 
 \subsection{Slab factors}
@@ -68,6 +71,10 @@ monic slab polynomial $f_p$ of degree $w=1,3,2$, respectively, with
 constant term one. These are slab data. A mirror map identifying
 their free coefficients with a family of curves is a separate issue.
 Write $N=dP$, $D=d/\gcd(d,e_p)$ and $b=e_p/\gcd(d,e_p)$.
+
+A rooted tree here records paths of successive returns from a
+fixed chart. Along each path we pull the required roots back
+through the preceding transitions.
 
 \begin{proposition}\label{prop:roots}
 In the chart of the table put $x_p=z^U$. After inverting $f_p(x_p)$
@@ -157,9 +164,10 @@ In the usual broken lines of \cite[Defs.~3.1--3.3]{GHS} an
 asymptotic monomial and the tangent vectors constrain the path.
 Here the exponents live
 in the lattice dual to the polygon lattice, and a Hamiltonian with
-exponent $q$ shifts by $q-(1,1)$. We specify a velocity
-rule and an entry facet. The count will be independent of the
-particular small slopes used in this rule.
+exponent $q$ shifts by $q-(1,1)$. To recover transport we prescribe the entry facet and choose
+velocities so that every path crosses the walls in the same
+sense. This leaves room to vary the velocities. The proof
+below explains why this variation leaves the sum unchanged.
 
 \begin{definition}
 Fix an initial exponent $m=(a,b)\in S\setminus\{0\}$. A broken
@@ -197,64 +205,57 @@ Summing over $K^j m$ computes the section of
 Theorem~\ref{thm:orbit-sums} there.
 \end{proposition}
 \begin{proof}
-Trace a line backwards. Its horizontal coordinate increases, and
-each of the specified wall forms increases strictly. Thus
-even the full supporting lines are crossed at most once each.
-In the quartic case, up to $s_1=3/2$, the height satisfies
+Trace a line backwards. Both the horizontal coordinate and
+every wall form increase strictly, so the path meets each
+supporting line at most once. In the quartic case, up to $s_1=3/2$, the height satisfies
 $|s_2|\le1/32+(3/2+1/32)/8<1/4$.
 The line meets $s_1+2s_2=1$ before $s_1=3/2$, avoiding all
 three cuts and punctures. There $s_1>1/2$ and all wall forms
 are positive. In the sextic case, up to $s_1=1$, one has
 $|s_2|\le 41/256<1/6$. The line meets $2s_1+3s_2=1$ before
 $s_1=1$, at $s_1>1/4$, also east of all walls and away from
-the cuts. This proves that backward continuation reaches the
-correct entry interval. For a fixed truncation and seed there are
-only finitely many possible sequences of supports and terms.
-Crossings are transverse, so a sequence determines at most one
-path backwards. Endpoints for which a segment goes through the
-joint may be discarded. In fact a path leaving the joint on a
-segment to the west meets no later support, so these exceptional
-endpoints lie on finitely many rays at each order.
+the cuts.
+These estimates hold through any number of bends since horizontal
+increments add. Thus every backward continuation reaches the
+prescribed entry interval.
 
-For the count, extend each supporting line across the joint
-formally, using the identity on any missing half. This bookkeeping
-is confined to the strip just considered. Induct on the number
-of negative wall forms, counting distinct supporting lines once.
-With none negative the only path is straight. For a specified
-final bidegree trace the prescribed segment backwards to its first
-line. The preceding side has one fewer negative form. At the
-crossing sum over all preceding terms giving that final term.
-By induction the input coefficients there equal those of
-transport to the preceding chamber. The induction applies at an
-entry point on a face by a one-sided limit, or by stopping an
-arbitrarily short distance before the crossing. The same backward
-bounds hold on every continued segment since the horizontal
-increments telescope. The sum is precisely the required coefficient
-of the crossing map acting on that input. Consistency at the joint
-makes the resulting chamber value independent of which face the
-backward segment chose. This proves the assertion degree by degree.
-The union of exceptional endpoint rays over all seeds and degrees
-is countable. For a fixed final exponent and bidegree only one seed
-can contribute, and the support at that bidegree is in a translate
-of $S$.
+For a fixed initial exponent and truncation there are finitely many
+sequences of supports and terms. By transversality each gives at
+most one path backwards from the endpoint. A segment leaving the
+joint to the west meets no further wall. Excluding endpoints on
+the finitely many possible final rays from the joint therefore
+suffices at this order.
+
+Within this strip complete each support to a line, assigning the
+identity to a missing half. Induct on the number of distinct lines
+whose wall forms are negative at the endpoint. If there are none,
+the path is straight. Otherwise the final bidegree determines the
+backward velocity and hence the first line met. On the preceding
+side one fewer form is negative. By induction the sum of terms
+arriving there agrees with transport to that chamber, taking the
+one-sided limit at the crossing. The sum over all terms that can
+produce the prescribed final term is therefore its coefficient
+after applying the crossing map. Consistency at the joint makes
+this value independent of the face by which we entered.
+
+Over all initial exponents and orders we have excluded only
+countably many rays. At a fixed final exponent and bidegree
+only one initial exponent can contribute, and the support at
+that bidegree lies in a translate of $S$.
 \end{proof}
 
-Every chamber in a sheet has points arbitrarily close to its joint,
-since all supports are radial and the cuts lie on outer half-edges.
-The count therefore specifies
-the values on $U$ by chamber continuation. Constant horizontal
-velocities give the same answer. This flexibility reflects the
-interpretation as transport from a chosen facet. The rule stops at the deleted cuts. Corollary~\ref{cor:theta-residues}
-interprets the resulting coefficients. An interpretation of each
-individual bend of this auxiliary path remains open.
+Each chamber reaches the joint since the cuts occupy only the
+outer half-edges. Chamber continuation thus determines the values
+on $U$ even if we use constant horizontal velocities. The rule
+stops at the deleted cuts. Corollary~\ref{cor:theta-residues}
+interprets the total coefficient. The meaning of an individual
+bend remains open.
 
 \section{A formal surface for the invariant algebra}\label{sec:cycle}
-We specialize the toric quotient construction of Hirzebruch
-\cite{Hirzebruch}, as described in \cite[\S7.1]{GHK}. We give
-the fan and the completion explicitly for $K=K_n$ and $n=10,20$ as in
-Section~\ref{sec:theta}, since different integral
-matrices with the same trace need not give the same cycle.
-In the lattice dual to the exponents take the rays
+We specialize Hirzebruch's toric quotient construction
+\cite{Hirzebruch}, as described in \cite[\S7.1]{GHK}, to the two
+matrices $K=K_n$, $n=10,20$. We specify the fan because the trace
+alone need not determine the cycle. In the lattice dual to the exponents take the rays
 \[
  n_j=(j+1-n,1)^t,\qquad 0\le j\le n-2,\qquad
  n_{j+n-2}=K^t n_j\quad (j\in\ZZ).
@@ -288,7 +289,8 @@ $(-2,1)^t+K^t(2-n,1)^t=4(-1,1)^t$. The toric self-intersection
 formula proves the list. The associated quadratic form on the
 cycle is $-\sum_j(c_j-c_{j+1})^2-2c_0^2$, hence negative definite.
 
-After completion, two charts of maximal cones with no common ray
+It remains to identify the functions on the quotient. After
+completion, two charts of maximal cones with no common ray
 are disjoint. A chart misses its nonidentity translates and only
 finitely many translates of another chart meet it. Gluing one
 period using these intersections therefore gives the quotient.

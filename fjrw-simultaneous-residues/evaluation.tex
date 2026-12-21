@@ -1,8 +1,11 @@
 \section{Transport as a count of weighted residues}\label{sec:evaluation}
 
-The degree computation extends to the action of the factors on a
-Laurent monomial. We distinguish a degree over $\CC$ from a count
-of the solutions specializing to one point in a degeneration.
+The ordered logarithm counts curves with two independent scalars.
+What does the action of a product of factors on a monomial count?
+For the input $xy^{-3}$ at bidegree $(1,1)$ the answer in one
+chamber will be $24$ out of a fiber of $49$. The distinction comes
+from keeping the origin of the affine coordinate fixed. We can then
+ask which marked points approach it.
 
 \subsection{Chambers in the evaluation plane}
 Draw the factors of \eqref{eq:flow} on the rays in directions
@@ -11,8 +14,8 @@ opposite rays in directions $X,Y$. We call a factor attached
 to a single label a singleton. The same contact $u$ specifies
 the coorientation of both halves. Crossing toward
 $\det(u,P)<0$ is positive and uses the indicated exponential.
-Call the chamber where both singleton determinants are negative
-east, and its opposite west. Going from east to west one uses
+We call the chamber where both $\det(X,P)$ and
+$\det(Y,P)$ are negative \emph{east}, and its opposite \emph{west}. Going from east to west one uses
 inverse factors. Crossing the negative rays in decreasing slope
 order gives the same operator as crossing the positive halves
 $X$ then $Y$, by \eqref{eq:flow}. This gives consistency around
@@ -37,6 +40,53 @@ Consider the map to $(\CC^*)^n$ given by the finite marked residues
 These come from $z^{-h}\omega_X$ and $z^k\omega_Y$. We impose
 no residue at zero or infinity.
 
+\subsection{A partial fiber and the transport formula}
+Take $(a,b)=(1,1)$ and $m=(1,-3)$. The map is
+\[
+                  (p,q)\longmapsto
+                 \big(p^{-7}(p-q)^2,q^5(p-q)^2\big).
+\]
+To reach $P_*=(-3,-2)$ from the east along the negative rays
+we cross the rays in directions $-Y$ and $-(2,2)$, with the
+ray in direction $-X$ still to come. Indeed the three
+determinants against $Y,(2,2),X$ are $4,2,-1$. To obtain both
+labels in the transport we must therefore use the inverse diagonal
+factor. By \eqref{eq:br} and the first mixed coefficient,
+\[
+                       B_{\mathfrak c}(m)=3\det(m,(2,2))=24.
+\]
+
+Prescribe target orders $R,4R$ for $R>0$, with general leading
+coefficients. These are $-R\det(X,P_*)$ and $R\det(Y,P_*)$.
+Write $\alpha,\beta,\gamma$ for the orders of $p,q,p-q$. Then
+\[
+                2\gamma-7\alpha=R,\qquad
+                2\gamma+5\beta=4R .
+\]
+If $\alpha>0$ then $\gamma>\alpha$, hence $\beta=\alpha$.
+If $\alpha\le0$ then $\gamma\le R/2$, so $\beta>0$ and
+$\gamma=\alpha$. This gives the following two leading systems,
+with the orders expressed in units of $R$.
+\[
+\begin{array}{cccclc}
+\toprule
+\alpha/R&\beta/R&\gamma/R&\text{coordinates}&
+       \text{exponent matrix}&\text{lifts}\\ \midrule
+1/4&1/4&11/8&p,q-p&
+       \quad\left(\begin{smallmatrix}-7&2\\5&2\end{smallmatrix}\right)&24\\[3pt]
+-1/5&22/25&-1/5&p,q&
+       \quad\left(\begin{smallmatrix}-5&0\\2&5\end{smallmatrix}\right)&25\\
+\bottomrule
+\end{array}
+\]
+As in Lemma~\ref{lem:degree} each solution of the leading unit
+equations lifts uniquely. The degree is $49$, but the coefficient
+counts precisely the first row, where both marks approach zero.
+
+For a general chamber we separate the orders slightly to distinguish
+individual labels. The opposite signs for the two lists below come
+from the inversion of the second evaluation in \eqref{eq:three}.
+
 \begin{theorem}\label{thm:weighted}
 Suppose $m_1>0$ and $m_2<-b-1$. The generic degree of
 \eqref{eq:weighted} is
@@ -60,6 +110,7 @@ combination of these counts at a finite grid of auxiliary exponents.
 \end{theorem}
 
 \begin{proof}
+\emph{The root scale.}
 Insert an extra mark of contact $m+\kappa$ at zero, with no
 evaluation there. Use \eqref{eq:eval} at the other leaves with
 $\operatorname{ord} C=RP_*$. Inverting the second list and
@@ -82,7 +133,10 @@ finite before varying $R$, so generic fixed offsets $\eta_i$
 suffice for all sufficiently large $R$. Normalize each vertex
 along the path from the unevaluated leaf to have that child first.
 
-Contract all ordinary subtrees in the determinant calculation.
+\smallskip
+\noindent\emph{Multiplicity along the distinguished path.}
+The path from the new leaf to the root separates the tree into
+ordinary subtrees, attached one at a time. Contract all ordinary subtrees in the determinant calculation.
 Each contributes its own product of determinants, including that
 at its top vertex. When an ordinary subtree of contact $u$ joins
 the path with current contact $r+\kappa$, the new contact is
@@ -94,7 +148,9 @@ $\det(r,u)>0$. Each admissible valuation solution therefore lifts
 to the product of the ordinary weights and these positive factors,
 by the same unit calculation as in Lemma~\ref{lem:degree}.
 
-We check which trees occur. Displace the ordinary lines by
+\smallskip
+\noindent\emph{Recovering the path from its endpoint.}
+Displace the ordinary lines by
 $\det(u_i,P)=\eta_i$ and perform the sweep of
 Theorem~\ref{thm:reorder}. Each labelled ordinary subtree has a
 support, namely its output ray or, for a single leaf, its entire
@@ -112,9 +168,16 @@ all positive lengths by successive intersections. Conversely an
 admissible tree with $\ell_*>0$ gives these intersections, and
 each ordinary subtree is present by the sweep.
 
-Compare this path to the central arrangement, obtained by
-setting all line offsets to zero. Each direction has positive first and negative second
-coordinate. Consequently every function $\det(u,P)$ for an ordinary
+\smallskip
+\noindent\emph{Why bends preserve the order of crossings.}
+The preceding construction used displaced lines. Transport uses
+the central arrangement, in which all offsets are zero. A bend
+changes the velocity, so we must check that a path cannot pass
+between two crossings and encounter their supports in the opposite
+order.
+
+Each backward direction $r'+\kappa$ has positive first and negative
+second coordinate, since $m_1>0$ and $m_2+b+1<0$. Consequently every function $\det(u,P)$ for an ordinary
 contact decreases strictly along a backward path. The first
 backward segment has fixed direction $m+(a,b)+\kappa$.
 Extend missing halves temporarily by the identity. Choose $P_*$
@@ -142,6 +205,8 @@ Here we divide each line equation by $u_1$ before comparing
 offsets. Equal offsets in the same direction force overlapping label sets,
 so at most one such subtree can be chosen.
 
+\smallskip
+\noindent\emph{Comparison with transport.}
 Read this fixed list in reverse to act on the monomial. Every
 history selecting all labels exactly once corresponds to a unique
 backward construction, since the final exponent and the shifts
@@ -151,6 +216,8 @@ $d\det(r,u)$ after removing the powers of two. This is the
 multiplicity just obtained from the determinant. Polarizing as in
 \eqref{eq:degree} gives the factorials and proves the chamber count.
 
+\smallskip
+\noindent\emph{The entire fiber in the west.}
 If $P_*$ is western, every solution satisfies the root condition.
 Indeed $\det(u,P_*)>0$ for every ordinary subtree, since the slopes are
 between those of $X,Y$ by Theorem~\ref{thm:residue}.
@@ -163,7 +230,9 @@ The full generic fiber is counted there. Crossing the two original
 halves in order $X,Y$ gives \eqref{eq:west} by repeated
 differentiation.
 
-Finally the coefficient has total degree at most $n$ as a polynomial
+\smallskip
+\noindent\emph{Arbitrary input exponents.}
+For a fixed chamber and bidegree, the coefficient has total degree at most $n$ as a polynomial
 in $m_1,m_2$. Each derivation contributes an affine factor and
 uses at least one label. Use a rectangular grid of $n+1$ consecutive
 integers in each coordinate satisfying the inequalities. Newton
@@ -172,27 +241,7 @@ and binomial coefficients at integers, including negative integers.
 This proves the last assertion.
 \end{proof}
 
-\subsection{A partial fiber}
-At $(a,b)=(1,1)$, $m=(1,-3)$, the map has coordinates
-$p^{-7}(p-q)^2,q^5(p-q)^2$ and degree $49$.
-Take $P_*=(-3,-2)$ and target orders $R,4R$. In this example
-no perturbation of the two orders is necessary. Write
-$\alpha,\beta,\gamma$ for the orders of $p,q,p-q$. Then
-\[
-                 2\gamma-7\alpha=R,\qquad
-                 2\gamma+5\beta=4R .
-\]
-When both marks tend to zero we have $\gamma>\alpha$, hence
-$\alpha=\beta=R/4$ and $\gamma=11R/8$. In the coordinates
-$p,q-p$ the leading matrix has determinant of absolute value
-$24$. The other possibility is $\gamma=\alpha=-R/5$,
-$\beta=22R/25$, with determinant of absolute value $25$ in
-$p,q$. The case $\gamma=\beta<\alpha$ is excluded by the equations.
-All leading solutions lift. Thus precisely $24$ of the $49$
-solutions contribute. The path has crossed the $Y$ and diagonal
-rays. The same coefficient is $3\det(m,(2,2))=24$ from the
-diagonal alone.
 
-For a general input monomial the interpolation is signed.
-The proof of the unrestricted degree formula uses the western
-chamber and the indicated range of inputs.
+The distinction between an actual count and interpolation will
+matter for the orbit sums of \S\ref{sec:theta}. There every nonzero
+input in the chosen cone lies outside the counting range.

@@ -1,6 +1,6 @@
 \section{Simultaneous residues and the ordered factors}\label{sec:res}
 
-\subsection{The two maps}
+\subsection{The residue map and the ordered product}
 Let $a,b\ge1$, $n=a+b$. On a smooth rational curve mark $\infty$,
 the $a$ points $p_i$ and the $b$ points $q_j$, all distinct and labelled.
 In an affine coordinate write
@@ -40,19 +40,7 @@ a lift by a multiple of $F$ leaves the residue unchanged.
 Taking both values from $G$ gives $G(p_i)^2/dF(p_i)$.
 Exchanging $F,G$ gives the other list.
 
-For example, on the double of a smooth graded spin disk for
-$x^r+y^s$, $r,s\ge3$, take interior twists $(1,0),(0,1)$
-at the two sets of points. The coarse spin maps
-$S_1^r\to K$ and $S_2^s\to K$ have precisely these respective
-zero divisors in the chosen open half of the double
-\cite[Prop.~1.6, (1.11)]{GKT}. Choose a boundary point
-as infinity. On the projective line either interior divisor
-$D$ determines a differential up to scale by the divisor
-$D-(\deg D+2)[\infty]$. These two lines give the above
-pairings after forgetting the conjugate and boundary data.
-This observation concerns only the projective residue lists.
-
-On a second torus with coordinates $x,y$ put $\kappa=(1,1)$ and
+On the torus with coordinates $x,y$ put $\kappa=(1,1)$ and
 $z^m=x^{m_1}y^{m_2}$ when writing characters. For $u\in\ZZ_{>0}^2$
 use the Hamiltonian derivation for $x^{u_1}y^{u_2}$ with area form
 $dx\wedge dy$. Thus
@@ -67,7 +55,7 @@ Set $X=(2,1)$, $Y=(1,2)$ in this section. Factor
     \exp\left(-\sum_{\frac{b+1}{a+1}=\lambda}
          c_{ab}T_1^aT_2^bD_{(a+1,b+1)}\right)
 \end{equation}
-with $a,b\ge0$, $a+b>0$. The rightmost factor acts first.
+with $a,b\ge0$, $a+b>0$. These operators act on functions, the rightmost first.
 Each truncation contains only finitely many slopes. The factors
 are unique by successive total degree, since the error at the next
 degree is central in that truncation and splits into ray components.
@@ -91,7 +79,13 @@ applies to $\omega_Y$. The converse will follow from a computation
 of the degree.
 
 \subsection{An evaluation with arbitrary positive contacts}
-Take $n\ge2$ labelled points $z_i$ in the affine line and integral
+After inversion of the second list, the entries in
+\eqref{eq:resmap} are, up to scale, evaluations
+of characters on a single parametrized curve. We allow arbitrary
+positive contacts so that the contact of a cluster can itself be
+used as an input.
+
+Take $n\ge2$ distinct labelled points $z_i$ in the affine line and integral
 vectors $u_i$ with both coordinates positive. For a nonempty set $I$ put
 \[
  U_I=\kappa+\sum_{i\in I}(u_i-\kappa),\qquad U=U_{\{1,\ldots,n\}}.
@@ -110,7 +104,12 @@ $M_{0,n+1}\times(\CC^*)^2$. Denote the generic degree to $(\CC^*)^n$
 by $N(u_1,\ldots,u_n)$, again zero for a nondominant map.
 By convention $N(u)=1$ for one input.
 
-There is a rational curve underlying \eqref{eq:eval}. Put
+To recover the curve from the desired orders, first give the
+$i$th mark the exponent $u_i-\kappa$. At infinity the missing
+growth is then $\kappa$, independently of the number of marks.
+The reciprocal of the logarithmic derivative of a polynomial
+with these simple roots vanishes to first order at each root and has a simple
+pole at infinity. This gives both corrections at once. Put
 $H(z)=\prod_i(z-z_i)$ and use the parametrization
 \begin{equation}\label{eq:polar}
  f(z)=C\left(\frac{H(z)}{H'(z)}\right)^\kappa
@@ -138,18 +137,18 @@ degree three. Thus
 \begin{equation}\label{eq:three}
                   N(X^a,Y^b)=3d_{a,b},
 \end{equation}
-where the powers denote repetitions. The factor three is essential
-already at $(1,1)$, where the marked curve is unique.
+where the powers denote repetitions. Already at $(1,1)$ the marked curve is unique but the evaluation
+has degree three.
 
 \subsection{Computation of the degree}
-We give a direct degeneration proof. It is a special case of the
-degree calculation for monomial projections in tropical elimination
-\cite[Thm.~1.1]{ST}, with the local multiplicities made explicit.
+This degeneration argument makes the multiplicities in tropical
+elimination for monomial projections \cite[Thm.~1.1]{ST} explicit.
 
 Choose generic rational numbers $h_i$. Draw the lines
 $\det(u_i,P)=h_i$ in a real plane. For a rooted binary tree on the
 labels, intersect the two child lines at each vertex $v$, writing
 $P_v$ for their intersection. Require nonparallel directions at each sibling pair.
+
 The output line passes through $P_v$ in direction $U_{I_v}$, where
 $I_v$ is the set of descendant leaves. Declare the tree admissible
 if at every internal nonroot vertex
@@ -158,6 +157,61 @@ if at every internal nonroot vertex
 \end{equation}
 Children are unordered. Define the weight as the product of
 $|\det(U_I,U_J)|$ over sibling sets $I,J$ at all vertices.
+
+\subsubsection*{The tree of three marks}
+Write $X_1,X_2$ for the two copies of $X$ at $0,1$ in the
+introduction, and put $Y$ at $q$. Fix the evaluations over
+Puiseux series in $t$ by
+\[
+  \left(-\frac{C_2^2}{C_1}q^2,\quad
+         \frac{C_2^2}{C_1}(1-q)^2,\quad
+         \frac{C_2}{C_1^2q^2(1-q)^2}\right)=(-t^2,1,1).
+\]
+The ratio gives the two values of $q$ found above. In each case
+$\ell=\operatorname{ord}q=1$ and $\operatorname{ord}(1-q)=0$.
+For $R=(\operatorname{ord}C_1,\operatorname{ord}C_2)$ the order
+equations are
+\[
+ \begin{pmatrix}-1&2&2\\-1&2&0\\-2&1&-2\end{pmatrix}
+ \begin{pmatrix}R_1\\R_2\\\ell\end{pmatrix}
+   =\begin{pmatrix}2\\0\\0\end{pmatrix}.
+\]
+The middle row puts $R$ on the line of $X_2$. The other two
+put $V=R+\ell(2,2)$ on the lines of $X_1$ and $Y$, since
+$\det(X,(2,2))=2$ and $\det(Y,(2,2))=-2$. In particular
+\[
+          R=(-4/3,-2/3),\qquad V=(2/3,4/3).
+\]
+The pair $X_2,Y$ meets at $O=(0,0)$.
+Its output line meets $X_1$ at $(2,2)$, which would give
+$\ell=-1$ in \eqref{eq:length}. Thus only the first tree occurs
+(Figure~\ref{fig:sweep}). Its weight $3\cdot2$ is the absolute
+determinant of the displayed matrix. The lemma below counts all lifts in this way.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1.92cm,y=1.02cm,>=Latex,font=\small]
+\coordinate (V) at (0.66667,1.33333);
+\coordinate (O) at (0,0);
+\coordinate (R) at (-1.33333,-0.66667);
+\draw (-2.55,-.275)--(2.45,2.225) node[right] {$X_1$};
+\draw (-2.55,-1.275)--(2.45,1.225) node[right] {$X_2$};
+\draw (-.95,-1.9)--(1.35,2.7) node[above] {$Y$};
+\draw[densely dashed,thick,->] (O)--(-1.87,-1.87);
+\draw[line width=1.4pt,->] (V)--(R);
+\draw[line width=1.4pt,->] (R)--(-2.55,-1.4778);
+\draw[->] (2.48,-.87)--(.68,-.87) node[midway,above] {sweep};
+\fill (V) circle(1.9pt) node[above left=4pt] {$V$};
+\fill (O) circle(1.9pt) node[below right=2pt] {$O$};
+\fill (R) circle(1.9pt) node[below=4pt] {$R$};
+\node[above left=1pt] at (-.42,.247) {$3$};
+\node[above=9pt] at (-2.14,-1.205) {$6$};
+\end{tikzpicture}
+\caption{The ray of weight $3$ from $V$ meets $X_2$ at $R$, giving
+weight $6$. The dashed ray misses $X_1$. In \eqref{eq:length}
+measure length from $R$ to $V$.}
+\label{fig:sweep}
+\end{figure}
 
 \begin{lemma}\label{lem:degree}
 For generic $h_i$ the sum of the weights of admissible trees is
@@ -174,6 +228,8 @@ fiber there. For a dominant generically finite map we take the
 open where it is finite \'etale, and otherwise an open missing
 the image.
 
+\smallskip
+\noindent\emph{The order equations.}
 In any solution normalize the finite marks by translation and
 scaling so that their minimum pairwise difference order is zero.
 Group them by common reduction, and repeat within every nonsingleton
@@ -190,7 +246,10 @@ Indeed each pairwise difference picks up precisely the scales
 common to its two leaves. The contribution at $v$ uses
 $\sum_{j\in I_v\setminus\{i\}}(u_j-\kappa)=U_{I_v}-u_i$.
 
-There are at most $n-2$ nonroot internal vertices, with equality
+\smallskip
+\noindent\emph{Contraction of siblings.}
+Besides the two coordinates of $p$, the only unknowns in
+\eqref{eq:treeorders} are the lengths. There are at most $n-2$ nonroot internal vertices, with equality
 only for a binary tree. Since there are finitely many trees,
 generic $h$ excludes all nonbinary trees and all singular matrices
 in \eqref{eq:treeorders}. The matrix for a binary tree has first
@@ -209,6 +268,10 @@ with a parallel pair. Setting $P_{\rm root}=p$ and propagating
 \eqref{eq:length} identifies the solutions of \eqref{eq:treeorders}
 with the admissible intersections.
 
+\smallskip
+\noindent\emph{Lifting the units.}
+It remains to explain why a determinant obtained by taking orders
+also gives the number of solutions of the original equations.
 For each remaining tree order the children by increasing slope.
 Normalize the leftmost leaves of the two root children to zero
 and one. Recursively use the leftmost leaf of a cluster as center
@@ -242,12 +305,17 @@ $U_2/U_1$ is
 \]
 \end{theorem}
 \begin{proof}
-Two adjacent factors on $I,J$ with inputs $u,v$ and
+We first compute one interchange. Two adjacent factors on $I,J$ with inputs $u,v$ and
 $\det(u,v)>0$ can be interchanged. If the labels are disjoint,
 insert between the interchanged factors a new factor on $I\cup J$
 of weight $d_I d_J\det(u,v)$. This is the exact interchange
-identity by \eqref{eq:br}, since every further commutator repeats
-a label. Overlapping factors commute. Each pair of existing
+identity. Indeed for $A=-s_I d_I D_u$ and $B=-s_J d_J D_v$,
+\[
+ e^A e^B=e^B e^{[A,B]}e^A,\qquad
+ [A,B]=-s_{I\cup J}d_Id_J\det(u,v)D_{u+v-\kappa}
+\]
+by \eqref{eq:br}, since every further commutator repeats a label.
+Overlapping factors commute. Each pair of existing
 factors interchanges at most once. Induction on the number of
 labels bounds the number of factors created, since each new one
 comes from a pair of smaller ones.
@@ -274,8 +342,11 @@ to two new factors. Coincident factors on overlapping labels may
 remain side by side. Thus each disjoint crossing pair contributes
 once. Positivity of the first coordinate of every $U_I$ makes the
 condition for the child rays to be present exactly \eqref{eq:length}.
-The final product is sorted and its full weight is the sum of
-Lemma~\ref{lem:degree}.
+Reading a factor backwards through its two parents recovers its
+tree. Conversely the crossings of an admissible tree occur after
+the creation of both inputs at every vertex. This accounts for
+each tree once. The final product is sorted and its full weight
+is the sum of Lemma~\ref{lem:degree}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:residue}]
@@ -284,7 +355,8 @@ The factorials arise by taking the coefficient on the full label set,
 and each initial label contributes a factor $1/2$.
 Theorem~\ref{thm:reorder} and \eqref{eq:three} give \eqref{eq:degree}.
 
-For positivity it suffices to produce one full factor under any
+To prove the converse to the obstruction at infinity, we can
+now dispense with the choice of the $h_i$. For positivity it suffices to produce one full factor under any
 sorting schedule, since all weights are positive and the ordered
 logarithms are unique. Start with $(1,1)$. If $a\ge b$, reserve the
 leftmost $X$ and first sort the other labels. The pair $(a-1,b)$

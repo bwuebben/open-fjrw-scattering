@@ -1,10 +1,10 @@
 \subsection{Residue counts for the reduced coefficients}\label{sec:reduced}
 
-We now use a different family of differentials to treat all
-reductions. The count will be signed, with independent residue
-conditions at the vertices of a tree. In the first range where
-reduction changes a coefficient we shall also give a formula
-using a single differential with a double pole.
+Reduction involves products of rising factorials attached to
+vertices of a tree. We first realize each such factorial, with
+its denominator cleared, as the degree of a residue map. The
+resulting count for the whole coefficient is signed. The choices
+of differential at different vertices are independent.
 
 For integers $t,M\ge1$ choose $\ell$ labelled nonzero points
 $z_i$ with distinct $t$-th powers in a fixed affine coordinate.
@@ -55,6 +55,7 @@ the leading scalar to be one then counts $M$ choices of coordinate
 since its scaling weight is $-M$. The elementary argument above
 also covers the nonprimitive cases needed below.
 
+\subsubsection*{From vertex weights to residues}
 Return to the enlarged open theory of Proposition~\ref{prop:single}
 and allow $d_i\ge0$, including primary insertions. For a nonempty
 label set $B$ write $a_B,b_B$ for its twist sums and $\rho_B,\sigma_B$
@@ -109,8 +110,12 @@ simultaneously under \eqref{eq:normC}, as do the leaf factors.
 \end{proof}
 
 \subsection{The first reduction and a double pole}
-There is a shorter description for positive descendents through
-the first multiple of $r$. Set $B_i=b_i+s(d_i-1)$, and for a
+For positive descendents the first reduction admits a shorter
+description. We use the second-coordinate normalization of
+\cite[Prop.~9.3]{III}. Here the threshold is on the twist sum
+$a_J=\sum_{i\in J}a_i$. In Proposition~\ref{prop:single} the
+descendent shifts were included in the first exponent $A$.
+Here they enter the second exponent instead. Set $B_i=b_i+s(d_i-1)$, and for a
 nonempty set $S$ put $B_S=\sum_{i\in S}B_i$ and
 $L_S=s+B_S+|S|-1$. Write $G_S$ for the number of isomorphism
 classes of rational differentials with one zero of order $L_S$,
@@ -166,6 +171,7 @@ $\mathcal A_J=C_J/4$, since $r=s=4$ and $n=4$.
 Thus $C_J=4\cdot42=168$. In the fixed coordinate of
 \eqref{eq:single} the same factor four is the number of
 normalizations of a differential with a double pole. The
-unreduced answer is $4\cdot7!/4!=840$. The comparison so far counts two separate fibers.
-We now specify which simple-pole solutions give the
-double-pole ones.
+unreduced answer is $4\cdot7!/4!=840$. These computations prescribe general residues separately on two
+strata. They give no correspondence between individual solutions.
+For such a correspondence we must decide how the residues vary
+when two simple poles come together.

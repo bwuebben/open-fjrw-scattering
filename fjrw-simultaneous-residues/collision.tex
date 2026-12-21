@@ -1,4 +1,11 @@
-\subsection{Specialization and monodromy}\label{sec:collision}
+\subsection{Which sheets reach the double-pole stratum?}\label{sec:collision}
+In the quartic example, which $168$ of the $840$ affine solutions
+survive as solutions with a double pole? If two simple poles
+merge to form a double pole, their individual residues diverge.
+Their sum, however, has a finite limit. This suggests the
+one-parameter family below. We treat the problem for a single
+differential independently of its application to the open theory.
+
 Take $s\ge2$ and $B_h\ge0$ integral, $1\le h\le n$. Write
 $m=s+\sum_h B_h$ and $L=m+n-1$. Retain the affine
 coordinate of \eqref{eq:single}, writing the positions as
@@ -47,7 +54,7 @@ For $n=2$ the remaining sheets form $m$ cycles of length $s$.
 \end{theorem}
 
 \begin{proof}
-\emph{Finite branches.}
+\emph{The two degrees.}
 For the simple and double problems there are respectively
 $n+1$ and $n$ labelled poles including infinity. The pole at
 infinity has order $m+1$, and there is one zero of order
@@ -62,6 +69,11 @@ for $N'=N|_{x_j=x_i}$. Thus setting the product equal to one gives $s$
 simple choices, all distinct since a labelled finite pole is
 nonzero. This accounts for the affine degrees.
 
+\smallskip
+\noindent\emph{The branches with a finite collision.}
+The two degrees tell us how many branches to look for near the
+diagonal. To see that each merged solution accounts for precisely
+one of them we need a coordinate transverse to that diagonal.
 Write $x=x_i$, $\delta=x_i-x_j$ and
 $H(z)=z^L/\prod_{h\ne i,j}(z-x_h)$. The two target coordinates
 $1/R_i$ and $R_i+R_j$ are
@@ -80,8 +92,12 @@ This proves the first assertion and identifies the functions
 on the special fiber. In particular it is the sum of the two
 residues that extends across the collision.
 
-\emph{Escaping branches.}
-Write $w_h=1/x_h$ and $P(w)=\prod_h(w-w_h)$. By
+\smallskip
+\noindent\emph{The missing sheets.}
+It suffices to construct $G-G'=mG'$ additional branches modulo
+dilation and to calculate their monodromy. Once this number has
+been reached, the degree rules out any further asymptotic behavior.
+To study poles going to infinity, write $w_h=1/x_h$ and $P(w)=\prod_h(w-w_h)$. By
 \eqref{eq:oneform} the simple residues are
 \begin{equation}\label{eq:inverse}
  R_h=(-1)^{n-1}
@@ -107,8 +123,14 @@ column scalings. Thus all solutions are simple and their
 number is the product of the degrees by B\'ezout. For one
 entry the empty system on $\PP^0$ has one solution.
 
-Suppose first $n\ge3$. Fix one of the remaining $w_h$ to one
-and write
+\smallskip
+\noindent\emph{The escape scale.}
+Suppose first $n\ge3$. Fix one of the remaining $w_h$ to one.
+If $w_i,w_j$ have a common small scale $t$, the divergent
+residues contribute terms of order $t^k/\eta$ to the moment of
+degree $k$. To let the first moment impose cancellation between
+these two terms and the next balance the other marks, take
+$t^{m+2}/\eta=1$. Accordingly, write
 \[
            \eta=t^{m+2},\qquad w_i=t u,\qquad w_j=t v .
 \]
@@ -129,10 +151,18 @@ $(m+1)$st root of unity and
           (1-\zeta)u^{m+2}=-\sum_{h\ne i,j}R_h w_h^{m+2}.
 \]
 There are $m(m+2)$ choices above each solution of the last
-block. All lift uniquely in $t$ by the invertible block
-Jacobian. These are $mG'$ projective solutions distinct from
-the $G'$ finite collisions, accounting for $G$ in total.
+block. The two rows of derivatives with respect to $u,v$ are,
+up to nonzero scalars, $(u^m,-v^m)$ and $(u^{m+1},-v^{m+1})$.
+They are independent since $u,v$ are distinct and nonzero.
+Together with the invertible last block this gives unique lifts
+in $t$. They are distinct from the finite collisions, and their
+number is exactly
+\[
+          m(m+2)\prod_{k=m+3}^{m+n-1}k=mG'=G-G'.
+\]
 
+\smallskip
+\noindent\emph{The effect of restoring the coordinate.}
 A turn of $\eta$ permutes these projective solutions in
 cycles of length $m+2$ since the leading term of $w_i$ is
 nonzero of order one in $t$. For a fixed remaining label,
@@ -151,14 +181,29 @@ is finite and nonzero, so $\lambda^s$ has a simple pole
 in $\eta$. This proves the remaining assertion.
 \end{proof}
 
-For the four quartic labels of Corollary~\ref{cor:double},
-$m=s=4$ and $d=2$. There are $G=210$ solutions up to dilation,
-of which $G'=42$ have a simple collision. The other $168$
-give $28$ cycles of length six. Each cycle lifts to two cycles
-of length twelve. Thus the affine degree decomposes as
-$840=168+56\cdot12$. The division by five in the open
-coefficient counts exactly the solutions with finite collision
-along \eqref{eq:arc}. The two individual residues diverge.
+For the four quartic labels of Corollary~\ref{cor:double} one has
+$m=s=4$ and $d=2$. A cycle of length six modulo dilation lifts to
+two cycles of length twelve, since a turn of $t$ changes the sign
+of the affine scale. The two counts are
+\[
+\begin{array}{lrrr}
+\toprule
+ &\text{total}&\text{simple collisions}&\text{escaping sheets}\\ \midrule
+\text{modulo dilation}&210&42&28\cdot6=168\\
+\text{fixed coordinate}&840&168&56\cdot12=672\\
+\bottomrule
+\end{array}
+\]
+The $168$ in the reduced coefficient is the middle entry of the
+second row. These are precisely the affine solutions for which the
+two poles coalesce at a finite nonzero point with all other marks
+remaining distinct and away from that point and zero.
+
+\subsubsection*{Several disjoint pairs}
+For several pairs the question about finite collisions makes
+sense over the entire parameter germ, including its coordinate
+faces. The nonresonance condition on the punctured fibers requires
+some care.
 
 \begin{corollary}\label{cor:several}
 Choose $k$ disjoint pairs with $2k\le n$. For each pair

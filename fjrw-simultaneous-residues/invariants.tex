@@ -1,4 +1,18 @@
-\section{Invariant Laurent series}\label{sec:invariants}
+\section{When do invariant Laurent series admit products?}\label{sec:invariants}
+
+Return to the partial fiber of \S\ref{sec:evaluation}. Its $24$
+solutions compute a coefficient of the transport of one monomial
+in one chamber. To use this calculation on a surface we must take
+account of loops. Suppose, for example, that a circuit acts by
+$z^m\mapsto z^{Pm}$ and that $m$ has infinite orbit. The sum
+\[
+                         \sum_{j\in\ZZ} z^{P^jm}
+\]
+is invariant under this circuit. Does its square have a well-defined
+constant coefficient? What about higher powers, or invariance under
+a second circuit? These questions concern only the exponent lattice.
+We answer them before introducing the two surfaces on which we will
+compute transport.
 
 Let $M=\ZZ^2$ and write $z^m$ for its character of exponent $m$.
 A formal Laurent series here is a function $M\to\CC$ displayed as
@@ -21,11 +35,12 @@ subgroup if and only if $\Gamma$ preserves the unordered pair
 of eigenlines.
 \end{theorem}
 
-The obstruction uses the sign of the trace. A positive hyperbolic
-matrix admits convergent orbit sums in a cone. For a negative
-hyperbolic matrix the characteristic polynomial itself supplies
-infinitely many contributions to the constant coefficient of a
-single power.
+For positive hyperbolic monodromy an orbit in a pointed invariant
+cone gives a series with locally finite powers. There are two
+steps in the converse. A negative hyperbolic matrix forces
+infinitely many contributions to a single coefficient. Moving an
+eigenline pair produces just such a matrix in the group generated
+by two suitably chosen elements.
 
 \begin{lemma}\label{lem:negative}
 A subgroup of $\mathrm{SL}_2(\ZZ)$ containing a matrix $G$
@@ -38,6 +53,10 @@ $m+bGm+G^2m=0$ by Cayley--Hamilton. Replacing $m$ by $G^jm$
 gives infinitely many distinct tuples in degree $b+2$, since
 the eigenvalues have absolute values different from one.
 \end{proof}
+
+We will apply the next lemma to $P^2$ and a conjugate of $P^2$.
+Passing to powers in its statement allows for loops that close
+only after several turns on a cover.
 
 \begin{lemma}\label{lem:commutator}
 Let $P,Q\in\mathrm{SL}_2(\ZZ)$ have the same trace $a>2$
@@ -100,6 +119,7 @@ fixed exponent, hence the orbit sum has locally finite powers.
 This proves both assertions.
 \end{proof}
 
+\subsubsection*{The first nonscalar term}
 At finite deformation order we also consider series in parameters
 $T_1,T_2$ with coefficients in Laurent series. A flat section
 means a choice of chamber values related by the specified crossing

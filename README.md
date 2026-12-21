@@ -57,29 +57,30 @@ suffices at every central charge.
 
 Theorem 1.2 proves simple transitivity on symmetric systems of values
 after adjoining the reciprocal rescalings from critical disks with two
-boundary marks. This is the result cited as Proposition 1.4 of the
-[previous edition](https://doi.org/10.5281/zenodo.25385811) in Paper 2.
+boundary marks. This result appeared as Proposition 1.4 in the
+[previous edition](https://doi.org/10.5281/zenodo.25385811).
 Section 5 gives the primary potentials for types A, D₄, E₆ and E₈.
 
 ### Paper 2: Slope-ordered factorization of wall-crossing
 
-[`slope-ordered-factorization/slope-ordered-factorization.pdf`](slope-ordered-factorization/slope-ordered-factorization.pdf)
-proves that the wall term of each critical graph lies on the ray spanned by its
-numbers of boundary marked points, and that the transformation between the
-two extremal systems of invariants factors uniquely into automorphisms
-supported on these rays, ordered by slope. Theorem 8.1 realizes the factors on disjoint
-intervals of one homotopy, smooth on each graph with fixed descendents.
-The construction permits arbitrary compatible symmetric endpoints and any
-fixed order on the rays.
+[The fourth edition](slope-ordered-factorization/slope-ordered-factorization.pdf)
+asks whether a change of boundary conditions can be made one ray at a
+time. Theorem 1.1 realizes any prescribed order of the rays for compatible
+symmetric realizable endpoints. A single homotopy gives each ray its own
+interval. On each graph with fixed descendent degrees it is smooth and
+varies on only finitely many intervals.
 
-Above central charge one, the first primary degree admitting two critical
-graphs is exactly where a single normal-form homotopy ceases to suffice in
-slope order. With arbitrary subset times, a choice of twists at that degree
-forces a two-ray jump except for (3,7) and (4,5), up to exchange. On sufficiently many labels of
-maximal twist, every ordering forces a two-ray jump on some subset of that
-degree (Theorem 7.1). For the quintic, the labelled invariant 1/5 gives the symmetric initial coefficient
-1/30 after division by 3!. The closed correlators are checked against the
-open topological recursion with Sage and admcycles.
+Requiring a single critical time per subset of interior labels changes
+the answer. For the two extremal systems above central charge one, the
+first primary degree admitting two critical types is the first obstruction
+in increasing slope order (Theorem 1.2). For the quintic, five maximal
+twists already show the obstruction (Example 2.3). On sufficiently many
+labels of maximal twist, every order of distinct subset times forces a jump on
+two rays in that degree (Theorem 7.1).
+
+The homotopy theorem was Theorem 8.1 in the
+[third edition](https://doi.org/10.5281/zenodo.25398556). Its proof is now
+in Section 4. Appendices A and B treat transport and periods.
 
 ### Paper 3: Relative periods and annular scattering in quartic open FJRW theory
 
@@ -108,12 +109,14 @@ and the concluding calculation on page 75.
 
 ### Paper 4. Simultaneous residues of rational differentials and Hamiltonian wall-crossing
 
-[The simultaneous residue problem](fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf)
-asks for two differentials whose finite simple poles are each other's double
-zeros. The generic degree of the two projective residue lists determines
-the logarithms in the ordered product of two elementary Hamiltonian flows.
-The paper also computes the monodromy of a collision of poles and interprets
-chamber transport by counting solutions with prescribed limiting behavior.
+[The second edition](fjrw-simultaneous-residues/fjrw-simultaneous-residues.pdf)
+counts configurations on a line with two prescribed lists of residues.
+The finite simple poles of each differential are the double zeros of the
+other. The same weighted trees govern collisions of poles and interchanges
+of Hamiltonian factors. Figure 1 explains the multiplicity for three
+marked points. A separate collision calculation follows the individual
+solutions as two residues diverge with fixed sum. In the quartic example,
+168 of 840 affine solutions extend to a double pole (Theorem 4.6).
 
 ### Paper 5. Witten bundles, residue equations and wall-crossing on graded spin disks
 
@@ -187,7 +190,7 @@ python3 -m venv .venv
 for f in src/*.py; do .venv/bin/python "$f"; done
 ```
 
-For the calculation in Paper 2, Lemma 7.4, the following command also
+For the calculation in Paper 2, Lemma 7.3, the following command also
 derives the input coefficients and repeats the computation over the
 rationals, comparing the integrals with integer shuffle counts.
 
@@ -253,19 +256,19 @@ Statement numbers refer to the PDFs in this repository.
 | Programs | Statements checked |
 |---|---|
 | `check_simple_primary.py` | Paper 1, Propositions 8.1 and 8.2, including all 49 nonlinear terms for E₈ |
-| `check_first_ordered_obstruction.py`, `check_unordered_obstruction.py` | Paper 2, Theorems 6.23 and 6.25, including the two cancellations and the mixed twists for (3,10) |
-| `check_homogeneous_orders.py`, `check_simultaneous_orders.py` | Paper 2, Theorem 7.1, Proposition 7.2 and Lemma 7.4, including orders on 11, 23 and 11 labels |
+| `check_first_ordered_obstruction.py`, `check_unordered_obstruction.py` | Paper 2, Theorems 5.6 and 6.2, including the two cancellations and the mixed twists for (3,10) |
+| `check_homogeneous_orders.py`, `check_simultaneous_orders.py` | Paper 2, Theorem 7.1, Proposition 7.4 and Lemma 7.3, including orders on 11, 23 and 11 labels |
 | `census.py` | Paper 1: the ADE list, Theorem 1.2, Table 1, Propositions 1.3, 6.2 and 7.1, Lemma 6.1 |
 | `gkt_algebra.py` | the GKT wall algebra: the count `N(J,d)`, bracket closure and the (1,1) exponent shift |
 | `scattering.py` | the Hamiltonian bracket and leading-order scattering of two walls |
-| `diagonal_wall_count.py` | Paper 2, Proposition 6.17 and Remark 6.22: `N_max(r,s;n)` and `N_2(r,s)` |
-| `first_two_ray_diagonal.py`, `two_ray_forced.py` | Paper 2, Example 6.20 and Corollary 6.21: the two-ray string of `J = {(3,3)^5}` |
-| `ray_accumulation.py`, `ray_density_exact.py` | Paper 2, Proposition 6.14: the ray set `R(a,b)` |
-| `mirror_periods.py`, `oscillatory_check.py`, `a_invariants.py` | Paper 2: the periods and Gamma functional of Lemma 4.1, and the two-insertion relation (6) |
-| `rspin.py`, `closed_fjrw.py`, `taut_m0n.py` | Paper 2, Section 9: the closed `x^5+y^5` correlators |
-| `verify_thm05.py`, `verify_thm05_full.sage` | Paper 2, Section 9: the open topological recursion (narrow sectors; all 72 and 105 instances) |
-| `canonical_diagram.py`, `mixed_sector.py`, `transport_engine.py` | Paper 2: the ray factors of Theorem 1.1 through deformation degree four (Example 5.1, Remark 4.2, eq. (5)) and Theorem 1.3 in these sectors |
-| `anchor_induction.py`, `backscatter.py`, `canonical_seeds.py`, `farside_test.py`, `seed_chain_formula.py` | Paper 2, Section 6: Proposition 6.5, Theorem 6.7, Lemma 6.9, Proposition 6.10, Examples 6.12 and 6.13 |
+| `diagonal_wall_count.py` | Paper 2, Proposition 5.1 and Remark 5.5: `N_max(r,s;n)` and `N_2(r,s)` |
+| `first_two_ray_diagonal.py`, `two_ray_forced.py` | Paper 2, Example 2.3 and Corollary 5.4: the two-ray string of `J = {(3,3)^5}` |
+| `ray_accumulation.py`, `ray_density_exact.py` | Paper 2, Proposition 3.8: the ray set `R(a,b)` |
+| `mirror_periods.py`, `oscillatory_check.py`, `a_invariants.py` | Paper 2: the periods and Gamma functional of Lemma B.1, and the two-insertion relation (20) |
+| `rspin.py`, `closed_fjrw.py`, `taut_m0n.py` | Paper 2, Appendix B.3: the closed `x^5+y^5` correlators |
+| `verify_thm05.py`, `verify_thm05_full.sage` | Paper 2, Appendix B.3: the open topological recursion (narrow sectors; all 72 and 105 instances) |
+| `canonical_diagram.py`, `mixed_sector.py`, `transport_engine.py` | Paper 2: the ray factors of Proposition 3.1 through deformation degree four (Example B.5, Remark B.3, eq. (19)) and Theorem A.4 in these sectors |
+| `anchor_induction.py`, `backscatter.py`, `canonical_seeds.py`, `farside_test.py`, `seed_chain_formula.py` | Paper 2, Appendix A, Propositions A.5 and A.7, Lemma A.8, Proposition A.9 and Examples A.11 and A.12 |
 
 ## References
 

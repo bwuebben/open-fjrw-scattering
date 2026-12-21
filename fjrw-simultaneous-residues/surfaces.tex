@@ -1,4 +1,11 @@
-\section{The two exponent lattices and their covers}\label{sec:six}
+\section{The quartic and sextic covers}\label{sec:six}
+
+To transport the monomials in the two Hamiltonians we need a
+lattice containing their exponents. On the punctured disk this
+larger lattice can change after a circuit. We first pass to the
+cover on which it returns to itself. Even there, a loop can act
+nontrivially on its elements. This second question will lead us
+to the annuli of \S\ref{sec:theta}.
 
 We use a disk with three marked points removed. Choose the
 oriented loops $A,B,C$ about them, in the convention that the
@@ -71,6 +78,13 @@ or $(0,1)$. The corresponding Hamiltonian exponents are
 $(2,1)$ and $(1,2)$. Already $F(2,1)=(1/3,-1/2)$ generates
 $\widetilde M/M$.
 
+The integrality assertion below uses the star polarization of
+\cite[\S2]{III}. The changes of slope of its piecewise linear
+function across edges are called kinks. In passing to the cover
+one must make the kink covectors integral in every sheet frame.
+For a covector $p$ written as a row on the disk, its entries in
+a frame $G_i$ are those of $pG_i$.
+
 \begin{proposition}\label{thm:cover}
 The connected cover corresponding to the stabilizer of $\widetilde M$
 is cyclic of degree six. Filling the lifted punctures gives an orientable
@@ -94,7 +108,9 @@ Their sheet increments $\Delta_V$ are $1,3,2$ modulo six.
 The monomial pullback across $V_i$ from $i$ to
 $j=i+\Delta_V\bmod 6$ is $G_i^{-1}VG_j$. In each orbit of
 $V$ put the extra factor from the slab polynomial on the edge
-returning to the least index of that orbit. These are $A_5$,
+returning to the least index of that orbit. The returning multiplier is computed
+in Appendix~\ref{app:sextic}, Proposition~\ref{prop:roots}.
+The edges are $A_5$,
 $B_3,B_4,B_5$ and $C_4,C_5$. The multiplier acts in the target
 frame before the monomial pullback. Use the inverse in the reverse
 direction. In particular the five edges $A_0,\ldots,A_4$ have
@@ -102,6 +118,15 @@ identity pullback. Only the monomial seams enter the sextic
 annulus and its enlargement in Section~\ref{sec:obstruction}.
 
 \section{Wall transport on the covers}\label{sec:walls}
+We now compare the wall arrangements on the polygons with the
+one in \S\ref{sec:evaluation}. The distinction between two uses
+of the word positive is important here. For a polygon point $s$
+put $P=F^t s$ in the evaluation plane. A positive \emph{support}
+in the polygon maps to a ray in direction $-q$, where $q$ is the
+Hamiltonian exponent. A positive \emph{crossing} in either picture
+goes toward $\det(q,P)<0$. Thus the sorted factors lie on the
+negative rays of the evaluation plane.
+
 For $m=(i,j)$ set $z^m=x^iy^j$ in the Fermat frame. The parameters
 $T_1,T_2$ are formal, and $X_{a,b}$ denotes the Hamiltonian field
 of $x^{a+1}y^{b+1}$ for $dx\wedge dy$, thus
@@ -129,29 +154,31 @@ Use the positive normal with positive first coordinate for each
 wall, and the inverse for negative crossing. Only finitely many
 factors occur at each truncation.
 
-The quartic supports have directions $(-2a,a+b)$ for a shifted
-exponent $q=(a,b)$. They have normals proportional to $(3,c)$
+For the shifted exponent $q=(q_1,q_2)=(a+1,b+1)$, the quartic
+supports have directions $(-2q_1,q_1+q_2)$. They have normals proportional to $(3,c)$
 with $2\le c\le4$. The diagonal stops at the puncture over $B$.
 The other positive supports go to the boundary, as do the two
-negative halves. The sextic supports are as follows.
-For a shifted exponent $q=(a,b)$ put
+negative halves. For the sextic the direction is
 \[
- Lq=-F^{-t}q=(-3a,2a+2b).
+ Lq=-F^{-t}q=(-3q_1,2q_1+2q_2).
 \]
-To compare both pictures with Section~\ref{sec:evaluation}, put
-$P=F^t s$ for a point $s$ of the polygon. The positive support
-directions become $-q/2$ in the quartic and $-q$ in the sextic.
-The positive side of a wall is exactly $\det(q,P)<0$ in each
-case. Thus the chamber coefficients computed there apply with
-the same signs. Repeat the sextic supports in the
+Applying $F^t$ to the two displayed support directions gives
+$-q/2$ in the quartic and $-q$ in the sextic. The normal pointing
+toward $\det(q,F^ts)<0$ has positive first coordinate in each
+case, as required. Repeat the sextic supports in the
 six polygon charts and use the fixed frames for the wall factors.
 The positive $(2,1)$ direction reaches the puncture $B$ and stops
 there. The positive $(1,2)$ direction reaches the oblique facet.
 The negative halves reach the bottom at $(1,-1)$ and $(1/2,-1)$.
-Every intermediate positive ray has $1/2<b/a<2$ and reaches
+Every intermediate positive ray has $1/2<q_2/q_1<2$ and reaches
 the oblique facet strictly between $p_B$ and the second exit.
 Thus no support crosses any outer radial cut. The first singleton direction stops at $B$ in the sextic
 geometry, while the diagonal reaches the boundary.
+
+Joint consistency answers a question about the two singleton
+flows. To compare with the change between extremal potentials we
+also need the mixed term of \S\ref{sec:open}. The following
+calculation exhibits both coefficients in the same coordinates.
 
 \begin{proposition}\label{prop:mixed}
 The singleton completion of \cite[\S3]{III} is consistent at all six
@@ -165,8 +192,8 @@ The field $X_{a,b}=x^ay^b((b+1)x\partial_x-(a+1)y\partial_y)$
 and its bracket are independent of $r,s$. The degree-by-degree
 factorization of the singleton commutator in \cite[\S3]{III} therefore
 applies unchanged. The intersection of a positive ray with a horizontal
-line of height $\epsilon$ is at $-3a\epsilon/(2a+2b)$, strictly
-increasing in $b/a$. The order above the joint and the reversed
+line of height $\epsilon$ is at $-3q_1\epsilon/(2q_1+2q_2)$,
+strictly increasing in $q_2/q_1$. The order above the joint and the reversed
 two crossings below it give exactly the two products in that
 factorization. This proves consistency at each joint. Away from
 the punctures the supports miss the cuts and one another except
@@ -174,8 +201,10 @@ at these joints, so the same finite path and homotopy argument
 applies. This is consistency on functions in sheet frames.
 
 For the comparison, put $W_0=x^r+y^s$ with $r,s\ge3$.
-At each nonempty support the minimum and maximum select the
-balanced profile with smallest and largest $x$-exponent, respectively.
+At each nonempty support use the two extreme exponent pairs
+from \S\ref{sec:open}. Among the allowed pairs differing by
+multiples of $(r,-s)$, select the smallest $x$-exponent for the
+minimum and the largest for the maximum.
 In the convention of \cite[Def.~4.6]{GKT} the singleton coefficients
 are the chamber indices and the mixed coefficient is the negative
 of its index. The minimal potential to mixed order is
@@ -184,11 +213,17 @@ of its index. The minimal potential to mixed order is
        +\tfrac{s(s+2)}2T_1T_2xy^{s+1}
 \]
 by the chamber equations of \cite[Not.~3.42, Def.~3.47]{GKT}.
-Indeed the singletons have moment weights $1/s,2/s$.
-The mixed monomial has weight $2/s$, whereas the product of
-the singleton monomials has weight $(2/s)(1+2/s)$.
-These give exactly the displayed coefficients. The maximum exchanges the variables,
-parameters and degrees. Apply $\exp(-T_1X_{1,0}/2)$, then
+Indeed the two singleton coefficients are the negative reciprocals
+of their weights $1/s,2/s$ in the chamber equations. For the mixed
+coefficient $c_{\min}$ those equations equate the weighted contribution
+of the mixed monomial to that of the pair of singletons,
+\[
+             \frac{2}{s}c_{\min}
+             =(-s)(-s/2)\frac{2}{s}\left(1+\frac{2}{s}\right).
+\]
+Thus $c_{\min}=s(s+2)/2$. The maximum exchanges variables,
+parameters and degrees. For $(r,s)=(3,6)$ the two values are
+$24$ and $15/2$. Apply $\exp(-T_1X_{1,0}/2)$, then
 $\exp(cT_1T_2X_{1,1})$, then $\exp(-T_2X_{0,1}/2)$.
 After the first factor the mixed coefficient of $xy^{s+1}$ is
 $s/2$. After all three the coefficients of $xy^{s+1},x^{r+1}y$ are

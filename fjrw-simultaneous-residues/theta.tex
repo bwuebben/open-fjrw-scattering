@@ -1,6 +1,12 @@
-\section{Two cyclic domains and their theta series}\label{sec:theta}
+\section{Orbit sums and their residue coefficients}\label{sec:theta}
 
-We use transport on functions in the fixed sheet frames. Keep
+If a loop acts on functions by a monomial substitution, we can
+look for invariant sums of characters as in \S\ref{sec:invariants}.
+The walls present a difficulty. A single crossing generally sends
+a character to a series. We choose a loop on each cover for which
+the wall operators cancel in pairs.
+
+Use the fixed sheet frames and keep
 the transversal $A$ edges and the single seam $C_0$. In the
 quartic case this retains the two edges $A_0,C_0$. In the
 sextic case it retains $A_0,\ldots,A_4,C_0$. Each resulting open
@@ -24,7 +30,20 @@ terms
 This follows from the bidegrees of the Hamiltonians and holds for
 all Laurent exponents $m$.
 
-\subsection{Completion and monodromy}
+\subsection{Monodromy and the choice of completion}
+The chambers beside $C_0$ are eastern, and those beside the
+transversal $A$ edges are western. This follows by testing all the
+normals at $p_C,p_A$. Base the loop in the eastern chamber of
+sheet zero, cross $C_0$, travel to the west on sheet one or two,
+and return across the identity $A$ edges. In the sextic case the
+intermediate path on sheet one stays in the western chamber.
+On sheet zero follow the reverse of the polygon path used to
+travel west. The wall factors cancel since the two sheets use
+identical factors and no change intervenes at $A$. The remaining monodromy is the monomial
+pullback around the loop, up to inversion. Here we use wall operators on functions in the fixed frames.
+Parallel transport of the Jacobi bracket on the tree of rooted
+paths is a different construction, described in \cite[\S3]{III}.
+
 Put $n=10$ for the quartic and $n=20$ for the sextic. The
 generator is the word $CA^{-1}$ or $CA^{-2}$ respectively.
 Its matrix is
@@ -33,7 +52,9 @@ Its matrix is
  \qquad \lambda_\pm=n-1\pm\sqrt{n(n-2)} .
 \]
 Indeed $F^{-1}CA^{-1}F$ and $F^{-1}CA^{-2}F$ in the respective
-lattices have these values. Set
+lattices have these values. Both eigenvalues are positive. To multiply orbit sums we choose
+a cone between successive eigenrays and a height that is positive
+on its nonzero elements. Set
 \[
  \alpha_\pm=\tfrac12(1+\lambda_\pm),\qquad
  \mathcal C=\RR_{\ge0}(-1,-\alpha_-)+\RR_{\ge0}(1,\alpha_+).
@@ -54,19 +75,8 @@ support bound (a fixed finite union of translates at each order).
 On $S$ this is equivalently truncation in height and parameter
 order, with discrete coefficients.
 
-The chambers beside $C_0$ are eastern, and those beside the
-transversal $A$ edges are western. This follows by testing all the
-normals at $p_C,p_A$. Base the loop in the eastern chamber of
-sheet zero, cross $C_0$, travel to the west on sheet one or two,
-and return across the identity $A$ edges. In the sextic case the
-intermediate path on sheet one stays in the western chamber.
-On sheet zero follow the reverse of the polygon path used to
-travel west. The wall factors cancel since the two sheets use
-identical factors and no change intervenes at $A$. The full
-holonomy in this chamber is therefore the pure monomial $K$
-up to inversion. This step depends on using sheet factors on
-functions, not parallel transport of the Jacobi bracket
-on the tree of rooted paths of \cite[\S3]{III}.
+Fix either matrix $K$ and suppress its index. We use $m,n$ for
+lattice points in the product formula.
 
 \begin{theorem}\label{thm:orbit-sums}
 In the algebra allowing finitely many translates of $S$ at each
@@ -99,6 +109,11 @@ A bound on its height bounds each summand separately, hence both
 $i$ and $j$. This justifies regrouping even with multiplicities.
 \end{proof}
 
+The orbit sums are infinite, but extracting a coefficient of
+fixed parameter degree and exponent requires no infinite summation.
+The change in exponent is exactly the parameter bidegree.
+This singles out one candidate on the input orbit.
+
 \begin{corollary}\label{cor:theta-residues}
 Let $d=a+b>0$ and let $w\in\ZZ^2$. In a chamber $\mathfrak c$
 of either annulus, identified in the evaluation plane by $F^t$,
@@ -124,7 +139,8 @@ $z^w$. A nonzero orbit has no repetitions. Now apply
 Theorem~\ref{thm:weighted}.
 \end{proof}
 
-The qualification about linear combinations is necessary.
+The last step of Theorem~\ref{thm:weighted}, interpolation,
+is essential here.
 For $v\in S\setminus\{0\}$ one has $2v_1-v_2<0$, whereas the
 auxiliary inputs in Theorem~\ref{thm:weighted} have $2v_1-v_2>0$.
 For instance the orbit of $(0,1)$ gives normalized coefficient
@@ -133,8 +149,8 @@ Indeed the corresponding coefficient of the inverse $Y$ factor
 is $\det((0,1),Y)=-1$.
 
 \subsection{A signed theta coefficient from three partial fibers}
-Return to the chamber containing $P_*=(-3,-2)$ in the evaluation
-plane. Consider the coefficient of $T_1T_2z^{(1,2)}$ for the orbit
+Return to the chamber containing $P_*=(-3,-2)$ and the
+$24$ specializing solutions of \S\ref{sec:evaluation}. Consider the coefficient of $T_1T_2z^{(1,2)}$ for the orbit
 of $(0,1)$. Only the diagonal can supply both labels, since the
 crossing of the $X$ ray has yet to occur. Thus the normalized
 coefficient for a general input $v$ is affine in $v$, being
@@ -156,7 +172,9 @@ Section~\ref{sec:evaluation}. Its absolute determinant
 $2(h+k)$ gives the first row. The common order $3R/(h+k)$
 and the larger order $(R+3Rh/(h+k))/2$ satisfy the required
 inequalities for all three inputs. The second row follows from
-\eqref{eq:west}. Interpolating to $(0,1)$ gives
+\eqref{eq:west}. From the first input to $(0,1)$ the displacement
+is $(-1,4)$. Our sample steps were $(1,0)$ and $(0,-1)$, so the
+two differences enter with coefficients $-1$ and $-4$. We obtain
 \[
  4[T_1T_2z^{(1,2)}]\vartheta_{[(0,1)]}|_{\mathfrak c}
        =24-(30-24)-4(30-24)=-6.
