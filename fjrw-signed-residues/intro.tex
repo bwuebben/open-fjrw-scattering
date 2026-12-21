@@ -1,168 +1,184 @@
 \section{Introduction}
 
-On a graded spin disk a zero of a descendent Witten section
-can reach the real boundary of the moduli space. This is the
-source of wall-crossing in the open Fan--Jarvis--Ruan--Witten
-theory of Gross, Kelly and Tessler \cite{GKT}. The restriction
-of the section to a boundary face is assembled from sections
-on simpler disks. A change on one disk can therefore be
-detected on several others. We study this dependence when
-the zeros are required to follow solutions of residue equations.
-Already for two marked points the resulting obstruction
-distinguishes a loop of solutions from a loop of sections
-having those solutions as zeros.
+A zero of a descendent Witten section can reach the real
+boundary of the moduli space of graded spin disks. This is
+the source of wall-crossing in the open Fan--Jarvis--Ruan--Witten
+theory of Gross, Kelly and Tessler \cite{GKT}. The section
+on a boundary face is assembled from sections on simpler disks.
+A zero on one disk can thus occur in the boundary conditions
+of several others. Can we meet these conditions simultaneously
+when we prescribe how that zero moves?
 
-\subsection{A loop with three closed solutions}
+\subsection{Three returning solutions}
 Consider $x^4+y^4$ with the two first descendents of twists
-$(1,0)$ and $(0,1)$. The associated residue problem is
-particularly simple. On the double fix the marks at $0,1$
+$(1,0)$ and $(0,1)$. On the double put the marks at $0,1$
 and a boundary pole at infinity. Retain the nonzero scalar
 multipliers $c_1,c_2$ of the differentials
 $c_1\zeta\,d\zeta$ and $c_2(\zeta-1)\,d\zeta$.
 Dividing the square of each differential by the other and
 taking the residue at the zero of the denominator gives
 \[
- \frac{c_2^2}{c_1}=A,\qquad \frac{c_1^2}{c_2}=B.
+ \frac{c_2^2}{c_1}=A,\qquad \frac{c_1^2}{c_2}=B,
+ \qquad\text{so that}\qquad c_2^3=A^2B,\quad c_1=c_2^2/A .
 \]
-There are three solutions since $c_2^3=A^2B$. The scalars
-give positions of the two marks on a disk with its boundary
-flags fixed by the change of coordinates \eqref{eq:placement}.
-In particular the direction from the first mark to the second
-is the phase of $c_2$.
+On the disk put the first three of four numbered boundary flags
+at $\infty,0,1$ and leave the fourth free. We place $p,q$ in the
+upper half-plane by \eqref{eq:placement}, so $q-p$ is a positive
+multiple of $c_2$.
 
 Take $A=e^{2\mathrm i\phi}$ and $B=e^{-\mathrm i\phi}$ for
-$0\le\phi\le2\pi$. Each of the three solutions returns to
-itself. In each, the second mark turns once around the first.
-Suppose these motions describe the incoming zeros when the
-order of the two singleton events in an extremal homotopy is
-reversed. The two moduli spaces with a root, that is, a
-boundary marking alternating for both gradings, have respective
-numbers $(1,5)$ and $(5,1)$ of singly twisted boundary marks.
-The zero sets of their homotopies over this loop are surfaces.
-We will show that their intersection numbers with the divisor
-where the marks lie on a sphere must be
+$0\le\phi\le2\pi$. With $\rho=e^{2\pi\mathrm i/3}$ the three
+solutions are
 \[
-                             -6,\quad 6 .
+       (c_1,c_2)=(\rho^{2j},\rho^j e^{\mathrm i\phi}),
+                       \qquad j=0,1,2 .
 \]
-These are weighted, oriented numbers. The two surfaces belong
-to different moduli spaces. A simultaneous choice regular on
-each parameter slice would have to avoid the divisor in each
-space separately.
+Each returns to itself. In each, the second mark turns once
+around the first.
+
+Suppose that we interchange the two one-mark wall crossings
+in a homotopy between the sections realizing the least and
+greatest allowed $x$-exponents of the potential. These
+exponents count boundary marks of the first color. New zeros
+enter the disk carrying both marks. Prescribe the preceding motion
+at these zeros, with signed weight $1/4$ over each solution,
+and hold the old zeros fixed. This disk occurs in the real
+boundary of two moduli spaces with a root, a boundary marking
+alternating for both spin gradings. The numbers of singly
+twisted boundary marks of the two colors are $(1,5)$ and
+$(5,1)$, respectively. In a transverse family over the loop
+the zeros of the two rooted homotopies sweep out surfaces.
+Their signed weighted intersection numbers with the divisor
+where the two marks lie on a sphere must be
+\[
+                             -6,\qquad 6 .
+\]
+The surfaces belong to different moduli spaces. A family
+regular on each slice would have to miss the divisor in
+each space separately.
+
+One can already account for the size of these numbers.
+The three solutions contribute a total of $3/4$ of a turn.
+In either rooted problem the disk with the marks is glued to
+a disk with no interior marks. There are four choices of flag
+on the empty disk and two on the marked disk. The two gluing
+formulas of \cite[(5.24)--(5.25)]{GKT} count these eight
+choices with opposite signs on the two spaces. We shall see
+why Stokes' theorem converts the resulting $-8(3/4)$ and
+$8(3/4)$ into intersections with the sphere divisor.
+
+Now take $A=e^{\mathrm i\phi}$ and $B=e^{-2\mathrm i\phi}$.
+Again all three solutions return. This time
+\[
+             (c_1,c_2)=(\rho^{2j}e^{-\mathrm i\phi},\rho^j).
+\]
+The first coordinate winds backwards and the direction
+from $p$ to $q$ stays fixed. Both intersection numbers
+vanish. In this case we can make the whole family regular
+on every slice.
 
 \subsection{The obstruction and its converse}
-A homotopy is a multisection on the product of a time interval
-with disk moduli. A disk on which the bundle rank exceeds the
-dimension by one has isolated zeros in a transverse homotopy.
-We call such a disk without a root critical. On a balanced
-disk, with one root and rank equal to dimension, the zeros
-form curves. The critical cylinder carrying both marks occurs
-as a factor in real boundary faces of both balanced cylinders.
-This allows us to measure the same motion twice, with the
-relative orientations prescribed by the two gluings.
+Call the product of the homotopy interval and a disk moduli
+space a cylinder. On a \emph{critical} disk there is no root
+and the bundle rank exceeds the dimension by one. A transverse
+homotopy has isolated zeros on its cylinder. On a \emph{balanced}
+disk there is one root and the rank equals the dimension, so
+the zeros form curves. In the examples above the same critical
+cylinder occurs as a factor on the two balanced boundaries.
 
-We fix the small regular side of the two-event interchange
-in \cite[\S5]{V}, together with both extremal time ends and
-all data on proper subsets of the marks. For the existence
-theorem each one-mark event has a single simple vanishing
-branch of weight $1/2$. We prescribe the
-positions of the entering zeros, keep the persisting zeros
-fixed and allow no further moving zeros on the critical
-cylinder. We work with the finite collection of disk types
-required by the two balanced problems. The real boundary
-conditions include positivity on open components near the
-deleted strata. We allow dependence on the disk at an internal
-sphere, without the additional closed-component pullback
-required of special canonical sections. The precise conditions
-on compactness, branches and regularity are given in
-Section~\ref{sec:problem}.
+We fix a small positive value of the interchange parameter
+in \cite[Thm.~5.1 and \S5.1]{V}. At each one-mark event a
+single simple branch of weight $1/2$ vanishes. Fix the two
+extremal time ends, the homotopies on proper subsets of the
+marks and the germs of the persisting zeros. On the critical
+disk carrying both marks we follow the assignment of solutions
+along the entering branches. Cyclic symmetry can give two
+numberings of the flags on the same disk. We keep the chosen
+starting flag even when projected positions coincide. We allow no
+other moving zeros there. We impose gluing on real faces
+and positivity on open components near deleted strata.
+At an internal sphere we allow dependence on the disk,
+omitting the extra pullback from a closed component required
+of special canonical sections.
 
-Our main result, Theorem~\ref{thm:main}, gives a criterion over
-any compact connected smooth parameter manifold with smooth
-nonzero targets. The prescribed zeros admit a family compatible
-with the real faces and regular on every parameter slice,
-including its internal strata, exactly when $A^2B$ has a
-logarithm. For a loop let $m$ be its winding under $A^2B$.
-The two intersection numbers are $-2m$ and $2m$. They can be
-realized by a family transverse over the loop, with only
-finitely many exceptional slices. Thus passing to the cover
-on which one chooses a cube root does not in general remove
-the obstruction.
+Theorem~\ref{thm:main} gives the criterion for this finite
+system of disks. For smooth nonvanishing targets $A,B$ on a
+compact connected smooth manifold the prescribed motion admits
+a simultaneous realization regular on every parameter slice,
+including its internal strata, if and only if $A^2B$ has a
+logarithm. On a loop write $m$ for the winding of $A^2B$.
+The two intersection numbers are $-2m$ and $2m$. Every loop
+admits a transverse total family with at most finitely many
+exceptional slices. Choosing a cube root on a cover removes
+the permutation of the solutions. The first example shows
+why the winding can remain.
 
-The proof uses the difference of the two marks in an upper
-half-plane with the root at infinity. Its argument defines
-a class on each balanced space away from the collision.
-At a real splitting separating the marks it lies in a
-semicircle. At a splitting leaving the marks together it
-restricts to the angular class on their component. Hence
-Stokes' theorem on each zero surface measures the winding on
-the critical factor with exactly the multiplicity in the
-boundary formula of \cite[(5.24)--(5.25)]{GKT}. The spin
-normal has order four, which cancels the order of the local
-group in the intersection calculation. This proves the period
-formula of Section~\ref{sec:flux}. Its dependence on the
-placement of the marks is through a single integer, the
-degree on a meridian.
+There is already an obstruction on the critical disk if the
+variation is confined to a compact subset of the smooth locus
+of distinct marks \cite[Lemma~12.1 and Thm.~12.2]{V}. Allowing
+the marks to meet on a sphere during the deformation changes
+the problem. We can then realize either loop on the critical
+cylinder, with all final critical zeros regular. How can the
+balanced disks still detect the first loop?
 
-For the converse one must extend a whole family while retaining
-regularity on every slice. A logarithm lets us move the marked
-zeros without meeting the diagonal. We extend these movements
-in collars of the two types of affected faces, using a shift
-of the common homotopy time in the inward direction. The
-critical derivative together with a spatial derivative on an
-empty disk then supplies transversality for each parameter.
-For a loop with nonzero period we instead let the marks meet
-in an interior chart. The loop and collar parameters supply
-the normal directions missing at the collision. The same
-construction then realizes the forced intersection numbers.
+Put the root at infinity. Away from collision the argument of
+$q-p$ defines an angular class. When a real splitting separates
+the marks, the direction lies in a semicircle. When the marks
+stay together, the class restricts to the angular class on
+their component. Integrating over the boundary of each punctured
+zero surface thus measures the winding on the critical disk.
+At a puncture the coarse normal makes four turns in a spin
+chart, precisely the order of the local group. This gives
+the intersection formula of Section~\ref{sec:flux}.
+For a placement extending over $c_1=0$ with the marks
+distinct, its effect on the formula is determined by the
+degree of the direction map on a meridian about $c_2=0$.
+
+For the converse we deform a reference homotopy to put
+the zeros in the prescribed positions. The deformation
+parameter is independent of the homotopy time. A logarithm
+lets us keep the second coordinate nonzero. As in the second
+example, the first coordinate may wind freely since it can
+pass through zero during this deformation. The difficulty is to extend the motion over the
+balanced disks while retaining transversality for every
+parameter. We run the deformation backwards as we move
+inwards from each affected face. At the same time we shift
+the common homotopy time on its two factors. The inward
+derivative then supplies the time direction even on the
+prescribed spatial slice. For an arbitrary loop we allow
+collisions during the deformation. In frames invariant under
+the node stabilizer we move the coefficients of the section
+in a coarse chart. At a collision the loop parameter and the
+inward coordinate together supply the two normal directions. Here transversality holds on the
+total space and can fail on individual slices.
 
 \subsection{Five cuts and three solutions}
-There remains a question about the prescribed zeros themselves.
-The original exchange produces five gluings for a pair of
-singleton zeros. Four have positive sign and one has negative
-sign for the elementary exchange. Each has weight $1/4$.
-Their total contribution is $3/4$, whereas the full cylinder
-also contains the persisting degree $-1$. The residue problem
-has only three solutions. Which comparison with the five
-gluings respects the individual solutions?
+Why prescribe a quarter over each solution? The elementary
+interchange gives five gluings, each of weight $1/4$.
+Four enter with positive sign and one with negative sign.
+The resulting degree $3/4$ determines only the sum over
+the solutions. The word calculation of \cite[Thm.~8.1 and
+Cor.~8.3]{V} gives a signed unit over each solution before
+weighting, together with a local placement on a regular slice.
 
-The word calculation of \cite[Thm.~13.1 and Cor.~13.3]{V}
-already gives a signed unit over each phase before multiplying
-by the singleton weights, and a local placement on a regular
-slice. In Section~\ref{sec:inc} we construct an incidence
-family from the two actual normalized disks. Move their
-boundary divisors inward along radii from the marks and
-reflect in the boundary circles. The two resulting equations
-on the product of the doubles have bidegrees $(2,1)$ and
-$(1,2)$. At one end their generic fibre consists of the
-five flag pairs. At the other it consists of the three
-solutions and a pair exchanged by reflection. Resolving the
-concentrating angular measures gives a continuous degree
-calculation over all phases, including targets for which
-the fixed-target algebraic limit no longer consists of the
-five cuts. This recovers the signed weight $1/4$ on each
-solution for arbitrary finite singleton collections with
-the stated totals.
+We recover this comparison from the two one-mark disks themselves.
+Move their boundary divisors inward along radii from the marks
+and reflect in the boundary circles. On the product of the
+doubles the two equations have bidegrees $(2,1)$ and $(1,2)$.
+At one end the generic fibre consists of the five flag pairs.
+At the other it consists of the three solutions and a pair
+exchanged by reflection. To distinguish the solutions even at
+exceptional targets we retain the directions of approach to
+the flags. The resulting degree calculation in
+Section~\ref{sec:inc} gives weight $1/4$ per solution for
+arbitrary finite collections of one-mark zeros with signed
+totals $1/2$ and $-1/2$.
 
-We also realize the comparison on the given critical cylinder.
-For the elementary presentation with two independent binary
-choices, a positive and the negative zero can be cancelled
-through a single fold. We construct the continuation of the
-two indices through the intervening region in
-Section~\ref{sec:cancel}. On the cover selecting one solution,
-the three survivors can be moved to the prescribed positions
-and given the four cotangent branches of the residue equations
-as actual germs. Alternatively all five zeros may be retained.
-Section~\ref{sec:transport} proves these assertions and explains
-descent. Section~\ref{sec:extension} completes the extension
-over the balanced disks.
-
-The interior sphere is essential to the distinction between
-the critical and balanced problems. The trace obstruction of
-\cite[\S12]{V} applies when the variation stays in a compact
-part of the smooth distinct-mark locus over each loop. Our
-critical comparison can pass through the sphere. The balanced
-period calculation detects the price of doing so even though
-every final critical zero has distinct marks. It leaves open
-the geometric selection of a representative satisfying the
-residue equations up to the real boundary.
-
+For the elementary exchange we may keep all five zeros.
+If each one-mark zero comes from an independent choice
+between two equally weighted branches, we can also cancel
+two zeros of opposite signs. The three survivors then admit
+the four cotangent branches of the residue equations as
+actual germs. These assertions hold on the cover selecting
+one solution. We average over the cover only after extending
+to the balanced disks. The average can have more locations.

@@ -1,4 +1,4 @@
-\section{The two marked disks and the period theorem}\label{sec:problem}
+\section{The exchange and the prescribed family}\label{sec:problem}
 
 \subsection{The finite system}
 We specify the part of the open theory used below. We follow Gross,
@@ -46,10 +46,13 @@ for the two balanced profiles carrying both marks. The prime
 distinguishes $H'$ from a single tail. The real dimensions of the
 three critical spaces are $2,2,5$, and those of the last two
 balanced spaces are both eight. Indeed $l$ boundary and $n$
-interior marks give dimension $l+2n-3$. By the \emph{finite system}
-we mean these data together with the prerequisites of their
-boundary decompositions, with the indicated descendent degrees,
-as in \cite[\S8]{II}. Disconnected data are external sums.
+interior marks give dimension $l+2n-3$. The \emph{finite system} includes these data and all factors
+required in assembling their boundaries, as in \cite[\S4.2]{II}.
+At each prescribed face detach the relevant edges, forget
+the flags with zero twist and alternation in both gradings
+and stabilize. Retain the connected factors with the restricted
+descendent degrees and repeat on their faces. Disconnected
+data are external sums.
 
 We impose the real boundary conditions explicitly. On each retained
 open face take the pullback of the external sum on the detached
@@ -71,7 +74,8 @@ use this convention.
 An ordinary branch zero contributes its relative sign times its
 weight, divided in a uniformizing chart by the order of the chart
 group when summing over lifts. We use presentations in the sense of
-\cite[\S8]{II}. For clarity, on a base $Y_0$ one specifies an ordinary
+\cite[\S4.3]{II}. These record which choices of branches can
+be made independently. On a base $Y_0$ one specifies an ordinary
 section $s_0$, a Hausdorff local homeomorphism $P\to Y_0$ of indices
 and a finite cover of $P$ of choices with locally constant positive
 rational probabilities summing to one on each fibre. The values are
@@ -83,31 +87,32 @@ smooth contribution $v$ has support proper over $Y_0$, so locally
 only finitely many indices matter. All data are equivariant. We
 use actual identifications on faces compatible at corners and
 constant collars at the time ends. We assume the matching
-presentations and positivity neighborhoods of \cite[Lemmas~8.3--8.5]{II}.
+presentations and positivity neighborhoods of \cite[Lemmas~4.2--4.4]{II}.
 In particular an affine operation on all values acts affinely on
 $s_0$ and linearly on the contributions.
 
-Fix the exchange of \cite[Thm.~5.1 and the example following it]{V}
+Fix the exchange of \cite[Thm.~5.1 and \S5.1]{V}
 between extremal endpoint families. At the minimum only the least
 allowed first coordinate of the balanced profile occurs
 on each nonempty support, at the maximum
-only the greatest. The two singleton events take place at
+only the greatest. The two one-mark events take place at
 $t_0-\lambda,t_0+\lambda$, and the mixed event at $t_0$.
 Fix a sufficiently small $\lambda>0$ on the regular side. The
 homotopies on proper supports, the time schedule and all time ends
 are fixed hereafter. The input on $U$ is the resulting presented
-cylinder, denoted by $S_0$. We recall precisely which results on
-this input are used.
+cylinder, denoted by $S_0$. We call the two one-mark events
+the \emph{singleton events} and a zero already present on the
+negative side of the exchange a \emph{persisting zero}.
 
 Let $d_i,e_j$ denote the signed weights of the finitely many
-vanishing branch germs at the first and second singleton events.
-Their disks are smooth. By \cite[\S3]{V},
+vanishing branch germs on $X$ and $Y$, respectively.
+Their disks are smooth. By \cite[\S3 and \S5.1]{V},
 \[
  \sum_i d_i=\tfrac12,\qquad \sum_j e_j=-\tfrac12 .
 \]
-Indeed the logarithmic coefficients are both $-1/2$ and the
-conversion from cylinder degrees on $n$ labels with profile $u$
-has sign $(-1)^{n+u_2-1}$. Label the two $H$ tails starting after
+Indeed both coefficients in the wall-crossing logarithm
+of \cite[\S3]{V} are $-1/2$. The conversion from cylinder
+degrees on $n$ labels with profile $u$ has sign $(-1)^{n+u_2-1}$. Label the two $H$ tails starting after
 $V$ on $X$, and the two $V$ tails starting after $H$ on $Y$.
 For each pair of germs, cutting at complementary flags gives the
 following zeros entering as $\lambda$ becomes positive. Write
@@ -123,12 +128,15 @@ The last column multiplies $-d_i e_j$.
  - &V&H&D&-1
 \end{array}
 \end{equation}
-The minus in $-d_i e_j$ uses the common cylinder time in the
-two-parameter exchange. The other zeros, called persisting zeros,
-have total degree $-1$ on $U$ and stay separate from these
-neighborhoods. Thus $3/4$ enters, giving degree $-1/4$ in all.
-We always use raw cylinder signs, before conversion to logarithmic
-coefficients.
+The minus in $-d_i e_j$ comes from the common cylinder time in
+the two-parameter exchange. Thus a positive cut contributes
+$-(\sum_i d_i)(\sum_j e_j)=1/4$ after summing over all pairs.
+The two positive cuts and one negative cut on $D$ give $1/4$
+together. The two on $E$ give $1/2$. The persisting zeros
+stay outside the five gluing neighborhoods and have degree
+$-1$ by \cite[\S5.1]{V}. The entering degree is therefore
+$3/4$ and the full degree $-1/4$. We use cylinder signs
+throughout, before conversion to logarithmic coefficients.
 
 For existence on cylinders we use the elementary case of this
 input, one location on each singleton with one simple vanishing
@@ -141,8 +149,8 @@ where the original nonzero section is made constant, change one
 half by a map to the unit sphere of degree $1$ or $-1$ constant
 near the boundary, taking the antipode once regularly. Linear
 interpolation has just the indicated simple zero. This is the
-local construction of \cite[proof of Lemma~8.4]{II} used before
-extending the endpoints in \cite[\S5]{V}. A numerical weight
+local construction of \cite[proof of Lemma~4.3]{II} used before
+extending the endpoints in \cite[\S5.1]{V}. A numerical weight
 alone does not imply a particular presentation.
 
 
@@ -158,13 +166,15 @@ to both marks and preserves $s$. This involution fixes only
 $1+\mathrm i\sqrt{s-1}$ in $\mathbb H$, so it acts freely when
 the two marks are distinct.
 
-Define the coordinates of \cite[\S10]{V} by
+For fixed $s$ we want the argument of one coordinate to give
+the direction from $p$ to $q$, with the collision at its origin.
+Use the coordinates of \cite[\S8.5, (21)--(22)]{V},
 \begin{equation}\label{eq:placement}
  d=1+\frac{|p-\mathrm i|^2}{\Im p}+
       \frac{|q-\mathrm i|^2}{\Im q},\qquad
  x=d(p-\mathrm i),\qquad y=d(q-p).
 \end{equation}
-Hereafter $x,y$ denote coordinates, not variables of the potential.
+Hereafter $x,y$ denote these coordinates.
 This is an orientation-preserving diffeomorphism
 $\mathbb H^2\to\CC^2$ carrying $q=p$ to $y=0$.
 Indeed, before taking the difference in the second coordinate
@@ -181,14 +191,13 @@ three pairs
  \qquad\text{equivalently}\qquad
  c_2^3=A^2B,\quad c_1=c_2^2/A .
 \end{equation}
-The word framed means that the scalar multipliers of the two
-differentials are retained. In the coordinate $\zeta$ on the double
-putting the marks at $0,1$ and the pole at infinity, take
-$F=c_1\zeta\,d\zeta$ and $G=c_2(\zeta-1)\,d\zeta$.
-The residues of $G^2/F$ at zero and $F^2/G$ at one are the two
-left hand sides. We prescribe $(x,y)=(c_1,c_2)$ in
-\eqref{eq:placement}. No condition on $s$ is imposed by the
-residues.
+Framing retains the two scalar multipliers of the differentials
+on the double. With the normalizations of Section~1 the
+left hand sides are precisely the two residues. We prescribe
+$(x,y)=(c_1,c_2)$ in \eqref{eq:placement}. A solution therefore
+determines both marks in the numbered chart and leaves $s$
+free. Several zeros can follow the same solution at different
+values of $s$.
 
 \begin{definition}\label{def:realization}
 Let $K$ be a compact connected smooth manifold with smooth
@@ -200,7 +209,8 @@ multisections. We do not require a single independent-index
 presentation for a mixture over a finite cover. Impose the
 following conditions.
 \begin{enumerate}
-\item On $U$ keep the persisting germs fixed. The remaining zeros
+\item \emph{Prescribed zeros.} On $U$ keep the persisting
+germs fixed. The remaining zeros
 are at $t_0$, with distinct marks prescribed by
 \eqref{eq:placement}--\eqref{eq:frames}. Their signed degrees on
 $D,E$ are $1/4,1/2$ and their total over each framed solution
@@ -209,7 +219,8 @@ they give closed weighted traces in the numbered charts, allowing
 finite covers with division by their degrees. In particular one
 cannot change the numbering when two projections happen to agree.
 There is no other moving trace.
-\item Use the real boundary convention above, with the face
+\item \emph{Faces and compactness.} Use the real boundary
+convention above, with the face
 identities of simple homotopies, and compact zero sets over the
 whole parameter space away from deleted strata. The time ends
 and open faces carry the regularity of the ordered homotopies of
@@ -218,23 +229,25 @@ are transverse on a single face away from corners and internal
 nodes. Besides exchanged faces they occur on products of a critical
 and a balanced factor. The latter is transverse spatially at
 the event time. All signs and weights refer to branches.
-\item For a \emph{regular} realization impose on each parameter slice
+\item \emph{Slice regularity.} For a \emph{regular} realization
+impose on each parameter slice
 the ordered transversality conditions of \cite[Lemma~3.40]{GKT}
 with the separate event times of \cite[\S3]{V}. Include cylinder
 transversality on internal strata and transversality of the balanced
-spatial sections at the designated times as in \cite[\S8]{II}.
+spatial sections at the designated times as in \cite[\S4.6]{II}.
 In particular the balanced zero curves miss the internal sphere
 stratum, of real codimension two.
 \end{enumerate}
 \end{definition}
 
-On a loop we also consider families satisfying the first two
-conditions with regular critical cylinders. For the balanced data
-allow exceptional parameters, requiring transverse zero surfaces
-on the total cylinders over the loop and transversality on their
-internal strata there. At exceptional parameters we waive both
-ambient and internal cylinder transversality on the individual
-balanced slice. Orient by loop, time, space, with kernel first
+On a loop we also consider \emph{total families}. Keep conditions
+(1) and (2) and require regular critical cylinders. On the
+balanced cylinders require transversality over the whole loop,
+both on the ambient spaces and on their internal strata. The
+zeros then form surfaces. We allow exceptional parameters at
+which we waive both ambient and internal cylinder transversality
+on the individual balanced slice.
+Orient by loop, time, space, with kernel first
 in the determinant sequence. Let $N_L,N_{H'}$ be the resulting
 signed weighted intersections with the interior divisor carrying
 $p,q$ on a sphere, using the \emph{coarse} normal multiplicity.
@@ -243,22 +256,25 @@ We give the local convention in Section~\ref{sec:flux}.
 \begin{theorem}\label{thm:main}
 For the elementary exchange of Section~\ref{sub:fixed}, a regular
 realization exists if and only if $A^2B$ admits a continuous
-logarithm on $K$. On a loop with
-$m=2\operatorname{wind} A+\operatorname{wind} B$, every family
-with the total transversality just specified satisfies
+logarithm on $K$.
+
+On a loop with $m=2\operatorname{wind} A+\operatorname{wind} B$,
+every total family satisfies
 \begin{equation}\label{eq:answer}
              (N_L,N_{H'})=(-2m,2m).
 \end{equation}
 Such a total family exists on every smooth loop, regular outside
-finitely many parameters. In both existence assertions one can
+finitely many parameters.
+
+In both existence assertions one can
 keep all five entering zeros on the cover choosing a framed
 solution. Under the binary hypothesis three suffice on that
 cover, one for each solution, with the original persisting
 germs unchanged. The direct image can have more locations.
 \end{theorem}
 
-The existence statements on a cover allow normalized direct image
-downstairs. Equations on a branch near a zero will be prescribed
-before this operation. We first prove the necessary condition,
-which uses only periods and the boundary data.
+The normalized direct image takes the weighted union over the
+sheets and divides by the degree of the cover. We prescribe
+germs before this operation. The proof of necessity uses
+only the signed traces and the boundary data.
 

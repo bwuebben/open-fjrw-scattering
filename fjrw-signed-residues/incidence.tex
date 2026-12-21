@@ -1,8 +1,13 @@
 \section{The signed correspondence on the two doubles}\label{sec:inc}
 
 Fix one pair of singleton germs from Section~\ref{sub:fixed}.
-We compare its five cuts with the three solutions without moving
-a zero of the mixed cylinder. Write $a=A/|A|$ and $b=B/|B|$.
+Counting the five cuts with signs gives $4-1=3$. To conclude
+that the signed count is one \emph{over each solution} we need
+to distinguish the three sheets of the residue map. We do
+this on the two one-mark disks, before deforming the section
+on the mixed cylinder.
+
+Write $a=A/|A|$ and $b=B/|B|$.
 Take the phase coordinates in the order of $c_2,c_1$, so that
 the map to target phases and its exponent matrix are
 \begin{equation}\label{eq:cover}
@@ -11,8 +16,12 @@ the map to target phases and its exponent matrix are
 \end{equation}
 Both tori have their product orientation. The positive moduli
 are determined uniquely by the same matrix in logarithms.
+Since $\det M=3$, the phase map is an orientation-preserving
+three-sheeted cover.
 
 \subsection{Reflected divisors}
+We deform the phase map so that the two boundary circles
+record turns at the flags of the respective disks.
 Put the mark on each singleton at the center of the unit disk.
 Send its unique tail of the minority color to $1$. These data
 fix the coordinates. Write $h_1,h_2$ and $v_1,v_2$ for the
@@ -37,8 +46,9 @@ On the two boundary circles form
 \begin{equation}\label{eq:blaschke}
  F_r(z,w)=\left(\frac{H_r(z)}{L_r(w)},\frac{V_r(w)}{L_r(z)}\right).
 \end{equation}
-Thus $F_0=\pi$. Put $P=h_1h_2$, $Q=v_1v_2$. The walls for this
-pair are $a=-P$ and $b=-Q$.
+Thus $F_0=\pi$. Put $P=h_1h_2$, $Q=v_1v_2$. Away from
+the flags $F_r$ tends to $(-P,-Q)$ as $r$ tends to one.
+The walls for this pair are $a=-P$ and $b=-Q$.
 
 \begin{proposition}\label{prop:flat}
 For fixed phases the two cross-multiplied equations
@@ -70,8 +80,10 @@ Off the walls the equations become
  (z-h_1)(z-h_2)(w-1)=0,\qquad
  (w-v_1)(w-v_2)(z-1)=0.
 \]
-The intersections $(h_i,v_j)$ and $(1,1)$ are simple. On the
-first wall put $\epsilon=1-r$ and
+The intersections $(h_i,v_j)$ and $(1,1)$ are simple.
+
+On the first wall the leading equation vanishes identically.
+Put $\epsilon=1-r$ and
 $U_h(z)=\sum_i(z+h_i)/(z-h_i)$. Away from the tails,
 \[
  H_r=P(1+\epsilon U_h+O(\epsilon^2)),\qquad
@@ -107,9 +119,14 @@ claimed real signs.
 \end{proof}
 
 \subsection{Degree over a single solution}
-We now retain the directions of approach to all flags while
-varying the target. On each source circle start in a gap and
-use as parameter the cumulative probability measure
+The length of the intersection does not tell us which flags
+belong to the same sheet. To follow the sheets we need a
+continuous family of maps on the real torus up to $r=1$.
+In the original coordinates a whole turn is compressed into
+a shrinking neighborhood of a flag. We give each of the three
+turns on a circle a third of the parameter interval in the
+limit. Start in a gap between tails and use as parameter the
+cumulative probability measure
 \[
  \frac13\sum_{\lambda}P_{r,\lambda}(z)\frac{d\arg z}{2\pi},
 \]
@@ -135,13 +152,19 @@ the assertion in the interior of each third. The Lipschitz
 bound extends convergence uniformly to the endpoints.
 \end{proof}
 
-Lift $G_r$ along $\pi$, starting with the pair of rotations at
-zero. Write $J_r$ for the lift. Off the walls each complementary
-rectangle of the two subdivisions maps once onto the target
-with the walls removed, of sign $\delta$. The remaining
-rectangles and all edges map into the walls. Hence $J_1$
-associates to each of the five cuts a framed solution off
-the walls. At a wall, for each $c\in\pi^{-1}(a,b)$ use the
+Lift this homotopy along $\pi$, starting at $r=0$ with
+the pair of rotations. Thus $\pi\circ J_r=G_r$, where
+$J_r$ is a map between the two source tori, of degree one.
+To see what $J_1$ records, subdivide the parameter torus into
+the nine rectangles of Lemma~\ref{lem:thirds}. For a pair of
+complementary flags the two turns are in different target
+coordinates. The open rectangle therefore maps by $G_1$ once
+onto the complement of the walls with sign $\delta$. The other
+four rectangles and all edges map into the walls. Off the walls
+each cut now determines a point of the parameter torus, and
+its image under $J_1$ is one of the three solutions.
+
+At a wall, for each $c\in\pi^{-1}(a,b)$ use the
 local degree of $J_1$ on an isolating neighborhood of its
 whole inverse image of $c$. One may take the inverse image
 of a small disk about $c$ with closure disjoint from the other
@@ -161,9 +184,11 @@ on $D$ belong to one solution and those on $E$ to the two others.
 \end{proposition}
 
 \begin{proof}
-The degree of $J_r$ is one by the initial rotations. Since
-$\pi$ is locally orientation preserving this is the signed
-sum over each individual solution. At a wall the same degree
+Fix $c\in\pi^{-1}(a,b)$ off the walls. The cuts assigned to
+$c$ are precisely the inverse images of $c$ under $J_1$.
+Their signs for $G_1$ agree with those for $J_1$ since $\pi$
+preserves orientation locally. Their signed sum is therefore
+$\deg J_1=1$. At a wall the same degree
 is obtained by excision, or by perturbing $c$ inside its small
 disk. Multiplying by $-d_i e_j$ and summing proves the formula.
 This use of degrees on a covering is the usual decomposition
@@ -180,12 +205,29 @@ therefore
 \[
  \nu_{ij}=(i-2,j-1),\qquad \nu_-=(1,-1).
 \]
-Modulo $M\ZZ^2$ the class is $2\nu_1+\nu_2\bmod3$. This
-gives $1,2,0,1,1$ in table order, up to a common translation.
+Two offsets give the same solution if they differ by a
+column combination in $M\ZZ^2$. The map
+$\nu\mapsto 2\nu_1+\nu_2\bmod3$ kills both columns and
+is onto, so its kernel is exactly this lattice of index three.
+In the order of \eqref{eq:five} we obtain, up to a common
+translation,
+\[
+\begin{array}{c|rrrrr}
+ \text{cut}&11&12&21&22&-\\ \hline
+ \text{class}&1&2&0&1&1\\
+ \delta&+1&+1&+1&+1&-1
+\end{array}
+\]
+Thus the negative cut and both positive cuts on $D$ lie
+over the same solution.
 \end{proof}
 
-The translation can depend on the germ pair. There is also
-a distinction between the two limits at a wall. For example,
+The translation can depend on the germ pair. For the family
+of sections in Section~\ref{sec:transport} we choose the
+assignment in one chamber and continue it with the solutions.
+A fresh comparison across a wall may change the translation.
+
+The two limits at a wall answer different questions. For example,
 with $h_1=v_1=\mathrm i$, $h_2=v_2=-\mathrm i$ and $a=b=-1$,
 the two graphs after cancellation at one are both given by
 $(1/3-z^2)/(1-z^2/3)$ in their respective variables.

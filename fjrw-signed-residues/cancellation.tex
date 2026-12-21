@@ -1,10 +1,13 @@
-\section{Cancellation at fixed ends}\label{sec:cancel}
+\section{Cancelling two zeros at fixed ends}\label{sec:cancel}
 
-The opposite signs in \eqref{eq:five} belong to actual zeros
-of an excess-one cylinder. To cancel two of them one must
-continue the relevant choices of branches through the region
-between the zeros. Equality of their weights by itself would
-give no such continuation.
+Return to the elementary exchange. The three cuts over
+one solution have signed weights
+$1/4,1/4,-1/4$. Can we realize their sum by a single zero
+of the section? On the cylinder we can choose which positive
+zero to cancel against the negative one. The difficulty is
+to continue the two choices of branches along the arc joining
+the zeros. Equality of their weights gives no such continuation.
+Here we use the binary hypothesis of Section~\ref{sub:fixed}.
 
 \begin{proposition}\label{prop:cancel}
 Under the binary hypothesis there is an interior deformation
@@ -21,8 +24,8 @@ point the four values of weight $1/4$ have the form
 \begin{equation}\label{eq:binary}
         F,\qquad F+U_1,\qquad F+U_2,\qquad F+U_1+U_2 ,
 \end{equation}
-where $F$ vanishes simply. Here $F$ denotes a branch of the
-rank-six section. Choose an embedded arc at time $t_0$
+where $F$ is a branch of the rank-six section and vanishes
+simply. Choose an embedded arc at time $t_0$
 from the negative to the positive zero on $D$ missing all
 other zeros. This is possible in the connected smooth
 five-dimensional chart of distinct marks. Extend the arc
@@ -55,8 +58,8 @@ the binary charts. Insert two new indices on
 \]
 each with two equally weighted choices. On the two exterior
 strips glue them to the two original indices, matching the
-distinguished choices at each end. These are the whole overlap
-with the retained domains. On this overlap the contributions
+distinguished choices at each end. The inequality $R'<R$ makes
+these strips the whole overlap with the retained domains. On this overlap the contributions
 agree since all vanish. The selected sheets are open and
 closed relative to the overlap. Indeed each is a continuous
 section of a Hausdorff local homeomorphism. Thus two distinct
@@ -102,7 +105,14 @@ with support in the tube, the proposed change is
  F_\tau=G(u,\eta)(u^2-a^2+\tau\chi,\eta),
                   \qquad 0\le\tau\le 2a^2 .
 \]
-First prepare the inactive values. Choose constant vectors
+This formula prescribes only the active value. Adding its
+change to the ordinary section will also translate the other
+three values. We first move their increments far enough from
+zero to accommodate the entire translation.
+
+\smallskip
+\noindent\emph{The three inactive values.}
+Choose constant vectors
 $P_1,P_2$ such that each of $P_1,P_2,P_1+P_2$ has norm larger
 than a common bound for $|F_\tau|$ on a compact preliminary
 tube for any $0\le\chi\le1$. Deform $(U_1,U_2)$ to this pair

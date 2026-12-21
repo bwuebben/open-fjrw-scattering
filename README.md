@@ -133,15 +133,21 @@ extremal ends fixed and the persisting zeros included remains open.
 
 ### Paper 6. Signed residue correspondences and wall-crossing on graded spin disks
 
-[The signed correspondence](fjrw-signed-residues/fjrw-signed-residues.pdf)
-uses two first descendents in the quartic theory. With one simple zero
-of weight ½ at each singleton event, fixed extremal ends and no additional
-moving zeros on the critical disk, the prescribed radial placement is
-regularly realizable on every parameter slice exactly when A²B admits a
-logarithm. For a loop of winding m the two rooted zero surfaces have
-signed intersections −2m and 2m with the sphere divisor. The theorem
-uses ordinary real-face assembly. The choice of a preferred section
-through a degeneration remains open.
+[The second edition](fjrw-signed-residues/fjrw-signed-residues.pdf)
+opens with two loops on which all three residue solutions return.
+On the first loop the direction between the marks turns once.
+The rooted zero surfaces have signed intersections −6 and 6 with
+the sphere divisor in two different spaces. On the second loop
+the direction stays fixed and both numbers vanish.
+
+For the two quartic first descendents, take one simple zero of
+weight ½ at each one-mark event. Fix the extremal ends, the smaller
+homotopies and all other zero germs on the unrooted disk. With real
+gluing and no closed-component pullback condition, the prescribed
+motion extends regularly on every slice exactly when A²B has a
+logarithm (Theorem 2.2). For a loop on which A²B winds m times the
+two intersection numbers are −2m and 2m. Whether the geometry
+itself selects this motion remains open.
 
 ### Paper 7. Integral periods of simultaneous residues on pointed lines and graded spin disks
 

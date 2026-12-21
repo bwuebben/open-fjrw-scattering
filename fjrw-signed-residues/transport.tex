@@ -1,4 +1,12 @@
-\section{Realization on the critical cylinder}\label{sec:transport}
+\section{Moving the zeros on the critical disk}\label{sec:transport}
+
+We start with the given cylinder $S_0$ and all five entering
+zeros. If the binary hypothesis holds, we may instead start
+with the regular cylinder after the fold in
+Proposition~\ref{prop:cancel}. In either case the positions
+of the two marks at a zero will be functions of a residue
+solution, while the fourth boundary coordinate $s$ will
+distinguish the zeros.
 
 Write $\widehat T\to T=(\CC^*)^2$ for the cover selecting one
 pair $(C_1,C_2)$ in \eqref{eq:frames}. It is itself a two-dimensional
@@ -6,10 +14,13 @@ algebraic torus. With $\rho=\exp(2\pi\mathrm i/3)$ the solutions are
 \[
  (c_1,c_2)=(\rho^{2j}C_1,\rho^j C_2),\qquad j=0,1,2 .
 \]
-Assign $11,22,-$ to the reference solution and $12,21$ to
-the other two in order. This continues the labeling from a
-regular chamber of Section~\ref{sec:inc}. Recomputing the
-assignment across a wall can change the reference solution.
+Translate the classes at the end of the proof of
+Proposition~\ref{prop:degree} by $-1$. This assigns $11,22,-$
+to $j=0$ and $12,21$ to $j=1,2$, respectively. After the
+fold only one of the three cuts assigned to $j=0$ remains.
+We continue this labeling from one regular chamber. In
+particular the reference solution travels with the chosen
+point of $\widehat T$ across every wall.
 
 \begin{proposition}\label{prop:move}
 On $\widehat T$ the elementary mixed cylinder can be deformed,
@@ -28,10 +39,13 @@ without adding any real faces. The numbered coarse chart is now
 \[
         (1,\infty)\times\mathbb H^2,\qquad Z=\{p=q\}.
 \]
+An ordinary isotopy supported off $Z$ lifts to the bundle by
+a connection. At $Z$ the coarse normal is a unit times the
+fourth power of the spin normal. To pass through $Z$ we
+will move the coefficients of the section in a fixed frame.
 The real bundle on $U$ is the sum of two Witten lines and
-$L_p,L_q$. We need a frame on the spin chart in which coefficients
-that are smooth functions of the coarse variables can be used
-even on $Z$.
+$L_p,L_q$. The following frames allow us to use smooth
+functions of the coarse variables as coefficients even on $Z$.
 
 \begin{lemma}\label{lem:frame}
 In the numbered chart the two real Witten lines are framed by
@@ -80,14 +94,26 @@ no other zero. Choose a lift for each alternating location.
 \noindent\emph{Preparation near the sphere.}
 Fix one interval. Near $(t_0,s_h,x=0,y=0)$ all the branches
 avoid zero. On $E$ this point is disjoint from its other
-numbering by the formula for $g_s$. In the invariant frame
+numbering since $g_s$ does not fix $\mathrm i$ for $s>1$.
+In the invariant frame
 choose a vector missing the negative rays of the finitely
 many branch values at the point. On a smaller box interpolate
 affinely to this vector with a smooth coarse cutoff, one on
-an inner box. No zero occurs. On the region of constancy
-discard the old index domains over a smaller closed box,
-as in Proposition~\ref{prop:cancel}. Thus on a still smaller
-open box $B_0$ there is an ordinary presentation.
+an inner box. No zero occurs. This operation multiplies
+every index contribution by one minus the cutoff. Hence
+each contribution vanishes on the inner box.
+
+We may now discard the old indices over a closed box in
+the interior of this region of constancy. Indeed the remaining
+index space is open in the old one, and all contributions
+vanish on a neighborhood of the removed set. Their supports
+therefore remain proper and the ordinary section alone gives
+the same values on that neighborhood. To do this throughout
+a deformation, keep the region constant for a parameter
+interval and remove the indices over the closed box times
+a closed terminal interval starting there. We obtain an
+ordinary presentation on a smaller open box $B_0$. This
+operation works for any of the input presentations.
 
 Move the chosen zero at fixed $s_h$ to $(0,\epsilon v)$
 in $B_0$ for a small $\epsilon>0$ and a fixed unit $v$.
@@ -104,8 +130,10 @@ on the original smooth spin-chart coefficients.
 
 \smallskip
 \noindent\emph{Moving the marks.}
-For the assigned solution use the following two paths in succession,
-each with $0\le\sigma\le1$,
+First change the direction of the separation along a chord
+in the small box. Then change its length and move the first
+mark. For the assigned solution the two successive paths,
+each with $0\le\sigma\le1$, are
 \begin{align}
  x&=0,& y&=\epsilon\big((1-\sigma)v+\sigma c_2/|c_2|\big),
        \label{eq:cross}\\
@@ -113,8 +141,9 @@ each with $0\le\sigma\le1$,
        \label{eq:out}
 \end{align}
 Reparametrize smoothly, flat at the joins, with positive speed
-at the midpoint. For \eqref{eq:cross} use a moving bump in $B_0$
-equal to one near the path times its spatial velocity. Keep
+at the midpoint. Only the chord \eqref{eq:cross} can meet $Z$.
+Multiply its spatial velocity by a moving bump function
+supported in $B_0$ and equal to one near the path. Keep
 $t,s$ fixed, using cutoffs constant near $t_0,s_h$. The flow
 is an orientation-preserving diffeomorphism of the coarse
 box supported in its interior. Pull back the coarse coefficients
@@ -122,8 +151,8 @@ and index spaces by the inverse flow in the fixed frames.
 Lift these data to the spin chart by the coarse projection.
 An index transported onto $Z$ in this way carries trivial
 action there. Everything agrees on the exterior overlap.
-We have moved coefficients of a section. No diffeomorphism
-of the spin chart across its ramification divisor is used.
+In particular the construction requires no lift of the
+flow through the ramification divisor.
 
 For \eqref{eq:out} we have $y\ne0$, so ordinary bundle transport
 suffices again. For a path off $Z$ on $E$, at each time take
@@ -149,6 +178,10 @@ weights, and no other zero has moved or appeared.
 
 
 \subsection{The four cotangent branches}
+The prescribed positions suffice for Theorem~\ref{thm:main}.
+For the three survivors one can also prescribe the equations
+of the branches near each zero. This stronger statement uses
+the independent choices retained through the fold.
 
 \begin{proposition}\label{prop:germs}
 For binary input after cancellation the family on $\widehat T$
@@ -226,6 +259,9 @@ germs, so the two increments can be changed separately.
 \end{proof}
 
 \subsection{Forgetting the reference solution}\label{sub:descent}
+The marked positions and the germs above have been constructed
+on a cover. We explain the descent here and apply it only
+after extending to all the disks in Section~\ref{sec:extension}.
 For a finite parameter cover of degree $d_0$ take the union
 of the branch distributions over the inverse images, each
 with factor $1/d_0$. This is the normalized direct image of
