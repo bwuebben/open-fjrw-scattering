@@ -1,17 +1,27 @@
 \section{Two finite tests}\label{sec:tests}
 
+For the first test we need generators for the shifts at every
+order. The second uses only the linear terms in the parameters.
+Finding the forms proves existence of a full lift. A nonzero
+constant coefficient in the second test rules one out.
+
 \subsection{Existence of the forms}
 Suppose $r>0$. For each index $0\le i<r$ take a finite list as in
-Definition~\ref{def:height}, omitting zero vectors. Reject a
-sector if a listed vector has both coordinates negative.
-Positive coordinates impose no condition. A vector $v$ with
+Definition~\ref{def:height}, omitting zero vectors. If a listed vector has both coordinates negative,
+no form in the interior of the dual sector is positive on it.
+If both coordinates are positive there is no constraint on $t_i$. A vector $v$ with
 $X(v)>0>Y(v)$ gives a lower bound $t_i>R(v)=-Y(v)/X(v)$.
 A vector $w$ with $X(w)<0<Y(w)$ gives an upper bound
 $t_j<R(w)$ at its own index $j$.
 
+To compare a lower bound at $i$ with an upper bound we have to
+know which copy of the upper bound to use. Since the weights
+are nonincreasing, an upper bound at $j$ constrains every later
+weight. When $j>i$ the relevant copy is in the preceding period.
+
 \begin{lemma}\label{lem:test}
 The strict inequalities on the lists admit an ordered family
-if and only if the sector survives the preceding rejection and
+if and only if no listed vector has both coordinates negative and
 for every lower and upper pair
 \begin{equation}\label{eq:compare}
  R(v)<R(w'),\qquad
@@ -19,18 +29,20 @@ for every lower and upper pair
 \end{equation}
 \end{lemma}
 \begin{proof}
-Unfold the indices. The most restrictive translate of this upper
-bound at or before $i$ is the last one, since previous copies
-are larger by powers of $\lambda^2$. This proves necessity.
-Conversely at each index take the maximum of all future lower
-bounds and the minimum of all past upper bounds, including the
-present index in both. When both types occur, these extrema exist
-by geometric scaling, are nonincreasing, and transform by
-$\lambda^{-2}$ under a period. The lower envelope value is
-strictly below the upper one by \eqref{eq:compare} applied at
-the maximizing lower index. Their geometric mean works. With
-just one type, double the maximum or halve the minimum. With
-neither take $t_i=\lambda^{-2i/r}$.
+Unfold the indices. Since $R(Pv)=\lambda^{-2}R(v)$, the most
+restrictive copy of an upper bound at or before $i$ is its last
+one. All earlier copies are larger by powers of $\lambda^2$.
+This gives \eqref{eq:compare}.
+
+Conversely suppose both types of bounds occur. At each index $i$
+let $a_i$ be the greatest lower bound imposed at any index
+$k\ge i$, and $b_i$ the least upper bound imposed at any
+index $h\le i$. These extrema are attained by geometric scaling.
+Both sequences are nonincreasing and both scale by $\lambda^{-2}$
+after a period. Take $k$ attaining $a_i$. The comparison at $k$
+gives $a_i<b_k\le b_i$, so $t_i=\sqrt{a_i b_i}$ works.
+With only lower bounds take $2a_i$, with only upper bounds
+$b_i/2$, and with neither take $t_i=\lambda^{-2i/r}$.
 \end{proof}
 
 For $P=(p_{ij})$ choose
@@ -65,19 +77,23 @@ full lift in this sector also for every positive power of $H$.
 \begin{proof}
 The coefficient $f_j$ of $T_j$ in a lift of $\vartheta_{[-v]}$
 must satisfy $(1-P)f_j=D_j\vartheta_{[-v]}$. The left side has
-constant coefficient zero. On the right precisely the terms
-in \eqref{eq:obstruction} can reach the origin. For $H^k$ the
-first variation before $P^k$ is the sum of the conjugates
+constant coefficient zero. On the right a shift $w$ contributes
+precisely when $-w$ belongs to the orbit of $-v$. This gives
+\eqref{eq:obstruction}.
+
+For $H^k$ the first variation before $P^k$ is the sum of the conjugates
 $P^aD_jP^{-a}$ for $0\le a<k$. On the same initial series the
 constant coefficient is multiplied by $k$. That series splits
 into $k$ orbit sums for $P^k$, so at least one summand cannot lift.
 \end{proof}
 
-The tests can both be inconclusive, as happens for the 35
-undecided double covers in Corollary~\ref{cor:cover}. Failure to find forms
-for a specified list gives no obstruction. A nonzero
-constant coefficient can prevent a full basis even if other
-individual invariant series exist. For computation one may group
+A list can contain more vectors than the actual shifts require.
+Failure of the inequalities on that list gives no obstruction.
+Conversely, vanishing of the sums \eqref{eq:obstruction} supplies
+no construction of a lift. Both tests are inconclusive on the
+35 double covers left open in Corollary~\ref{cor:cover}.
+
+To detect a violation of \eqref{eq:obstruction} one may group
 shifts by the signs of their two eigenvector coordinates and the
 integer $\det(v,Pv)$. Both are constant along an orbit. A nonzero
 sum in such a group forces a nonzero orbit sum without finding

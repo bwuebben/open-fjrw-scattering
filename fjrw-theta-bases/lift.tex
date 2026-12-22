@@ -1,4 +1,10 @@
-\section{The sector algebra and ordered positive forms}\label{sec:algebra}
+\section{Conjugacy on a sector}\label{sec:algebra}
+
+We first treat the lifting problem for an arbitrary finite sequence
+of walls. Two features of a hyperbolic substitution will be useful.
+The orbit of a nonzero exponent escapes in both directions,
+and a shift that grows in one eigenvector coordinate contracts in
+the other.
 
 Let $\Lambda=\ZZ^2$, and let $P\in\mathrm{SL}_2(\ZZ)$ have
 trace greater than two. We use the same letter for the substitution
@@ -11,7 +17,9 @@ eigenvalue would be an integral unit. The four sign choices give
 the four sectors. Fix one and set $S=\{m\in\Lambda:X(m),Y(m)\ge0\}$.
 
 \subsection{Support and topology}
-Work over $\mathcal A=\CC[[T_1,T_2]]$. Let $\mathcal R$ consist of formal
+A wall can move an exponent across the boundary of $S$. We allow
+the whole sector to translate at each order. More precisely, work
+over $\mathcal A=\CC[[T_1,T_2]]$. Let $\mathcal R$ consist of formal
 series in these parameters with Laurent series coefficients whose
 supports have both $X,Y$ bounded below. The bounds may depend on
 the parameter multidegree. Equivalently each coefficient is supported
@@ -37,8 +45,10 @@ for continuity of the coefficientwise action, by the same rectangle
 argument. Composing two such operators adds bounds at the contributing
 degrees and one takes minima over the finitely many degree splits.
 
-\subsection{The return}
-Consider
+\subsection{The return and its invariant algebra}
+Move the monomial substitutions in a path to the right, conjugating
+the intervening wall automorphisms as they pass. We are led to a
+return of the form
 \begin{equation}\label{eq:return}
                  H=W_0W_1\cdots W_{r-1}P ,
 \end{equation}
@@ -48,6 +58,11 @@ has finitely many shifts at each degree. For $r>0$ extend the
 list by $W_{i+r}=PW_iP^{-1}$ for all $i\in\ZZ$. A shift $v$
 at $i$ becomes $Pv$ at $i+r$.
 
+A shift with $X(v)<0<Y(v)$ can only be summed towards the end
+where $Y$ grows. For $Y(v)<0<X(v)$ we have to go the other way.
+If both coordinates are positive we have a choice. We shall make
+it with the aid of a linear form at each wall.
+
 \begin{definition}\label{def:height}
 An ordered family of positive forms for \eqref{eq:return} is a
 sequence $L_i=t_iX+Y$ such that
@@ -56,10 +71,14 @@ sequence $L_i=t_iX+Y$ such that
  \qquad L_i(v)>0
 \end{equation}
 for every shift of $W_i-1$. Here $1$ denotes the identity
-operator. It suffices to test a finite list of nonzero lattice vectors at each
-index if every actual shift is a nonnegative combination of
-these vectors with at least one coefficient positive.
+operator.
 \end{definition}
+
+The normalization makes $L_{i+r}=\lambda^{-1}L_iP^{-1}$.
+Thus we can check positivity in just one period. At each index
+it suffices to check a finite list of nonzero lattice vectors if
+every actual shift is a nonnegative combination of the listed
+vectors with at least one coefficient positive.
 
 For $m\ne0$ in $S$ write $[m]$ for its $P$-orbit and put
 \[
@@ -73,8 +92,9 @@ convergence over finite subsets of indices at each formal order.
 We call such a basis a theta basis.
 
 \begin{theorem}\label{thm:conj}
-If $r=0$ or \eqref{eq:return} admits an ordered family of positive
-forms, there exists a continuous algebra automorphism $G$ of
+Let $H$ be the return \eqref{eq:return} on $\mathcal R$.
+If $r=0$ or this factorization admits an ordered family of
+positive forms, there exists a continuous algebra automorphism $G$ of
 $\mathcal R$, equal to the identity in degree zero, such that
 \[
                       H=GPG^{-1}.
@@ -88,23 +108,37 @@ with
 \end{theorem}
 
 \begin{proof}
+\emph{The monomial product.}
 First consider $P$ itself. A negative $X$ or $Y$ coordinate in
 the support of a fixed series would violate a lower bound under
 iteration in one of the two directions. Conversely invariant
 coefficients on $S$ are constant on complete orbits. Off the
 origin both coordinates are positive, so $X+Y$ tends to infinity
-along either end of an orbit. Grouping pairs of powers by their
-difference proves \eqref{eq:product} for $G=1$, with finite
-contributions at each exponent, as in \cite[Thm.~8.1]{IV}.
-This also handles $r=0$.
+along either end of an orbit. To multiply two sums write
+\[
+              P^km+P^ln=P^k(m+P^{l-k}n).
+\]
+Group the pairs by $j=l-k$. The rectangle argument permits this
+regrouping even when several $j$ give the same orbit. This proves
+\eqref{eq:product} for $G=1$, as in \cite[Thm.~8.1]{IV}, and
+settles the case $r=0$.
 
-For $r>0$ we construct changes of coordinates $G_i$ satisfying
+\smallskip
+\noindent\emph{Changes on the two sides of a wall.}
+Suppose $r>0$. Regard $W_i$ as carrying functions from chamber
+$i+1$ to chamber $i$ on the infinite cyclic cover. We seek a
+change of coordinates $G_i$ in each chamber satisfying
 \[
  G_{i+r}=PG_iP^{-1},\qquad G_i^{-1}W_iG_{i+1}=1.
 \]
-Start with all $G_i=1$. Suppose the residual factors
-$U_i=G_i^{-1}W_iG_{i+1}$ equal the identity through degree
-$d-1$, for $d\ge1$. Maintain two properties at every order.
+The first equation lets us descend after one period. The second
+makes transport between successive chambers the identity in the
+new coordinates. In particular $G_i$ enters the equations for
+two walls, $i-1$ and $i$.
+
+Start with all $G_i=1$. At step $d\ge1$ suppose the residual
+factors $U_i=G_i^{-1}W_iG_{i+1}$ equal the identity through
+degree $d-1$. Maintain two properties at every order.
 The shifts of $U_i-1$ are positive for $L_i$, and the shift
 sets of all factors and changes of coordinates have lower bounds
 in both coordinates independent of the input exponent. These
@@ -120,9 +154,16 @@ monomial the action is a sum of terms
 \]
 with $\ell_v$ linear. Indeed the rule gives additivity on the
 lattice, and continuity extends the resulting formula from
-Laurent polynomials. We seek homogeneous derivations $B_i$
-solving $B_i-B_{i+1}=D_i$. Their shifts must be positive for
-both neighboring forms $L_{i-1},L_i$ to allow another step.
+Laurent polynomials.
+
+If we replace $G_i$ by $G_i\exp B_i$ for a derivation $B_i$
+homogeneous of degree $d$, the degree $d$ term of the new factor
+is $D_i-B_i+B_{i+1}$. We therefore have to solve
+\[
+                         B_i-B_{i+1}=D_i .
+\]
+For the induction to continue, each shift of $B_i$ must be
+positive for \emph{both} $L_{i-1}$ and $L_i$.
 
 Split $D_i=D_i^++D_i^-$ by assigning $v$ to the positive
 superscript when $t_iX(v)\ge Y(v)$ and to the negative one
@@ -135,28 +176,39 @@ Set
 
 \smallskip
 \noindent\emph{Convergence on the infinite sequence.}
-In the first sum consider the indices $i,\ldots,i+r-1$.
-For each such $j$ the positive values of $X(v)$ in $D_j^+$
-are bounded away from zero. Otherwise there would be infinitely
-many lattice points with $X$ approaching zero and $Y$ between
-a fixed lower bound and $t_jX$, in a bounded rectangle. The
-translates by $k$ periods multiply $X$ by $\lambda^k$ and
-$Y$ by $\lambda^{-k}$ for $k\ge0$. Thus both coordinates have
-uniform lower bounds, and the surviving shifts escape every
-bounded rectangle as $k$ increases. Use $i-r,\ldots,i-1$ and
-$Y$ for the second sum. For fixed output and given input bounds
-the shifts also have upper bounds. Only finitely many indices
-and shifts contribute. This proves convergence as operators and
-gives the required uniform shift bounds on $B_i$. Selecting
-the larger component was essential to this estimate.
+After the first correction, even one $D_j$ may have infinitely
+many shifts. The inequality $X(v)>0$ alone would give no uniform
+rate of escape, since the kernel of $X$ has irrational slope.
+Here is where the comparison of the two components enters.
+
+Take $i\le j<i+r$ in the first sum. Among the shifts of $D_j^+$
+those with $0<X(v)\le1$ satisfy
+\[
+                   c_j\le Y(v)\le t_jX(v)\le t_j
+\]
+for a lower bound $c_j$ supplied by the induction. This rectangle
+contains only finitely many lattice points. Thus $X(v)$ is bounded
+away from zero, uniformly over the period. Translating by $k\ge0$
+periods sends the pair of coordinates to
+$(\lambda^kX(v),\lambda^{-k}Y(v))$. Both coordinates retain
+uniform lower bounds and the first tends uniformly to infinity.
+
+In the second sum start with $i-r\le j<i$. Now $Y(v)>0$ and
+$t_jX(v)<Y(v)$. The same rectangle argument gives a positive
+lower bound on $Y(v)$, which expands under backward translation.
+For fixed output and given input bounds the shifts also have
+upper bounds. Only finitely many periods and shifts can contribute.
+Thus \eqref{eq:split} converges as an operator, with the required
+bounds uniform in the input exponent.
 
 \smallskip
 \noindent\emph{Positivity and iteration.}
-A term from $j\ge i$ has $X>0$ and moves to $t_i,t_{i-1}$
-at least as large as $t_j$. A term from $j<i$ has $Y>0$.
-If $X<0$, decreasing $t_j$ only improves positivity, and if
-$X\ge0$ both forms are positive already. Thus both neighboring
-inequalities hold. The sums telescope to $B_i-B_{i+1}=D_i$
+For a shift from $j\ge i$ we have $X>0$ and
+$t_{i-1}\ge t_i\ge t_j$. Increasing the weight on $X$ preserves
+positivity. For a shift from $j<i$ we have $Y>0$ and
+$t_i\le t_{i-1}\le t_j$. Decreasing the weight helps if $X<0$,
+and both forms are positive already if $X\ge0$. This proves the
+two neighboring inequalities. The sums telescope to $B_i-B_{i+1}=D_i$
 and satisfy $B_{i+r}=PB_iP^{-1}$.
 
 Replace $G_i$ by $G_i\exp B_i$. The new residual factor
@@ -168,6 +220,11 @@ bounds above apply at each order, also to the inverses. This
 proves the induction. Only finitely many updates enter any given
 degree, yielding continuous inverse changes of coordinates in
 the limit. Multiplication around one period gives
-$H=G_0G_r^{-1}P=G_0PG_0^{-1}$. Applying $G_0$ to the monomial
-basis and its convergent products concludes the proof.
+\[
+ H=(G_0G_1^{-1})(G_1G_2^{-1})\cdots(G_{r-1}G_r^{-1})P
+   =G_0G_r^{-1}P=G_0PG_0^{-1}.
+\]
+The map $G_0$ therefore carries the monomial invariant algebra
+onto the full invariant algebra, with its convergent expansions
+and products.
 \end{proof}

@@ -1,13 +1,28 @@
 \section{Peripheral returns and a marked elliptic curve}\label{sec:elliptic}
 
-The twelve matrices and the two initial walls contain no
-variable edge coefficients. What information becomes available
-if we retain the maps around the punctures? We answer this
-question at parameter degree zero. We first specify the marking
-that the coefficients describe.
+Keep the five $A$ seams and $B_0$. In \S\ref{sub:annuli} we found
+an entire algebra of invariant functions. Now add the seam $B_3$
+from sheet 3 back to 0. Together $B_0$ and $B_3$ complete a
+circuit around the cubic puncture. The new seam carries a
+polynomial multiplier, so this enlarged domain lies outside
+the graph of Theorem~\ref{thm:graphs}.
+
+Under the compatibility
+and finiteness hypotheses of Proposition~\ref{prop:peripheral},
+the only common invariants are scalars. The reason is that the
+polynomial multiplier imposes a recurrence along each lattice
+line parallel to its fixed character. On all but the line through
+the origin a nonzero solution would have too many terms for its
+square to exist. Hyperbolic transport then rules out every
+remaining nonzero exponent.
+
+The multiplier itself still contains the coefficients of a cubic
+polynomial. A second puncture supplies a quadratic. We shall see
+what these two polynomials determine, then return to the recurrence.
+Throughout the reconstruction we work at parameter degree zero.
 
 \subsection{The boundary polynomials}
-Use the triangle with vertices $(1,0),(-2,-3),(0,1)$ in that
+The triangle dual to the polygon of \S\ref{sec:sextic} has vertices $(1,0),(-2,-3),(0,1)$ in that
 order. Give the vertices coefficient one and prescribe edge
 polynomials
 \[
@@ -15,7 +30,8 @@ polynomials
  f_C(t)=1+at+t^2,\qquad f_A(t)=1+t
 \]
 on the successive edges, starting at $(1,0)$. Write $\tau$
-for the coefficient at the interior lattice point. The unimodular
+for the coefficient at the unique interior lattice point.
+The edge data leave precisely this coefficient free. The unimodular
 change with columns $(2,-1),(-1,1)$ followed by multiplication
 by $xy$ gives the equation
 \begin{equation}\label{eq:curve}
@@ -61,16 +77,17 @@ substitution identifies the corresponding tuples.
 
 The condition $\tau=0$ has a meaning on the marked curve. Inversion
 $\iota$ about $O$ is the deck involution of $x$ and sends $y$ to
-$-y-a-\tau x$. Thus $y+\iota^*y$ must be constant, independently
-of the chosen scales. Full order-six symmetry of the tuple requires
+$-y-a-\tau x$. Thus $\tau=0$ if and only if $y+\iota^*y$ is
+constant, independently of the chosen scales. Full order-six symmetry of the tuple requires
 all four coefficients to vanish by \eqref{eq:action}. The condition
 $j(E)=0$ is weaker. At $a=1$, $\tau=b_1=b_2=0$, completing the
 square gives $Y^2+x^3+3/4=0$, with only the cubic stabilizer
 of the tuple.
 
 \subsection{Reading coefficients from powers of two maps}
-Consider the two complete peripheral circuits based on sheet
-zero, of types $B,C$. The data of \cite[Appendix A]{IV} are
+Take the complete circuits around the punctures of types $B,C$,
+both based on sheet zero. In the notation of
+\cite[Appendix A, Prop.~A.1]{IV} the sheet-zero data give
 \[
 \begin{array}{c|rrr}
  & U&N&w\\ \hline
@@ -85,23 +102,30 @@ row. The return on this ring is
              Rz^m=z^m(t/g)^{Nm},\qquad Rg=g .
 \end{equation}
 One may work on a chosen component when the root algebra splits.
-Retain the embedded Laurent algebra before localization, with its
-characters up to monomial coordinate changes and translation.
+We shall need to recognize when a rational function of $t$ was
+Laurent before we inverted $f$. This explains the character data
+in the next statement.
 
 \begin{theorem}\label{thm:recover}
-For $\tau=0$ the two labelled returns determine the isomorphism
-class of the marked curve. One may give any nonzero power of
-each return, without its exponent, and make independent monomial
-coordinate changes and translations on the two tori. The
-monomial seams and fixed walls alone do not determine the
+On the smooth locus of \eqref{eq:curve} with $\tau=0$, the two
+labelled returns \eqref{eq:root}, each with its embedded Laurent
+algebra of characters before localization, determine the
+isomorphism class of $(E,O,D_2,D_3)$. One may give any nonzero
+power of each return without its exponent and make independent
+monomial coordinate changes and translations on the two tori.
+
+The monomial seams and fixed walls alone do not determine the
 elliptic modulus. Even with the two returns the modulus is
 undetermined if $\tau$ is free.
 \end{theorem}
 \begin{proof}
-For $j\ne0$ the fixed character lattice of $R^j$ is exactly
-$\ker N$, since $(t/g)^w$ is nonconstant. Take a primitive
-generator of this lattice and lift a generator of $\Lambda/\ker N$ to $m$. Thus $|Nm|=1$. Of the two reciprocal
-ratios
+First recover the direction of $t$. For $j\ne0$ the fixed
+character lattice of $R^j$ is exactly $\ker N$, since $(t/g)^w$
+is nonconstant. Take a primitive generator of this lattice and
+lift a generator of $\Lambda/\ker N$ to $m$. Thus $|Nm|=1$.
+
+The transverse character $z^m$ detects the multiplier. Of the
+two reciprocal ratios
 \[
               \left(\frac{z^m}{R^j z^m}\right)^w
                   \quad\text{and its inverse}
@@ -111,10 +135,18 @@ $(t^{-w}f(t))^{|j|}$. Its reciprocal has a pole at a nonzero
 root of $f$, also for repeated roots. Changing the lift makes
 no difference and taking the $w$th power removes the branch.
 
-Orient the fixed generator so the nonconstant powers are negative.
-The difference between the largest and smallest exponents is
-$w|j|$. Extract the unique $|j|$th root with constant term one
-in $t^{-1}$, for example by successive coefficient comparison.
+Orient the fixed generator so the nonconstant powers are
+negative. The difference between the largest and smallest
+exponents is $w|j|$, so the absolute value of the unknown power
+is determined. Extract the unique $|j|$th root with constant
+term one by successive coefficient comparison in $s=t^{-1}$.
+For instance, if the cubic return gives
+\[
+                1+2s^2+2s^3+s^4+2s^5+s^6 ,
+\]
+the width is six, so $|j|=2$. The square root is $1+s^2+s^3$,
+giving $b_1=1$, $b_2=0$ in these coordinates.
+
 A translated monomial substitution replaces $t$ by $ct$ for
 $c\ne0$ in this ratio, leaving the constant term one. Normalizing
 the leading coefficient in $t^{-1}$ to one leaves exactly a
@@ -132,15 +164,20 @@ obtained by translating $x$ to remove its quadratic term.
 \end{proof}
 
 \subsection{Compatibility with invariant series}
-We now enlarge domains by allowing the omitted seams around the
-punctures. Since localization need not act on bilateral series,
-we specify the compatibility required for invariance.
+We return to the effect of adding a seam. In the localized
+algebra the $w$th power of the multiplier in \eqref{eq:root}
+is a rational function of $t$. On a line $Nm=l$ it is the same
+for every character. Invariance under a power of the return
+therefore suggests clearing denominators on this line.
+Localization need not act on bilateral series, so we state the
+precise implication we require.
 
 \begin{proposition}\label{prop:peripheral}
 Suppose an enlarged domain has a hyperbolic monomial return at order zero
 and a complete circuit of either type in \eqref{eq:root}, with
 basepoints joined by monomial transport at that order. Require
-locally finite powers of each Laurent coefficient. Assume that
+the Laurent series at each parameter multidegree to have locally
+finite powers. Assume that
 invariance of the first nonscalar coefficient under $R^j$, for
 the power present on the domain, implies the cleared identity
 on each entire slice $Nm=l$,
@@ -152,24 +189,35 @@ character of the slice. Then every invariant is scalar. The
 conclusion persists on finite covers with this compatibility.
 \end{proposition}
 \begin{proof}
-The identity is the one obtained by iterating the multiplier
-$w$ times and clearing denominators. For $l\ne0$ its polynomial
-is nonzero. At width zero it is an invertible monomial times a
+Consider the first nonscalar formal coefficient, transported
+to the base of the peripheral circuit. Earlier coefficients are
+scalars fixed by all transports, so this coefficient is invariant
+under the order-zero returns. On a slice $Nm=l$, the characters
+differ by powers of $t$. The multiplier for $R^{jw}$ is
+$(t^w/f(t))^{jl}$, giving precisely the cleared identity assumed
+in \eqref{eq:cleared}.
+
+For $l\ne0$ the Laurent polynomial in \eqref{eq:cleared} is nonzero. At width zero it is an invertible monomial times a
 constant. At width $d>0$ both end coefficients are nonzero, so
 $d$ consecutive zeros would force the entire sequence to vanish
 by the recurrence in both directions. A nonzero sequence thus
 has bounded gaps in both directions. For arbitrarily large
 positive support indices $k$ choose another in $[-k,-k+d-1]$.
-Some fixed sum occurs infinitely often, contradicting local
-finiteness of the square on the original lattice. Only the
-rational line $\ker N$ remains. No nonzero orbit of a hyperbolic
+The sum lies in $\{0,\ldots,d-1\}$. One such sum occurs
+infinitely often. Restoring the character removed from the slice
+gives infinitely many pairs at a single exponent in the square,
+contrary to local finiteness.
+
+Only the rational line $\ker N$ remains. No nonzero orbit of a hyperbolic
 integral matrix lies in a rational line. This excludes the first
 nonscalar coefficient, also after passing to powers of both loops.
 \end{proof}
 
-For example keep the five $A$ edges and $B_0$. This domain
-admits a full basis by Theorem~\ref{thm:graphs}. Adding the omitted seam $B_3$ from sheet 3 back to 0
-completes the cubic circuit and forces scalar invariants under
-\eqref{eq:cleared}. The marked curve is recovered from the two
-local maps, even though imposing invariance under just one of
-them together with hyperbolic transport has this consequence.
+For the annulus with $B_0$, the five $A$ seams provide
+monomial transport at order zero between the basepoints.
+Completing the cubic circuit by $B_3$ therefore leaves only
+scalars under the stated hypotheses. Consider the two cubics
+$f_B(t)=1+t^3$ and $f_B(t)=1+t+t^3$.
+With $a=\tau=0$ the common invariants agree. The cubic
+returns themselves distinguish the two curves, with
+$j$-invariants $0$ and $-256/31$.

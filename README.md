@@ -1,6 +1,6 @@
 # Open FJRW wall crossing and annular scattering
 
-**Bernd Johannes Wuebben** · Preprints · 20 December 2026
+**Bernd Johannes Wuebben** · Preprints · 21 December 2026
 
 | Manuscript | Original date | All versions on Zenodo |
 | --- | --- | --- |
@@ -167,13 +167,20 @@ when monomial choices admit a family transverse on every slice.
 
 ### Paper 8. Theta bases for hyperbolic monodromy on a sextic scattering surface
 
-[The lifting theorem](fjrw-theta-bases/fjrw-theta-bases.pdf)
-corrects all orbit sums at once by conjugating the return. Among the
-670 connected spanning graphs with one circuit on the twelve monomial
-seams, 495 admit a full basis, four positive-trace exceptions fail at
-first order, and 171 have negative trace. After allowing covers, 35 cases
-remain undecided. The two peripheral maps recover the marked elliptic
-curve when its interior coefficient is zero.
+[The second edition](fjrw-theta-bases/fjrw-theta-bases.pdf)
+of 21 December 2026 begins with two annuli of trace 38. Changing
+one gluing leaves a wall that prevents an orbit sum from lifting.
+In the opposite sector the whole orbit algebra lifts, with its
+multiplication unchanged.
+
+Among the connected spanning graphs with a single circuit of
+trace greater than two, 495 of 499 admit a full theta basis in
+some sector. Two labelled circuits account for the four exceptions,
+which persist on every finite cover. Of the 171 negative-trace
+graphs, 95 admit a basis on the double cover, 41 are obstructed
+and 35 remain open. When the interior coefficient vanishes, the
+two labelled peripheral maps with their Laurent characters recover
+the marked elliptic curve.
 
 ## Repository layout
 

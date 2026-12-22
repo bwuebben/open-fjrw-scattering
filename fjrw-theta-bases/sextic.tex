@@ -1,9 +1,13 @@
 \section{Transport on the six sheets}\label{sec:sextic}
 
-We now specify the surface and the maps on functions. The input
-from \cite[\S\S6--7 and Appendix A]{IV} is the six-sheeted cover
-associated to the sextic triangle and its two initial Hamiltonian
-walls. Its charts have vertices
+To apply the tests we need two pieces of information at each
+crossing. Which shifts can occur at any order? With what signs
+do the first shifts contribute at the origin? Both depend on
+the chambers at the ends of a seam.
+
+We recall the six-sheeted cover and its two initial Hamiltonian
+walls from \cite[\S\S6--7 and Appendix A]{IV}. The polygon on
+each sheet has vertices
 $p_A=(-1,-1),p_B=(-1,1),p_C=(2,-1)$ in that cyclic order.
 The punctures are halfway from the origin to the vertices.
 The cuts continue radially from the punctures to the vertices.
@@ -28,19 +32,29 @@ have extra polynomial factors. Two complete circuits involving
 them will be considered in Section~\ref{sec:elliptic}.
 
 \subsection{The three chambers used by the edges}
-Let $e=(1,0)$, $f=(0,1)$ and $u=(2,1)$. For $v=(a,b)$ put
+Ordered products of wall automorphisms occur in the tropical
+vertex of Gross, Pandharipande and Siebert \cite{GPS}.
+Here the use of the affine area form makes it important to
+distinguish two exponents. Let $e=(1,0)$, $f=(0,1)$ and
+$u=(2,1)$. For a shift
+$v=(a,b)$ the corresponding Hamiltonian exponent is
+$q=v+(1,1)$. Indeed, with the ordinary area form the Hamiltonian
+field of $x^{a+1}y^{b+1}$ acts on $z^m=x^{m_1}y^{m_2}$ by
 \[
- X_{a,b}z^m=\det(m,v+(1,1))z^{m+v},\qquad
- \mathsf A=-T_1X_{1,0}/2,\quad \mathsf B=-T_2X_{0,1}/2 .
+                  X_{a,b}z^m=\det(m,q)z^{m+v}.
 \]
-The sans serif letters denote derivations, distinct from the
-matrices $A,B$. These are the two first-descendent wall operators in the frame
-of \cite[\S7]{IV}. Their product of exponentials
+The two first-descendent derivations in the frame of
+\cite[\S7]{IV} are
+\[
+ \mathsf A=-T_1X_{1,0}/2,\qquad \mathsf B=-T_2X_{0,1}/2 .
+\]
+We use sans serif letters to distinguish them from the seam
+matrices $A,B$. Their product of exponentials
 $\exp(\mathsf A)\exp(\mathsf B)$ factors with rays acting in
 increasing slope of $(a+1,b+1)$. At each successive total degree
 the discrepancy is central modulo the next degree and separates
 by ray, which gives the unique factorization. The bracket of
-terms of shifted exponents $q,q'$ has shifted exponent
+terms with Hamiltonian exponents $q,q'$ has exponent
 $q+q'-(1,1)$ and vanishes for parallel vectors. Thus all slopes
 lie in $[1/2,2]$. Indeed for nonparallel terms the two integers
 $2q_1-q_2,2q'_1-q'_2$ are nonnegative and cannot both vanish,
@@ -72,6 +86,35 @@ $-p_B$ to $(0,1)$ uses the two matrices
  (R_0^{-1}L)^t=B .
 \]
 This fixes the two sides together with the matrix convention.
+Figure~\ref{fig:banks} shows how to compare eastern chambers across
+one such seam.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+\fill[blue!4] (0,0) rectangle (5.05,1.45);
+\fill[blue!4] (5.8,0) rectangle (10.85,1.45);
+\foreach \x/\name in {0/{i},5.8/{i+3}}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[black!45] (0,0) rectangle (5.05,1.45);
+ \draw[blue!70!black,thick] (1.46,0)--(1.88,1.45);
+ \draw[black!65,dashed] (3.17,0)--(3.59,1.45);
+ \node at (2.53,1.76) {sheet $\name$};
+ \node at (.77,.78) {$W$};
+ \node at (2.5,.78) {$R$};
+ \node at (4.21,.78) {$E$};
+ \end{scope}}
+\draw[->,thick] (.77,.45)--(4.21,.45);
+\draw[->,thick] (10.01,.45)--(8.3,.45);
+\draw[->,thick,blue!65!black] (8.3,.18) -- (8.3,-.4) -- (.77,-.4) -- (.77,.18);
+\node[fill=white,inner sep=2pt] at (4.52,-.4) {$M(B_i)$};
+\end{tikzpicture}
+\caption{Pullback along the increasing seam $B_i$. Read the arrows
+from the rightmost $E$ to the leftmost $E$, with the final
+within-sheet transport from $W$ to $E$. The solid line denotes the
+extreme ray and the dashed line represents all remaining walls.}
+\label{fig:banks}
+\end{figure}
 
 \subsection{Reading a circuit}
 Pull values back from the end of a path to its start. At a
@@ -89,9 +132,9 @@ the identity. Separate brackets are factors in written order.
  W\to E &[e]\ [f]& e,f
 \end{array}
 \end{equation}
-For the first row the extreme shifted exponents $(2k,k)$ give
-shifts $(2k-1,k-1)$. For the remaining rays $a\le2b$, giving
-the second row. Products of terms add shifts. For the third
+For the first row the extreme Hamiltonian exponents $(2k,k)$
+give shifts $(2k-1,k-1)=e+(k-1)u$. For the remaining rays
+$a\le2b$, so $(a,b)=(a/2)u+(b-a/2)f$. Products of terms add shifts. For the third
 row use the original product $\exp(\mathsf A)\exp(\mathsf B)$.
 Reverse transport reverses the list of factors and negates the
 degree-one coefficients, keeping each shift cone. This follows
@@ -102,8 +145,8 @@ the right. Each earlier monomial prefix $Q$ acts on the shifts
 of the next block by $v\mapsto Qv$. This gives
 \eqref{eq:return}. An identity $A$ chain can be suppressed
 because the adjacent chamber transports compose through the same
-$W$ in identical charts. Keep the original banks of the two
-remaining edges. For example an increasing $B$ edge expressed
+$W$ in identical charts. Keep the original chambers at the ends
+of the two remaining edges. For example an increasing $B$ edge expressed
 in eastern chambers pulls a value from $E$ to $R$, applies
 $M(B_i)$, then transports from $W$ to $E$. Its operator is
 \[
@@ -119,7 +162,110 @@ or $-f$ before conjugation. Inverse crossings reverse these
 signs. Thus for fixed $j$ one can sum just the crossing signs
 in Proposition~\ref{prop:constant}.
 
+\subsection{The two annuli of Figure~\ref{fig:annuli}}\label{sub:annuli}
+The two possible seam matrices are
+\[
+ Q=M(C_0)=\begin{pmatrix}-1&2\\-20&39\end{pmatrix},\qquad
+ P=M(B_0)=\begin{pmatrix}13&-27\\-12&25\end{pmatrix}.
+\]
+Base the first loop in $E$ on sheet 2 just after crossing $C_0$.
+The path goes to $W$, returns along the $A$ edges to sheet 0
+and goes from $W$ to $E$ before crossing $C_0$ again. The two
+within-sheet transports are inverse and the return is $Q$.
+
+For the second loop start in $R$ on sheet 3. Go to $W$, follow
+the chain to sheet 0 and cross $B_0$. Pulling back a value we
+first apply $P$, then transport from $W$ to $R$ on sheet 3.
+Call this last operator $U$. The first row of \eqref{eq:blocks}
+gives
+\[
+        H=UP,\qquad U=1-\tfrac12 T_1 X_{1,0}
+                            +O((T_1,T_2)^2).
+\]
+Thus the obstruction in the introduction applies in the sector
+containing $-e$.
+
+To work in the sector containing $e$, choose
+\[
+ \lambda=19+6\sqrt{10},\qquad
+ X=(12,13-\lambda),\qquad Y=(12,13-\lambda^{-1}).
+\]
+Then $X(e)=Y(e)=12$. The cone generated by the first row
+of \eqref{eq:blocks} extends outside this sector, since
+$X(u)=18-6\sqrt{10}<0$. Yet the single form
+\[
+           L_0=X+Y=(24,-12)
+\]
+takes values $24,36$ on $e,u$. On the cyclic cover take
+$L_j=\lambda^{-2j}X+Y$. Since $L_j(P^jv)=\lambda^{-j}L_0(v)$,
+Theorem~\ref{thm:conj} gives a full lift.
+
+We can see the first correction explicitly. Put $D=-X_{1,0}/2$.
+The two contributions to $L_0(e)$ are equal, so the convention
+in \eqref{eq:split} gives the coefficient of $T_1$ in $G$ as
+\[
+                  K=\sum_{j\ge0}P^jDP^{-j}.
+\]
+Its shifts $P^je$ have coordinates
+$(12\lambda^j,12\lambda^{-j})$ and $K-PKP^{-1}=D$.
+For this choice of lift the coefficient of $T_1 z^{2e}$ in
+$\Theta_{[e]}$ is $-1/2$. Indeed a contribution requires
+$P^je+P^ke=2e$, hence
+\[
+       \lambda^j+\lambda^k=2,\qquad
+       \lambda^{-j}+\lambda^{-k}=2.
+\]
+Adding gives equality in $s+s^{-1}\ge2$ for each of
+$s=\lambda^j,\lambda^k$. Only $j=k=0$ contributes, through
+$Dz^e=-z^{2e}/2$.
+
+\subsection{An upper bound from the preceding turn}\label{sub:ordered}
+With just one wall factor there was no need to compare different
+walls. Consider the circuit
+\[
+ 0\xrightarrow{C_0}2\xrightarrow{B_2}5
+ \xrightarrow{A_4^{-1}}4\xrightarrow{A_3^{-1}}3
+ \xrightarrow{B_0^{-1}}0
+\]
+and attach sheet 1 by $A_0$. Along the chain from 5 to 3 the
+transports between $R$ and $W$ cancel. At 0 the values go from
+$E$ to $W$, giving the factors $[f]\,[e]$. At 2 they go from
+$W$ to $E$, giving $[e]\,[f]$ with prefix $Q$. Thus the
+monomial part and the four successive shift generators are
+\[
+\begin{aligned}
+ P_* &= Q M(B_2) M(B_0)^{-1}
+       =\begin{pmatrix}23&26\\268&303\end{pmatrix},\\
+ (v_0,v_1,v_2,v_3)&=(f,e,Qe,Qf)
+       =\big((0,1),(1,0),(-1,-20),(2,39)\big).
+\end{aligned}
+\]
+For the expanding eigenvalue $\mu$ of $P_*$ take the two rows
+$(268,\mu-23)$ and $(268,\mu^{-1}-23)$. Their signs on the
+four generators are $(+,-),(+,+),(-,+),(+,-)$, respectively.
+In the notation of Lemma~\ref{lem:test} this gives
+\[
+      t_0>R(v_0),\qquad t_2<R(v_2),\qquad t_3>R(v_3).
+\]
+
+Which upper bound constrains $t_0$? Since $t_0\ge t_2$,
+the upper bound at 2 need not hold at 0. The previous copy
+at $-2$ does constrain $t_0$. The lower bound at 3 uses the
+copy at 2 itself. In this sector \eqref{eq:det} calls for
+negative determinants. We find
+\[
+ P_*^{-1}v_2=(217,-192),\qquad
+ \det(v_0,P_*^{-1}v_2)=-217,\qquad \det(v_3,v_2)=-1 .
+\]
+Both comparisons hold, giving a theta basis to all orders.
+Comparing $v_0$ directly with $v_2$ would give
+$\det(v_0,v_2)=1$ and discard this sector.
+
 \section{Domains admitting a full basis}\label{sec:census}
+
+The two examples suggest a reduction of the counting problem.
+Attaching a tree to a circuit creates new domains without
+imposing another invariance condition.
 
 A flat section is a value in each chamber carried into the
 adjacent value by the stated transports. A spanning tree
@@ -132,16 +278,17 @@ support bounds persist. A change of base chamber transports a
 full lift with its product, and reversing the circuit preserves
 the invariant algebra.
 
-On every domain require locally finite powers for each Laurent
-coefficient. This means that for any $d$ and exponent $m$ only
+On every domain we require the Laurent series at each parameter
+multidegree to have locally finite powers. This means that for any $d$ and exponent $m$ only
 finitely many ordered $d$-tuples in the support sum to $m$,
 before cancellation. The sector algebras have this property.
 It also makes sense when there is no specified invariant cone.
 
 \begin{theorem}\label{thm:graphs}
-Of the 670 domains with one independent circuit, 499 have
-positive hyperbolic trace. Exactly 495 admit a full lift in
-some sector. The four positive exceptions are
+Among the connected spanning subgraphs of the twelve monomial
+seams there are 670 domains with one circuit. Of these, 499 have
+monomial return of trace greater than two. Exactly 495 admit
+a theta basis in some sector. The four exceptions
 \[
 \begin{array}{c|r}
  \text{seams}&\text{trace}\\ \hline
@@ -151,17 +298,22 @@ some sector. The four positive exceptions are
  A_4 B_0 B_1 B_2 C_0 C_1 &1298
 \end{array}
 \]
-and fail in every sector even on finite covers. Domains of
-higher circuit rank admit only scalar sections, also on finite
-covers. Every spanning tree extends by one edge to a successful
-domain. Hence the 495 are maximal for the full basis property
-on the base.
+admit no full lift in any sector, even on finite covers.
+
+The remaining 171 one-circuit domains have trace less than $-2$.
+Among series with locally finite powers they admit only scalar
+sections on the base. Under the same finiteness condition domains
+of higher circuit rank admit only scalar sections, also on finite
+covers. Every spanning tree can be extended by one edge to a
+domain admitting a theta basis. Thus the 495 domains are maximal
+for this property on the base.
 \end{theorem}
 
 \begin{proof}
-We give the finite enumeration, including the tests needed to
-reproduce it. For a connected graph the rank is the number of
-edges minus five. The counts by rank are
+\emph{Reduction to positive trace.}
+A connected graph on six vertices has circuit rank equal to
+the number of edges minus five. Sorting the subsets of the
+twelve edges by connectivity and rank gives
 \[
 \begin{array}{c|rrrrrrrr}
  \text{rank}&0&1&2&3&4&5&6&7\\ \hline
@@ -178,14 +330,23 @@ therefore excludes every nonscalar invariant with locally finite
 powers. It applies to the first nonscalar formal coefficient
 since constants and parameters are fixed by the transports.
 
-The 171 negative-trace circuits have trace $-b<-2$. For each
-nonzero orbit in an invariant support, Cayley--Hamilton gives
-$P^{j+2}m+bP^{j+1}m+P^jm=0$ for all integers $j$, contradicting
-local finiteness of the $(b+2)$nd power. For the positive
-circuits the ordered test and the obstruction give
+In 171 one-circuit domains the trace is $-b<-2$. Again take
+the first nonscalar coefficient. For any nonzero exponent $m$
+in its support the entire $P$-orbit occurs. Cayley--Hamilton gives
+$P^{j+2}m+bP^{j+1}m+P^jm=0$ for every integer $j$. Thus infinitely
+many tuples contribute at zero to the $(b+2)$nd power.
+
+\smallskip
+\noindent\emph{One circuit of trace greater than two.}
+Removing the attached trees from the 499 domains leaves 42
+distinct circuits on the labelled sheets, up to starting point
+and direction. The ordered forms exist in some sector for 40 of
+them. The other two are examined in \S\ref{sub:exceptions}.
+Restoring all possible tree attachments gives the following
+table. The first two columns count sectors per domain.
 \begin{equation}\label{eq:table}
 \begin{array}{c|c|r}
- \text{sectors certified}&\text{sectors excluded}&\text{domains}\\ \hline
+ \text{ordered forms found}&\text{obstruction found}&\text{domains}\\ \hline
  4&0&219\\
  2&2&86\\
  2&1&31\\
@@ -194,11 +355,17 @@ circuits the ordered test and the obstruction give
  0&4&4
 \end{array}
 \end{equation}
-A certified sector suffices by Theorem~\ref{thm:conj}.
-Only the last row remains, and Proposition~\ref{prop:constant}
-excludes every sector there.
+The first five rows account for $495$ domains by
+Theorem~\ref{thm:conj}. The third and fifth rows together leave
+$31+1$ individual sectors undecided. The annulus with $B_0$
+belongs to the third row and the example of \S\ref{sub:ordered}
+to the fourth. In the last row Proposition~\ref{prop:constant}
+excludes all four sectors.
 
-Here are precise enumeration instructions for the two tables.
+\smallskip
+\noindent\emph{Finite enumeration.}
+We detail the calculation for the two tables and the assertion
+about trees.
 \begin{enumerate}
 \item Take all subsets of the twelve edges in order
 $A_0,\ldots,A_4,B_0,\ldots,B_2,C_0,\ldots,C_3$.
@@ -210,10 +377,11 @@ take $Q_i M(V_i)Q_j^{-1}$. In rank at least two test all pairs
 as above.
 \item In rank one remove leaves until the circuit remains.
 Start at the least remaining vertex and take the first available
-edge in the given order, continuing without backtracking. Form
+edge in the given order, continuing without backtracking. Equal
+resulting edge lists give the same labelled circuit. Form
 $P$ and the lists by \eqref{eq:seam} and \eqref{eq:blocks}.
 For positive trace, for each of the four row signs apply \eqref{eq:det} after
-the quadrant test. In parallel sum the signed crossings by
+the quadrant test. Independently sum the signed crossings by
 $(j,\operatorname{sign}X(v),\operatorname{sign}Y(v),\det(v,Pv))$
 using the unsigned eigenrows ($s_x=s_y=1$). For each nonzero
 sum exclude the sector with signs opposite to the two recorded
@@ -222,21 +390,14 @@ signs. Count the two sets of sectors separately.
 the positive domains in the first five rows of \eqref{eq:table}
 obtained this way. The minimum and maximum are two and seven.
 \end{enumerate}
-The programs \texttt{domains.py} and \texttt{verify.py} in the
-accompanying source give the integer calculation and an alternative
-check. The first records each circuit in \texttt{domains.csv} and
-checks the counts of sectors after all rotations and reversals.
-The second verifies positive certificates using integral linear
-forms inside the dual sector. After normalizing the $Y$ coefficient
-to one, their ordering is tested by consecutive determinants,
-including the last comparison with the first form composed with
-$P^{-1}$. It also computes first variations in eastern chambers
-without suppressing edges.
+Adding an edge to a one-circuit domain gives rank two. The
+higher-rank conclusion therefore proves maximality.
 \end{proof}
 
 \subsection{The exceptional circuits}\label{sub:exceptions}
-There are just two circuits in the last row. The first three
-graphs differ by an attached edge. For circuits
+The first three exceptional graphs have the same circuit.
+Sheet 0 attaches to it by $A_0$, $B_0$ or $C_0$. The circuit of the fourth
+graph uses all six sheets. For circuits
 $\gamma=(1,4,5,2,3)$ and $\eta=(0,2,5,4,1,3)$, returning to
 the first vertex, the matrices are respectively
 \[
@@ -245,7 +406,7 @@ the first vertex, the matrices are respectively
 \]
 For later use include $\nu=(0,2,3)^2$ with matrix
 $\left(\begin{smallmatrix}33&34\\1088&1121\end{smallmatrix}\right)$.
-\par\pagebreak The following entries give the shift, label as subscript and
+The following entries give the shift, label as subscript and
 crossing sign as superscript, grouped by quadrant for the
 unsigned eigenrows.
 \[
@@ -257,9 +418,12 @@ unsigned eigenrows.
  - -&(1,0)_1^+&(-56,-649)_2^-&(-1,-32)_1^-,(-41,-1351)_2^+
 \end{array}
 \]
-In each quadrant at least one label has nonzero sum even before
-subdivision by determinant. Thus the constant term obstruction
-alone proves the exclusions for these circuits.
+For $\gamma$ the four contributions at the origin in row order
+are $-1/2,1/2,-1/2,1/2$. Each row obstructs the sector
+\emph{opposite} the indicated quadrant. For $\eta$ and $\nu$,
+in each quadrant at least one label has nonzero sum even before
+subdivision by determinant. Some orbit of shifts with that label
+must therefore give a nonzero sum in \eqref{eq:obstruction}.
 
 \begin{corollary}\label{cor:cover}
 Of the 171 negative-trace domains, 95 admit a full lift on the
@@ -278,8 +442,19 @@ Proposition~\ref{prop:constant}. The successful conjugacies also
 persist by taking powers.
 \end{proof}
 
-Rows with fewer than four sectors decided illustrate the scope of
-the classification. A single successful sector settles existence
-on its graph. The four exceptions concern a full lift. Whether a
-particular nonconstant series can survive to all orders on each
-of them is a separate question.
+The obstruction on the four exceptional domains leaves a separate
+question. Does any individual nonconstant invariant survive to
+all orders on each of them?
+
+\subsection*{Reproducing the enumeration}
+In the accompanying \texttt{src} directory run
+\texttt{python3 domains.py} followed by \texttt{python3 verify.py}.
+The first program writes \texttt{domains.csv}, one row per
+one-circuit domain, and checks the counts under rotations and
+reversals. The distinct entries in the \texttt{cycle} column for trace
+greater than two give the count of 42. The second program checks
+the circuits independently. It verifies the inequalities using
+integral forms in the dual sector, comparing consecutive directions
+by determinants and the last with the first composed with $P^{-1}$.
+It computes the first variations in eastern chambers without
+suppressing edges.
