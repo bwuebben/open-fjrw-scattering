@@ -1,35 +1,50 @@
 \section{Two frames on a pointed line}\label{sec:frames}
 
-Write $\kappa=(1,1)$ and $Ju=(-u_2,u_1)$. Give the $n\ge2$ labels
-contacts $u_i\in\ZZ_{>0}^2$ and put
-\[
- k_i=u_i-\kappa,\qquad U_I=\kappa+\sum_{i\in I}k_i,\qquad
- U=U_{\{1,\ldots,n\}} .
-\]
-On a projective line with pole at infinity and distinct finite marks
-$z_i$ take the differentials
+Fix $n\ge2$ distinct labelled points $z_i$ on the affine line.
+The orders $k_i=(k_{i1},k_{i2})$ of two differentials at $z_i$
+determine them up to scale once we prescribe the only pole at
+infinity and allow no other zeros. Thus
 \[
  \omega_j=C_j\prod_i(z-z_i)^{k_{ij}}\,dz,\qquad j=1,2.
 \]
-A frame means a choice of a nonzero element of the indicated line
-of differentials. In these coordinates the two choices are recorded
-by $C\in(\CC^*)^2$. For elementary contacts $X=(2,1)$ and $Y=(1,2)$
-use the residues of $\omega_2^2/\omega_1$ at the $X$ marks and of
-$\omega_1^2/\omega_2$ at the $Y$ marks. For general contacts use
-the evaluation of \cite[\S2]{IV},
+We call a nonzero element of either line of differentials a
+\emph{frame}. The two frames are recorded by $C\in(\CC^*)^2$.
+
+Put $\kappa=(1,1)$. The \emph{contact} at the $i$th mark and the
+contact of a cluster $I$ are respectively
+\[
+ u_i=\kappa+k_i,\qquad U_I=\kappa+\sum_{i\in I}k_i,\qquad
+ U=U_{\{1,\ldots,n\}} .
+\]
+Thus $u_i\in\ZZ_{>0}^2$. The shift accounts for the factor $dz$
+in a change of scale. In particular a cluster of $a$ red marks
+of contact $X=(2,1)$ and $b$ blue marks of contact $Y=(1,2)$
+has contact $(a+1,b+1)$.
+
+For these elementary contacts take the residues of
+$\omega_2^2/\omega_1$ at the red marks and of $\omega_1^2/\omega_2$
+at the blue marks. To allow a cluster to take the place of a
+single mark we use the evaluation of \cite[\S2.2]{IV}.
+Writing $Ju=(-u_2,u_1)$, set
 \begin{equation}\label{eq:eval}
  E_i(z,C)=C^{Ju_i}\prod_{l\ne i}(z_i-z_l)^{\det(u_i,k_l)},
  \qquad C^\nu=C_1^{\nu_1}C_2^{\nu_2}.
 \end{equation}
-For elementary contacts this inverts the second residue list. We
-restore the ordinary residues whenever signs are at issue.
+For elementary contacts this leaves the red residues unchanged
+and inverts the blue ones. Inverting a circle changes the sign
+of its angular class and hence preserves the ideal of degrees.
+We return to ordinary residues in Section~\ref{sec:disks}.
 
 Let $\delta=z_2-z_1$, $w_i=(z_i-z_1)/\delta$. In the $w$ coordinate
 the two leading coefficients are
 \begin{equation}\label{eq:change}
  c_j=C_j\delta^{U_j},\qquad E_i(w,c)=E_i(z,C).
 \end{equation}
-Indeed the sum of the difference exponents is $\det(u_i,U)$.
+Indeed substitution of $z=z_1+\delta w$ gives one factor of
+$\delta$ from $dz$ and one for each order of vanishing.
+In \eqref{eq:eval} the sum of the difference exponents in row
+$i$ is $\det(u_i,U)$, precisely the exponent supplied by the
+change of frames.
 Thus the evaluation with freely varying frames is a map
 \[
  E:M\times(\CC^*)^2\longrightarrow T=(\CC^*)^n,\qquad
@@ -38,9 +53,11 @@ Thus the evaluation with freely varying frames is a map
 Here and below configurations are ordered. For a nonzero function
 $f$ let $[f]$ denote pullback of the positive angular class in
 $H^1(\CC^*;\ZZ)$. We identify $H_n(T;\ZZ)$ with $\ZZ$ by the
-product of the angular classes in label order. The image in this
-group of ordinary integral $n$-dimensional homology will be called
-the \emph{period ideal} of a map to $T$.
+product of the angular classes in label order. For a map $f:S\to T$ call the image of
+$f_*:H_n(S;\ZZ)\to H_n(T;\ZZ)$ its \emph{period ideal}.
+Equivalently we pair the product of the pulled-back angular
+classes with all ordinary integral cycles of dimension $n$.
+A generator may require an integral combination of cycles.
 
 \subsection{The smooth disk}
 Choose a cyclic word of at least three numbered boundary flags,
@@ -53,13 +70,14 @@ The coarse spin maps on the double have zero divisors
 $\sum_i k_{ij}[z_i]$ in the chosen half
 \cite[Prop.~1.6 and (1.11)]{GKT}. Keeping these divisors and
 prescribing the pole gives the two lines above, as in
-\cite[\S\S6--9]{V}. This operation forgets the conjugate and
+\cite[\S\S6.1, 7.2]{V}. This operation forgets the conjugate and
 boundary divisors. A \emph{frame rule} on a subspace of $\mathcal X$
 chooses $C$ continuously there, independently of the targets.
 We compute the period ideal of the resulting evaluation. All
 statements about $\mathcal X$ refer to these numbered coordinates.
 
-Set
+The shape is still given by the $w_i$. To see which angles
+remain at fixed shape, put
 \[
  D=1+\sum_i\frac{|z_i-\mathrm i|^2}{\Im z_i},\quad
  \zeta_i=D(z_i-\mathrm i),\quad x=\zeta_1,\quad y=\zeta_2-\zeta_1.
@@ -77,7 +95,9 @@ suppressing the boundary cell gives
  \mathcal X^*=\mathcal X\setminus\{z_1=\mathrm i\}
  \simeq(\CC^*)^2\times M .
 \end{equation}
-The deleted point depends on the chosen boundary coordinates.
+Thus fixing the shape leaves a translation $x$ and a nonzero
+separation $y$. The point removed from the translation plane
+depends on the chosen boundary coordinates.
 
 \begin{proposition}\label{prop:zero}
 Every continuous map to $T$ from $\mathcal X$ or from any finite
@@ -101,14 +121,18 @@ rule cannot have nonzero degree over a torus of target phases.
 Its projection to the target factors through the chart. Rational
 weights give the same conclusion by clearing denominators, and
 remembering a finite numbering multiplies degrees by the covering
-order. A nonempty Zariski open of $T$ contains a product of
+order. A chain ending on a deleted stratum
+need not give a cycle in this argument.
+
+Restricting the targets to a nonempty Zariski open of $T$
+still detects the obstruction. Such an open contains a product of
 circles representing the positive generator. Take a nonzero
 Laurent polynomial whose nonvanishing suffices, separate the
 weights of its terms by an integral vector and take the radii to
 be the corresponding powers of a small positive parameter. One
-term dominates uniformly. Thus restriction to generic targets would
-still detect the obstruction. A chain ending on a deleted stratum
-need not give a cycle in this argument.
+term dominates uniformly. In particular, for a generically finite
+dominant map we may lift such a torus inside the finite \'etale
+locus to obtain a compact cycle of the generic degree.
 
 \section{The integral image}\label{sec:image}
 
@@ -131,11 +155,14 @@ the other coordinates fixed. Its period ideal is
 \]
 \end{theorem}
 \begin{proof}
-We first describe the integral classes that have to be paired
-with the target volume class. At each forgetful step the angular
+\emph{An integral basis.}
+Forget the marks in reverse order, leaving the first two fixed.
+When the $j$th mark is forgotten, the fiber is a plane with $j-1$
+punctures. The angular
 classes of the differences from all earlier marks restrict to
 the integral basis of fiber cohomology in degree one dual to the
-small positive circles. Leray--Hirsch gives free cohomology,
+small positive circles. Since these classes are defined on the
+total space, Leray--Hirsch gives free cohomology,
 with a basis in degree $n-2$ obtained by choosing one such
 difference per step and multiplying in order. This is the
 usual configuration space calculation \cite{Arn}. Homology is
@@ -147,7 +174,11 @@ Integration along the last circle gives the corresponding
 Kronecker delta. The K\"unneth formula now identifies a basis
 in degree $n$ on the free source by adjoining both frame circles.
 
-Each torus just constructed comes from a binary tree. Start with
+For the five marks of the introduction the number of basis tori
+is $2\cdot3\cdot4=24$.
+
+\smallskip\noindent\emph{From tori to trees and back.}
+Each basis torus comes from a binary tree. Start with
 labels 1 and 2 and split the chosen predecessor leaf at each
 step. The new separation is much smaller than every older one.
 Using its ratio to the parent separation instead changes the
@@ -163,34 +194,52 @@ In all cases apply
 \eqref{eq:change} afterwards to obtain a cycle in the given
 normalization. Evaluation is unchanged.
 
+\smallskip\noindent\emph{The degree of a tree.}
 The winding matrix has two columns with row $Ju_i$ and one
 column per nonroot internal cluster $I$. The latter is zero off
 $I$ and has entries $\det(u_i,U_I)$ on $I$, since precisely the
-differences internal to $I$ turn with this angle. Its determinant
-is, up to sign, the tree product in \eqref{eq:g}. Indeed contract
+differences internal to $I$ turn with this angle. For example,
+rotate the cluster of two red marks and one blue mark in the
+introduction, keeping the angle of the smaller pair fixed
+relative to it. Each red residue has winding $-1+2=1$.
+The inverted blue residue has winding $-2-2=-4$. These are the
+determinants with $U_I=(3,2)$.
+
+The determinant of the matrix is, up to sign, the tree product
+in \eqref{eq:g}. Indeed contract
 a sibling pair $u,v$ to $w=u+v-\kappa$. Expansion in its cluster
 column combines the remaining two rows by
 \[
  \det(v,w)u-\det(u,w)v=-\det(u,v)w.
 \]
-All ancestral cluster vectors remain unchanged, so the identity
-applies to each surviving column. The last two rows give the
-root determinant. This is the determinant calculation of
-\cite[Lemma~2.2]{IV}, valid also for singular matrices. The basis
-tori give one divisibility and the cycles for arbitrary trees give
-the reverse one.
+Every ancestral vector is unchanged by the contraction.
+In an ancestral column, as in either frame column, the two entries
+are values of the same linear form on $u,v$. In the remaining
+columns both entries vanish. Thus the expansion extracts the
+factor $\det(u,v)$ up to sign and leaves the matrix for the
+contracted tree. The last two rows give the root determinant.
+This is the calculation in the proof of \cite[Lemma~2.2]{IV}.
+It requires no division, even when a split determinant vanishes.
 
-Finally the map from $\mathcal X^*$ to the free source preserves
-shape. In each shape fiber the windings of $c$ are $h,U+k$ by
-\eqref{eq:change}, since $y=D\delta$ with $D>0$. Any shape
-summand in a frame class vanishes upon multiplication by a top
-shape class. Thus on the only K\"unneth summand in degree $n$
-the map acts by the asserted determinant.
+It follows from the basis calculation that the image lies in
+$g(u)\ZZ$. Conversely it contains the product for every tree,
+so it contains the ideal they generate.
+
+\smallskip\noindent\emph{Prescribing the frames.}
+The map from $\mathcal X^*$ to the free source preserves
+shape. On the $x,y$ circles in each shape fiber the windings
+of $c$ are $h,U+k$ by
+\eqref{eq:change}, since $y=D\delta$ with $D>0$. The only K\"unneth summand in
+degree $n$ has shape degree $n-2$ and torus degree two.
+In the pullback of a product of such classes, any shape term
+in a frame class vanishes against the top shape class.
+The two circle terms therefore multiply the degree by
+$\det[h\ \ U+k]$, as asserted.
 \end{proof}
 
 \subsection{Sharpness and generic degree}
 Let $N(u)$ be the generic degree of the free map, zero for a
-nondominant map. The chamber sum of \cite[\S2]{IV} gives
+nondominant map. The chamber sum of \cite[Lemma~2.2]{IV} gives
 $N(u)\in g(u)\ZZ$. Equivalently, lift a product of circles in the
 finite \'etale locus. Conversely a nonzero top period makes the
 integral of the product of the logarithmic differentials
@@ -217,9 +266,14 @@ Theorem~\ref{thm:image}. Thus the period ideal is contained in
 $\gcd(U_1,U_2)g(u)\ZZ$. Equality is possible by B\'ezout,
 taking $d=U$ in \eqref{eq:power}. Indeed $C_j=x^{h_j}D^{U_j}$
 then extends even at partial interior collisions away from the
-deletion. For elementary contacts each simple solution carries
-the local cotangent weight $2^{-n}$ of \cite[\S9]{V}. There is one
-vanishing choice of the independent square roots, and differentiating
-the squared equations at a nonzero root changes the derivative
-by invertible complex factors. This local assertion alone gives
+deletion.
+For elementary contacts each simple solution carries the local
+cotangent weight $2^{-n}$ of \cite[Lemma~9.1]{V}. At a zero
+of $\omega_1$ the residue equation with target $\xi$ reads
+$\omega_2^2=\xi\,d\omega_1$ in the squared cotangent line,
+where $d\omega_1$ denotes the first jet at that zero. Of the
+two equally weighted square roots only one equals $\omega_2$.
+The same holds with the colors reversed. The choices are
+independent, and squaring at a nonzero root changes the derivative
+by an invertible complex factor. This local assertion alone gives
 no extension to the boundary of a disk moduli space.

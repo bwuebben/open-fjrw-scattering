@@ -1,5 +1,10 @@
 \section{The lattice of Hamiltonians}\label{sec:arith}
 
+For the two colors we can compute the gcd without listing the
+trees. The determinant at a split is the structure constant of a
+Lie bracket, and the Jacobi identity allows us to move a single
+leaf to the root.
+
 Let $g(a,b)$ denote \eqref{eq:g} for $a$ contacts $X$ and $b$
 contacts $Y$. Give a single letter value one. For positive integral
 $u$ use the Hamiltonian field $D_u$ of the monomial $z^u$ for
@@ -28,57 +33,93 @@ If $P,Q>0$ then
 It vanishes otherwise, and on pure powers of length greater than one.
 \end{theorem}
 \begin{proof}
-Each bracketing yields the signed tree product times the indicated
-field. Every tree occurs, proving the first assertion. The integral
-Jacobi identity
-$[[s,t],v]=[s,[t,v]]-[t,[s,v]]$ reduces the size of the left
-word until a generator is on the left. Hence
+\emph{Reduction to two terms.}
+Each bracketing of $a$ copies of $D_X$ and $b$ copies of $D_Y$
+gives the signed tree product times $D_{(a+1,b+1)}$.
+Every tree occurs, proving the first assertion. Applying
+$[[s,t],v]=[s,[t,v]]-[t,[s,v]]$ reduces the length of the left
+word until the outer bracket has a generator on the left.
+No division is involved. With $D_X$ on the left the determinant
+is $\det(X,(a,b+1))=P$. With $D_Y$ it is
+$\det(Y,(a+1,b))=-Q$. Conversely we can bracket any word of
+the smaller bidegree with the indicated generator. Thus for
+$a,b\ge1$
 \begin{equation}\label{eq:jac}
  g(a,b)=\gcd\big(Pg(a-1,b),Qg(a,b-1)\big).
 \end{equation}
-Pure powers vanish by antisymmetry. A step first leaving the
-positive range has multiplier zero, so induction gives the stated
-vanishing.
+Pure powers of length greater than one vanish by antisymmetry.
+A step first leaving the range $P,Q>0$ has multiplier zero,
+so induction gives the stated vanishing.
 
-Divide out the displayed powers of two and three in
-\eqref{eq:closed} and call the quotient $r(a,b)$. Include the
+The question about five points can now be settled. Starting
+with $g(1,1)=3$ gives $g(2,1)=g(1,2)=6$. In bidegree $(2,2)$
+both terms are $4\cdot6$, and in bidegree $(3,1)$ the only
+nonzero term is $1\cdot6$. Hence
+\[
+ g(3,2)=\gcd\big(3g(2,2),6g(3,1)\big)
+       =\gcd(3\cdot24,6\cdot6)=36 .
+\]
+In particular every integral cycle has degree divisible by 36.
+
+\smallskip\noindent\emph{The universal factors.}
+An even value of $a$ forces $P$ to be even, and an even value
+of $b$ does the same for $Q$. When $a+b$ is two modulo three,
+both multipliers are divisible by three. Divide $g(a,b)$ by
+the powers of two and three in \eqref{eq:closed} and call the
+quotient $r(a,b)$. Include the
 singletons, for which $r=1$. For each valid predecessor the
 resulting multiplier is respectively
 $p=P/(e_af_n)$ or $q=Q/(e_bf_n)$. Both are integral by parity
 and $P,Q\equiv2-n\bmod3$. Thus $r$ is integral by induction.
 We show that $r=\gcd(p,q)$ in the mixed positive range.
 
-If $a=2b+1$ or $a=2b$ only the first predecessor contributes.
+On the edge $a=2b+1$ or $a=2b$ only the first predecessor contributes.
 In either case $p=1$, and the normalized first multiplier of
-the predecessor is also one. Indeed the raw first numerator
-changes from 2 to 1 or from 3 to 2, with the 2 removed by parity
+the predecessor is also one. From the predecessor to $(a,b)$ the first numerator changes
+from 2 to 1 or from 3 to 2, with the 2 removed by parity
 and the 3 by $f_{3b-1}$. This proves the claim there by induction.
 Exchange the letters for the opposite edge.
 
-Suppose both predecessors contribute. If a prime $\ell$ divides
-$r(a-1,b)$, this predecessor is mixed. By induction $\ell$
-divides both its normalized multipliers. Their raw numerators
-are $P+1,Q-2$. For $\ell>3$ this gives $P\equiv-1$, $Q\equiv2$
-modulo $\ell$. For $\ell=3$ both raw numerators must be divisible
-by 9, since divisibility by 3 already introduces the divisor
-$f_{n-1}=3$. For $\ell=2$ both are divisible by 4 by the same
-parity argument. Thus $\ell$ divides neither $p$ nor $q$,
-including when $Q\equiv2\bmod4$. Nor can it divide $r(a,b-1)$.
-That would require the same divisibilities of $P-2,Q+1$,
-whose differences from the preceding numerators have absolute
-value three. Exchanging the predecessors shows that the gcd
-of $p r(a-1,b)$ and $q r(a,b-1)$ is precisely $\gcd(p,q)$.
+\smallskip\noindent\emph{Excluding inherited primes.}
+Suppose both predecessors contribute. We must show that a prime
+factor of $r(a-1,b)$ cannot divide $q\,r(a,b-1)$, and conversely.
+The two rows of raw numerators at the predecessors are
+\[
+\begin{array}{c|cc}
+       &\text{first}&\text{second}\\ \hline
+ (a-1,b)& P+1 & Q-2\\
+ (a,b-1)& P-2 & Q+1 .
+\end{array}
+\]
+If a prime $\ell$ divides $r(a-1,b)$, this predecessor is mixed.
+By induction $\ell$ divides both its normalized multipliers.
+For $\ell>3$ we get $P\equiv-1$, $Q\equiv2$ modulo $\ell$.
+Thus $\ell$ divides neither current multiplier and cannot divide
+both entries of the second row.
+
+For $\ell=3$ the first row must be divisible by nine, since
+divisibility by three already introduces the divisor $f_{n-1}=3$.
+For $\ell=2$ both entries must be divisible by four by the
+same parity argument. In the latter case $Q\equiv2\bmod4$ and
+the factor two is removed in $q$. In either case $\ell$ divides
+neither $p$ nor $q$. Nor can $\ell$ divide $r(a,b-1)$, since
+the same divisibilities would be required in the second row
+and corresponding entries differ by three. Exchanging the
+predecessors proves that the gcd of $p\,r(a-1,b)$ and
+$q\,r(a,b-1)$ is precisely $\gcd(p,q)$.
 \end{proof}
 
 For example $g(2b,b)=g(2b+1,b)=6^b2^{\lfloor b/2\rfloor}$.
-In the normalization of \cite[\S2]{IV} the generic degree is
-$N=3d_{a,b}=2^{a+b}a!b!\,c_{ab}$, where $d_{a,b}$ is the
-degree after projectivizing each list separately and $c_{ab}$
-is the coefficient for decreasing slope factorization of
-$\exp(-T_1D_X/2)\exp(-T_2D_Y/2)$, with minus sign in the
-exponent of the outgoing factor. Consequently \eqref{eq:closed}
+For the comparison with the generic degree, let $d_{a,b}$
+be the degree after projectivizing each list separately.
+In the decreasing slope factorization of
+$\exp(-T_1D_X/2)\exp(-T_2D_Y/2)$ write $-c_{ab}$ for the
+coefficient of $T_1^aT_2^bD_{(a+1,b+1)}$ in the exponent
+of the outgoing factor. By \cite[Thm.~2.1 and \S2.2]{IV}
+we have $N=3d_{a,b}=2^{a+b}a!b!\,c_{ab}$ for $a,b\ge1$.
+Consequently \eqref{eq:closed}
 divides the labelled coefficient $N$ in the positive range. For
 $(a,b)=(3,2),(3,3)$ the pairs $(g,N)$ are $(36,144),(180,720)$.
-The extra factor four in these two examples comes from the degree
-calculation. The lattice calculation alone would allow a cycle
-of either smaller degree.
+In both examples the generic count is four times the least
+positive period. The factor four comes from the degree calculation
+in \cite[\S2.5]{IV}.

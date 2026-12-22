@@ -1,92 +1,181 @@
 \section{Two marks and the sphere divisor}\label{sec:disks}
 
-Write $p=z_1,q=z_2$ for one mark of each color. In the
-coordinate putting them at zero and one we have ordinary targets
+Let $p=z_1,q=z_2$ be one mark of each color. In the coordinate
+putting them at zero and one the ordinary residues are
 \begin{equation}\label{eq:two}
  A=c_2^2/c_1,\qquad B=c_1^2/c_2,\qquad
  c_2^3=A^2B,\quad c_1=c_2^2/A.
 \end{equation}
-There are three framed solutions. Theorem~\ref{thm:image} gives
-$g=3$. At a generic collision, frames extending by units in
-the boundary coordinate give $c_j=(q-p)^2 C_j$ for both $j$.
-On the upper sphere with tails remaining on the disk this is
-order two in the coarse parameter, hence order eight in the
-spin parameter for the quartic, since $q-p$ is a unit times
-its fourth power \cite[\S3]{VI}. For continuous frames order
-means the indicated monomial times a continuous unit.
+We call the three scalar pairs $(c_1,c_2)$ over $A,B$ the \emph{framed
+solutions}. A rule for the frames tells us where to put the
+marks for each solution. There can be several positions for
+the same pair.
 
-In particular on $\mathcal X^*$ a rule with such extension can
-carry only degrees divisible by six. The six positions for
-$c=(xy^2,y^2)$ attain this bound. The three positions for
-$c=(x,y)$ instead have boundary frame orders $(-2,-1)$.
-One must specify which coefficients are required to be regular.
+Here $g=3$ and $U=(2,2)$. At a generic collision extension of
+the boundary frames by units means that $c_j=(q-p)^2 C_j$ with
+both $C_j$ continuous and nonzero there. On the upper sphere
+with tails remaining on the disk this is order two in the coarse
+parameter. It is order eight in the quartic spin parameter, since
+$q-p$ is a unit times its fourth power \cite[\S3]{VI}. For
+continuous frames order means a monomial times a continuous unit.
+
+On $\mathcal X^*$ the degree is therefore divisible by six
+for any such rule, by Theorem~\ref{thm:image}. Compare two
+rules attaining six. Recall that $x=D(p-\mathrm i)$ and
+$y=D(q-p)$. Since $c_1^3=AB^2$ we have
+\[
+\begin{array}{c|cc}
+ (c_1,c_2)&\text{equation for }y&\text{winding of the right side}\\ \hline
+ (xy^2,y^2) & y^6=A^2B &3\\
+ (y^2,xy^2) & y^6=AB^2 &0 .
+\end{array}
+\]
+The last column is for $A=e^{2\mathrm i\phi}$, $B=e^{-\mathrm i\phi}$,
+$0\le\phi\le2\pi$. In either row $x$ is determined once $y$
+is chosen. In the first row the direction from $p$ to $q$
+turns through half a revolution on each lifted path. In the second
+it is constant. The rule $(x,y)$ for the two scales gives only
+three positions. Its boundary coefficients have orders $(-2,-1)$.
 
 \subsection{The signed problem}\label{sub:signed}
-We recall the precise application of \cite[Def.~2.1 and the
-following paragraph]{VI}. Take the quartic potential $u^4+v^4$ with first descendents
-at $p,q$ of twists $(1,0),(0,1)$. The unrooted critical cylinder
-is the time interval times the disk space with two boundary
-tails of each type $H,V$, of twists $(2,0),(0,2)$. Its bundle is
-the sum of the two real Witten bundles and the two coarse
-cotangent lines. The excess of rank over disk dimension is one.
-Use both cyclic words $HHVV,HVHV$, with a starting $H$ after
-the two $V$'s in the first and a remembered starting $H$ in
-the second. Put the boundary flags at $\infty,0,1,s$ with
-$s>1$. On a rooted disk we need the cases where bundle rank equals disk
-dimension. These balanced problems have one root of twist $(2,2)$
-and profiles $L=(1,5)$ and $H'=(5,1)$ of the remaining tails.
+Why follow the direction from $p$ to $q$? In an exchange of two
+wall crossings the disk carrying the marks can be glued to a disk
+without interior marks in two different rooted problems. The same
+moving zero thus prescribes boundary values in both. Over a loop of
+parameters the zeros in the rooted problems sweep out two surfaces.
+On each surface the angle of $q-p$ can be followed up to the
+points where the marks bubble onto a sphere. Its boundary winding
+counts those points with signs.
 
-\smallskip\noindent\emph{Fixed data.} Include the lower problems defining the boundary values.
-Fix the extremal ends
-of \cite[\S5]{V}, supported at the least and greatest allowed
-first profile coordinates respectively on each nonempty set of
-labels. Fix the homotopies on proper subsets of the labels.
-The events with just one label occur at $t_0-\lambda,t_0+\lambda$
-for a small fixed $\lambda>0$, each with one simple vanishing
-branch of weight $1/2$. Exchanging their order produces at
-$t_0$ five new occurrences on the two-label cylinder. These are
-the entering zeros. The germs of zeros already present before
-the exchange remain fixed.
+\smallskip\noindent\emph{The three disk spaces.}
+We specify the setting of \cite[Def.~2.1 and the following
+paragraph]{VI}. For the quartic potential $u^4+v^4$ take first
+descendents at $p,q$ of twists $(1,0),(0,1)$. A cylinder is the
+homotopy interval times a disk moduli space. The bundle is the
+sum of the two real Witten bundles and the two coarse cotangent
+lines. A transverse zero on a branch contributes its relative
+sign times the branch weight, with the usual division by isotropy
+in uniformizing charts. Use the relative orientations of
+\cite[Def.~2.54]{GKT}, with time first.
 
-\smallskip\noindent\emph{Gluing.} Use the presentations of \cite[\S2]{VI}. Add to an ordinary section
-independent finite choices with product probabilities, indexed by
-sheets of a local homeomorphism. Their contributions have support
-proper over the base. Identify presentations on faces compatibly
-at corners. After finite averaging impose the face identities on
-the weighted multisections. Use the
-relative orientations of \cite[Def.~2.54]{GKT}, time first,
-and the real-face convention of \cite[\S2]{VI}. In particular
-on an open face the section is pulled back from the external sum
-on the disks obtained by cutting the node, using the same time
-on both disks. Positivity is tested on open vertices. We impose
-no extra pullback from a closed component. The internal sphere is retained.
+On the unrooted disk with two boundary tails of each type
+$H,V$, of twists $(2,0),(0,2)$, the rank exceeds the disk
+dimension by one. This is the \emph{critical} disk. A transverse
+homotopy has isolated zeros on its cylinder. Use both cyclic
+words $HHVV,HVHV$. For the first, start with the $H$ following
+the two $V$'s. For the second, remember a choice of starting $H$.
+Put the successive flags at $\infty,0,1,s$ with $s>1$.
 
-\smallskip\noindent\emph{Moving zeros.} Prescribe the positions of
-the marks at the five entering zeros. Require signed degrees $1/4,1/2$ on the two words respectively
-and total signed weight $1/4$ over each framed solution. An assignment
-travels with its branches in the numbered charts, giving closed
-weighted traces over loops. Allow normalized finite direct images,
-with division by the covering degree. There is no further moving
-trace. The placement law applies at the prescribed zeros only.
-We impose the compactness and transversality on ends and real
-faces of \cite[Def.~2.1]{VI}. A regular family is transverse on
-every slice including internal strata, with balanced spatial
-transversality at the designated times. Over a loop the weaker
-total condition allows exceptional slices, with regular critical
-cylinders and transverse balanced zero surfaces and restrictions
-as in \cite[\S2]{VI}.
+The two \emph{balanced} disks have a root of twist $(2,2)$.
+Their profiles $L=(1,5)$ and $H'=(5,1)$ count the remaining
+tails of types $H,V$. On each the rank and disk dimension are
+both eight. Thus the zeros of a transverse homotopy form curves.
+The divisor carrying $p,q$ on a sphere has real codimension two.
+On a single cylinder its dimension is seven, too small to contain
+a zero transverse on the divisor. Over a loop it has dimension
+eight and isolated intersections can occur.
 
-Denote by $I$ the signed weighted period of $[y]=[q-p]$ on the
-critical trace over an oriented loop. The signed intersections
-of the balanced zero surfaces with the coarse sphere divisor are
+\smallskip\noindent\emph{What stays fixed.}
+Use the regular side of the elementary exchange of
+\cite[Thm.~5.1 and \S5.1]{V} with the data of \cite[\S2]{VI}.
+Fix the two endpoint families. For every nonempty set of labels the
+only allowed nonzero counts at the initial end have the least
+possible first profile coordinate, and at the final end the greatest.
+Fix also the homotopies on proper subsets, including their event
+times. The two one-mark zeros at $t_0-\lambda,t_0+\lambda$ for
+small $\lambda>0$ are simple, with signed weights $1/2,-1/2$.
+
+On exchanging these events five zeros enter the critical cylinder
+at $t_0$. The four choices of complementary flags $H_i,V_j$ on
+the two one-mark disks have sign $+$, the one choice in the
+reverse order has sign $-$. Each has weight $1/4$ \cite[(1)]{VI}.
+The signed degrees on the two words are
+\[
+ HHVV:\quad (1+1-1)/4=1/4,\qquad HVHV:\quad (1+1)/4=1/2.
+\]
+All persisting zero germs stay fixed.
+
+\smallskip\noindent\emph{What we prescribe.}
+At the entering zeros we prescribe the positions of the marks,
+retaining these two degrees and requiring total signed weight
+$1/4$ over each framed solution. These are conditions on the
+assignment. A position alone supplies no such weight. The
+assignment travels with its branches in the numbered charts,
+giving closed weighted traces over loops. We allow normalized
+finite direct images, dividing by the covering degree, and no
+further moving trace. The rule applies to the positions after the deformation.
+We prescribe neither the cotangent sections near them nor the
+paths of the marks during the deformation.
+
+\smallskip\noindent\emph{Gluing the families.}
+To move the zeros and extend the motion across faces we need
+the branch presentations of \cite[\S2]{VI}. To an ordinary section
+one adds independent finite choices with product probabilities,
+indexed by sheets of a local homeomorphism. Their contributions
+have support proper over the base. On the input cylinder and
+its lower data assume matching presentations with identifications
+on faces compatible at corners, constant collars at the time ends
+and common neighborhoods of the deleted real strata on which the
+required evaluations are positive. In particular each branch must
+evaluate positively in the required Witten component on the
+specified boundary intervals \cite[Def.~3.18]{GKT}. Numerical weights do not
+determine such presentations.
+
+On an open face take the pullback of the external sum on the disks
+obtained by cutting the node, using the same time on both disks.
+After finite averaging impose these identities on the weighted
+multisections. As in \cite[\S2]{VI}, positivity is tested on open
+vertices. We retain the internal sphere and impose no extra
+pullback from a closed component.
+
+Require compact zero sets jointly over the parameter space away
+from deleted strata. Keep transverse time ends. Real boundary
+zeros on balanced cylinders are transverse on a single face, away
+from corners and internal nodes. On a face with a critical factor
+the other, balanced factor is transverse in its space variables
+at the critical time.
+
+\smallskip\noindent\emph{Two transversality conditions.}
+A \emph{regular family} satisfies the ordered transversality
+conditions of \cite[Lemma~3.40]{GKT} on each parameter slice,
+including on internal strata, with the balanced spatial sections
+transverse at the specified times.
+In a \emph{total family} over a loop the critical cylinders remain
+regular. The balanced cylinders are transverse over the whole loop,
+also on restriction to internal strata. At exceptional parameters
+we allow failure of both ambient and internal transversality on the
+individual balanced slice. Orient the resulting zero surfaces by
+the order loop, time, space, with kernel first.
+
+\smallskip\noindent\emph{The intersection formula.}
+Let $I$ be the integral of the angular class $[y]=[q-p]$ over the
+signed weighted critical trace on an oriented loop. By
+\cite[Prop.~3.2]{VI} the signed intersections of the two balanced
+zero surfaces with the coarse sphere divisor are
 \begin{equation}\label{eq:stokes}
-               (N_L,N_{H'})=(-8I,8I)
+               (N_L,N_{H'})=(-8I,8I).
 \end{equation}
-by \cite[Prop.~3.2]{VI}. The angle on a real face has zero
-period when the marks split and otherwise gives the angle on
-the component carrying both marks. This is why a period on
-the critical cylinder measures intersections on the two rooted
-cylinders. In a regular family both intersections vanish.
+To see the multiplicities, remove small disks about the sphere
+intersections on a balanced zero surface and integrate the angular
+class on the boundary. Each positive link makes four turns in the
+coarse coordinate and has isotropy of order four, so contributes
+just the signed branch weight. Fixed ends have zero period and the
+two exchanged faces cancel with opposite orientations. When the
+marks split the direction lies in a semicircle and has zero period.
+Otherwise the class comes from the component carrying both marks.
+On the contributing faces this is the critical disk, attached to
+an empty rooted disk. There are four choices of flag on the empty
+disk and two on the critical disk. With the empty count $-1$
+included, the signs of \cite[Thm.~2.58(2), (5.22)--(5.25)]{GKT}
+give $-4\cdot2$ on $L$ and $4\cdot2$ on $H'$. Stokes' theorem
+gives \eqref{eq:stokes}. In a regular family each intersection
+number must vanish separately.
+
+\subsection{Monomial choices of frames}
+The two rules at the start of the section have the same absolute
+winding determinant. To distinguish them it suffices to keep
+the exponents of $x$ when eliminating that variable from the
+frame equations.
 
 \begin{theorem}\label{thm:transport}
 For smooth nonzero targets on a compact connected smooth manifold
@@ -95,8 +184,9 @@ $k_0=\det[h\ d]\ne0$ as in \eqref{eq:power}. Put
 \[
              G=A^{2h_1-h_2}B^{h_1-2h_2}.
 \]
-For the elementary quartic exchange of Section~\ref{sub:signed},
-fix the ends, lower homotopies and persisting germs. Use the stated
+Start with the presented regular cylinder of
+Section~\ref{sub:signed}, with its matching collars and positivity
+neighborhoods. Fix the ends, lower homotopies and persisting germs. Use the stated
 real-face conditions and signed weights, allowing normalized finite
 averaging and no other moving trace. A regular family exists exactly when
 $G$ has a logarithm. On a loop of winding $m$ under $G$, every
@@ -104,67 +194,110 @@ total family has
 \[
                   (N_L,N_{H'})=(-2m/k_0,2m/k_0).
 \]
-Such a total family exists with finitely many exceptional
-parameters.
+For a loop of targets such a total family exists with only
+finitely many exceptional parameters.
 \end{theorem}
 \begin{proof}
-Elimination gives $y^{3k_0}=G$. Thus on every closed trace the
-$y$ period equals $m/(3k_0)$ times its degree over the loop.
-This identity of angular classes also applies to folded traces.
-The total signed entering weight is $3/4$, giving $I=m/(4k_0)$.
-Equation \eqref{eq:stokes} proves the formula. Regularity forces
-zero winding on every loop, which is the logarithm criterion.
+\emph{Winding and necessity.}
+Taking the quotient $c_2^{h_1}/c_1^{h_2}$ eliminates $x$. Cubing
+and using \eqref{eq:two} gives
+\[
+ y^{k_0}=c_2^{h_1}/c_1^{h_2},\qquad y^{3k_0}=G .
+\]
+On each closed trace the $y$ period is therefore $m/(3k_0)$
+times the degree of the trace over the loop. This identity of
+angular classes also applies to folded traces. The entering
+weight is $1/4+1/2=3/4$, so $I=m/(4k_0)$. Equation
+\eqref{eq:stokes} proves the intersection formula. Regularity
+forces $m=0$ on every loop in $K$, exactly the condition for
+$G$ to admit a logarithm.
 
-For the converse pull back the cover choosing one position over
-$(A,B)$. The two isogenies have composite degree $3|k_0|$.
-The kernel maps onto the order-three kernel in \eqref{eq:two}
-by surjectivity of the first isogeny. Choose lifts of its two
-nonidentity translations. Use the reference position for the
-two positive and one negative occurrences on $HHVV$ and the
-two translates for the positive occurrences on $HVHV$. Each
-has absolute weight $1/4$ before descent
-\cite[(1), \S6]{VI}. Retain the separated $s$ intervals and the
-chosen lifts of the alternating word in that construction.
+\smallskip\noindent\emph{Assigning the five zeros.}
+Over $K$ take the cover choosing one position $(x,y)$ for the
+given targets. Indeed the two successive maps from positions to
+frames and from frames to targets are isogenies of degrees
+$|k_0|$ and three. The kernel of their composite surjects onto
+the kernel of the second map, since the first map is surjective.
+Lift the two nonidentity translations of the framed solutions
+to translations of positions.
 
-If $G$ has a logarithm, each assigned $y$ has a logarithm on
-every component of the cover. After the preliminary separation
-of the germs in \cite[\S6]{VI}, interpolate linearly in $x$
-and in a logarithm of $y$ from the fixed old positions. Crossing
-$x=0$ during the motion is allowed. The paths miss the sphere.
-The transport by local flows of that section thus gives the
-regular deformation needed in \cite[Lemma~7.1]{VI}.
+Use the reference position for the two positive occurrences and
+the negative one on $HHVV$. Use its two translates for the two
+positive occurrences on $HVHV$ \cite[(1), \S6]{VI}.
+Each occurrence still has absolute weight $1/4$. To move these
+five zeros independently, first separate their fourth boundary
+coordinates into disjoint intervals, keeping the chosen lifts of
+the alternating word, as in the proof of
+\cite[Prop.~6.1]{VI}. Several zeros can now follow the same
+position without meeting.
 
-On a loop without a logarithm, write $(x_*,y_*)$ for an assigned
-endpoint and $\eta=y_*/|y_*|$. Use the two paths of
-\cite[(8)--(9)]{VI},
+\smallskip\noindent\emph{Motion without collision.}
+Suppose $G$ has a logarithm. Each assigned $y$ has a logarithm on
+every component of the cover, since $3k_0[y]=[G]=0$ there and
+integral $H^1$ is torsion free. These logarithms can be taken
+smooth. From each fixed old position interpolate linearly in $x$
+and in a logarithm of $y$. Passing through $x=0$ during the
+deformation merely puts $p$ at $\mathrm i$. We keep $y\ne0$,
+so the marks remain distinct. The local flows in the proof of
+\cite[Prop.~6.1]{VI} transport the entire branch presentation
+along these paths, preserving the event time, signs and weights.
+
+\smallskip\noindent\emph{Motion over an arbitrary loop.}
+Write $(x_*,y_*)$ for an assigned endpoint and $\eta=y_*/|y_*|$.
+After moving to $(0,\epsilon v)$ off the diagonal, use the two
+paths of \cite[(8)--(9)]{VI},
 \[
  (0,\epsilon((1-\sigma)v+\sigma\eta)),\qquad
  (\sigma x_*,((1-\sigma)\epsilon+\sigma|y_*|)\eta),
  \qquad 0\le\sigma\le1 .
 \]
-Here $\epsilon>0$ is small, the starting position is reached
-off the diagonal and $-v$ is a common regular value for the
-finitely many phase maps. At a crossing $\sigma=1/2$ the path
-and loop derivatives span the coarse normal plane. Crossings
-are isolated. The first transport uses coarse coefficients in
-the extending frames of \cite[\S6]{VI}, pulled back to the
-spin chart. The second stays off the diagonal. Flatten the
-joins away from the crossings. Compactness of the cover and
-separation in $s$ give the support and disjointness required
-there. Thus the same collar extension \cite[Lemma~7.1]{VI}
-applies with its total transversality conclusion.
+Take $\epsilon>0$ small and choose $-v$ to be a common regular
+value of the finitely many phase maps to the unit circle. Only
+the first path can meet $y=0$, at $\eta=-v$, $\sigma=1/2$.
+There the path derivative is radial and the loop derivative
+is nonzero and tangential. They span the coarse normal plane,
+and the crossings are isolated.
 
-Only after extension take the normalized direct image on
-connected data carrying both labels. A product obtained by cutting a real node contains
-at most one such factor, so the average respects the face sums.
-Each translate is uniform on the $3|k_0|$ positions. The two
-words contribute signed weights $1/(12|k_0|)$ and $1/(6|k_0|)$ per numbered
-position. This gives the required signed weights over each $c$. Before cancellation
-the absolute weight over each $c$ is $5/12$, since the five
-occurrences are distributed uniformly over three framed solutions.
+For this first motion use the prepared coarse chart of
+\cite[proof of Prop.~6.1]{VI}. Pull back the coefficients by
+the inverse flow in the extending frames of \cite[Lemma~6.2]{VI}
+and then pull back to the spin chart. The stabilizer acts
+trivially in these frames. The two normal derivatives above,
+together with the invertible coarse branch derivative, give
+transversality in the total deformation, also on restriction to
+the divisor. The second path stays off the diagonal, where
+ordinary bundle transport applies. Flatten the joins away from
+the crossings. The final critical cylinders are regular.
+
+\smallskip\noindent\emph{Extension and averaging.}
+In both constructions compactness of the cover and separation in
+$s$ give disjoint supports in a compact region away from the real
+faces. Apply \cite[Lemma~7.1]{VI} on the cover. In an inward
+collar of each affected face the deformation runs backwards from
+the prescribed positions to the original ones. Shifting the time
+on both factors together lets the inward derivative supply the
+critical time derivative on the spatial slice at $t_0$. In the
+first construction this gives regularity for each parameter.
+In the second, the inward and loop variables supply the two
+normal directions at crossings, giving total transversality
+with only finitely many exceptional parameters.
+
+Now take the normalized direct image on connected data carrying
+both labels \cite[\S6.3]{VI}. Cutting a real node produces at
+most one factor carrying both. The other factors are fixed, so
+external sum with them commutes with averaging. This proves the
+face identities after descent.
+
+Each translate is uniform on the $3|k_0|$ positions. The signed
+contributions of $HHVV$ and $HVHV$ per numbered position are
+$1/(12|k_0|)$ and $1/(6|k_0|)$. Their sum is $1/(4|k_0|)$.
+There are $|k_0|$ positions over each framed solution, giving
+the prescribed quarter. Before cancellation the absolute weight
+over each solution is $5/12$, since the five occurrences are
+distributed uniformly over the three solutions.
 \end{proof}
 
-For instance the four laws
+For the loop at the start of the section the formula gives
 \[
 \begin{array}{c|r|c|c}
  c&k_0&G&(N_L,N_{H'})\ \text{at windings }(2,-1)\\ \hline
@@ -172,13 +305,16 @@ For instance the four laws
  (y,x)&-1&A^{-1}B^{-2}&(0,0)\\
  (xy^2,y^2)&2&A^2B&(-3,3)\\
  (y^2,xy^2)&-2&A^{-1}B^{-2}&(0,0)
-\end{array}
+\end{array}.
 \]
-give two different answers even with collision regularity.
-In the last two rows the six bare weights of $1/4$ would sum
-to $3/2$. The average in the proof is additional data. For
-any continuous collision-regular rule on $\mathcal X^*$ with
-nonzero winding determinant the necessary formula still holds
-with $d=(2,2)$, by applying the same elimination to angular
+In the last two rows each of the six positions has signed weight
+$1/8$ after averaging. Giving each position the local cotangent
+weight $1/4$ would instead give a total of $3/2$.
+
+Suppose more generally that the frame rule on $\mathcal X^*$ is
+continuous, the boundary coefficients extend by units at a generic
+collision and the winding determinant is nonzero. The necessary
+intersection formula still holds with $d=(2,2)$, by applying the
+same elimination to angular
 classes. At windings $(1,1)$ it gives $(-3,3)$ independently
 of $h$.

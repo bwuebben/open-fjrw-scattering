@@ -151,12 +151,19 @@ itself selects this motion remains open.
 
 ### Paper 7. Integral periods of simultaneous residues on pointed lines and graded spin disks
 
-[The period calculation](fjrw-residue-periods/fjrw-residue-periods.pdf)
-compares the generic degree with the gcd over all binary trees. With three
-zeros of one color and two of the other the numbers are 144 and 36. The
-smooth numbered disk chart gives zero image for any continuous choice of
-scales independent of the residue targets. The two-mark calculation shows
-how changing the placement changes the signed sphere intersections.
+[The second edition](fjrw-residue-periods/fjrw-residue-periods.pdf)
+of 21 December 2026 starts with three red marks and two blue marks.
+For generic residues there are 144 solutions. Allow the absolute values
+of the residues to vary and record their arguments. A cycle of degree
+36 comes from four splits with factors 3, 3, 2 and 2. The integral
+basis and the Hamiltonian bracket computation show why even differences
+of cycles cannot give a smaller positive degree.
+
+On a disk, two choices of scales give the same degree six. Along the
+same loop of residues the direction between the marks makes half a
+turn for one choice and stays fixed for the other. Under the gluing
+and weight prescriptions of Theorem 5.1, a winding criterion decides
+when monomial choices admit a family transverse on every slice.
 
 ### Paper 8. Theta bases for hyperbolic monodromy on a sextic scattering surface
 
